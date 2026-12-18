@@ -213,6 +213,30 @@ for code, ws in {
     for w in ws.split():
         FUNC.setdefault(w, code)
 
+
+# Hand fixes from the audit: headwords the sources left without stress (standard dictionary stress), proper names,
+# glosses that were wrong, and prefix fragments that are not words.
+HAND = {
+    "это-то": ("э́то-то", None), "китай": ("Кита́й", None), "америка": ("Аме́рика", None), "ближе": ("бли́же", None),
+    "проще": ("про́ще", "simpler"), "имеющийся": ("име́ющийся", None), "покрытый": ("покры́тый", None),
+    "поставленный": ("поста́вленный", None), "обсуждаться": ("обсужда́ться", None), "побольше": ("побо́льше", "a bit more"),
+    "более-менее": ("бо́лее-ме́нее", None), "записки": ("запи́ски", None), "скорей": ("скоре́й", None),
+    "упоминаться": ("упомина́ться", None), "орудия": ("ору́дия", None), "прекрасное": ("прекра́сное", None),
+    "много-много": (None, "lots and lots"), "оон": ("ООН", None),
+}
+DROP = {"северо", "военно"}
+def adj_stress(head, form):
+    """Long-form adjective endings keep the stress of the dictionary form: on the stem, or on the ending for -о́й."""
+    if ACC in form or "ё" in form or sum(c in VOWELS for c in form) <= 1:
+        return form
+    if head.endswith("о" + ACC + "й"):
+        return form[:-2] + form[-2] + ACC + form[-1] if len(form) >= 2 and form[-2] in VOWELS else form
+    i = head.find(ACC)
+    stem = head.replace(ACC, "")[:max(0, i)]
+    if i > 0 and form.startswith(stem[:-1]) and form[:i] == head.replace(ACC, "")[:i]:
+        return form[:i] + ACC + form[i:]
+    return form
+
 # Hand-written entries override the dataset, and are compared with it.
 GROUP = {"m": "n", "f": "n", "n": "n", "vi": "v", "vp": "v", "a": "a"}
 old = open(OLD, encoding="utf-8").read()
@@ -231,6 +255,20 @@ for line in hand:
         entries.pop(key, None)
     entries[(b, g)] = dict(r=r_, p=pos, pair=pair, f=f, m=m, a=a, x=x, y=y, n=n, k=k, score=sc, src="h")
 
+for key in list(entries):
+    if key[0] in DROP:
+        del entries[key]
+for key, e in entries.items():
+    if e["src"] == "h":
+        continue
+    if key[0] in HAND:
+        st_, gl = HAND[key[0]]
+        if st_: e["r"], e["manual"] = st_, True
+        if gl: e["m"], e["manual"] = gl, True
+    if e["p"] == "a":
+        e["f"] = re.sub(r"[а-яё\u0301]+", lambda mm: adj_stress(e["r"], mm.group(0)), e["f"].split(" · comp.")[0]) + (" · comp." + e["f"].split(" · comp.")[1] if " · comp." in e["f"] else "")
+    if e["p"] == "a" and e["x"].startswith("Plural: "):
+        e["x"] = re.sub(r"[а-яё\u0301]+", lambda mm: adj_stress(e["r"], mm.group(0)), e["x"])
 ranked = sorted(entries.values(), key=lambda e: -e["score"])
 deck, flagged = [], {"none": 0, "many": 0}
 for e in ranked:
@@ -258,7 +296,7 @@ def novowel_marks(w):
     return w
 GENDERS = {"m": ("м", "мо", "м//с", "м//мо", "мо-жо"), "f": ("ж", "жо", "мо-жо", "жо⁺"), "n": ("с", "со", "м//с"), "pl": ("мн.",)}
 ASPECTS = {"vi": ("нсв", "св-нсв"), "vp": ("св", "св-нсв")}
-tally = {"h": 0, "z": 0, "s": 0, "!": 0, "?": 0}
+tally = {"h": 0, "z": 0, "s": 0, "!": 0, "?": 0, "m": 0}
 conflicts = []
 for e in deck:
     w = e["r"]
@@ -318,6 +356,11 @@ for e in deck:
     b0 = bare(e["r"])
     if e["src"] != "h" and b0 in FUNC and e["p"] in ("w", "q", "d", "c", "a", "pr", "x", "prep", "pron", "num"):
         e["p"] = FUNC[b0]
+    unmarked = [w for w in re.findall(r"[А-Яа-яЁё\u0301]+", e["f"] + " " + e["x"]) if sum(c in VOWELS for c in w) > 1 and ACC not in w and "ё" not in w.lower()]
+    if unmarked and e["src"] != "h" and not note:
+        note = "Some forms have no stress mark in the source: " + ", ".join(dict.fromkeys(unmarked[:3]))
+    if e.get("manual") and status in ("?", "z"):
+        status = "m"
     e["v"], e["zn"] = status, note
     tally[status] += 1
 
@@ -336,7 +379,7 @@ with open(f"{OUT}/russian_top{N}_anki.tsv", "w", encoding="utf-8") as t:
         band = next(b for b in (100, 500, 1000, 2000, 3000, 5000, 7500, 10000, 10**9) if i < b)
         gramm = POSN.get(e["p"], "word") + (" · partner " + e["pair"] if e["pair"] else "")
         ex, exen = (e["x"], e["y"]) if e["src"] == "h" else ("", "")
-        VT = {"h": "checked-by-hand", "z": "matches-zaliznyak", "s": "corrected-from-zaliznyak", "!": "sources-disagree", "?": "one-source-only"}
+        VT = {"m": "stress-added-by-hand", "h": "checked-by-hand", "z": "matches-zaliznyak", "s": "corrected-from-zaliznyak", "!": "sources-disagree", "?": "one-source-only"}
         tags = f"top{band} {e['p']} {VT[e['v']]}"
         t.write("\t".join(clean(x) for x in [e["r"], e["m"] + ("; " + e["a"] if e["a"] else ""), gramm, e["f"], "" if e["src"] == "h" else e["x"], ex, exen, e["n"] or e.get("zn", ""), tags]) + "\n")
 

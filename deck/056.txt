@@ -1,5 +1,3 @@
-z|rassma'bjtEsI|vp:6bmI'tEsI|8mHsE, 9zEsI|to relax||T:9msI, 9masE, 9mjsE
-z|runD'osljk|a|8aI, 8pf|Romanian||S:8, 8a, 8p, 9
 z|iajotfrfspca'tE|vp:jotfrfspca'tE|9u'H, 9u'fzE|to interest||T:13m, 13ma, 13mj
 z|dmasj'tE|vi|3zu', 6zE|to say|run, read|T:6m, 6ma, 6mj
 z|vjdoI'|f|G 4j';N1|Issue, problem|Nonsense, rubbish|U:4j', 4f', 4gk
@@ -29,7 +27,7 @@ z|uibf'lsljk|a|8aI, 8pf|Uzbek||L:9f
 z|tjqpdra'vjI|f|G 10j;P 10j|printing-house|printing-works, press|L:10j, 10k, 11n
 z|qfya'tatE|vi:oaqfya'tatE|7H, 7fzE|to print|type|T:7m, 7ma, 7mj
 z|ptlmpof'ojf|n|G 10I;P 10I|deviation|deflection, divergence, declining|L:10I, 10k, 10In
-?|sfcfrp-cpstp'yoDk|a|15aI, 15pf|north-east|north-eastern, north-easterly|S:2`cfrp-cpstp'yfo, 2`cfrp-cpstp'yoa, 2`cfrp-cpstp'yop, 2`cfrp-cpstp'yoD
+?|sfcfrp-cpstp'yoDk|a|15aI, 15pf|north-east|north-eastern, north-easterly|S:2`cfrp-cpstp'yfo, 2`cfrp-cpstp'yoa, 2`cfrp-cpstp'yop, 2`cfrp-cpstp'yoD||Some forms have no stress mark in the source: северо, веро
 z|vjdu'roDk|a|7aI, 7pf|figured||L:8f
 z|sj'mpk|d||by force
 z|trpqa'|f|G 4D';P 3'qD|path||L:3'qD, 4, 3'qan
@@ -81,7 +79,7 @@ z|raxjpoa'mEoDk|a|11aI, 11pf|rational||S:9fo, 11a, 11p, 12
 z|uep'bstcp|n|G 8a;P 8a|comfort|convenience|L:8a, 8, 8an
 z|lpmfba'tEsI|vi:qplpmfba'tEsI|4'bmHsE, 4'bmfzEsI|to hesitate|vacillate, waver|T:4'bamsI, 4'bamasE, 4'bamjsE
 z|qrp'qusl|m|G 8a;P 3qusla'|admission|absence, non-attendance, omission, lapse|L:3qusla', 3quslp'c, 3qusla'n
-z|druipcp'k|a|6aI, 7f|cargo, freight||L:6Df
+z|druipcp'k|a|6a'I, 8f|cargo, freight||L:6D'f
 z|rfprdaojia'xjI|f|G 13j;P 13j|reorganization||L:13j, 13k, 14n
 z|ma'kofr|m|G 7a;P 7D|liner, air liner||L:7D, 7pc, 7an
 z|qrjbmj'ijtEsI|vp:6ha'tEsI|7husE, 9zEsI|to approach||T:9msI, 9masE, 9mjsE
@@ -98,3 +96,5 @@ z|qpsmf'epcatfmE|m|G 13I;P 13j|follower||L:13j, 13fk, 13In
 z|qatf'ot|m|G 7a;P 7D|patent, licence||L:7D, 7pc, 7an
 z|naoea't|m|G 7a;P 7D|mandate, warrant||L:7D, 7pc, 7an
 z|darojip'o|m|G 9a;P 9D|garrison||L:9D, 9pc, 9an
+z|qpdp'oI|f|G 6j;P 6j|pursuit, chase|pursuers|L:6j, 6E, 7n
+z|qrpqaea'tE|vi:5'stE|8H, 8fzE|to get lost|disappear, vanish|T:8m, 8ma, 8mj

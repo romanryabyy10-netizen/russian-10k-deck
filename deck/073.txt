@@ -1,5 +1,3 @@
-z|jotuj'xjI|f|G 8j;P 8j|intuition|instinct|L:8j, 8k, 9n
-z|oa'trjk|m|G 6I;P 6j|sodium||L:6j, 6fc, 6In
 z|oacfstj'|vp:3pej'tE|4eu', 4egzE|to bring in||T:3gm, 4ma', 4mj'
 z|nalf't|m|G 6a;P 6D|model, mock-up|dummy, scale model|L:6D, 6pc, 6an
 z|mj'cfoE|m|G 4oI;P 4oj|heavy shower|downpour, cloud-burst|L:4oj, 4ofk, 4oIn
@@ -98,3 +96,5 @@ z|camEs|m|G 2'mEsa;P 2'mEsD|waltz||L:2'mEsD, 2'mEspc, 2'mEsan
 z|rp'Aa|f|G 4j;P 4j|grove, copse||L:4j, 2A, 5n
 z|qpeprca'tE|vp:3rDca'tE|6u', 6gzE|to undermine|sap, blow up, blast|T:8m, 7ma', 8mj
 ?|cDhjca'tE|vi:2'hjtE|7H, 7fzE|to survive|live, drive out|T:7m, 7ma, 7mj
+z|rairf'i|m|G 7a;P 7j|cut, section||L:7j, 7pc, 7an
+z|hjcptopcp'estcp|n|G 14a;N1|stock-raising|livestock farming, cattle-breeding|U:14a, 14u, 15n

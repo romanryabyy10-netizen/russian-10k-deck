@@ -1,4 +1,3 @@
-z|lrfstEI'ojo|m|G 11a;P 9f|peasant|villager|L:9f, 9, 9an
 z|qrjica'tE|vp:4Dca'tE|4pcu', 4pcgzE|to call|urge|T:7m, 7ma, 7mj
 z|cpsqp'mEipcatEsI|vp:qp'mEipcatEsI|9uHsE, 9ufzEsI|to avail oneself|profit, take advantage, appropriate|T:12msI, 12masE, 12mjsE
 z|cpief'kstcjf|n|G 11I;P 11I|influence||L:11I, 11k, 11In
@@ -98,3 +97,4 @@ z|qrjoxf'ssa|f|G 9D;P 9D|princess||L:9D, 9, 10n
 z|dmu'qDk|a|5aI, 5pf;C 3qf'f|foolish, stupid|silly, inane|S:3q, 3qa', 5p, 6//3qD'
 z|pscpbpej'tE|vp:6hea'tE|6hu', 9zE|to free|liberate, emancipate, set free, release|T:9m, 9ma, 9mj
 z|batamEp'o|m|G 9a;P 9D|battalion||L:9D, 9pc, 9an
+z|prdaojip'caooDk|a|13aI, 13pf|organized|orderly, disciplined|S:12, 13a, 13p, 14

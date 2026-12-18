@@ -1,7 +1,5 @@
-z|qa'sta|f|G 5D;P 5D|paste||L:5D, 2st, 6n
-z|qrpemj'tEsI|vp:emj'tEsI|5H'sE, 7zEsI|to last||T:7msI, 7masE, 7mjsE
 z|sqrpcpxj'rpcatE|vp:qrpcpxj'rpcatE|10uH, 10ufzE|to provoke||T:13m, 13ma, 13mj
-?|qrjdptp'cmfooDk|a|13aI, 13pf|prepared||S:7cmfo, 7cmfoa, 7cmfop, 7cmfoD
+?|qrjdptp'cmfooDk|a|13aI, 13pf|prepared||S:7cmfo, 7cmfoa, 7cmfop, 7cmfoD||Some forms have no stress mark in the source: приготовлен, приготовлена, приготовлено
 z|qpemp'ela|f|G 8j;P 8j|submarine||L:8j, 7pl, 9n
 z|npoa'rw|m|G 7a;P 7j|monarch|sovereign|L:7j, 7pc, 7an
 z|ustu'qla|f|G 7j;P 7j|concession|abatement, reduction|L:7j, 6pl, 8n
@@ -38,7 +36,7 @@ z|qrjsoj'tEsI|vp:soj'tEsI|5H'sE, 7zEsI|to dream||T:7msI, 7masE, 7mjsE
 z|rainDzmI'tE|vi|9H, 9fzE|to reflect|meditate, ponder, muse|T:9m, 9ma, 9mj
 ?|ef'mEta|f|G 6D;P 6D|delta||L:6D, 2mEt, 7n
 z|larq|m|G 2'rqa;P 2'rqD|carp||L:2'rqD, 2'rqpc, 2'rqan
-z|talsj'st|m|G 5sta;P 5stD|taxi-driver||L:5stD, 5stpc, 5stan
+z|talsj'st|m|G 5sta;P 5stD|taxi-driver||L:5stD, 5stpc, 5stan||Some forms have no stress mark in the source: таксиста, таксисты
 z|mHbpqD'tstcp|n|G 11a;P 11a|curiosity||L:11a, 11, 11an
 z|mjstp'cla|f|G 8j;P 8j|leaflet||L:8j, 7pl, 9n
 ?|ta'yla|f|G 5j;P 5j|wheelbarrow||L:5j, 4fl, 6n
@@ -98,3 +96,5 @@ z|qpqrpAa'tEsI|vp:qrpAa'tEsI|8HsE, 8fzEsI|to say goodbye|take leave, bid adieu, 
 z|anoj'stjI|f|G 8j;P 8j|amnesty|free pardon|L:8j, 8k, 9n
 z|staru'wa|f|G 7j;P 7j|old woman|old lady|L:7j, 7, 8n
 ?|uqp'rop|w||persistently
+z|qpqp'mojtE|vp:4moI'tE|7H, 8zE|to replenish|fill up, supplement, enrich, widen|T:8m, 8ma, 8mj
+z|slu'la|f|G 5j;N1|boredom, tedium||U:5j, 5f, 5pk

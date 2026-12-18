@@ -1,5 +1,3 @@
-z|lata'ojf|n|G 7I;P 7I|drive, rolling|skating|L:7I, 7k, 7In
-z|lpnbjoa'xjI|f|G 10j;P 10j|combination|slip, combinations, merger, manoeuvre|L:10j, 10k, 11n
 z|ha'rljk|a|5aI, 5pf;C 4yf|hot, ardent||S:4pl, 2rla', 5p, 6
 z|lpmfba'ojf|n|G 9I;P 9I|oscillation|vibration, fluctuation, variation|L:9I, 9k, 9In
 z|ciajnpptopzf'ojf|n|G 15I;P 15I|interrelation|mutual relation, relations|L:15I, 15k, 15In
@@ -98,3 +96,5 @@ z|lpltf'kmE|m|G 8I;P 8j|cocktail||L:8j, 8fk, 8In
 z|sprca'tE|vp:srDca'tE|4u', 4gzE|to tear away|tear down, tear off, pick, pluck, vent|T:6m, 5ma', 6mj
 ?|bpmj't|vi||to sore
 z|spbmHea'tE|vi:5stj'|8H, 8fzE|to observe|keep, honor, follow|T:8m, 8ma, 8mj
+z|u'dpmEoDk|a|7aI, 7pf|coal, corner||S:5fo, 7a, 7p, 8
+z|qrptjcprf'yjtE|vi|11u, 12zE|to contradict|gainsay, run counter, be at variance|T:12m, 12ma, 12mj

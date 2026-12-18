@@ -1,5 +1,3 @@
-z|ialrD'tjf|n|G 8I;P 8I|closing|shutting, close, cover|L:8I, 8k, 8In
-z|npra'mEoDk|a|8aI, 8pf|moral, ethical|spiritual, mental|L:9f
 z|pbfAa'ojf|n|G 8I;P 8I|promise||L:8I, 8k, 8In
 ?|rfa'm|m|G 5a;P 5D|real|composing frame|L:5D, 5pc, 5an
 z|lartj'ola|f|G 8j;P 8j|picture||L:8j, 7pl, 9n
@@ -98,3 +96,5 @@ z|raibjra'tEsI|vi:3pbra'tEsI|8HsE, 8fzEsI|to manage|deal, come apart, unpack, in
 z|nastfrstcp'|n|G 9a';P 9a'|handicraft|trade, skill, craftsmanship, workmanship|L:9a', 5'rstc, 9a'n
 z|oa'bfrfhoaI|f|G 9pk;P 9Df|embankment, quay|sea-front|L:9Df, 9Dw, 9Dn
 z|qpsfAf'ojf|n|G 9I;P 9I|visit|visitation, attendance|L:9I, 9k, 9In
+z|lra'ha|f|G 5j;P 5j|theft, larceny||L:5j, 3h, 6n
+z|rasscf't|m|G 8a;P 8D|dawn, daybreak||L:8D, 8pc, 8an

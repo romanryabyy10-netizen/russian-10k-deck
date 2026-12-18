@@ -1,5 +1,3 @@
-z|jsqracmf'ojf|n|G 11I;P 11I|correction|correcting, repairing, amendment, emend|L:11I, 11k, 11In
-?|lprnpcp'k|a|6a'I, 8f|stern, after|fodder, forage|L:6D'f
 z|ioatp'l|m|G 5la';P 5lj'|expert|connoisseur|L:5lj', 5lp'c, 5la'n
 z|qumEs|m|G 2'mEsa;P 2'mEsD|pulse|pulse rate|L:2'mEsD, 2'mEspc, 2'mEsan
 ?|lrp'oa|f|G 5D;P 5D|crown||L:5D, 3o, 6n
@@ -17,7 +15,7 @@ z|cp'mpstE|f|G 7j;P 7j|volost||L:7j, 2mpstf'k, 2mpstI'n
 z|oj'za|f|G 4j;P 4j|niche, recess|bay|L:4j, 2z, 5n
 z|oa'dmDk|a|5aI, 5pf|impudent|impertinent, insolent, barefaced|S:2dm, 2dma', 5p, 6
 z|ejqmpna'tjI|f|G 10j;P 10j|diplomacy||L:10j, 10k, 11n
-?|qrp'eaooDk|a||sold||S:3eaop
+?|qrp'eaooDk|a||sold||S:3eaop||Some forms have no stress mark in the source: продано
 z|ofphj'eaoopstE|f|G 13j;P 13j|unexpectedness|surprise, suddenness|L:13j, 13fk, 13In
 z|laop'o|m|G 6a;P 6D|canon||L:6D, 6pc, 6an
 z|lpoxp'cla|f|G 8j;P 8j|tail-piece|cul-de-lampe, colophon, ending|L:8j, 7pl, 9n
@@ -94,7 +92,9 @@ z|cDbjra'tEsI|vi:2'bratEsI|7HsE, 7fzEsI|to get out|move, manage to get to, to go
 z|lpmbasa'|f|G 6D';P 5'sD|sausage||L:5'sD, 5's, 5'san
 z|mpqa'ta|f|G 6D;P 6D|spade, shovel||L:6D, 6, 7n
 z|lposfrcatp'rjI|f|G 13j;P 13j|conservatory|conservatoire|L:13j, 13k, 14n
-z|actprjtf'toDk|a|8toaI, 8topf|authoritative|competent|L:8toDf
+z|actprjtf'toDk|a|11aI, 11pf|authoritative|competent|L:12f
 z|smD'zoDk|a|6aI, 6pf|audible||S:5fo, 6a, 6p, 7
 z|oastp'kyjcDk|a|10aI, 10pf|persistent|urgent, pressing|S:10, 10a, 10p, 11
 z|drustE|f|G 3'stj;N1|melancholy|sadness|U:3'stj, 3'stj, 3'stEH
+z|qa'sta|f|G 5D;P 5D|paste||L:5D, 2st, 6n
+z|qrpemj'tEsI|vp:emj'tEsI|5H'sE, 7zEsI|to last||T:7msI, 7masE, 7mjsE

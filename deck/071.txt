@@ -1,5 +1,3 @@
-z|fejoj'yoDk|a|8aI, 8pf|single, solitary|isolated, individual|S:7fo, 8a, 8p, 9
-z|jimphf'ojf|n|G 9I;P 9I|account|statement, exposition|L:9I, 9k, 9In
 z|nopdplra'toDk|a|11aI, 11pf|repeated|reiterated, reiterative, multiple|S:10fo, 11a, 11p, 12
 z|sha'tDk|a|5aI, 5pf|condensed|compressed, concise|S:3t, 5a, 5p, 6
 z|qpdmpAf'ojf|n|G 10I;P 10I|absorption||L:10I, 10k, 10In
@@ -96,5 +94,7 @@ z|cDIsoI'tEsI|vi:2'IsojtEsI|7HsE, 7fzEsI|to turn out||T:7msI, 7masE, 7mjsE
 z|ipoe|m|G 2'oea;P 2'oeD|probe||L:2'oeD, 2'oepc, 2'oean
 z|mfqfstp'l|m|G 6la';P 6lj'|petal||L:6lj', 6lp'c, 6la'n
 z|jiBI'tjf|n|G 7I;P 7I|withdrawal|removal, immobilization, exception|L:7I, 7k, 7In
-?|pruejI|w||ordnance
-z|abstra'ltoDk|a|10aI, 10pf;C 10ff|abstract, soyut||S:9fo, 10a, 10p, 6ltoD
+m|pru'ejI|w||ordnance
+z|abstra'ltoDk|a|10aI, 10pf;C 10ff|abstract, soyut||S:9fo, 10a, 10p, 6ltoD||Some forms have no stress mark in the source: абстрактны
+z|mjxfcp'k|a|5a'I, 7f|facial||L:5D'f
+z|nampmf'tojk|a|9II, 9ff|very young|of tender age, under age, juvenile|S:8fo, 9I, 9f, 10

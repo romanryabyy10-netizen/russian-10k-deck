@@ -1,5 +1,3 @@
-z|bfiu'noDk|a|7aI, 7pf|reckless|terrible, dreadful, mad, insane|S:6fo, 7a, 7p, 8
-z|qra'ieopcaojf|n|G 12I;P 12I|celebration||L:12I, 12k, 12In
 ?|rassyj'taooDk|a|11aI, 11pf|deliberate|intended, designed, meant|S:10, 10a, 10p, 10D
 z|ejaqaip'o|m|G 9a;P 9D|range, diapason|compass, scope|L:9D, 9pc, 9an
 z|jswp'e|m|G 6a;P 6D|outcome, result|end|L:6D, 6pc, 6an
@@ -91,10 +89,12 @@ z|dofc|m|G 3'ca;P 3'cD|anger, ire|wrath|L:3'cD, 3'cpc, 3'can
 z|qrptjcpqpmp'hoDk|a|14aI, 14pf|opposite|contrary, opposed|S:13fo, 14a, 14p, 15
 z|raicp'e|m|G 7a;P 7D|divorce|breeding|L:7D, 7pc, 7an
 z|lpotf'lst|m|G 9a;P 9D|context||L:9D, 9pc, 9an
-?|jnfHAjksI|a|3'HAaIsI, 3'HAffsI|available||L:3'HAjfsI
+m|jnf'HAjksI|a|6aIsI, 6ffsI|available||L:7fsI
 z|pbzj'roDk|a|7aI, 7pf|spacious, vast|extensive|S:6fo, 7a, 7p, 8
 z|djta'ra|f|G 6D;P 6D|guitar||L:6D, 6, 7n
 z|rfipmH'xjI|f|G 9j;P 9j|resolution|instructions|L:9j, 9k, 10n
 z|snfrtf'mEoDk|a|10aI, 10pf|mortal, deadly|fatal|S:8fo, 10a, 10p, 11
 z|ru'lpqjsE|f|G 8j;P 8j|manuscript|typescript, copy|L:8j, 8fk, 8In
 z|raimj'yjf|n|G 8I;P 8I|distinction|difference|L:8I, 8k, 8In
+z|bmadpea'roDk|a|10aI, 10pf|grateful|thankful, gratifying|S:9fo, 10a, 10p, 11
+z|qpxfmu'k|m|G 7I;P 7j|kiss||L:7j, 7fc, 7In

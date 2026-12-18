@@ -1,5 +1,3 @@
-z|umuyza'tE|vi:3'yzjtE|7H, 7fzE|to improve|make better, ameliorate, amend, grade up|T:7m, 7ma, 7mj
-z|bfiep'noDk|a|8aI, 8pf|homeless, stray||L:9f
 z|j'nqprtoDk|a|8aI, 8pf|imported, import||S:7fo, 8a, 8p, 9
 z|spsoa'|f|G 4D';P 2'soD|pine||L:2'soD, 2'sfo, 2'soan
 z|cD'smatE|vp:2sDma'tE|3zmH, 3zmfzE|to send|dispatch, banish, exile, deport, expel|T:6m, 6ma, 6mj
@@ -98,3 +96,5 @@ z|pbuya'tEsI|vi:4j'tEsI|6HsE, 6fzEsI|to learn||T:6msI, 6masE, 6mjsE
 z|spsf'estcp|n|G 9a;P 9a|neighbourhood|vicinity|L:9a, 9, 9an
 z|qpioa'tE|vp:5ca'tE|6H, 6fzE|to get to know|cognize, become acquainted, experience|T:6m, 6ma, 6mj
 z|artf'rjI|f|G 7j;P 7j|artery||L:7j, 7k, 8n
+z|yuep'cjAoDk|a|9aI, 9pf;C 9ff|monstrous||S:8fo, 9a, 9p, 10
+z|sjoI'l|m|G 4la';P 4lj'|bruise||L:4lj', 4lp'c, 4la'n

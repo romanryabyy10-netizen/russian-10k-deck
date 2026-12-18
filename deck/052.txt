@@ -1,5 +1,3 @@
-z|bf'estcjf|n|G 8I;P 8I|calamity|disaster, distress|L:8I, 8k, 8In
-z|ptoD'of|d||henceforth|henceforward, from now on
 z|iaqp'mojtE|vp:4moI'tE|7H, 8zE|to fill|pack|T:8m, 8ma, 8mj
 z|nptjca'xjI|f|G 9j;P 9j|motivation||L:9j, 9k, 10n
 z|spsf'ela|f|G 7j;P 7j|neighbour||L:7j, 6pl, 8n
@@ -83,7 +81,7 @@ z|qptf'rIooDk|a|9aI, 9pf|lost|embarrassed, perplexed|S:8fo, 9a, 9p, 10
 z|oayjoa'HAjk|a|9aI, 9ff|beginner||S:9, 9a, 9f, 10
 z|jicjof'ojf|n|G 9I;P 9I|pardon, apology|excuse|L:9I, 9k, 9In
 z|la'oxmfr|m|G 8a;P 8D|chancellor||L:8D, 8pc, 8an
-?|sfcfrp-ia'qaeoDk|a|14aI, 14pf|north-west|north-western, north-westerly|S:2`cfrp-ia'qaefo, 2`cfrp-ia'qaeoa, 2`cfrp-ia'qaeop, 2`cfrp-ia'qaeoD
+?|sfcfrp-ia'qaeoDk|a|14aI, 14pf|north-west|north-western, north-westerly|S:2`cfrp-ia'qaefo, 2`cfrp-ia'qaeoa, 2`cfrp-ia'qaeop, 2`cfrp-ia'qaeoD||Some forms have no stress mark in the source: северо, веро
 ?|iacpej'tE|vi:3fstj'|4hu', 4'ejzE|to acquire|buy, establish, introduce, start|T:7m, 7ma, 7mj
 z|stfqE|f|G 3'qj;P 3'qj|steppe||L:3'qj, 4f'k, 4I'n
 z|ejcjijp'o|m|G 9a;P 9D|flotilla|squadron, division|L:9D, 9pc, 9an
@@ -98,3 +96,5 @@ z|uejcmI'tE|vi:4j'tE|7H, 7fzE|to surprise|astonish, amaze|T:7m, 7ma, 7mj
 z|qpmjlmj'ojla|f|G 11j;P 11j|polyclinic||L:11j, 11, 12n
 z|urada'o|m|G 7a;P 7D|hurricane|tornado|L:7D, 7pc, 7an
 z|p'dofooDk|a|7aI, 7pf|flame-coloured|fiery|L:8f
+z|mEdp'ta|f|G 6D;P 6D|privilege|advantage|L:6D, 4t, 7n
+z|qrpjiopsj'tE|vi:6fstj'|7zu', 7'sjzE|to pronounce|say, utter, articulate|T:10m, 10ma, 10mj

@@ -1,5 +1,3 @@
-?|plf'k|w||okay, ok
-z|nfstE|f|G 2'stj;P 2'stj|vengeance|revenge|L:2'stj, 2'stfk, 2'stIn
 z|vf'rnfr|m|G 7a;P 7D|farmer||L:7D, 7pc, 7an
 z|qpcsfeof'coDk|a|11aI, 11pf|daily, everyday||S:10fo, 11a, 11p, 12
 z|qrjlmaeop'k|a|8a'I, 10f|applied||L:8D'f
@@ -82,7 +80,7 @@ z|qama'tla|f|G 7j;P 7j|tent, marquee|stall, booth|L:7j, 6pl, 8n
 z|mjtE|vi:qpmj'tE|mEH, mEgzE|to pour|run, cast, mould, found|T:2m, 2ma', 2'mj
 z|pbrfstj'|vp:4ta'tE|4tu', 4tgzE|to find|realize|T:3gm, 4ma', 4mj'
 z|eruhj'tE|vi|4u', 3'hjzE|to be friends|be on friendly terms|T:6m, 6ma, 6mj
-z|qItoa'exatE|f|G 5exatj;N1|fifteen||U:5exatj, 5exatj, 5exatEH
+z|qItoa'exatE|f|G 5exatj;N1|fifteen||U:5exatj, 5exatj, 5exatEH||Some forms have no stress mark in the source: пятнадцати
 z|bj'bmjI|f|G 6j;P 6j|the Bible, bible||L:6j, 6k, 7n
 z|cmjI'tfmEoDk|a|10aI, 10pf|influential||S:8fo, 10a, 10p, 11
 z|udmpcp'k|a|5a'I, 7f|angle, corner|angular|L:5D'f
@@ -90,7 +88,7 @@ z|j'nqumEs|m|G 8a;P 8D|impulse, impetus|urge, pulse|L:8D, 8pc, 8an
 z|bra'tstcp|n|G 8a;P 8a|brotherhood|fraternity, community|L:8a, 3tstc, 8an
 z|saqp'd|m|G 4da';P 4dj'|boot, top-boot|jackboot, waders, boots, very long boots|L:4dj', 6, 4da'n
 z|ptofstj'|vp:3psj'tE|5u', 5gzE|to carry||T:3gs, 5ma', 5mj'
-z|nprp'hfopf|n|G 4hfopdp;N1|ice-cream||U:4hfopdp, 4hfopnu, 4hfoDn
+z|nprp'hfopf|n|G 4hfopdp;N1|ice-cream||U:4hfopdp, 4hfopnu, 4hfoDn||Some forms have no stress mark in the source: мороженого, мороженому
 z|oalpqmf'ojf|n|G 10I;P 10I|accumulation|piling|L:10I, 10k, 10In
 z|iabj'tDk|a|6aI, 6pf|Be full of|clogged, downtrodden|S:6, 6a, 6p, 7
 z|hj'eljk|a|5aI, 5pf|liquid, fluid|watery, thin, scanty, weak|S:4pl, 2ela', 5p, 6
@@ -98,3 +96,5 @@ s|oamj'yoDf|pl|N2;G 8w|cash||L:9, 8w, 8n
 z|uqalp'cla|f|G 8j;P 8j|packing|wrapping, wrapper, packaging|L:8j, 7pl, 9n
 z|udpmp'l|m|G 4la';P 4lj'|corner||L:4lj', 4lp'c, 4la'n
 z|rfa'ltpr|m|G 8a;P 8D|reactor||L:8D, 8pc, 8an
+z|uqustj'tE|vp:4la'tE|3Au', 3'stjzE|to miss|overlook|T:7m, 7ma, 7mj
+z|laia'wsljk|a|8aI, 8pf|Kazakh||L:9f

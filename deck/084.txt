@@ -1,5 +1,3 @@
-z|qj'sEnfoopstE|f|G 12j;P 12j|written language||L:12j, 12fk, 12In
-z|sqjoop'k|a|5a'I, 7f|spinal||L:5D'f
 z|mfta'tfmEoDk|a|10aI, 10pf|flying||L:11f
 z|ofkrp'o|m|G 7a;P 7D|neuron||L:7D, 7pc, 7an
 z|cf'epnstcfooDk|a|12aI, 12pf|departmental|narrow, bureaucratic|S:11fo, 12a, 12p, 13
@@ -13,7 +11,7 @@ z|lrDmExp'|n|G 6a';P 3'mExa|porch||L:3'mExa, 4f'x, 6a'n
 z|ecj'datfmEoDk|a|11aI, 11pf|impellent|motive|S:9fo, 11a, 11p, 12
 z|spdmaspca'tE|vp:7'cDcatE|6u'H, 6u'fzE|to co-ordinate|make agree|T:10m, 10ma, 10mj
 z|bul|m|G 2'la;P 2'lj|beech||L:2'lj, 2'lpc, 2'lan
-z|utfzf'ojf|n|G 5ojI;P 5ojI|consolation|comfort, reassurance|L:5ojI, 5ojk, 5ojIn
+z|utfzf'ojf|n|G 5ojI;P 5ojI|consolation|comfort, reassurance|L:5ojI, 5ojk, 5ojIn||Some forms have no stress mark in the source: утешения
 z|trf'ojod|m|G 8a;P 8j|training||L:8j, 8pc, 8an
 z|pr|m||loud shouting|yelling
 z|ptpica'tEsI|vp:2iDca'tEsI|2ipcu'sE, 2ipcgzEsI|to answer|echo, speak, tell, taste like, taste|T:7msI, 6ma'sE, 7mjsE//6mj'sE
@@ -98,3 +96,5 @@ z|suAfstcj'tfmEopf|n|G 15dp;P 14Df|a noun||L:14Df, 14Dw, 14Dn
 z|uepcmftcprgooDk|a|13aI, 13pf;C 13ff|content|contented|S:12, 10foa', 10fop', 10foD'
 ?|psoaAgooDk|a|8aI, 8pf|equipped, rigged||S:7, 5foa', 5fop', 5foD'
 z|raiea'ya|f|G 7j;P 7j|distribution|dispensing, dispensation|L:7j, 7, 8n
+?|of'hop|w||tenderly|delicately
+z|ofptmp'hoDk|a|9aI, 9pf|pressing, urgent||S:8fo, 9a, 9p, 10

@@ -1,5 +1,3 @@
-z|sjI'ojf|n|G 6I;P 6I|radiance|aureole, aureola|L:6I, 6k, 6In
-?|tprhf'stcfoop|w||solemnly
 z|bf'ieoa|f|G 6D;P 6D|abyss, chasm|a huge number, a heap|L:6D, 2ieo, 7n
 z|ejrfltj'ca|f|G 9D;P 9D|instructions|directives, directions, instruction|L:9D, 9, 10n
 z|cf'twjk|a|5aI, 5pf|decrepit|ramshackle, tumbledown, dilapidated|S:2tw, 2twa', 5p, 6
@@ -98,3 +96,5 @@ z|vf'ojls|m|G 7a;P 7D|Phoenix||L:7D, 7pc, 7an
 z|umj'la|f|G 5j;P 5j|evidence||L:5j, 5, 6n
 z|mD'hojl|m|G 7a;P 7j|skier||L:7j, 7pc, 7an
 z|pbsmu'hjcaHAjk|a|12aI, 12ff|service||S:12, 12a, 12f, 13
+z|uqa'czjk|a|6aI, 6ff|cheerless|disappointed|S:6, 6a, 6f, 7
+z|bjbmf'ksljk|a|9aI, 9pf|biblical|scriptural|L:10f

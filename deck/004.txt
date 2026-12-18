@@ -27,7 +27,7 @@ z|spH'i|m|G 5a;P 5D|union, alliance|Union, league, agreement, conjunction|L:5D, 
 h|у'тро|n|у'тром = in the morning|morning||До'брое у'тро!|Good morning!
 z|fej'ostcfooDk|a|11aI, 11pf|only, sole||S:10fo, 11a, 11p, 12
 z|opI'brE|m|G 3brI';P 3brj'|November||L:3brj', 3brf'k, 3brI'n
-?|Ftp-tp|w||that is, that's|it's
+m|F'tp-tp|w||that is, that's|it's
 z|oazj'tE|vp:2'zjcatE|3EH', 3EgzE|to our||T:5m, 5ma, 5mj
 z|smj'zlpn|d||too
 z|sqj'spl|m|G 5la;P 5lj|list, record||L:5lj, 5lpc, 5lan

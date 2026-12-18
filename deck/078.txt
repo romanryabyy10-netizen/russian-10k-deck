@@ -1,5 +1,3 @@
-z|lpmH'yjk|a|6aI, 6ff|prickly, thorny|spiny, biting|S:6, 6a, 6f, 7
-z|lpoH'zoI|f|G 7j;P 7j|stable||L:7j, 6fo, 8n
 z|ptrjxa'ojf|n|G 9I;P 9I|denial, negation||L:9I, 9k, 9In
 z|lrfcf'tla|f|G 8j;P 8j|shrimp||L:8j, 7pl, 9n
 z|nftpepmp'djI|f|G 11j;P 11j|methodology||L:11j, 11k, 12n
@@ -29,7 +27,7 @@ z|qrpmfta'rsljk|a|11aI, 11pf|proletarian||S:11, 11a, 11p, 12
 z|nu'hfstcfooDk|a|11aI, 11pf|courageous|manly, steadfast|S:10fo, 11a, 11p, 12
 z|ecp'kla|f|G 7;P 6j|two, deuce|pair-oar boat, pair, double sculls|L:6j, 6pc, 7n
 z|qrpAa'mEoDk|a|9aI, 9pf|parting|farewell, valedictory|S:7fo, 9a, 9p, 10
-z|svptpdravj'rpcatE|vp:vptpdravj'rpcatE|10ruH, 10rufzE|to photograph|take a photograph|T:10rpcam, 10rpcama, 10rpcamj
+z|svptpdravj'rpcatE|vp:vptpdravj'rpcatE|10ruH, 10rufzE|to photograph|take a photograph|T:10rpcam, 10rpcama, 10rpcamj||Some forms have no stress mark in the source: сфотографирую, сфотографируешь, сфотографировал
 z|nfta'vpra|f|G 8D;P 8D|metaphor||L:8D, 8, 9n
 ?|lata'r|m|G 6a;P 6D|catarrh||L:6D, 6pc, 6an
 z|qpraij'tfmEoDk|a|12aI, 12pf|striking|startling, staggering|S:10fo, 12a, 12p, 13
@@ -60,7 +58,7 @@ z|oasmf'estcfooDk|a|13aI, 13pf|hereditary|inherited|S:12fo, 13a, 13p, 14
 z|qfrfcfitj'|vp:5pij'tE|7u', 7gzE|to transport|convey, remove, put|T:5gi, 7ma', 7mj'
 z|sanpef'mEoDk|a|10aI, 10pf|home-made||S:8fo, 10a, 10p, 11
 z|cDmfta'tE|vi:2'mftftE|7H, 7fzE|to fly out|take off, dash out, dart out, rush out|T:7m, 7ma, 7mj
-z|lasla'e|m|G 5ea;P 5eD|cascade||L:5eD, 5epc, 5ean
+z|lasla'e|m|G 5ea;P 5eD|cascade||L:5eD, 5epc, 5ean||Some forms have no stress mark in the source: каскада, каскады
 z|oaeghoDk|a|6aI, 6pf|reliable|dependable, trustworthy, trusty|S:5fo, 6a, 6p, 7
 z|zut|m|G 3a';P 3D'|fool, jester|man of motley|L:3D', 3p'c, 3a'n
 z|yu'ItE|vi:qpyu'ItE|3H, 3fzE|to smell|scent, feel, sense|T:4m, 4ma, 4mj
@@ -98,3 +96,5 @@ z|tflstpcp'k|a|7a'I, 9f|text, textual||L:7D'f
 z|raiDdra'tE|vp:4'drDcatE|8H, 8fzE|to play|perform, raffle, draw, play a trick|T:8m, 8ma, 8mj
 z|qmH'outE|vp:2fca'tE|6, 5fzE|to spit|expectorate, shrug off|T:6m, 6ma, 6mj
 ?|oastpI'tE|vp:4a'jcatE|5H', 5j'zE|to insist||T:7m, 7ma, 7mj
+z|jstprjpdra'vjI|f|G 13j;P 13j|historiography||L:13j, 13k, 14n
+z|ulrD'tjf|n|G 7I;P 7I|cover, shelter||L:7I, 7k, 7In

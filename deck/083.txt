@@ -1,5 +1,3 @@
-z|qu'dpcjxa|f|G 8D;P 8D|button||L:8D, 8, 9n
-z|turlnf'osljk|a|10aI, 10pf|Turkmen||L:11f
 z|larf'ta|f|G 6D;P 6D|carriage, coach||L:6D, 6, 7n
 z|iaqrfAa'tEsI|vi|8HsE, 8fzEsI|to be prohibited|not be allowed|T:8msI, 8masE, 8mjsE
 z|cD'qulmDk|a|7aI, 7pf|salient|protuberant, prominent, bulging|S:7, 7a, 7p, 8
@@ -70,7 +68,7 @@ z|impcf'Ajk|a|7aI, 7ff|ominous|sinister, boding ill|S:7, 7a, 7f, 8
 z|spfejoI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to unite|join, combine|T:8msI, 8masE, 8mjsE
 z|qautj'oa|f|G 7D;P 7D|cobweb, web|gossamer|L:7D, 7, 8n
 z|qpla'iDcatEsI|vi:4ia'tEsI|9HsE, 9fzEsI|to show oneself|come in sight, appear, show up|T:9msI, 9masE, 9mjsE
-?|aodmp-anfrjla'osljk|a|17aI, 17pf|Anglo-American||L:18f
+?|aodmp-anfrjla'osljk|a|17aI, 17pf|Anglo-American||L:18f||Some forms have no stress mark in the source: англо
 z|ofstaoea'rtoDk|a|12aI, 12pf|non-standard|non-typical|S:11fo, 12a, 12p, 13
 z|raiefmj'tEsI|vp:6I'tEsI|6H'sE, 5'mjzEsI|to divide|share, tell, communicate, impart|T:8msI, 8masE, 8mjsE
 z|qpeeaca'tEsI|vi:5'tEsI|5H'sE, 5gzEsI|to yield|give way, give in, fall|T:8msI, 8masE, 8mjsE
@@ -79,7 +77,7 @@ z|plp'q|m|G 5a;P 5D|trench|entrenchment|L:5D, 5pc, 5an
 z|drpboj'xa|f|G 8D;P 8D|tomb, sepulchre||L:8D, 8, 9n
 z|rfaojna'xjI|f|G 10j;P 10j|reanimation||L:10j, 10k, 11n
 z|bfsqpAa'eoDk|a|10aI, 10pf|merciless|ruthless, relentless|S:9fo, 10a, 10p, 11
-z|qak|m|G 2I;P 2j|share||L:2j, 2fc, 2In
+z|qak|m|G 2I;P 2j|share||L:2j, 2fc, 2In||Some forms have no stress mark in the source: пая, паи
 z|jiba'|f|G 3D';P j'ibD|cottage, hut||L:j'ibD, 3, j'iban
 z|prbjta'mEoDk|a|10aI, 10pf|orbital||S:8fo, 10a, 10p, 11
 z|iacfrza'HAjk|a|10aI, 10ff|concluding|final, closing|S:10, 10a, 10f, 11
@@ -98,3 +96,5 @@ z|srfeofdpepcp'k|a|11a'I, 13f|average annual||L:11D'f
 z|tfrnjopmp'djI|f|G 12j;P 12j|terminology||L:12j, 12k, 13n
 z|lpotra'st|m|G 9a;P 9D|contrast||L:9D, 9pc, 9an
 z|naojqumI'xjI|f|G 11j;P 11j|manipulation||L:11j, 11k, 12n
+z|qj'sEnfoopstE|f|G 12j;P 12j|written language||L:12j, 12fk, 12In
+z|sqjoop'k|a|5a'I, 7f|spinal||L:5D'f

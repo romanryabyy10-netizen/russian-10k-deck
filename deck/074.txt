@@ -1,5 +1,3 @@
-z|rairf'i|m|G 7a;P 7j|cut, section||L:7j, 7pc, 7an
-z|hjcptopcp'estcp|n|G 14a;N1|stock-raising|livestock farming, cattle-breeding|U:14a, 14u, 15n
 z|qpdazf'ojf|n|G 9I;P 9I|paying off|clearing off, cancellation|L:9I, 9k, 9In
 z|iaef'rhjcatEsI|vi:4rha'tEsI|10HsE, 10fzEsI|to stay too long|linger|T:10msI, 10masE, 10mjsE
 z|attralxjp'o|m|G 11a;P 11D|attraction|side-show|L:11D, 11pc, 11an
@@ -98,3 +96,5 @@ z|shjda'tE|vi:2fyE|6H, 6fzE|to burn|cremate|T:6m, 6ma, 6mj
 z|jsqracj'tfmEoDk|a|13aI, 13pf|correctional|corrective|S:11fo, 13a, 13p, 14
 z|ra'spcDk|a|6aI, 6pf|racial||L:7f
 z|pqusla'tE|vi:4tj'tE|7H, 7fzE|to lower|sink, pull down, omit, turn down|T:7m, 7ma, 7mj
+z|dae|m|G 2'ea;P 2'eD|reptile, skunk||L:2'eD, 2'epc, 2'ean
+z|ojytp'hoDk|a|8aI, 8pf|insignificant|trifling, contemptible, worthless|S:7fo, 8a, 8p, 9

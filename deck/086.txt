@@ -1,10 +1,8 @@
-z|pbBIcmI'tEsI|vi:5j'tEsI|8HsE, 8fzEsI|to announcing|turn up, appear, this is|T:8msI, 8masE, 8mjsE
-z|rfzj'npstE|f|G 9j;N1|resolution|resoluteness, determination|U:9j, 9j, 10H
 ?|ianpmya'tE|vp:5la'tE|6u', 6j'zE|to become silent|stop speaking|T:8m, 8ma, 8mj
 z|pqrpcfrda'tE|vi:6'rdoutE|10H, 10fzE|to refute|disprove|T:10m, 10ma, 10mj
 ?|iatIou'tE|vp:4'djcatE|7, 4'ofzE|to tighten|tighten up|T:7m, 7ma, 7mj
 z|pbAfrpssj'ksljk|a|13aI, 13pf|All-Russian||S:p`bAfrpssj'ksl, p`bAfrpssj'ksla, p`bAfrpssj'kslp, p`bAfrpssj'kslj
-z|qpmudp'ejf|n|G 6ejI;P 6ejI|half-year|six months|L:6ejI, 6ejk, 6ejIn
+z|qpmudp'ejf|n|G 6ejI;P 6ejI|half-year|six months|L:6ejI, 6ejk, 6ejIn||Some forms have no stress mark in the source: полугодия
 z|ep'ooDk|a|5aI, 5pf|ground||S:4fo, 5a, 5p, 6
 z|qrfesfea'tfmEstcp|n|G 16a;P 16a|chairmanship|presidency|L:16a, 16, 16an
 z|bfief'kstcjf|n|G 11I;P 11I|inaction|inactivity, inertia, inertness|L:11I, 11k, 11In
@@ -98,3 +96,5 @@ z|qrj'staoE|f|G 8j;P 8j|Wharf, pier||L:8j, 3staof'k, 3staoI'n
 z|ljp'sl|m|G 6a;P 6j|kiosk, booth||L:6j, 6pc, 6an
 z|ofcf'epnDk|a|8aI, 8pf|unknown|unfamiliar, mysterious|S:8, 8a, 8p, 9
 z|aca'os|m|G 6a;P 6D|advance|payment on account|L:6D, 6pc, 6an
+?|lpmp'tE|vi:cD'lpmptE|3H', 2'mfzE|to inject|prick, prickle, chop|T:5m, 5ma, 5mj
+z|F'qps|m|G 5a;P 5D|epos|epic literature|L:5D, 5pc, 5an

@@ -1,5 +1,3 @@
-z|qpqp'mojtE|vp:4moI'tE|7H, 8zE|to replenish|fill up, supplement, enrich, widen|T:8m, 8ma, 8mj
-z|slu'la|f|G 5j;N1|boredom, tedium||U:5j, 5f, 5pk
 z|racoI'tEsI|vi:sracoI'tEsI|6HsE, 6fzEsI|to compete|match, amount, come practically, emulate|T:6msI, 6masE, 6mjsE
 z|sjstfnatj'yfsljk|a|14aI, 14pf|systematic|methodical|S:14, 14a, 14p, 15
 z|qmay|m|G 3'ya;P 3'yj|weeping, crying||L:3'yj, 3'yfk, 3'yan
@@ -98,3 +96,5 @@ z|euF'mE|f|G 5j;P 5j|duel||L:5j, 5fk, 5In
 z|qrjsDma'tE|vi:4ma'tE|8H, 8fzE|to send||T:8m, 8ma, 8mj
 z|zran|m|G 3'na;P 3'nD|scar||L:3'nD, 3'npc, 3'nan
 ?|qfrfsf'yE|vp:6la'tE|6lu', 6ygzE|to cross|traverse, intersect, cut|T:5gl, 6lma', 6lmj'
+z|lrutj'tEsI|vi:qplrutj'tEsI|3yu'sE, 3'tjzEsI|to turn|spin, gyrate, whirl, be in a whirl|T:6msI, 6masE, 6mjsE
+?|cjxf-lprp'mE|m|G 9mI';P 9mj'|viceroy||L:9mj', 9mf'k, 9mI'n||Some forms have no stress mark in the source: вице

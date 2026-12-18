@@ -1,4 +1,3 @@
-z|iatra'ta|f|G 7D;P 7D|expenditure||L:7D, 7, 8n
 z|lcamjvjla'xjI|f|G 12j;P 12j|qualification|level of proficiency, professional skill|L:12j, 12k, 13n
 z|ustaopcmf'ojf|n|G 12I;P 12I|establishment|ascertainment|L:12I, 12k, 12In
 z|ep'yla|f|G 5j;P 5j|daughter||L:5j, 4fl, 6n
@@ -36,7 +35,7 @@ z|tfrqf'tE|vi:qptfrqf'tE|4mH', 2'rqjzE|to tolerate||T:6m, 6ma, 6mj
 z|Flpmpdj'yfsljk|a|12aI, 12pf|ecological||L:13f
 z|cf'efojf|n|G 7I;P 7I|authority|conducting|L:7I, 7k, 7In
 z|qprp'ea|f|G 6D;P 6D|race, breed|species, kind, sort, type, rock|L:6D, 6, 7n
-z|qubmj'yoDk|a|8aI, 8pf|public||S:5yfo, 8a, 8p, 9
+z|qubmj'yoDk|a|8aI, 8pf|public||S:5yfo, 8a, 8p, 9||Some forms have no stress mark in the source: публичен
 z|cfmjlpmf'qoDk|a|11aI, 11pf|splendid|magnificent, gorgeous, excellent, fine|S:10fo, 11a, 11p, 12
 z|qrfjnu'Afstcfoop|d||mainly, chiefly
 z|jibfha'tE|vp:4da'tE|4du', 5j'zE|to escape||T:7m, 7ma, 7mj
@@ -65,7 +64,7 @@ z|qrpsou'tEsI|vp:4Dqa'tEsI|7sE, 5gzEsI|to wake up|awake|T:7msI, 7masE, 7mjsE
 z|efmpcp'k|a|5a'I, 7f|business|business-like, practical|L:5D'f
 ?|lra'sla|f|G 6j;P 6j|paint, dye|colour, blush, flush|L:6j, 5pl, 7n
 z|smuya'koDk|a|8aI, 8pf|random||S:6fo, 8a, 8p, 9
-?|lpf-lalp'k|a|7a'I, 9f|some||L:7j'f
+?|lpf-lalp'k|a|2'f-lala'I, 2'f-lalp'f|some||L:2'f-lalj'f
 z|pbcjoj'tE|vp:5I'tE|5H', 7zE|to accuse|charge, blame, prosecute, indict|T:7m, 7ma, 7mj
 z|altua'mEoDk|a|9aI, 9pf|relevant|pertinent, topical|S:7fo, 9a, 9p, 10
 z|qpcD'zfooDk|a|9aI, 9pf|heightened|higher|S:8, 9a, 9p, 10
@@ -98,3 +97,4 @@ z|cD'dpeoDk|a|7aI, 7pf|advantageous|profitable, remunerative|S:6fo, 7a, 7p, 8
 z|uep'boDk|a|6aI, 6pf;C 6ff|comfortable|handy, cosy, convenient, opportune|S:5fo, 6a, 6p, 7
 ?|lrjtj'yfsljk|a|10aI, 10pf|critical||S:10, 10a, 10p, 11
 z|naszta'b|m|G 8a;P 8D|scale||L:8D, 8pc, 8an
+z|qpedptp'cjtE|vp:6a'cmjcatE|9mH, 10zE|to prepare|make ready, train|T:10m, 10ma, 10mj

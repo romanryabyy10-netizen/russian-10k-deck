@@ -1,5 +1,3 @@
-z|qpdru'ila|f|G 8j;P 8j|loading|shipment, lading, embarkation|L:8j, 7pl, 9n
-z|snpma'|f|G 4D';P 3'mD|resin, pitch|tar, rosin|L:3'mD, 4, 3'man
 z|drDiu'o|m|G 5oa';P 5oD'|rodent, rongeur||L:5oD', 5op'c, 5oa'n
 z|ofeu'd|m|G 6a;P 6j|ailment, illness||L:6j, 6pc, 6an
 z|dmj'oIoDk|a|7aI, 7pf|clay, earthen||S:7, 7a, 7p, 8
@@ -14,7 +12,7 @@ z|uwueza'tEsI|vi:3'ezjtEsI|7HsE, 7fzEsI|to become worse|deteriorate, take a turn
 z|aoa'mEoDk|a|7aI, 7pf|anal||S:5fo, 7a, 7p, 8
 z|adrf'sspr|m|G 9a;P 9D|aggressor||L:9D, 9pc, 9an
 ?|mp'hf|n|G 4a;P 4a|couch, bed|channel|L:4a, 2h, 4an
-z|cpinf'iejf|n|G 5iejI;P 5iejI|retribution|requital, punishment|L:5iejI, 5iejk, 5iejIn
+z|cpinf'iejf|n|G 5iejI;P 5iejI|retribution|requital, punishment|L:5iejI, 5iejk, 5iejIn||Some forms have no stress mark in the source: возмездия
 z|phjrf'ojf|n|G 8I;P 8I|obesity|steatosis|L:8I, 8k, 8In
 ?|ialuqa'tE|vi:5j'tE|7H, 7fzE|to buy in bulk|stock up on|T:7m, 7ma, 7mj
 z|qrjbamtj'ksljk|a|12aI, 12pf|Baltic||S:12, 12a, 12p, 13
@@ -59,7 +57,7 @@ z|oacfAa'tE|vi:4stj'tE|7H, 7fzE|to visit|call on, come to see|T:7m, 7ma, 7mj
 z|uIicj'npstE|f|G 10j;P 10j|vulnerability|security flaw|L:10j, 10fk, 10In
 z|cDcfef'ojf|n|G 9I;P 9I|Launch||L:9I, 9k, 9In
 z|braij'mfx|m|G 7Exa;P 7ExD|Brazilian||L:7ExD, 7Exfc, 7Exan
-z|dp'eoDk|a|5aI, 5pf|fit, valid||S:4fo, 2eoa', 5p, 2eoD
+z|dp'eoDk|a|5aI, 5pf|fit, valid||S:4fo, 2eoa', 5p, 2eoD||Some forms have no stress mark in the source: годны
 z|mfpqa're|m|G 8a;P 8D|leopard|she-leopard, leopardess|L:8D, 8pc, 8an
 z|qpcprp'toDk|a|9aI, 9pf|rotary, turning||S:8fo, 9a, 9p, 10
 z|qaef'h|m|G 4ha';P 4hj'|case|grammatical case|L:4hj', 4hf'k, 4ha'n
@@ -98,3 +96,5 @@ z|sjrp'q|m|G 6a;P 6D|syrup, sirup||L:6D, 6pc, 6an
 z|latamjia'tpr|m|G 12a;P 12D|catalyst||L:12D, 12pc, 12an
 z|turj'stsljk|a|9aI, 9pf|travelling||S:9, 9a, 9p, 10
 z|hf'nyud|m|G 7a;P 2nyuda'|pearl||L:2nyuda', 2nyudp'c, 2nyuda'n
+z|qfrfrasqrfefmf'ojf|n|G 17I;P 17I|redistribution||L:17I, 17k, 17In
+z|dproI'l|m|G 5la';P 5lj'|miner|mining engineer, mining student|L:5lj', 5lp'c, 5la'n

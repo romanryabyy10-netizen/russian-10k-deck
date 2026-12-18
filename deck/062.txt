@@ -1,5 +1,3 @@
-z|epf'watE|vp:3iha'tE|4eu, 4efzE|to reach|arrive, pester, worry to death|T:6m, 6ma, 6mj
-z|oj'izjk|a|5aI, 5ff|lower|the lowest, inferior|S:2iz, 5a, 5f, 6
 z|cpsqrjoI'tE|vp:7jna'tE|6nu', 6'nfzE|to take|perceive, apprehend|T:6'oIm, 8ma', 6'oImj
 z|cpibuhegooDk|a|10aI, 10pf;C 10ff|excited||S:9, 7foa', 7fop', 7foD'
 z|vpmElmp'r|m|G 9a;P 9D|folklore||L:9D, 9pc, 9an
@@ -98,3 +96,5 @@ z|rasqpmphj'tEsI|vp:6ada'tEsI|8u'sE, 7'hjzEsI|to settle|make oneself comfortable
 z|ya'koDk|a|5aI, 5pf|tea||L:6f
 z|njmmjaref'r|m|G 11a;P 11D|billionaire||L:11D, 11pc, 11an
 z|stp'kljk|a|6aI, 6pf|firm, steadfast|steady, staunch, stanch, stable|S:4fl, 6a//3kla', 6p, 7
+z|oasyj'tDcatE|vi:5ta'tE|10H, 10fzE|to consist|comprise, include|T:10m, 10ma, 10mj
+z|naoEI'l|m|G 7a;P 7j|maniac||L:7j, 7pc, 7an

@@ -1,5 +1,3 @@
-?|of'hop|w||tenderly|delicately
-z|ofptmp'hoDk|a|9aI, 9pf|pressing, urgent||S:8fo, 9a, 9p, 10
 z|ptyuhef'ojf|n|G 10I;P 10I|alienation|estrangement|L:10I, 10k, 10In
 z|nftf'mE|f|G 6j;P 6j|snowstorm||L:6j, 6fk, 6In
 ?|raiea'tE|vp:5ca'tE|6n, 6zE|to distribute|give out, serve out, dispense|T:6m, 5ma', 6mj
@@ -98,3 +96,5 @@ z|rDtE|vi:cD'rDtE|rp'H, rp'fzE|to dig|burrow, paw, nuzzle, root up, rummage|T:2m
 z|laraotj'o|m|G 9a;P 9D|quarantine||L:9D, 9pc, 9an
 z|qrpsjef'tE|vp:sjef'tE|5hu', 6j'zE|to stay|remain|T:8m, 8ma, 8mj
 z|yfroplp'hjk|a|9aI, 9ff|black|black-skinned, black man|L:10f
+z|pbBIcmI'tEsI|vi:5j'tEsI|8HsE, 8fzEsI|to announcing|turn up, appear, this is|T:8msI, 8masE, 8mjsE
+z|rfzj'npstE|f|G 9j;N1|resolution|resoluteness, determination|U:9j, 9j, 10H

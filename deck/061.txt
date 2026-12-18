@@ -1,5 +1,3 @@
-?|ptlu'ea-tp|w||from somewhere
-z|cpirphef'ojf|n||Renaissance|Renascence, revival, rebirth, renascence
 z|vptp'drav|m||photographer
 z|qpeBf'stE|vp:5ea'tE|6n, 6zE|to eat up|finish off|T:6m, 6ma, 6mj
 z|np'mya|d||silently|tacitly, without a word
@@ -98,3 +96,5 @@ z|qpeqj'sDcatE|vi:5sa'tE|10H, 10fzE|to sign|add, subscribe|T:10m, 10ma, 10mj
 ?|ptla'iDcatE|vi:4ia'tE|9H, 9fzE|to refuse|deny|T:9m, 9ma, 9mj
 z|josta'oxjI|f|G 9j;P 9j|instance||L:9j, 9k, 10n
 z|lp'ea|f|G 4D;P 4D|code, barcoded||L:4D, 2e, 5n
+z|epf'watE|vp:3iha'tE|4eu, 4efzE|to reach|arrive, pester, worry to death|T:6m, 6ma, 6mj
+z|oj'izjk|a|5aI, 5ff|lower|the lowest, inferior|S:2iz, 5a, 5f, 6

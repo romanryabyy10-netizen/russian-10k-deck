@@ -91,7 +91,7 @@ z|nf'stoDk|a|6aI, 6pf|local||S:5fo, 6a, 6p, 7
 z|oau'la|f|G 5j;P 5j|science, study|knowledge|L:5j, 5, 6n
 z|qplaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to show|display, point|T:7m, 7ma, 7mj
 z|anfrjla'osljk|a|11aI, 11pf|American||L:12f
-z|qItE|f|G 3j;P 3j|five, 5||L:3j, 2
+z|qItE|f|G 3j;P 3j|five, 5||L:3j, 2||Some forms have no stress mark in the source: пяти
 z|tfyf'ojf|n|G 7I;P 7I|current, flow|stream, tendency, trend|L:7I, 7k, 7In
 z|rasslaia'tE|vp:6'iDcatE|6hu', 6'hfzE|to say|tell|T:9m, 9ma, 9mj
 z|ulraj'osljk|a|4'joslaI, 4'joslpf|Ukrainian||L:4'josljf

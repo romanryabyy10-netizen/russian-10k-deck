@@ -1,5 +1,3 @@
-z|mEdp'ta|f|G 6D;P 6D|privilege|advantage|L:6D, 4t, 7n
-z|qrpjiopsj'tE|vi:6fstj'|7zu', 7'sjzE|to pronounce|say, utter, articulate|T:10m, 10ma, 10mj
 ?|iala'iDcatE|vi:4ia'tE|9H, 9fzE|to order|book, prohibit, forbid|T:9m, 9ma, 9mj
 z|ofcj'ejnDk|a|8aI, 8pf;C 8ff|invisible||S:8, 8a, 8p, 9
 z|ciprca'tEsI|vp:2rDca'tEsI|5u'sE, 5gzEsI|to burst|blow up, explode burst, explode|T:7msI, 6ma'sE, 7mjsE//6mj'sE
@@ -88,7 +86,7 @@ z|bara'o|m|G 6a;P 6D|ram, wether|sheep|L:6D, 6pc, 6an
 z|qfsya'oDk|a|7aI, 7pf|sandy||S:7, 7a, 7p, 8
 z|hgmtDk|a|4aI, 4pf;C hfmtf'f|yellow, or||S:4, hfmta', 4p, 5
 z|sqracfemj'cp|d||fair, right|correct
-?|Hdp-cpstp'yoDk|a|12aI, 12pf|south-east||S:H`dp-cpstp'yfo, H`dp-cpstp'yoa, H`dp-cpstp'yop, H`dp-cpstp'yoD
+?|Hdp-cpstp'yoDk|a|12aI, 12pf|south-east||S:H`dp-cpstp'yfo, H`dp-cpstp'yoa, H`dp-cpstp'yop, H`dp-cpstp'yoD||Some forms have no stress mark in the source: юго
 z|qpmI'oa|f|G 6D;P 6D|glade, clearing||L:6D, 6, 7n
 z|oasyj'tDcatEsI|vi|10HsE, 10fzEsI|to number||T:10msI, 10masE, 10mjsE
 z|qrfef'mEoDk|a|9aI, 9pf|maximum, utmost||S:7fo, 9a, 9p, 10
@@ -98,3 +96,5 @@ z|ofcj'ooDk|a|7aI, 7pf|innocent|guiltless, harmless, ingenuous, naive|S:6fo, 7a,
 ?|u'tla|f|G 4j;P 4j|duck, canard|false report, bedpan|L:4j, 3pl, 5n
 z|jp'o|m|G 4a;P 4D|ion||L:4D, 4pc, 4an
 z|qrpdrfssj'coDk|a|12aI, 12pf|progressive|progress-minded|S:11fo, 12a, 12p, 13
+s|qp'jslj|pl||search
+?|qrjya'stoDk|a|9aI, 9pf|participating|concerned, involved, privy, participial|S:8fo, 9a, 9p, 10

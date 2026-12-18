@@ -1,5 +1,3 @@
-z|qpdasj'tE|vp:dasj'tE|4zu', 4'sjzE|to put out|extinguish, suppress, stifle|T:7m, 7ma, 7mj
-z|qrfdra'ea|f|G 8D;P 8D|bar, barrier|obstacle|L:8D, 8, 9n
 z|jef'koDk|a|6aI, 6pf|ideological|committed to philosophical principles|S:4fo, 6a, 6p, 7
 z|qrpstp'roDk|a|9aI, 9pf|spacious, roomy|loose, wide|S:8fo, 9a, 9p, 10
 z|cfmjla'o|m|G 8a;P 8D|giant||L:8D, 8pc, 8an
@@ -98,3 +96,5 @@ z|lpttf'eh|m|G 8a;P 8j|cottage||L:8j, 8fk, 8an
 z|qfrfca'm|m|G 8a;P 8D|crossing|passing, pass|L:8D, 8pc, 8an
 z|lassf'ta|f|G 7D;P 7D|cassette|plate-holder, film-holder, reel|L:7D, 7, 8n
 z|ofdpeI'k|m|G 7I;P 7j|scoundrel|villain|L:7j, 7fc, 7In
+z|pioalpnmf'ojf|n|G 12I;P 12I|acquaintance||L:12I, 12k, 12In
+z|hjcpqj'sfx|m|G 8xa;P 8xD|painter||L:8xD, 8xfc, 8xan

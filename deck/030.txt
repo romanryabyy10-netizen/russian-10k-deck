@@ -1,5 +1,3 @@
-z|efcyp'ola|f|G 5olj;P 5olj|girl|young thing, kid, slip of a girl|L:5olj, 7pl, 5olan
-s|psa'elj|pl|N2;G 3elpc|precipitation|rainfall|L:3elj, 3elpc, 3elan
 z|mfyE|vp:mphj'tEsI|mI'du, mI'hfzE|to lie down|go to bed|T:mgd, 2dma', 2dmj'
 ?|ral|m|G 2'la;P 2'lj|Cancer, crawfish|crayfish, cancer, canker|L:2'lj, 2'lpc, 2'lan
 z|ofuea'ya|f|G 7j;P 7j|failure|misfortune, rebuff, reverse|L:7j, 7, 8n
@@ -98,3 +96,5 @@ z|rab|m|G 3a';P 3D'|slave, serf|bondman, bondslave|L:3D', 3p'c, 3a'n
 z|wpllfj'st|m|G 9a;P 9D|hockey player|ice-hockey player|L:9D, 9pc, 9an
 z|lrfstEI'osljk|a|11aI, 11pf|peasantish||L:12f
 z|qptrfbj'tfmE|m|G 11I;P 11j|consumer, user||L:11j, 11fk, 11In
+z|auejtp'rjI|f|G 9j;P 9j|lecture-hall|lecture-room, audience|L:9j, 9k, 10n
+z|jinfrf'ojf|n|G 9I;P 9I|measuring|measurement, survey, sounding, fathoming|L:9I, 9k, 9In

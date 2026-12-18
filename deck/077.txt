@@ -1,5 +1,3 @@
-z|uqa'czjk|a|6aI, 6ff|cheerless|disappointed|S:6, 6a, 6f, 7
-z|bjbmf'ksljk|a|9aI, 9pf|biblical|scriptural|L:10f
 z|aopna'mEoDk|a|9aI, 9pf|anomalous|abnormal|S:7fo, 9a, 9p, 10
 z|cpsqamf'ojf|n|G 10I;P 10I|inflammation||L:10I, 10k, 10In
 z|dpsqp'estcp|n|G 10a;P 10a|supremacy, rule|sway, prevalence, predominance|L:10a, 10, 10an
@@ -97,4 +95,6 @@ z|qpmopta'|f|G 6D';N1|plenitude|completeness, stoutness, corpulence|U:6D', 6f', 
 z|qjta'tfmEoDk|a|10aI, 10pf|nourishing|nutritious, feeding, feed|S:8fo, 10a, 10p, 11
 z|wrusta'mEoDk|a|10aI, 10pf|crystal|cut-glass, crystal-clear|S:8fo, 10a, 10p, 11
 z|ofqpctprj'nDk|a|11aI, 11pf|unique|unrepeatable|S:11, 11a, 11p, 12
-z|rumfcp'k|a|5aI, 6f|rudder, steering|helmsman, man at the wheel|L:5Df
+z|rumfcp'k|a|5a'I, 7f|rudder, steering|helmsman, man at the wheel|L:5D'f
+z|lpmH'yjk|a|6aI, 6ff|prickly, thorny|spiny, biting|S:6, 6a, 6f, 7
+z|lpoH'zoI|f|G 7j;P 7j|stable||L:7j, 6fo, 8n

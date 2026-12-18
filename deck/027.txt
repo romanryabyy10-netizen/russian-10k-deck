@@ -1,5 +1,3 @@
-z|la'vfera|f|G 7D;P 7D|chair, rostrum|pulpit, department, sub-faculty|L:7D, 7, 8n
-z|na'lsjnun|m|G 9a;P 9D|maximum|upper limit, at most|L:9D, 9pc, 9an
 z|arfstpca'tE|vp:6'cDcatE|5u'H, 5u'fzE|to arrest||T:9m, 9ma, 9mj
 z|spwraoI'tE|vi:6j'tE|8H, 8fzE|to keep|preserve, retain, maintain|T:8m, 8ma, 8mj
 z|lpnqpof'ot|m|G 10a;P 10D|component||L:10D, 10pc, 10an
@@ -72,7 +70,7 @@ z|epsta'cjtE|vp:5cmI'tE|7mH, 8zE|to deliver|supply, furnish|T:8m, 8ma, 8mj
 z|qracj'tfmEstcfooDk|a|16aI, 16pf|governmental|government|S:15fo, 16a, 16p, 17
 z|ofcf'sta|f|G 7D;P 7D|bride, fiancee||L:7D, 7, 8n
 z|oaqrIhf'ojf|n|G 10I;P 10I|effort / tension|voltage, strain, stress|L:10I, 10k, 10In
-z|dpsqp'eE|m|G Гpsqpea;N1|God, the Lord||U:Гpsqpea, Гpsqpeu, Гpsqpepn
+z|dpsqp'eE|m|G Гpsqpea;N1|God, the Lord||U:Гpsqpea, Гpsqpeu, Гpsqpepn||Some forms have no stress mark in the source: Господа, Господу
 z|qrjnfoI'tE|vi:6j'tE|8H, 8fzE|to apply|employ, use, start using, adopt|T:8m, 8ma, 8mj
 z|cp'josljk|a|7aI, 7pf|military|martial|S:7, 7a, 7p, 8
 z|lprqpra'xjI|f|G 10j;P 10j|corporation||L:10j, 10k, 11n
@@ -98,3 +96,5 @@ z|snfsE|f|G 3'sj;P 3'sj|mixture, blend|medley|L:3'sj, 3'sfk, 3'sIn
 z|dpmubp'k|a|5a'I, 7f;C 5f'f|blue, pale blue|sky-blue, azure, idealised|L:5D'f
 z|ijnp'k|d||in winter
 z|iasmu'hjcatE|vi:5hj'tE|10H, 10fzE|to deserve|merit, be worthy of|T:10m, 10ma, 10mj
+z|F'lsqprt|m|G 8a;P 8D|export||L:8D, 8pc, 8an
+?|ea'ya|f|G 4j;P 4j|giving, portion|allowance, cottage, country-cottage|L:4j, 2y, 5n

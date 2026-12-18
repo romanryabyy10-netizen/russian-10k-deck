@@ -1,5 +1,3 @@
-z|qa'qjo|a|6a, 6p|dad's||L:6D
-z|ygmo|m|G yfmoa';P yfmoD'|dug-out, canoe|bark|L:yfmoD', yfmop'c, yfmoa'n
 z|acstrj'fx|m|G 7kxa;P 7kxD|Austrian||L:7kxD, 7kxfc, 7kxan
 z|spsmuhj'cfx|m|G 9xa;P 9xD|colleague|fellow-teacher, fellow-employee|L:9xD, 9xfc, 9xan
 ?|lpf-luea'|w||somewhere
@@ -57,7 +55,7 @@ z|qprp'yoDk|a|7aI, 7pf|vicious|depraved, wanton, faulty, fallacious|S:6fo, 7a, 7
 z|zlatu'mla|f|G 8j;P 8j|box, case|casket|L:8j, 7pl, 9n
 z|dj'blpstE|f|G 8j;P 8j|flexibility|suppleness, pliability, pliancy|L:8j, 8fk, 8In
 z|laqjtumI'xjI|f|G 11j;P 11j|capitulation|surrender|L:11j, 11k, 12n
-?|qrflrasopf|w||the beautiful
+m|qrflra'sopf|w||the beautiful
 z|acjaba'ia|f|G 8D;P 8D|air-base||L:8D, 8, 9n
 z|df'tnao|m|G 7a;P 7D|hetman||L:7D, 7pc, 7an
 z|qofcnpoj'I|f|G 9j;P 9j|pneumonia||L:9j, 9k, 10n
@@ -96,5 +94,7 @@ z|traosvprna'tpr|m|G 14a;P 14D|transformer|quick-change actor, conjurer|L:14D, 1
 z|eflp'r|m|G 6a;P 6D|decor||L:6D, 6pc, 6an
 z|qplprnj'tE|vp:lprnj'tE|6mH', 4'rnjzE|to feed|suckle, nurse, breast-feed, keep|T:8m, 8ma, 8mj
 z|ej'coDk|a|5aI, 5pf|marvellous|wonderful, glorious, delightful|S:4fo, 5a, 5p, 6
-?|oauyop-jssmf'epcatfmEsljk|a|23aI, 23pf|research||S:3`yop-jssmf'epcatfmEsl, 3`yop-jssmf'epcatfmEsla, 3`yop-jssmf'epcatfmEslp, 3`yop-jssmf'epcatfmEslj
+?|oauyop-jssmf'epcatfmEsljk|a|23aI, 23pf|research||S:3`yop-jssmf'epcatfmEsl, 3`yop-jssmf'epcatfmEsla, 3`yop-jssmf'epcatfmEslp, 3`yop-jssmf'epcatfmEslj||Some forms have no stress mark in the source: научно, нау
 z|ptlrD'tpstE|f|G 10j;N1|openness||U:10j, 10j, 11H
+z|sef'matEsI|vp:ef'matEsI|6HsE, 6fzEsI|to become|turn into, happen|T:6msI, 6masE, 6mjsE
+z|lp'mps|m|G 6a;P 2mp'sEI|ear||L:2mp'sEI, 2mp'sEfc, 2mp'sEIn

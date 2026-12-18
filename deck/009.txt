@@ -82,7 +82,7 @@ z|uya'stcpcatE|vi:qpuya'stcpcatE|7uH, 7ufzE|to participate||T:10m, 10ma, 10mj
 z|qa'nItojl|m|G 9a;P 9j|monument|memorial, tombstone, statue|L:9j, 9pc, 9an
 z|spefrha'ojf|n|G 10I;P 10I|maintenance|keeping, upkeep, pay, salary, wages|L:10I, 10k, 10In
 s|ustaopcj'tE|vp:5a'cmjcatE|7mH', 6'cjzE|to install|place, mount, rig up, set, establish|T:9m, 9ma, 9mj
-?|anfrjla|f|G Аnf'rjlj;P Аnf'rjlj|America, USA|US, United States|L:Аnf'rjlj, Аnf'rjl, Аnf'rjlan
+m|Аnf'rjla|f|G 7j;P 7j|America, USA|US, United States|L:7j, 7, 8n
 z|ljta'ksljk|a|8aI, 8pf|Chinese||L:9f
 z|oaiDca'tEsI|vi:3ca'tEsI|7HsE, 7fzEsI|to be called|assume the name|T:7msI, 7masE, 7mjsE
 z|cDspta'|f|G 5D';P 4'tD|height, altitude|pitch, loftiness, elevation, eminence|L:4'tD, 4't, 4'tan

@@ -1,5 +1,3 @@
-z|sea'tEsI|vp:3ca'tEsI|4nsI, 4zEsI|to give up|surrender, throw in the towel|T:4msI, 3ma'sE, 4mjsE
-z|iaAj'toDk|a|7aI, 7pf|protective||L:8f
 z|qrjef'rhjcatEsI|vi:5rha'tEsI|11HsE, 11fzEsI|to hold|keep, stick, confine oneself, adhere|T:11msI, 11masE, 11mjsE
 z|np'mojI|f|G 6j;P 6j|lightning|zipper, zip-fastener, express-telegram|L:6j, 6k, 7n
 z|dflta'r|m|G 7a;P 7D|hectare||L:7D, 7pc, 7an
@@ -98,3 +96,5 @@ z|qfrfsfyf'ojf|n|G 11I;P 11I|crossing|intersection|L:11I, 11k, 11In
 z|usa'eEba|f|G 7D;P 7D|farmstead|country, country estate, farm centre|L:7D, 5fb, 8n
 z|cj'ia|f|G 4D;P 4D|visa||L:4D, 2i, 5n
 z|rairu'zjtE|vp:5za'tE|7u, 8zE|to destroy|ruin|T:8m, 8ma, 8mj
+s|laoj'lumD|pl|N2;G 8|student vacation||L:9, 8, 8an
+z|pbcjoI'fnDk|a|9aI, 9pf|the accused|defendant, prisoner at the bar|L:10f

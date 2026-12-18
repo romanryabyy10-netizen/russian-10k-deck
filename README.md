@@ -14,10 +14,11 @@ Lemma-based. A word's score is the sum of the frequencies of all its inflected f
 | Code | Meaning | Count |
 |---|---|---|
 | h | checked by hand against OpenRussian, and against Zaliznyak | 74 |
-| z | stress and gender/aspect match Zaliznyak | 9,034 |
+| z | stress and gender/aspect match Zaliznyak | 9,036 |
 | s | corrected from Zaliznyak (missing stress, gender, aspect, plural-only) | 62 |
 | ! | stress differs between the sources: both are shown on the card | 22 |
-| ? | not in Zaliznyak (mostly newer words): one source only | 808 |
+| m | stress added by hand where both sources had none, or a wrong gloss fixed | 18 |
+| ? | not in Zaliznyak (mostly newer words): one source only | 788 |
 
 `export/conflicts.txt` lists the disagreements. `export/report.json` has the counts, plus 11 forms dropped because the dataset mixed Latin letters into Cyrillic. Translations come from OpenRussian alone: there is no second open Russian–English dictionary to check them against. Nothing here was checked by a person except the 74 "h" entries.
 

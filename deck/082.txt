@@ -1,5 +1,3 @@
-z|pioalpnmf'ojf|n|G 12I;P 12I|acquaintance||L:12I, 12k, 12In
-z|hjcpqj'sfx|m|G 8xa;P 8xD|painter||L:8xD, 8xfc, 8xan
 z|pcra'd|m|G 6a;P 6j|ravine, gully||L:6j, 6pc, 6an
 z|qrfifrcatj'c|m|G 12a;P 12D|condom||L:12D, 12pc, 12an
 s|bu'eoj|pl|N2;G 5fk|week-day|working days, workaday routine|L:6, 5fk, 5In
@@ -98,3 +96,5 @@ z|uojta'i|m|G 7a;P 7D|lavatory pan|toilet|L:7D, 7pc, 7an
 z|umEtjna'tun|m|G 11a;P 11D|ultimatum||L:11D, 11pc, 11an
 z|nu'yfojl|m|G 8a;P 8j|martyr||L:8j, 8pc, 8an
 z|sha'tjf|n|G 6I;P 6I|pressing|pressure, grasp, grip, compression|L:6I, 6k, 6In
+z|qu'dpcjxa|f|G 8D;P 8D|button||L:8D, 8, 9n
+z|turlnf'osljk|a|10aI, 10pf|Turkmen||L:11f

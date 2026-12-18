@@ -1,5 +1,3 @@
-z|qrpecjda'tE|vi:6'outE|9H, 9fzE|to move|push, promote, further, advance|T:9m, 9ma, 9mj
-z|ephemj'cDk|a|8aI, 8pf|rainy, wet||L:9f
 z|ofbDca'mDk|a|8aI, 8pf|unprecedented|fantastic, imaginary|S:8, 8a, 8p, 9
 z|struI'|f|G 4j';P 4'j|stream, jet|spurt, spirt, current|L:4'j, 4k, 4'In
 z|smphf'ojf|n|G 8I;P 8I|adding|composing, addition, constitution, build|L:8I, 8k, 8In
@@ -98,3 +96,5 @@ z|FtH'e|m|G 5a;P 5D|study, sketch|etude, exercise|L:5D, 5pc, 5an
 z|qfrfbp'r|m|G 8a;P 8D|running over|fingering, excess, surplus|L:8D, 8pc, 8an
 z|mpna'tEsI|vi:smpna'tEsI|5HsE, 5fzEsI|to break|crack, pose, mince, put on airs|T:5msI, 5masE, 5mjsE
 z|qrjcf'rhfoopstE|f|G 14j;P 14j|adherence|devotion, fidelity|L:14j, 14fk, 14In
+z|njlrpactp'bus|m|G 13a;P 13D|minibus||L:13D, 13pc, 13an
+z|lrD'tEsI|vi:qplrD'tEsI|2p'HsE, 2p'fzEsI|to lie|be, be concealed|T:4msI, 4masE, 4mjsE

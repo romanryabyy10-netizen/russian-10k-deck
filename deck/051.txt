@@ -1,5 +1,3 @@
-z|qpeyjof'ojf|n|G 10I;P 10I|submission|subjecting, subordination, subjection|L:10I, 10k, 10In
-z|infI'|f|G 3j';P 3'j|snake, serpent||L:3'j, 3k, 3'In
 z|euF't|m|G 5a;P 5D|duet||L:5D, 5pc, 5an
 z|brjta'ofx|m|G 7xa;P 7xD|Briton|Britisher|L:7xD, 7xfc, 7xan
 z|qrpepmhj'tfmEoDk|a|14aI, 14pf|long, prolonged||S:12fo, 14a, 14p, 15
@@ -98,3 +96,5 @@ z|qrpjicp'mEoDk|a|11aI, 11pf|arbitrary||S:9fo, 11a, 11p, 12
 z|lpna'oepcatE|vi:slpna'oepcatE|7uH, 7ufzE|to give orders|command, be in command, order about|T:10m, 10ma, 10mj
 z|mjbfra'm|m|G 8a;P 8D|liberal||L:8D, 8pc, 8an
 z|bmfsl|m|G 3'sla;N1|lustre|brilliance, brilliancy, magnificence|U:3'sla, 3'slu, 3'slpn
+z|bf'estcjf|n|G 8I;P 8I|calamity|disaster, distress|L:8I, 8k, 8In
+z|ptoD'of|d||henceforth|henceforward, from now on

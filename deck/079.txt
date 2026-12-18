@@ -1,5 +1,3 @@
-z|jstprjpdra'vjI|f|G 13j;P 13j|historiography||L:13j, 13k, 14n
-z|ulrD'tjf|n|G 7I;P 7I|cover, shelter||L:7I, 7k, 7In
 z|qfrfyj'smjtE|vp:6smI'tE|9H, 10zE|to enumerate|transfer|T:10m, 10ma, 10mj
 ?|qj'la|f|G 4j;P 4j|lance, pike|spade|L:4j, 2l, 5n
 z|ptojna'tE|vi:3I'tE|7H, 7fzE|to take up|take|T:7m, 7ma, 7mj
@@ -98,3 +96,5 @@ z|qrpstf'kzjk|a|9aI, 9ff|protozoa||S:9, 9a, 9f, 10
 z|maqza'|f|G 4j';P 4j'|noodles|noodle soup|L:4j', 4f'k, 6n
 z|vprtfqja'op|n|N3|piano||N4
 z|qrf'hojk|a||former
+z|sf'nEefsIt|num||seventy
+z|cqra'cp|d||to the right

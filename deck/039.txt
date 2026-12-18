@@ -1,6 +1,4 @@
-z|Fcalua'xjI|f|G 9j;P 9j|evacuation||L:9j, 9k, 10n
-z|pqtjna'mEoDk|a|10aI, 10pf|optimum||S:8fo, 10a, 10p, 11
-z|cDwpeop'k|m|G 7dp;P 6Df|weekend||L:6Df, 6Dw, 6Dn
+z|cDwpeop'k|m|G 7dp;P 6Df|weekend||L:6Df, 6Dw, 6Dn||Some forms have no stress mark in the source: выходного, выходные
 z|uejcj'tE|vp:4mI'tE|4mH', 6zE|to surprise|astonish, amaze|T:6m, 6ma, 6mj
 ?|jinfoI'tE|vi:5j'tE|7H, 7fzE|to change|alter, betray, be false, be unfaithful|T:7m, 7ma, 7mj
 z|ta'ltjla|f|G 7j;P 7j|tactics||L:7j, 7, 8n
@@ -87,7 +85,7 @@ z|qpscItj'tE|vp:5Aa'tE|5Au', 8zE|to devote|dedicate, let, initiate, ordain|T:8m,
 z|cojiu'|d||below|underneath, downstairs, at the foot
 z|sia'ej|d||from behind|from the rear, behind
 z|oaep'mdp|d||for a long time
-?|qpbpmEzf|w||a little older|a little more
+m|qpbp'mEzf|w||a bit more|a little more
 z|ianfya'ojf|n|G 9I;P 9I|remark|observation, reprimand, talking-to|L:9I, 9k, 9In
 z|p'bDsl|m|G 6a;P 6j|search||L:6j, 6pc, 6an
 z|rD'hjk|a|4aI, 4ff|red, red-haired|ginger, chestnut, rust-coloured|S:2h, 2ha', 4f, 5
@@ -98,3 +96,5 @@ z|bfoij'o|m|G 7a;N1|gasoline, petrol||U:7a, 7u, 7pn
 z|namEyj'zla|m|G 9j;P 9j|boy|also sea urchin|L:9j, 8fl, 10n
 z|unf'rfooDk|a|8aI, 8pf|moderate|temperate, frugal|S:7, 8a, 8p, 9
 z|ubf'hjAf|n|G 7a;P 7a|refuge, asylum|sanctuary, shelter, dug-out|L:7a, 7, 7an
+z|sea'tEsI|vp:3ca'tEsI|4nsI, 4zEsI|to give up|surrender, throw in the towel|T:4msI, 3ma'sE, 4mjsE
+z|iaAj'toDk|a|7aI, 7pf|protective||L:8f

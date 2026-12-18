@@ -1,5 +1,3 @@
-z|sp'us|m|G 5a;P 5D|sauce, gravy|dressing|L:5D, 5pc, 5an
-z|pejop'yla|m|G 8j;P 8j|lone person|solitary cell, one-man cell, single-oar|L:8j, 7fl, 9n
 z|wp'mpeop|d||it is cold|coldly
 z|qao|m|G 2'oa;P 2'oD|Pan|Polish landowner, sir|L:2'oD, 2'opc, 2'oan
 z|pdp'|x||wow
@@ -19,7 +17,7 @@ z|pbpioayf'ojf|n|G 11I;P 11I|designation|sign, symbol|L:11I, 11k, 11In
 z|qD'tla|f|G 5j;P 5j|torture, torment|anguish|L:5j, 4pl, 6n
 z|bDt|m|G 2'ta;N1|life||U:2'ta, 2'tu, 2'tpn
 z|tf'oojs|m|G 7a;N1|tennis||U:7a, 7u, 7pn
-?|bpmff-nfoff|w||more or less
+m|bp'mff-nf'off|w||more or less
 z|actp'|n|N3|motor car||N4
 z|hHrj'|n|N3|judges|adjudicators|N4
 z|cqfrge|d||forward, ahead|in the future, henceforward, henceforth
@@ -34,7 +32,7 @@ z|nmaef'ofx|m|G 7xa;P 7xD|baby, infant||L:7xD, 7xfc, 7xan
 z|djqp'tfia|f|G 8D;P 8D|hypothesis||L:8D, 8, 9n
 z|qutfzf'stcpcatE|vi|10uH, 10ufzE|to travel|go on travels, voyage|T:13m, 13ma, 13mj
 z|rpn|m|G 2'na;P 2'nD|rum||L:2'nD, 2'npc, 2'nan
-z|alaefnj'yfsljk|a|7yfslaI, 7yfslpf|academic||L:7yfsljf
+z|alaefnj'yfsljk|a|12aI, 12pf|academic||L:13f
 ?|ptlrD'tp|w||open, opened|openly, plainly
 z|stpI'ola|f|G 7j;P 7j|stand, stop|mooring, parking, moorage, station, post|L:7j, 6pl, 8n
 z|psa'|f|G 2D';P p'sD|wasp||L:p'sD, 2, p'san
@@ -75,7 +73,7 @@ z|qpeefrha'ojf|n|G 11I;P 11I|maintenance||L:11I, 11k, 11In
 ?|tjra'h|m|G 4ha';P 4hj'|drawing|circulation, edition|L:4hj', 4hf'k, 4ha'n
 z|rfyop'k|a|4a'I, 6f|river, fluvial|riverine|L:4D'f
 z|qpeqjsa'ojf|n|G 10I;P 10I|signing||L:10I, 10k, 10In
-z|dmuwp'k|a|4a'I, 6f;C 3zf|deaf, muffled|flat, toneless, dull, indistinct|S:4, 4a', 3'wp, 3'wj
+z|dmuwp'k|a|4a'I, 6f;C 3zf|deaf, muffled|flat, toneless, dull, indistinct|S:4, 4a', 3'wp, 3'wj||Some forms have no stress mark in the source: глуше
 z|qfkia'h|m|G 7a;P 7j|view, scenery|landscape|L:7j, 7fk, 7an
 z|qpsu'ea|f|G 6D;N1|tableware|the dishes, crockery, vessel, crock|U:6D, 6f, 6pk
 z|dfoja'mEoDk|a|9aI, 9pf|of genius, great|brilliant|S:7fo, 9a, 9p, 10
@@ -98,3 +96,5 @@ z|ptnf'tla|f|G 7j;P 7j|note, mark|grades|L:7j, 6pl, 8n
 z|tpmAjoa'|f|G 6D';P 5'oD|thickness|stoutness, corpulence|L:5'oD, 5'o, 5'oan
 z|qrpf'watE|vp:4iha'tE|5eu, 5efzE|to pass|ride, pass by, drive by, ride by, do|T:7m, 7ma, 7mj
 z|pbrI'e|m|G 6a;P 6D|rite, ceremony||L:6D, 6pc, 6an
+z|lata'ojf|n|G 7I;P 7I|drive, rolling|skating|L:7I, 7k, 7In
+z|lpnbjoa'xjI|f|G 10j;P 10j|combination|slip, combinations, merger, manoeuvre|L:10j, 10k, 11n

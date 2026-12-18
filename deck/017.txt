@@ -60,7 +60,6 @@ z|u'hjo|m|G 5a;P 5D|supper||L:5D, 5pc, 5an
 z|ofiacj'sjnpstE|f|G 13j;N1|independence|sovereignty|U:13j, 13j, 14H
 z|oapbprp't|d||inside out|back to front, the wrong way
 z|cof|prep||out of, outside
-?|sfcfrp|w||North
 z|sBfie|m|G 3'iea;P 3'ieD|congress|conference, convention, arrival, descent|L:3'ieD, 3'iepc, 3'iean
 z|turf'xljk|a|7aI, 7pf|Turkish||S:7, 7a, 7p, 8
 z|ej'ljk|a|4aI, 4pf|wild, barbarous|savage, shy, unsociable, strange, queer|S:2l, 2la', 4p, 5
@@ -98,3 +97,4 @@ z|prdaojipca'tE|vp:8'cDcatE|7u'H, 7u'fzE|to organize||T:11m, 11ma, 11mj
 z|ioayj'tfmEop|d||considerably|significantly
 z|joejcjeua'mEoDk|a|13aI, 13pf|individual||L:14f
 z|iaktj'|vp:2wpej'tE|3eu', 3egzE|to go in|call in at, drop in, pop in|T:2zgm, 2zma', 2zmj'
+z|p'ifrp|n|G 5a;P pigra|lake||L:pigra, pigr, pigran

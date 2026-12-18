@@ -1,5 +1,3 @@
-z|qfrfrasqrfefmf'ojf|n|G 17I;P 17I|redistribution||L:17I, 17k, 17In
-z|dproI'l|m|G 5la';P 5lj'|miner|mining engineer, mining student|L:5lj', 5lp'c, 5la'n
 z|smjca'tEsI|vi:3'tEsI|6HsE, 6fzEsI|to flow together|interflow, join, merge, amalgamate|T:6msI, 6masE, 6mjsE
 z|prf'zfl|m|G 5la;P 5lj|nut||L:5lj, 5lpc, 5lan
 z|que|m|G 2'ea;P 3D'|pood||L:3D', 3p'c, 3a'n
@@ -98,3 +96,5 @@ z|ztu'yla|f|G 6j;P 6j|a thing, doodad|thingamajig, widget, a babe, a female|L:6j
 z|suna'|f|G 3D';P 3D'|bag, pouch||L:3D', 3, 5n
 z|ustaca'tE|vi:4'tE|4H', 4gzE|to get tired|be tired|T:7m, 7ma, 7mj
 z|qrjnDla'tE|vi:4lou'tE|8H, 8fzE|to join|side, fix, adjoin, border, abut|T:8m, 8ma, 8mj
+z|qrpecjda'tE|vi:6'outE|9H, 9fzE|to move|push, promote, further, advance|T:9m, 9ma, 9mj
+z|ephemj'cDk|a|8aI, 8pf|rainy, wet||L:9f

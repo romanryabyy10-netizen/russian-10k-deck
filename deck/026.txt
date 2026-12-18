@@ -1,4 +1,3 @@
-z|qpedptp'cjtE|vp:6a'cmjcatE|9mH, 10zE|to prepare|make ready, train|T:10m, 10ma, 10mj
 z|la'yfstcfooDk|a|11aI, 11pf|qualitative|of high quality|L:12f
 z|qfrfhj'tE|vp:6ca'tE|6cu', 6cgzE|to survive||T:7m, 6ma', 7mj
 z|yfmpcf'yfstcp|n|G 12a;P 12a|humanity|mankind|L:12a, 12, 12an
@@ -50,7 +49,6 @@ z|qfcj'xa|f|G 6D;P 6D|singer||L:6D, 6, 7n
 z|qrpdrf'ss|m|G 9a;P 9D|progress||L:9D, 9pc, 9an
 z|cDeaH'AjksI|a|7aIsI, 7ffsI|remarkable||S:7sI, 7asI, 7fsI, 8sI
 z|slaoea'm|m|G 8a;P 8D|scandal, row|brawl|L:8D, 8pc, 8an
-?|cpfoop|w||militarily
 z|qpF'ijI|f|G 6j;N1|poetry||U:6j, 6j, 6fk
 z|rassnptrf'tE|vp:5a'trjcatE|8H', 6'trjzE|to examine|consider|T:10m, 10ma, 10mj
 ?|qrpsqf'lt|m|G 9a;P 9D|avenue|prospectus, booklet, folder|L:9D, 9pc, 9an
@@ -66,7 +64,7 @@ z|eDza'tE|vi:qpeDza'tE|3u', 2'zjzE|to breathe|respire|T:5m, 5ma, 5mj
 z|cp'crfnI|d||on time
 ?|ia'qusl|m|G 7a;P 2qusla'|launching||L:2qusla', 2quslp'c, 2qusla'n
 z|np'ea|f|G 4D;P 4D|fashion, vogue||L:4D, 2e, 5n
-?|cDwpeoD'f|m|G 7w|weekend||L:7f, 7w, 7n
+?|cDwpeoD'f|m|G 7w|weekend||L:7f, 7w, 7n||Some forms have no stress mark in the source: выходных, выходные
 z|ucaha'tE|vi|6H, 6fzE|to respect|esteem, have respect, hold in respect|T:6m, 6ma, 6mj
 z|ejcj'ijI|f|G 7j;P 7j|division||L:7j, 7k, 8n
 z|lma'ssoDk|a|7aI, 7pf|first-class|top-class, classy, cool|L:8f
@@ -78,7 +76,7 @@ z|pru'ejf|n|G 6I;P 6I|instrument|implement, tool, piece of ordnance, gun|L:6I, 6
 z|cD'eatE|vp:2eaca'tE|5n, 5zE|to issue|give out, reveal, give up, extradite|T:5m, 5ma, 5mj
 z|qusla'tE|vi:3tj'tE|6H, 6fzE|to let|allow, set in motion, put in action|T:6m, 6ma, 6mj
 z|cpsstaopcj'tE|vp:7a'cmjcatE|9mH', 8'cjzE|to restore|re-establish, rehabilitate, renew|T:11m, 11ma, 11mj
-z|trj'exatE|f|G 3exatj;P 3exatj|thirty||L:3exatj, 3exa
+z|trj'exatE|f|G 3exatj;P 3exatj|thirty||L:3exatj, 3exa||Some forms have no stress mark in the source: тридцати
 z|truq|m|G 3'qa;P 3'qD|dead body|corpse, carcass|L:3'qD, 3'qpc, 3'qan
 z|rflpnfoea'xjI|f|G 12j;P 12j|recommendation|reference, advice|L:12j, 12k, 13n
 ?|hjcp't|m|G 4ta';P 4tD'|stomach, belly|abdomen, life, animals|L:4tD', 4tp'c, 4ta'n
@@ -98,3 +96,5 @@ z|oauyj'tE|vp:uyj'tE|4u', 3'yjzE|to teach||T:6m, 6ma, 6mj
 z|nf'stopstE|f|G 9j;P 9j|country|locality, district|L:9j, 9fk, 9In
 z|qpctprj'tE|vp:6I'tE|6H', 8zE|to repeat|reiterate|T:8m, 8ma, 8mj
 z|staoea'rtoDk|a|10aI, 10pf|standard||S:9fo, 10a, 10p, 11
+z|la'vfera|f|G 7D;P 7D|chair, rostrum|pulpit, department, sub-faculty|L:7D, 7, 8n
+z|na'lsjnun|m|G 9a;P 9D|maximum|upper limit, at most|L:9D, 9pc, 9an

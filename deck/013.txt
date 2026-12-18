@@ -28,7 +28,7 @@ z|rassmf'epcaojf|n|G 13I;P 13I|investigation||L:13I, 13k, 13In
 z|qperu'da|f|G 7j;P 7j|friend|girlfriend|L:7j, 7, 8n
 z|lpmmfltj'c|m|G 10a;P 10D|collective|group|L:10D, 10pc, 10an
 z|emjoa'|f|G 4D';P 3'oD|length||L:3'oD, 4, 3'oan
-z|nf'mljk|a|5aI, 5pf;C 2mEyf|small, tiny|shallow, petty, small-minded|S:4pl, 2mla', 5p, 2mlj'
+z|nf'mljk|a|5aI, 5pf;C 2mEyf|small, tiny|shallow, petty, small-minded|S:4pl, 2mla', 5p, 2mlj'||Some forms have no stress mark in the source: мельче
 z|ofvtE|f|G 2'vtj;P 2'vtj|oil, petroleum|mineral oil, naphtha, crude|L:2'vtj, 2'vtfk, 2'vtIn
 z|cD'ouhefooDk|a|10aI, 10pf|forced|necessary, compelled|S:9, 9a, 9p, 9D
 z|yuhp'k|a|3a'I, 5f|stranger||S:3j'

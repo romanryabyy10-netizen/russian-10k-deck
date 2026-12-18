@@ -1,5 +1,3 @@
-?|smDwa'tE|vi:usmDwa'tE||to hear||T:6m, 6ma, 6mj
-z|but|m|G 2'ta;P 2'tD|rubble|rough-stone|L:2'tD, 2'tpc, 2'tan
 ?|vp'ra|f|G 4D;P 4D|odds||L:4D, 2r, 5n
 z|erIoE|f|G 3'oj;P 3'oj|rubbish, trash|rotter|L:3'oj, 3'ofk, 3'oIn
 z|oaqpmoI'tE|vi:4'mojtE|8H, 8fzE|to fill||T:8m, 8ma, 8mj
@@ -13,7 +11,7 @@ z|jip'doutDk|a|8aI, 8pf|bent, curved||S:8, 8a, 8p, 9
 z|rasstrf'mjcatE|vi:7mI'tE|12H, 12fzE|to shoot|execute by shooting, shoot down|T:12m, 12ma, 12mj
 z|smpcf'sopstE|f|G 11j;P 11j|literature|philology|L:11j, 11fk, 11In
 z|jibacmf'ojf|n|G 10I;P 10I|deliverance||L:10I, 10k, 10In
-z|tpmlp'cDk|a|7aI, 7pf|intelligible|clear, sensible, intelligent|S:5c, 5ca, 5cp, 5cD
+z|tpmlp'cDk|a|7aI, 7pf|intelligible|clear, sensible, intelligent|S:5c, 5ca, 5cp, 5cD||Some forms have no stress mark in the source: толков, толкова, толково
 z|oasahef'ojf|n|G 10I;P 10I|plantation|planting, propagation, spreading|L:10I, 10k, 10In
 z|qrjouhef'ojf|n|G 11I;P 11I|compulsion|constrain, coercion|L:11I, 11k, 11In
 z|csfstprp'oojk|a|11II, 11ff|comprehensive|thorough, overall, detailed, all-round|S:10fo, 11I, 11f, 12
@@ -98,3 +96,5 @@ z|ecfoa'exatDk|a|10aI, 10pf|twelfth||L:11f
 z|qpru'yjl|m|G 8a;P 8j|lieutenant||L:8j, 8pc, 8an
 ?|nfy-rD'ba|f|G 8D;P 8D|sword-fish||L:8D, 8, 9n
 z|tranca'koDk|a|9aI, 9pf|tram||S:7fo, 9a, 9p, 10
+z|qpdru'ila|f|G 8j;P 8j|loading|shipment, lading, embarkation|L:8j, 7pl, 9n
+z|snpma'|f|G 4D';P 3'mD|resin, pitch|tar, rosin|L:3'mD, 4, 3'man

@@ -1,5 +1,3 @@
-z|narzru'tla|f|G 9j;P 9j|Small van|autobus for transport|L:9j, 8pl, 10n
-z|sracoj'nDk|a|8aI, 8pf|comparable||S:8, 8a, 8p, 9
 z|tra'ltproDk|a|9aI, 9pf|tractor||S:8fo, 9a, 9p, 10
 z|u'roa|f|G 4D;P 4D|urn, ballot-box|refuse bin, litter receptacle|L:4D, uro, 5n
 z|cjbra'xjI|f|G 8j;P 8j|vibration||L:8j, 8k, 9n
@@ -53,7 +51,7 @@ z|qItEsp't|num||five hundred
 z|sbfda'tE|vi:3ha'tE|6H, 6fzE|to escape|run away, flee, run down|T:6m, 6ma, 6mj
 z|larjlatu'ra|f|G 10D;P 10D|caricature|cartoon, parody|L:10D, 10, 11n
 z|dmubj'ooDk|a|8aI, 8pf|deep, deep-water|deep-sea, abyssal, hypogene, remote|S:7fo, 8a, 8p, 9
-z|dpmpcpmp'nla|f|G 11j;P 11j|puzzle|conundrum|L:11j, 8npl, 12n
+z|dpmpcpmp'nla|f|G 11j;P 11j|puzzle|conundrum|L:11j, 8npl, 12n||Some forms have no stress mark in the source: головоломок
 ?|nprd|m|G 2'rda;P 2'rdj|morgue, mortuary||L:2'rdj, 2'rdpc, 2'rdan
 z|cpk|m|G 2'I;P 2'j|howl, howling|whine, wail|L:2'j, 2'fc, 2'In
 z|latj'tE|vi:qplatj'tE|2yu', 2'tjzE|to roll|drive, push along|T:5m, 5ma, 5mj
@@ -98,3 +96,5 @@ z|qrjma'cpl|m|G 7la;P 7lj|counter||L:7lj, 7lpc, 7lan
 z|pqfrfha'tE|vi:5ej'tE|8H, 8fzE|to pass ahead|outstrip, take the lead, leave behind|T:8m, 8ma, 8mj
 z|ofepstp'koDk|a|10aI, 10pf|unworthy|worthless, mean|S:8jo, 10a, 10p, 11
 z|spsa'tE|vi:qpspsa'tE|3u', 3gzE|to suck|gnaw, nag|T:5m, 5ma, 5mj
+?|smDwa'tE|vi:usmDwa'tE||to hear||T:6m, 6ma, 6mj
+z|but|m|G 2'ta;P 2'tD|rubble|rough-stone|L:2'tD, 2'tpc, 2'tan

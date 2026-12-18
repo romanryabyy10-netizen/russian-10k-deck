@@ -1,5 +1,3 @@
-z|lpnjssa'r|m|G 9a;P 9D|commissar|commissioner|L:9D, 9pc, 9an
-?|zar|m|G 2'ra;P 3D'|ball, sphere|ballon|L:3D', 3p'c, 3a'n
 z|ptepwou'tE|vp:3Dwa'tE|8, 6gzE|to rest|be resting, be on holiday|T:8m, 8ma, 8mj
 ?|oaqa'stE|vp:4ea'tE|4eu', 4egzE|to attack|misfortune, disaster|T:5m, 5ma, 5mj
 z|narz|m|G 2'rza;P 2'rzj|march|flight of stairs|L:2'rzj, 2'rzfk, 2'rzan
@@ -16,7 +14,7 @@ z|oalaou'of|d||the day before|on the eve
 z|alaef'njl|m|G 9a;P 9j|academician||L:9j, 9pc, 9an
 z|Icj'tEsI|vp:2mI'tEsI|2mH'sE, I'cjzEsI|to appear|present oneself, report, register|T:4msI, 4masE, 4mjsE
 z|ygrt|m|G 4a;P yf'rtj|devil, deuce||L:yf'rtj, yfrtf'k, yfrtI'n
-z|ofqmpwp'k|a|6a'I, 8f|not bad|quite good|S:6, 6a', 5'wp, 5'wj
+z|ofqmpwp'k|a|6a'I, 8f|not bad|quite good|S:6, 6a', 5'wp, 5'wj||Some forms have no stress mark in the source: неплох
 z|cstuqmf'ojf|n|G 10I;P 10I|entry, joining|introduction, prelude, preamble|L:10I, 10k, 10In
 z|pbAj'oa|f|G 6D;P 6D|community|commune|L:6D, 6, 7n
 ?|iaqrfAgooDk|a|9aI, 9pf|foul||S:8, 6foa', 6fop', 6foD'
@@ -68,7 +66,7 @@ z|yf'tcfrtE|f|G 8j;P 8j|a quarter|a fourth, crotchet, term|L:8j, 2tcfrtf'k, 2tcf
 z|iaIcmI'tE|vi:4j'tE|7H, 7fzE|to declare|announce|T:7m, 7ma, 7mj
 z|ptrjxa'tfmEoDk|a|12aI, 12pf|negative, bad|unfavourable|S:10fo, 12, 12p, 13
 z|qustj'tE|vp:3la'tE|2Au', 2'stjzE|to let|allow, set in motion, put in action|T:6m, 6ma, 6mj
-z|qpmdp'ea|m|G 3udpea;P 3udpeD|half a year|six months|L:3udpeD, 3udpepc, 3udpean
+z|qpmdp'ea|m|G 3udpea;P 3udpeD|half a year|six months|L:3udpeD, 3udpepc, 3udpean||Some forms have no stress mark in the source: полугода, полугоды
 z|tru'bla|f|G 6j;P 6j|tube, pipe|roll, scroll, telephone receiver|L:6j, 5pl, 7n
 z|qrpsnp'tr|m|G 9a;P 9D|survey|examination, review|L:9D, 9pc, 9an
 ?|ytp'-mjbp|w||anything|something
@@ -98,3 +96,5 @@ z|oaef'tE|vp:4ca'tE|5ou, 5ofzE|to put on||T:5m, 5ma, 5mj
 ?|ba'ba|f|G 4D;P 4D|woman, milksop|molly-coddle, old woman, wife, ram, baba|L:4D, 2b, 5n
 z|lp'oyjtEsI|vp:2oya'tEsI|5usE, 6zEsI|to end|finish|T:6msI, 6masE, 6mjsE
 z|qrjcmfla'tE|vi:6'yE|9H, 9fzE|to attract|to draw|T:9m, 9ma, 9mj
+z|efcyp'ola|f|G 5olj;P 5olj|girl|young thing, kid, slip of a girl|L:5olj, 7pl, 5olan||Some forms have no stress mark in the source: девчонки
+s|psa'elj|pl|N2;G 3elpc|precipitation|rainfall|L:3elj, 3elpc, 3elan||Some forms have no stress mark in the source: осадков, осадки

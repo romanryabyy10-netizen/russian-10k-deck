@@ -1,12 +1,10 @@
-z|bmadpea'roDk|a|10aI, 10pf|grateful|thankful, gratifying|S:9fo, 10a, 10p, 11
-z|qpxfmu'k|m|G 7I;P 7j|kiss||L:7j, 7fc, 7In
 z|umu'yzjtE|vp:3yza'tE|6u, 7zE|to improve|make better, ameliorate, amend, grade up|T:7m, 7ma, 7mj
 z|cjrtua'mEoDk|a|10aI, 10pf|virtual||S:8fo, 10a, 10p, 11
 z|qrj'iral|m|G 8a;P 8j|spectre, ghost|phantom, apparition, spook|L:8j, 8pc, 8an
 z|qfya'mEoDk|a|8aI, 8pf;C 8ff|sad, mournful|doleful, wistful, grievous|S:6fo, 8a, 8p, 9
 z|ptf'yfstcp|n|G 9a;P 9a|native land|motherland, fatherland|L:9a, 9, 9an
 z|dpsqpha'|f|G 6j';P 6j'|lady, Miss|Madame, Mademoiselle, Signora, Signorina|L:6j', 5'h, 8n
-?|qplrDtDk|a|5'taI, 5'tpf|covered||S:5't, 5'ta, 5'tp, 5'tD
+m|qplrD'tDk|a|7aI, 7pf|covered||S:7, 7a, 7p, 8
 z|joxjef'ot|m|G 9a;P 9D|incident||L:9D, 9pc, 9an
 z|ioa'yjnDk|a|7aI, 7pf|meaningful|significant, important|S:7, 7a, 7p, 8
 z|qp'wprpoD|pl|G 2wprp'o|burial, funeral||L:9, 2wprp'o, 2wprpoa'n
@@ -31,7 +29,7 @@ z|mjbfra'mEoDk|a|10aI, 10pf|liberal||S:8fo, 10a, 10p, 11
 z|baoej't|m|G 7a;P 7D|gunman, bandit|gangster, armed robber|L:7D, 7pc, 7an
 z|rfquta'xjI|f|G 9j;P 9j|reputation|image|L:9j, 9k, 10n
 ?|spefrha'Ajk|a|9aI, 9ff|containing||L:10f
-z|ef'ofhoDk|a|2ofhoaI, 2ofhopf|money, monetary|pecuniary|L:2ofhoDf
+z|ef'ofhoDk|a|7aI, 7pf|money, monetary|pecuniary|L:8f
 z|npostr|m|G 2'ostra;P 2'ostrD|monster||L:2'ostrD, 2'ostrpc, 2'ostran
 z|ep'njl|m|G 6a;P 6j|cottage||L:6j, 6pc, 6an
 z|oasmf'eojl|m|G 10a;P 10j|heir, legatee|successor|L:10j, 10pc, 10an
@@ -51,7 +49,7 @@ z|nD'smjtE|vi|5H, 6zE|to think|conceive|T:2smj'm, 2smj'ma, 2smj'mj
 z|eofcop'k|a|5a'I, 7f|day, daily||L:5D'f
 z|stf'ola|f|G 6j;P 6j|wall, side|sea-wall|L:6j, 5pl, 7n
 z|qDmE|f|G 2'mj;P 2'mj|dust, spray||L:2'mj, 2'mfk, 2'mIn
-?|qpstacmfooDk|a|10aI, 12|posed, raised|set|L:11f
+m|qpsta'cmfooDk|a|11aI, 13|posed, raised|set|L:12f
 z|qrjspfejof'ojf|n|G 13I;P 13I|addition|joining, annexation, connection|L:13I, 13k, 13In
 z|sFr|m|G 2'ra;P 2'rD|sir||L:2'rD, 2'rpc, 2'ran
 z|qpecfrda'tEsI|vi:5'rdoutEsI|9HsE, 9fzEsI|to undergo||T:9msI, 9masE, 9mjsE
@@ -60,7 +58,7 @@ z|vaota'ijI|f|G 8j;P 8j|fantasy, fancy|imagination, fib, fabrication, whim|L:8j,
 z|cmHbj'tEsI|vp:4mI'tEsI|4mH'sE, 3'bjzEsI|to fall in love||T:6msI, 6masE, 6mjsE
 z|arwjtf'ltpr|m|G 11a;P 11D|architect||L:11D, 11pc, 11an
 z|cpmopca'tE|vi:cicpmopca'tE|4u'H, 4u'fzE|to agitate|trouble, excite, stir, disturb, worry|T:8m, 8ma, 8mj
-z|stp'IAjk|a|3IAaI, 3IAff|worthwhile|worth doing, standing, not seated|L:3IAjf
+z|stp'IAjk|a|6aI, 6ff|worthwhile|worth doing, standing, not seated|L:7f
 z|qrfpepmf'tE|vp:8ca'tE|9H, 9fzE|to overcome|get the better, get over, surmount|T:9m, 9ma, 9mj
 z|oabmHea'tfmE|m|G 11I;P 11j|observer||L:11j, 11fk, 11In
 z|rassta'tEsI|vp:6ca'tEsI|7ousE, 7ofzEsI|to part|leave, break up|T:7msI, 7masE, 7mjsE
@@ -98,3 +96,5 @@ z|ofea'cojk|a|7II, 7ff|recent||L:8f
 z|hj'roDk|a|5aI, 5pf|fat, plump|rich, greasy|S:4fo, 2roa', 5p, 6
 z|plrf'stopstE|f|G 11j;P 11j|environs|environment, vicinity, neighbourhood|L:11j, 11fk, 11In
 z|qustD'oI|f|G 7j;P 7j|desert, waste|wilderness|L:7j, 7E, 8n
+z|qrfepstacmI'tE|vi:8'cjtE|12H, 12fzE|to let|give, grant, provide|T:12m, 12ma, 12mj
+z|oaepf'stE|vp:5ea'tE|6n, 6zE|to tired of|sick of, pester, worry, plague|T:6m, 6ma, 6mj

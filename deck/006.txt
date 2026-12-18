@@ -60,7 +60,7 @@ z|qpedptp'cla|f|G 10j;P 10j|preparation|training, grounding, schooling|L:10j, 9p
 z|qpmpcj'oa|f|G 8D;P 8D|half||L:8D, 8, 9n
 z|actpnpbj'mE|m|G 10I;P 10j|car, motor car|automobile|L:10j, 10fk, 10In
 z|cD'jdratE|vp:2j'drDcatE|7H, 7fzE|to win|gain|T:7m, 7ma, 7mj
-?|ljtak|m|G КjtaI|China
+m|Кjta'k|m|G 4I|China||||Some forms have no stress mark in the source: Китая
 z|ucf'rfooDk|a|8aI, 8pf;C 8ff|assured, sure|confident, positive, certain|S:7, 7a, 7p, 7D
 z|psp'bfoop|d||especially|particularly, unusually, more than usual
 h|дверь|f|в двери' · pl. две'ри, двере'й|door||Закро'й дверь.|Close the door.|Feminine, though it ends in -ь.

@@ -1,5 +1,3 @@
-z|qpdp'oI|f|G 6j;P 6j|pursuit, chase|pursuers|L:6j, 6E, 7n
-z|qrpqaea'tE|vi:5'stE|8H, 8fzE|to get lost|disappear, vanish|T:8m, 8ma, 8mj
 ?|brpej'tE|vi|3hu', 3'ejzE|to ramble|wander, roam, ferment|T:6m, 6ma, 6mj
 z|hfma'tfmEop|pr||it is advisable|it is useful, one wants
 z|spnoj'tfmEoDk|a|11aI, 11pf;C 11ff|doubtful|questionable, dubious, shady, equivocal|S:9fo, 11a, 11p, 12
@@ -98,3 +96,5 @@ z|lpocf'rt|m|G 8a;P 8D|envelope, cover|sleeping bag|L:8D, 8pc, 8an
 z|qpeslaia'tE|vp:6'iDcatE|6hu', 6'hfzE|to prompt|suggest|T:9m, 9ma, 9mj
 z|tfrrp'r|m|G 7a;P 7D|terror||L:7D, 7pc, 7an
 z|iasta'tE|vp:5ca'tE|6ou, 6ofzE|to catch|find, discover|T:6m, 6ma, 6mj
+z|qpsfmj'tEsI|vp:5I'tEsI|5H'sE, 7zEsI|to Reside|settle|T:7msI, 7masE, 7mjsE
+z|qpcfrou'tE|vp:3pra'yjcatE|8, 6gzE|to turn|swing, change|T:8m, 8ma, 8mj

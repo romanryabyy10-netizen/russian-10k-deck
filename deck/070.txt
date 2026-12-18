@@ -1,5 +1,3 @@
-z|lrutj'tEsI|vi:qplrutj'tEsI|3yu'sE, 3'tjzEsI|to turn|spin, gyrate, whirl, be in a whirl|T:6msI, 6masE, 6mjsE
-?|cjxf-lprp'mE|m|G 9mI';P 9mj'|viceroy||L:9mj', 9mf'k, 9mI'n
 z|iaqp'nojtEsI|vp:4njoa'tEsI|7HsE, 8zEsI|to be remembered||T:8msI, 8masE, 8mjsE
 z|lp'otur|m|G 7a;P 7D|contour, outline|circuit|L:7D, 7pc, 7an
 z|laqjtamj'in|m|G 11a;P 11D|capitalism||L:11D, 11pc, 11an
@@ -88,7 +86,7 @@ z|np'mpt|m|G 6a;P 6D|hammer||L:6D, 6pc, 6an
 z|rubj'tE|vi|3mH', 2'bjzE|to fell|hew, hack, chop, mince, cut, sabre|T:5m, 5ma, 5mj
 z|ctprpstfqf'ooDk|a|13aI, 13pf|secondary, minor|accessory|S:12fo, 13a, 13p, 14
 ?|nI'dlp|w||softly, mildly|gently
-z|Fmfltrpnadoj'toDk|a|15aI, 15pf|electromagnetic||S:3`ltrpnadoj'tfo, 3`ltrpnadoj'toa, 3`ltrpnadoj'top, 3`ltrpnadoj'toD
+z|Fmfltrpnadoj'toDk|a|15aI, 15pf|electromagnetic||S:3`ltrpnadoj'tfo, 3`ltrpnadoj'toa, 3`ltrpnadoj'top, 3`ltrpnadoj'toD||Some forms have no stress mark in the source: эле
 z|cmfitE|vp:4a'tE|3'iu, 3'ifzE|to get in|climb in, get, climb, go in, fit|T:4, 3'ima, 3'imj
 z|lam|m|G 2'ma;P 2'mD|faeces|excrement|L:2'mD, 2'mpc, 2'man
 z|iaqma'latE|vp:qma'latE|6yu, 6yfzE|to begin to cry||T:8m, 8ma, 8mj
@@ -98,3 +96,5 @@ z|crahea'|f|G 5D';N1|enmity|hostility, animosity|U:5D', 5f', 5p'k
 z|cp'mhsljk|a|7aI, 7pf|Volga|of the Volga|S:2mhsl, 7a, 7p, 8
 z|mj'efrstcp|n|G 9a;P 9a|leadership|the lead|L:9a, 9, 9an
 z|pbjha'tE|vi:3'eftE|6H, 6fzE|to offend|harm, treat badly|T:6m, 6ma, 6mj
+z|fejoj'yoDk|a|8aI, 8pf|single, solitary|isolated, individual|S:7fo, 8a, 8p, 9
+z|jimphf'ojf|n|G 9I;P 9I|account|statement, exposition|L:9I, 9k, 9In

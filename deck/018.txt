@@ -1,4 +1,3 @@
-z|p'ifrp|n|G 5a;P pigra|lake||L:pigra, pigr, pigran
 z|tj'wjk|a|4aI, 4pf;C 3zf|quiet, low|silent, still, soft, peaceful, unhurried|S:2w, 2wa', 4p, 5
 z|nj'ssjI|f|G 6j;P 6j|mission|legation|L:6j, 6k, 7n
 z|oabp'r|m|G 6a;P 6D|kit, set|assortment, recruitment|L:6D, 6pc, 6an
@@ -34,7 +33,7 @@ z|ra'ejp|n|N3|radio, radio set|wireless|N4
 ?|of'yfdp|w||nothing
 z|oacsfdea'|d||for ever|for good
 ?|valtj'yfslj|w||practically|actually, in fact, virtually
-?|bmjhf|w||nearer, closer|more intimate
+m|bmj'hf|w||nearer, closer|more intimate
 z|nj'ojnun|m|G 8a;P 8D|minimum||L:8D, 8pc, 8an
 z|unjra'tE|vi:2frf'tE|6H, 6fzE|to die|pass away|T:6m, 6ma, 6mj
 z|cD'qjtE|vp:qjtE|4EH, 4EfzE|to drink|take a drink|T:5m, 5ma, 5mj
@@ -98,3 +97,4 @@ z|mp'ela|f|G 5j;P 5j|boat||L:5j, 4pl, 6n
 z|qrfstu'qojl|m|G 11a;P 11j|criminal|offender, felon|L:11j, 11pc, 11an
 z|dpcprj'tEsI|vi|5H'sE, 7zEsI|to be said|says|T:7msI, 7masE, 7mjsE
 z|xf'ooDk|a|5aI, 5pf|valuable||S:4fo, 5a, 5p, 6
+?|raidpca'rjcatE|vi:6prj'tE|12H, 12fzE|to speak|talk, converse, be on speaking terms|T:12m, 12ma, 12mj

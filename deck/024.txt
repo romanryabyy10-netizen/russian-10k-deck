@@ -1,4 +1,3 @@
-z|prdaojip'caooDk|a|13aI, 13pf|organized|orderly, disciplined|S:12, 13a, 13p, 14
 z|qrjspfejoj'tEsI|vp:9I'tEsI|9H'sE, 11zEsI|to join||T:11msI, 11masE, 11mjsE
 z|raipbra'tEsI|vp:3bjra'tEsI|3bfru'sE, 3bfrgzEsI|to figure it out||T:8msI, 7ma'sE, 8mjsE
 z|oaqra'cjtE|vp:5cmI'tE|7mH, 8zE|to direct|turn, aim, level, send, refer, sharpen|T:8m, 8ma, 8mj
@@ -98,3 +97,4 @@ z|qfrf'eojk|a|7II, 7ff|front, first||L:8f
 z|cmaef'tE|vi:iacmaef'tE|6H, 6fzE|to own|have, possess|T:6m, 6ma, 6mj
 z|spcfrza'tE|vi:6j'tE|8H, 8fzE|to accomplish|perform, commit, perpetrate|T:8m, 8ma, 8mj
 z|ra'iun|m|G 6a;P 6D|mind||L:6D, 6pc, 6an
+z|iatra'ta|f|G 7D;P 7D|expenditure||L:7D, 7, 8n

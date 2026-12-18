@@ -1,5 +1,3 @@
-z|qp'rxjI|f|G 6j;P 6j|portion, helping||L:6j, 6k, 7n
-z|dprjipota'mEoDk|a|13aI, 13pf|horizontal||S:11fo, 13a, 13p, 14
 z|rp'iojyoDk|a|8aI, 8pf|retail||S:7fo, 8a, 8p, 9
 z|amna'i|m|G 6a;P 6D|diamond||L:6D, 6pc, 6an
 z|xfqp'yla|f|G 7j;P 7j|chain, file||L:7j, 6fl, 8n
@@ -24,7 +22,7 @@ z|p'lp|n|G 3a;P 2yj|eye||L:2yj, pyf'k, pya'n
 z|bfirabp'toDk|a|10aI, 10pf|unemployed|jobless, unemployed person|S:9fo, 10a, 10p, 11
 z|qal|m|G 2'la;N1|pack-ice||U:2'la, 2'lu, 2'lpn
 z|qp'rtjtE|vi:jsqp'rtjtE|4yu, 6zE|to spoil|corrupt, mar|T:6m, 6ma, 6mj
-z|har|m|G 3a;N1|heat, ardour|fever, embers|U:3a, 3u, 3pn
+z|har|m|G 3a;N1|heat, ardour|fever, embers|U:3a, 3u, 3pn||Some forms have no stress mark in the source: жара, жару
 z|lmao|m|G 3'oa;P 3'oD|clan||L:3'oD, 3'opc, 3'oan
 ?|darnp'ojI|f|G 8j;P 8j|harmony, concord||L:8j, 8k, 9n
 z|zplpma'e|m|G 8a;P 8D|chocolate||L:8D, 8pc, 8an
@@ -98,3 +96,5 @@ z|qjranj'ea|f|G 8D;P 8D|pyramid||L:8D, 8, 9n
 ?|scpej'tE|vi|3hu', 3'ejzE|to take|reduce, reduce to zero, remove, trace|T:6m, 6ma, 6mj
 z|smjI'ojf|n|G 7I;P 7I|confluence|junction, blending, merging|L:7I, 7k, 7In
 z|qpluzf'ojf|n|G 9I;P 9I|attempt|encroachment|L:9I, 9k, 9In
+z|nftammu'rd|m|G 10a;P 10j|metallurgist||L:10j, 10pc, 10an
+z|cD'brpsjtE|vp:2bra'sDcatE|6zu, 8zE|to throw out|reject, discard|T:8m, 8ma, 8mj

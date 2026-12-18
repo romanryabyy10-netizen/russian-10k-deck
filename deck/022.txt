@@ -1,4 +1,3 @@
-z|jnqfra'tpr|m|G 10a;P 10D|emperor||L:10D, 10pc, 10an
 z|va'brjla|f|G 7j;P 7j|factory||L:7j, 7, 8n
 z|pbBf'stE|vp:4ea'tE|5n, 5zE|to eat|be a burden|T:5m, 5ma, 5mj
 z|qrfqara't|m|G 9a;P 9D|preparation||L:9D, 9pc, 9an
@@ -97,4 +96,5 @@ z|ba'zoI|f|G 5j;P 5j|tower, turret||L:5j, 4fo, 6n
 ?|oa'tp|m|N3|NATO||N4
 z|cepmE|prep||along
 z|ef'cItE|num||nine, 9
-?|qrpAf|w||simplest|easiest, simpler, easier
+m|qrp'Af|w||simpler|easiest, simpler, easier
+z|lrfstEI'ojo|m|G 11a;P 9f|peasant|villager|L:9f, 9, 9an

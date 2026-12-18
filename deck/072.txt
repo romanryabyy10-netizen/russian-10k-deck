@@ -1,5 +1,3 @@
-z|mjxfcp'k|a|5a'I, 7f|facial||L:5D'f
-z|nampmf'tojk|a|9II, 9ff|very young|of tender age, under age, juvenile|S:8fo, 9I, 9f, 10
 z|cmHbmI'tEsI|vi:4j'tEsI|7HsE, 7fzEsI|to fall in love||T:7msI, 7masE, 7mjsE
 z|astrpoa'ct|m|G 10a;P 10D|astronaut|spaceman|L:10D, 10pc, 10an
 ?|brjdaej'r|m|G 9a;P 9D|brigade-leader|team-leader, brigadier|L:9D, 9pc, 9an
@@ -56,7 +54,7 @@ z|ardfotj'osljk|a|11aI, 11pf|Argentine||L:12f
 z|qrjnjrf'ojf|n|G 10I;P 10I|reconciliation|conciliation|L:10I, 10k, 10In
 z|rfzj'tfmEop|d||resolutely|decidedly, positively, absolutely
 z|cpsstaopcj'tfmEoDk|a|16aI, 16pf|restoration||S:14fo, 16a, 16p, 17
-z|ejrf'lxjI|f|G 4lxjj;P 4lxjj|board|management|L:4lxjj, 4lxjk, 4lxjIn
+z|ejrf'lxjI|f|G 4lxjj;P 4lxjj|board|management|L:4lxjj, 4lxjk, 4lxjIn||Some forms have no stress mark in the source: дирекции
 z|mf'lsjla|f|G 7j;P 7j|vocabulary||L:7j, 7, 8n
 ?|euzj'tE|vi:iaeuzj'tE|3u', 2'zjzE|to smother|stifle, strangle, throttle, oppress|T:5m, 5ma, 5mj
 z|ruda'tE|vi:pbruda'tE|5H, 5fzE|to scold|rail, abuse, criticize severely|T:5m, 5ma, 5mj
@@ -98,3 +96,5 @@ z|sfep'k|a|3a'I, 5f;C 3f'f|grey|grey-haired, flecked with white|S:3, 3a', 2'ep, 
 z|qaraep'ls|m|G 9a;P 9D|paradox||L:9D, 9pc, 9an
 z|ofpdraoj'yfooDk|a|13aI, 13pf|unlimited|unrestricted, unbounded, limitless|S:12, 13a, 13p, 14
 z|pAutj'nDk|a|7aI, 7pf|perceptible|tangible, palpable, appreciable|S:7, 7a, 7p, 8
+z|jotuj'xjI|f|G 8j;P 8j|intuition|instinct|L:8j, 8k, 9n
+z|oa'trjk|m|G 6I;P 6j|sodium||L:6j, 6fc, 6In

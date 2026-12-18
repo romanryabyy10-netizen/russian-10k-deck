@@ -27,7 +27,7 @@ z|dpm|m|G 2'ma;P 3D'|goal||L:3D', 3p'c, 3a'n
 z|iarqma'ta|f|G 8D;P 8D|salary, pay||L:8D, 8, 9n
 z|Hrjej'yfsljk|a|10aI, 10pf|juridical, legal|juristic|L:11f
 z|udpmp'coDk|a|8aI, 8pf|criminal, penal||L:9f
-?|ppo|f|N3|United Nations||N4
+m|ООН|f|N3|United Nations||N4
 z|f'crp|n|G 5;P 5|Euro||L:5, 5, 5
 z|epof'xljk|a|7aI, 7pf|Donets||S:7, 7a, 7p, 8
 z|pyfcj'eop|d||obviously|apparently, manifestly, evidently

@@ -1,5 +1,3 @@
-z|u'dpmEoDk|a|7aI, 7pf|coal, corner||S:5fo, 7a, 7p, 8
-z|qrptjcprf'yjtE|vi|11u, 12zE|to contradict|gainsay, run counter, be at variance|T:12m, 12ma, 12mj
 z|natfrj'osljk|a|10aI, 10pf|maternal|motherly|L:11f
 z|tpca'rjAfsljk|a|11aI, 11pf|comradly|friendly, unofficial|S:11, 11a, 11p, 12
 ?|nalsjna'mEop|w||at most|as much as possible
@@ -98,3 +96,5 @@ z|coaya'mf|d||at first|in the beginning
 z|qpcsH'eu|d||everywhere|far and wide
 z|ptya'stj|d||partly, rather
 ?|qfrjpej'yfslj|w||periodically
+?|plf'k|w||okay, ok
+z|nfstE|f|G 2'stj;P 2'stj|vengeance|revenge|L:2'stj, 2'stfk, 2'stIn

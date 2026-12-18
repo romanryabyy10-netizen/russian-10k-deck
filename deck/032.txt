@@ -1,5 +1,3 @@
-z|ialrDca'tE|vi:5'tE|8H, 8fzE|to close||T:8m, 8ma, 8mj
-z|pyfcj'eoDk|a|8aI, 8pf|obvious, evident|manifest|S:7fo, 8a, 8p, 9
 z|oaofstj'|vp:3psj'tE|5u', 5gzE|to inflict|deal, apply, put-on, lay on, pay|T:3gs, 5ma', 5mj'
 z|tIou'tE|vi:qptIou'tE|5, 2'ofzE|to pull|draw, haul, drag, to lay a cable|T:5m, 5ma, 5mj
 z|pqjsa'tE|vp:3'sDcatE|3zu', 3'zfzE|to describe|depict, portray, inventory, distrain|T:6m, 6ma, 6mj
@@ -98,3 +96,5 @@ z|qpruyf'ojf|n|G 9I;P 9I|commission|errand, assignment, mission|L:9I, 9k, 9In
 z|qfrfcprp't|m|G 10a;P 10D|coup|coup d'état|L:10D, 10pc, 10an
 z|sma'bpstE|f|G 8j;P 8j|weakness|feebleness, debility, asthenia, foible|L:8j, 8fk, 8In
 z|pbmaea'tfmE|m|G 10I;P 10j|possessor, owner|holder|L:10j, 10fk, 10In
+z|ialrD'tjf|n|G 8I;P 8I|closing|shutting, close, cover|L:8I, 8k, 8In
+z|npra'mEoDk|a|8aI, 8pf|moral, ethical|spiritual, mental|L:9f

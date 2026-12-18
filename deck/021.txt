@@ -1,4 +1,3 @@
-z|ofuhf'mj|q||really, actually
 z|jta'l|c||thus, so
 z|pbp|prep||about
 z|pw|x||oh
@@ -98,3 +97,4 @@ z|qrjcD'loutE|vp:5la'tE|9, 8fzE|to get used to||T:7, 7ma, 7mj
 z|tfrrjtprja'mEoDk|a|14aI, 14pf|territorial||S:12fo, 14a, 14p, 15
 z|traca'|f|G 4D';P 3'cD|grass, weed|herb|L:3'cD, 4, 3'can
 z|qrpyjta'tE|vp:yjta'tE|8H, 8fzE|to read|spend reading|T:8m, 8ma, 8mj
+z|jnqfra'tpr|m|G 10a;P 10D|emperor||L:10D, 10pc, 10an

@@ -1,5 +1,3 @@
-z|cD'lmHyjtE|vp:2lmHya'tE|7u, 8zE|to turn off|switch off, cut off, exclude|T:8m, 8ma, 8mj
-z|slca'hjoa|f|G 8D;P 8D|chink, slit|hole, well|L:8D, 8, 9n
 z|snftE|vi:qpsnf'tE|3'H, 3'fzE|to dare||T:3m, 3'ma, 3'mj
 ?|uea'yop|w||successfully|well
 z|ustraoj'tE|vp:6I'tE|6H', 8zE|to eliminate||T:8m, 8ma, 8mj
@@ -98,3 +96,5 @@ z|bf'dstcp|n|G 7a;P 7a|flight, escape||L:7a, 2dstc, 7an
 z|mHbp'cojxa|f|G 9D;P 9D|mistress||L:9D, 9, 10n
 z|tAa'tfmEoDk|a|9aI, 9pf|careful|thorough, painstaking|S:7fo, 9a, 9p, 10
 z|bars|m|G 2'rsa;P 2'rsD|ounce|snow leopard, porpoising|L:2'rsD, 2'rspc, 2'rsan
+z|rassma'bjtEsI|vp:6bmI'tEsI|8mHsE, 9zEsI|to relax||T:9msI, 9masE, 9mjsE
+z|runD'osljk|a|8aI, 8pf|Romanian||S:8, 8a, 8p, 9

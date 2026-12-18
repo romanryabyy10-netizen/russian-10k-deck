@@ -1,5 +1,3 @@
-z|dae|m|G 2'ea;P 2'eD|reptile, skunk||L:2'eD, 2'epc, 2'ean
-z|ojytp'hoDk|a|8aI, 8pf|insignificant|trifling, contemptible, worthless|S:7fo, 8a, 8p, 9
 z|ya'zfyla|f|G 7j;P 7j|small cup, calyx||L:7j, 6fl, 8n
 z|unjra'HAjk|a|8aI, 8ff|dying, moribund|dying man|S:8, 8a, 8f, 9
 z|cj'ooDk|a|5aI, 5pf|winy, vinous||S:4fo, 5a, 5p, 6
@@ -68,7 +66,7 @@ z|tjra'o|m|G 6a;P 6D|tyrant||L:6D, 6pc, 6an
 z|mfoE|f|G 2'oj;N1|laziness|idleness, indolence|U:2'oj, 2'oj, 2'oEH
 z|eru'hfstcfooDk|a|12aI, 12pf|friendly|amicable|S:11fo, 12a, 12p, 13
 z|ptnf'ooDk|a|7aI, 7pf|cancelled||S:6fo, 7a, 7p, 8
-?|dfofram-dubfroa'tpr|m|G 19a;P 19D|governor-general||L:19D, 19pc, 19an
+?|dfofram-dubfroa'tpr|m|G 19a;P 19D|governor-general||L:19D, 19pc, 19an||Some forms have no stress mark in the source: генерал
 z|suoeu'l|m|G 5la';P 5lj'|trunk, box|chest|L:5lj', 5lp'c, 5la'n
 z|xarj'tE|vi|3H', 5zE|to reign||T:5m, 5ma, 5mj
 z|eradpxf'oopstE|f|G 13j;P 13j|jewel, gem|precious stone, treasure, jewelry|L:13j, 13fk, 13In
@@ -98,3 +96,5 @@ z|ciepw|m|G 4'wa;P 4'wj|deep breath|sigh|L:4'wj, 4'wpc, 4'wan
 z|oanfla'tE|vi:5ou'tE|7H, 7fzE|to hint|imply|T:7m, 7ma, 7mj
 z|uf'ieoDk|a|6aI, 6pf|uyezd, district||S:5fo, 6a, 6p, 7
 z|ptsta'mDk|a|7aI, 7pf|outdated|retrograde, backward, retarded|S:7, 7a, 7p, 8
+z|sjI'ojf|n|G 6I;P 6I|radiance|aureole, aureola|L:6I, 6k, 6In
+?|tprhf'stcfoop|w||solemnly

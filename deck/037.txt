@@ -1,5 +1,3 @@
-z|qrfepstacmI'tE|vi:8'cjtE|12H, 12fzE|to let|give, grant, provide|T:12m, 12ma, 12mj
-z|oaepf'stE|vp:5ea'tE|6n, 6zE|to tired of|sick of, pester, worry, plague|T:6m, 6ma, 6mj
 z|suq|m|G 2'qa;P 3D'|soup||L:3D', 3p'c, 3a'n
 z|dmubplp'|d||it is deep, deep|deeply, profoundly
 z|qrp'bla|f|G 6j;P 6j|cork, stopper|plug, ground-in stopper, traffic jam|L:6j, 5pl, 7n
@@ -11,7 +9,7 @@ z|qpcDza'tE|vi:4'sjtE|7H, 7fzE|to raise|heighten|T:7m, 7ma, 7mj
 z|cratE|vi:spcra'tE|2u, 2gzE|to lie|tell lies|T:3m, 3ma', 3'mj
 z|naof'ra|f|G 6D;P 6D|manner, style||L:6D, 6, 7n
 ?|tuna'o|m|G 6a;P 6D|mist, fog|haze|L:6D, 6pc, 6an
-?|pbsuheatEsI|vi||to discuss||T:7'msI, 7'masE, 7'mjsE
+m|pbsuhea'tEsI|vi||to discuss||T:8msI, 8masE, 8mjsE
 z|rfadj'rpcatE|vi:ptrfadj'rpcatE|7uH, 7ufzE|to react|respond|T:10m, 10ma, 10mj
 z|cD'mftftE|vp:2mfta'tE|5yu, 6jzE|to fly out|take off, dash out, dart out, rush out|T:7m, 7ma, 7mj
 z|cwpeI'Ajk|a|7aI, 7ff|incoming||S:7, 7a, 7f, 8
@@ -92,9 +90,11 @@ z|qrjojna'tEsI|vi:4I'tEsI|8HsE, 8fzEsI|to begin|start, set, strike take root, ta
 z|nadoj'toDk|a|8aI, 8pf|magnetic||S:7fo, 8a, 8p, 9
 z|qrjoaemf'hopstE|f|G 14j;P 14j|belonging|accessories, appurtenances, tackle|L:14j, 14fk, 14In
 z|dfoftj'yfsljk|a|11aI, 11pf|genetic||S:11, 11a, 11p, 12
-z|ofFvvfltj'coDk|a|aI, pf|uneffective||S:9cfo, 9coa, 9cop, 9coD
+z|ofFvvfltj'coDk|a|aI, pf|uneffective||S:9cfo, 9coa, 9cop, 9coD||Some forms have no stress mark in the source: ая, ое, неэффективен
 z|efqrf'ssjI|f|G 9j;P 9j|depression|slump decline, downturn|L:9j, 9k, 10n
 z|qfrfrabp'tla|f|G 11j;P 11j|processing|treatment, remaking, overtime work|L:11j, 10pl, 12n
 z|Fstavf'ta|f|G 8D;P 8D|relay-race||L:8D, 8, 9n
 z|qpsrf'estcpn|prep||by means of|by the use of, through
 z|vjmp'spv|m|G 8a;P 8D|philosopher||L:8D, 8pc, 8an
+z|ptcf'toDk|a|7aI, 7pf|reciprocal|in return, in answer|S:6fo, 7a, 7p, 8
+z|zmH'wa|f|G 5j;P 5j|whore, bitch||L:5j, 3w, 6n

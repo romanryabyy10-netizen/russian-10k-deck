@@ -1,5 +1,3 @@
-z|sef'matEsI|vp:ef'matEsI|6HsE, 6fzEsI|to become|turn into, happen|T:6msI, 6masE, 6mjsE
-z|lp'mps|m|G 6a;P 2mp'sEI|ear||L:2mp'sEI, 2mp'sEfc, 2mp'sEIn
 z|qra'cjmEopstE|f|G 12j;N1|rightness|correctness, regularity|U:12j, 12j, 13H
 z|jotpoa'xjI|f|G 9j;P 9j|intonation||L:9j, 9k, 10n
 z|slrp'nopstE|f|G 10j;P 10j|modesty||L:10j, 10fk, 10In
@@ -98,3 +96,5 @@ z|tfrqfmj'cDk|a|9aI, 9pf;C 9ff|patient||S:9, 9a, 9p, 10
 z|lpnnfrsa'ot|m|G 11a;P 11D|merchant|business man|L:11D, 11pc, 11an
 ?|stfkl|m|G 3'kla;P 3'klj|steak||L:3'klj, 3'klpc, 3'klan
 z|sanpcp'mEoDk|a|10aI, 10pf|self-willed|wilful, unauthorized, without permission|S:8fo, 10a, 10p, 11
+z|raiefmI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to divide|separate, part|T:8msI, 8masE, 8mjsE
+z|oarasta'tE|vi|8H, 8fzE|to grow|be formed, be building up, increase|T:8m, 8ma, 8mj

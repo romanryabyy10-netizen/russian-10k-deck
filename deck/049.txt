@@ -1,5 +1,3 @@
-z|nftammu'rd|m|G 10a;P 10j|metallurgist||L:10j, 10pc, 10an
-z|cD'brpsjtE|vp:2bra'sDcatE|6zu, 8zE|to throw out|reject, discard|T:8m, 8ma, 8mj
 z|npmf'luma|f|G 8D;P 8D|molecule||L:8D, 8, 9n
 z|qustpta'|f|G 6D';P 5'tD|emptiness, void|futility, frivolousness, vacuum|L:5'tD, 5't, 5'tan
 z|sppbrahf'ojf|n|G 11I;P 11I|consideration|understanding, reason|L:11I, 11k, 11In
@@ -16,7 +14,7 @@ z|assanbmf'I|f|G 9j;P 9j|assembly||L:9j, 9k, 10n
 z|ciops|m|G 4'sa;P 4'sD|payment, fee|due|L:4'sD, 4'spc, 4'san
 z|mfla'rstcfooDk|a|12aI, 12pf|medicinal|officinal|S:11fo, 12a, 12p, 13
 z|prjfotj'rpcaooDk|a|14aI, 14pf|competent|knowledgeable|S:13, 14a, 14p, 15
-?|iaqjslj|f|G 4'spl|notes, memoirs|transactions|L:4'slj, 4'spl, 4'slan
+m|iaqj'slj|f|G 6pl|notes, memoirs|transactions|L:8, 6pl, 7an
 z|laijop'|n|N3|casino|gambling-house|N4
 z|iapeop'|d||at the same time
 z|oaqrInu'H|d||Directly
@@ -78,7 +76,7 @@ z|aqtf'la|f|G 6j;P 6j|pharmacy|drug-store|L:6j, 6, 7n
 z|sp'oI|m|G 4j;P 4j|sleepyhead|drowsy-head, dormouse|L:4j, 2oE, 5n
 z|rairfza'tE|vi:6j'tE|8H, 8fzE|to allow|permit, authorize, resolve, settle|T:8m, 8ma, 8mj
 z|qrfea'tE|vp:5ca'tE|6n, 6zE|to betray|hand over|T:6m, 5ma', 6mj
-z|lmastE|vi:qpmphj'tE|3eu', 3egzE|to lay|put, place|T:3m, 3ma, 3mj
+z|lmastE|vi:qpmphj'tE|3eu', 3egzE|to lay|put, place|T:3m, 3ma, 3mj||Some forms have no stress mark in the source: клала, клали
 z|qrjouej'tfmEoDk|a|13aI, 13pf|compulsory|forced, positive|S:11fo, 13a, 13p, 14
 s|za'wnatD|pl|N2;G 7|chess, chess-men||L:8, 7, 7an
 z|ctprj'yoDk|a|8aI, 8pf|second|secondary|S:7fo, 8a, 8p, 9
@@ -98,3 +96,5 @@ z|raieraha'tE|vi:7j'tE|9H, 9fzE|to annoy||T:9m, 9ma, 9mj
 z|smfitE|vp:4a'tE|3'iu, 3'ifzE|to dismount|get out, get off, alight|T:4, 3'ima, 3'imj
 z|oaxj'st|m|G 7a;P 7D|Nazi||L:7D, 7pc, 7an
 z|ialrD'tEsI|vp:5ca'tEsI|4p'HsE, 4p'fzEsI|to close||T:6msI, 6masE, 6mjsE
+z|wpmm|m|G 2'mma;P 2'mmD|hall, lobby||L:2'mmD, 2'mmpc, 2'mman
+?|tfst-sjstf'na|f|G 12D;P 12D|test-system||L:12D, 12, 13n

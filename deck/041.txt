@@ -1,5 +1,3 @@
-s|laoj'lumD|pl|N2;G 8|student vacation||L:9, 8, 8an
-z|pbcjoI'fnDk|a|9aI, 9pf|the accused|defendant, prisoner at the bar|L:10f
 z|qrjnfoj'tE|vp:6I'tE|6H', 5'ojzE|to apply|employ, start using, put|T:8m, 8ma, 8mj
 z|jsyfia'tE|vi:4'ioutE|7H, 7fzE|to disappear|vanish, wear off|T:7m, 7ma, 7mj
 ?|oalaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to Punish||T:7m, 7ma, 7mj
@@ -98,3 +96,5 @@ z|soI'tjf|n|G 6I;P 6I|taking down||L:6I, 6k, 6In
 z|stamEop'k|a|6a'I, 8f|steel, iron||S:—, 6a', 8, 6D'
 z|sta'rtpcDk|a|8aI, 8pf|starting|launching|S:8, 8a, 8p, 9
 z|cD'dpea|f|G 6D;P 6D|advantage|benefit, gain, profit, interest|L:6D, 6, 7n
+z|qpeyfrlou'tE|vp:4grljcatE|10, 8gzE|to underline|underscore, emphasize, accentuate|T:10m, 10ma, 10mj
+z|tI'hfstE|f|G 7j;P 7j|weight|heaviness, gravity, load, difficulty|L:7j, 7fk, 7In

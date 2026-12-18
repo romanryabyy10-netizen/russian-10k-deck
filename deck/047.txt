@@ -1,5 +1,3 @@
-z|uqustj'tE|vp:4la'tE|3Au', 3'stjzE|to miss|overlook|T:7m, 7ma, 7mj
-z|laia'wsljk|a|8aI, 8pf|Kazakh||L:9f
 z|pqracea'ojf|n|G 10I;P 10I|justification|acquittal, discharge, excuse|L:10I, 10k, 10In
 z|sbrp'sjtE|vp:3a'sDcatE|5zu, 7zE|to throw down|drop, throw off, shed|T:7m, 7ma, 7mj
 z|lrf'qlp|d||tightly
@@ -31,7 +29,7 @@ z|cpicraAa'tE|vi:6tj'tE|9H, 9fzE|to return|give back, bring back, send back, rep
 z|qrpj'drDcatE|vi:4dra'tE|10H, 10fzE|to lose|be defeated|T:10m, 10ma, 10mj
 z|qrpefnpostrj'rpcatE|vp:efnpostrj'rpcatE|14uH, 14ufzE|to show|display, demonstrate|T:17m, 17ma, 17mj
 z|spqrpcphea'tE|vi:7ej'tE|11H, 11fzE|to accompany|attend, escort, convoy|T:11m, 11ma, 11mj
-z|ptstuqj'tE|vp:6a'tE|6mH', 7zE|to step back|recede, recoil, retreat, fall back|T:8m, 8ma, 8mj
+z|ptstuqj'tE|vp:6a'tE|6mH', 7zE|to step back|recede, recoil, retreat, fall back|T:8m, 8ma, 8mj||Some forms have no stress mark in the source: отступишь
 z|bfsqprI'epl|m|G 9la;P 9lj|disorder|confusion|L:9lj, 9lpc, 9lan
 z|a'tpn|m|G 5a;P 5D|atom||L:5D, 5pc, 5an
 z|uejcmf'ojf|n|G 9I;P 9I|astonishment|surprise, wonder, amazement|L:9I, 9k, 9In
@@ -98,3 +96,5 @@ z|qpnfstj'tE|vp:4Aa'tE|4Au', 8zE|to put||T:8m, 8ma, 8mj
 z|cD'doatE|vp:2dpoI'tE|4poH, 4pojzE|to kick out|expel, evict|T:6m, 6ma, 6mj
 z|qpieracmf'ojf|n|G 12I;P 12I|congratulation||L:12I, 12k, 12In
 z|sf'rbsljk|a|7aI, 7pf|Serbian||L:8f
+z|qp'rxjI|f|G 6j;P 6j|portion, helping||L:6j, 6k, 7n
+z|dprjipota'mEoDk|a|13aI, 13pf|horizontal||S:11fo, 13a, 13p, 14

@@ -1,5 +1,3 @@
-z|oayjoa'ojf|n|G 9I;P 9I|undertaking||L:9I, 9k, 9In
-z|scjstp'l|m|G 5la';P 5lj'|whistle||L:5lj', 5lp'c, 5la'n
 z|epsEf'|n|N3|dossier, file||N4
 ?|Hrjej'yfslj|a||legally
 z|ef'slatE|w||they say
@@ -55,7 +53,7 @@ z|qarjlna'wfrsljk|a|13aI, 13pf|barber|hairdresser|S:13, 13a, 13p, 14
 ?|qptuzj'tE|vp:tuzj'tE|5u', 4'zjzE|to Extinguish||T:7m, 7ma, 7mj
 z|ofpbBIsoj'nDk|a|11aI, 11pf|inexplicable|unaccountable|S:11, 11a, 11p, 12
 z|bmpwa'|f|G 4j';P 3'wj|flea||L:3'wj, 4, 3'wan
-z|dracH'ra|f|G 5rD;P 5rD|engraving, print|etching|L:5rD, 5r, 5ran
+z|dracH'ra|f|G 5rD;P 5rD|engraving, print|etching|L:5rD, 5r, 5ran||Some forms have no stress mark in the source: гравюры
 z|ctIou'tE|vp:3'djcatE|6, 3'ofzE|to pull|draw, induce to participate, involve|T:6m, 6ma, 6mj
 z|mpI'mEopstE|f|G 10j;P 10j|loyalty||L:10j, 10fk, 10In
 z|qpstj'doutE|vp:5da'tE|9, 8fzE|to understand|grasp, comprehend, perceive, strike|T:7, 7ma, 7mj
@@ -98,3 +96,5 @@ z|dj'mEia|f|G 6D;P 6D|cartridge-case|cigarette-paper, tube, case, bushing|L:6D, 
 z|nadoa't|m|G 7a;P 7D|magnate, baron||L:7D, 7pc, 7an
 z|tu'mpcjAf|n|G 8a;P 8a|trunk, body|torso|L:8a, 8, 8an
 z|atmf't|m|G 6a;P 6D|athlete|Hercules|L:6D, 6pc, 6an
+z|qa'qjo|a|6a, 6p|dad's||L:6D
+z|ygmo|m|G yfmoa';P yfmoD'|dug-out, canoe|bark|L:yfmoD', yfmop'c, yfmoa'n

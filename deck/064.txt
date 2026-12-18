@@ -1,5 +1,3 @@
-z|efsa'otojl|m|G 10a;P 10j|paratrooper|man of airborne troops|L:10j, 10pc, 10an
-z|scpej'tEsI|vi:2fstj'sE|3hu'sE, 3'ejzEsI|to come|come off|T:6msI, 6masE, 6mjsE
 z|qrjnjtj'coDk|a|10aI, 10pf|primitive||S:9fo, 10a, 10p, 11
 z|rj'nmIojo|m|G 9a;P 7f|Roman||L:7f, 7, 7an
 z|F'lsqprtoDk|a|9aI, 9pf|export||S:8fo, 9a, 9p, 10
@@ -69,7 +67,7 @@ z|bftp'ooDk|a|7aI, 7pf|concrete||L:8f
 z|pbjha'tEsI|vi:3'eftEsI|6HsE, 6fzEsI|to take offense|be offended, be hurt, resent|T:6msI, 6masE, 6mjsE
 z|csta'cjtE|vp:4cmI'tE|6mH, 7zE|to insert|put in, to paste|T:7m, 7ma, 7mj
 z|wu'tpr|m|G 6a;P 2tpra'|khutor, farm||L:2tpra', 2tprp'c, 2tpra'n
-z|iaqjsa'tEsI|vp:4'sDcatEsI|ЗaqjzusE, ЗaqjzfzEsI|to To enroll in||T:ЗaqjsamsI, ЗaqjsamasE, 6mjsE
+z|iaqjsa'tEsI|vp:4'sDcatEsI|ЗaqjzusE, ЗaqjzfzEsI|to To enroll in||T:ЗaqjsamsI, ЗaqjsamasE, 6mjsE||Some forms have no stress mark in the source: Запишусь, Запишешься, Записался
 z|cDstacmI'tE|vi:2'stacjtE|9H, 9fzE|to advance|put in front, put out, exhibit, display|T:9m, 9ma, 9mj
 z|ljofnatp'drav|m|G 13a;P 13D|cinema|cinematograph|L:13D, 13pc, 13an
 z|u'stoDk|a|5aI, 5pf|oral, verbal||L:6f
@@ -98,3 +96,5 @@ z|qpqaea'tEsI|vi:4'stEsI|7HsE, 7fzEsI|to be caught|get|T:7msI, 7masE, 7mjsE
 z|ptpica'tE|vp:2iDca'tE|2ipcu', 2ipcgzE|to recall||T:7m, 6ma', 7mj
 z|uefmj'tE|vp:4I'tE|4H', 6zE|to spare|give|T:6m, 6ma, 6mj
 z|qumEt|m|G 2'mEta;P 2'mEtD|desk, stand|remote control|L:2'mEtD, 2'mEtpc, 2'mEtan
+z|umuyza'tE|vi:3'yzjtE|7H, 7fzE|to improve|make better, ameliorate, amend, grade up|T:7m, 7ma, 7mj
+z|bfiep'noDk|a|8aI, 8pf|homeless, stray||L:9f

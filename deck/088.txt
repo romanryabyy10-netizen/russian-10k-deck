@@ -1,5 +1,3 @@
-z|zfmEv|m|G 2'mEva;P 2'mEvD|shelf||L:2'mEvD, 2'mEvpc, 2'mEvan
-z|qrjcf'rhfofx|m|G 10xa;P 10xD|adherent|follower|L:10xD, 10xfc, 10xan
 z|ofdatj'c|m|G 8a;P 8D|negative||L:8D, 8pc, 8an
 z|larusf'mE|f|G 8j;P 8j|roundabout|merry-go-round, whirligig|L:8j, 8fk, 8In
 z|qrpnD'zmfoojl|m|G 13a;P 13j|manufacturer|industrialist|L:13j, 13pc, 13an
@@ -98,3 +96,5 @@ z|dprf'ojf|n|G 7I;P 7I|burning|combustion, enthusiasm|L:7I, 7k, 7In
 z|sfrfbrj'stDk|a|10aI, 10pf|silvery, silver||S:10, 10a, 10p, 11
 z|qfosjpof'rla|f|G 11j;P 11j|pensioner||L:11j, 10pl, 12n
 z|cDsp'toDk|a|7aI, 7pf|high-altitude|tall, high-rise|S:6fo, 7a, 7p, 8
+z|lra'tfr|m|G 7a;P 7D|crater||L:7D, 7pc, 7an
+z|ucpmEoI'tE|vi:3'mjtE|8H, 8fzE|to discharge|dismiss, fire, firing, was firing|T:8m, 8ma, 8mj
