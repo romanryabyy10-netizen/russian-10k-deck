@@ -1,0 +1,100 @@
+z|oayjoa'ojf|n|G 9I;P 9I|undertaking||L:9I, 9k, 9In
+z|scjstp'l|m|G 5la';P 5lj'|whistle||L:5lj', 5lp'c, 5la'n
+z|epsEf'|n|N3|dossier, file||N4
+?|Hrjej'yfslj|a||legally
+z|ef'slatE|w||they say
+z|cpsfnoa'exatE|num||eighteen
+z|cpcsH'|d||fully|completely
+z|yu'tpylu|d||a little|a wee bit, just a bit
+z|cdmubE|d||deep down|deep into
+z|oajnf'off|d||least
+z|qpsfcop'k|a|6a'I, 8f|sowing||L:6D'f
+z|qara'drav|m|G 9a;P 9D|paragraph|section|L:9D, 9pc, 9an
+z|oabrp'sjtEsI|vp:4a'sDcatEsI|6zusE, 8zEsI|to fall|pounce, attack, assault, go for|T:8msI, 8masE, 8mjsE
+z|ofqpojna'ojf|n|G 11I;P 11I|incomprehension|lack of understanding, misunderstanding|L:11I, 11k, 11In
+z|qrptpjfrf'k|m|G 10I;P 10j|archpriest||L:10j, 10fc, 10In
+z|stpoa'tE|vi:iastpoa'tE|4u', 3'ofzE|to moan|groan, suffer, languish|T:6m, 6ma, 6mj
+z|oa'tjsl|m|G 7a;P 7j|onslaught|charge, onset, impact|L:7j, 7pc, 7an
+z|cDsplpla'yfstcfooDk|a|17aI, 17pf|high-quality|of high quality|L:18f
+z|ta'olfr|m|G 7a;P 7D|tanker||L:7D, 7pc, 7an
+z|prda'in|m|G 7a;P 7D|Orgasm||L:7D, 7pc, 7an
+z|qrjdptp'cjtEsI|vp:dptp'cjtEsI|9mHsE, 10zEsI|to prepare|be ahead, be about to take place|T:10msI, 10masE, 10mjsE
+?|bp'klp|w||smartly
+z|mf'larE|m|G 6I;P 6j|doctor||L:6j, 6fk, 6In
+z|uojha'tE|vi:3'ijtE|6H, 6fzE|to humble|humiliate, abase, belittle|T:6m, 6ma, 6mj
+z|p'tyjn|m|G 6a;P 6D|stepfather||L:6D, 6pc, 6an
+z|cD'mjtEsI|vp:2mjca'tEsI|4EHsE, 4EfzEsI|to run out|flow out, pour out, be expressed|T:5msI, 5masE, 5mjsE
+z|jrma'oefx|m|G 7xa;P 7xD|Irishman||L:7xD, 7xfc, 7xan
+z|rassmabmI'tEsI|vi:6'bjtEsI|10HsE, 10fzEsI|to relax||T:10msI, 10masE, 10mjsE
+z|xcfstj'|vi:rasxcfstj'|3tu', 3tgzE|to flower|blow, flourish, prosper|T:2gm, 3ma', 3mj'
+z|ptefmj'tE|vp:5I'tE|5H', 7zE|to separate|detach, disjoin, divorce, divide|T:7m, 7ma, 7mj
+z|qaxjf'otla|f|G 9j;P 9j|patient||L:9j, 8pl, 10n
+z|qpnp'Aojxa|f|G 9D;P 9D|assistant, help|helper|L:9D, 9, 10n
+z|cirDca'tEsI|vi:2prca'tEsI|7HsE, 7fzEsI|to explode|blow up|T:7msI, 7masE, 7mjsE
+z|qprflpnfoepca'tE|vp:rflpnfoepca'tE|10u'H, 10u'fzE|to recommend|advise|T:14m, 14ma, 14mj
+z|tru'sjlj|pl|G 7pc|shorts|swimming trunks, pants|L:8, 7pc, 7an
+z|qfrfsna'trjcatE|vi:6ptrf'tE|13H, 13fzE|to go over again|revise, look over, go through, review|T:13m, 13ma, 13mj
+z|bfiiaAj'toDk|a|10aI, 10pf|defenceless|unprotected|S:9fo, 10a, 10p, 11
+?|wp'bbjt|m|G 7a;P 7D|hobbit||L:7D, 7pc, 7an
+z|ubp'r|m|G 5a;P 5D|attire, dress||L:5D, 5pc, 5an
+z|laopoj'yfsljk|a|11aI, 11pf|canonical||S:11, 11a, 11p, 12
+z|uopsj'tE|vi:2fstj'|3zu', 3'sjzE|to take away|carry off, alıp götürmek, yürütmek|T:6m, 6ma, 6mj
+z|wcp'koDk|a|6aI, 6pf|coniferous||S:4fo, 6a, 6p, 7
+z|narlsj'stsljk|a|11aI, 11pf|Marxist||S:11, 11a, 11p, 12
+z|udpAa'tE|vi:3stj'tE|6H, 6fzE|to entertain|treat, stand a treat|T:6m, 6ma, 6mj
+z|qu'taojxa|f|G 8D;P 8D|confusion|muddle, mess, tangle, mishmash, jumble|L:8D, 8, 9n
+z|aotpmp'djI|f|G 9j;P 9j|anthology||L:9j, 9k, 10n
+z|luij'oa|f|G 6D;P 6D|cousin||L:6D, 6, 7n
+z|joejcj'e|m|G 8a;P 8D|individual||L:8D, 8pc, 8an
+z|lacamf'rjI|f|G 9j;P 9j|cavalry|the Horse, mounted troops|L:9j, 9k, 10n
+z|anbjxjp'ioDk|a|10aI, 10pf|ambitious||S:9fo, 10a, 10p, 11
+z|oasu'AoDk|a|7aI, 7pf|vital, urgent||S:6fo, 7a, 7p, 8
+z|cfstjbH'mE|m|G 9I;P 9j|vestibule||L:9j, 9fk, 9In
+z|qraltjlpca'tE|vi|7u'H, 7u'fzE|to practise|be a probationer, practise medicine|T:11m, 11ma, 11mj
+z|qarjlna'wfrsljk|a|13aI, 13pf|barber|hairdresser|S:13, 13a, 13p, 14
+?|qptuzj'tE|vp:tuzj'tE|5u', 4'zjzE|to Extinguish||T:7m, 7ma, 7mj
+z|ofpbBIsoj'nDk|a|11aI, 11pf|inexplicable|unaccountable|S:11, 11a, 11p, 12
+z|bmpwa'|f|G 4j';P 3'wj|flea||L:3'wj, 4, 3'wan
+z|dracH'ra|f|G 5rD;P 5rD|engraving, print|etching|L:5rD, 5r, 5ran
+z|ctIou'tE|vp:3'djcatE|6, 3'ofzE|to pull|draw, induce to participate, involve|T:6m, 6ma, 6mj
+z|mpI'mEopstE|f|G 10j;P 10j|loyalty||L:10j, 10fk, 10In
+z|qpstj'doutE|vp:5da'tE|9, 8fzE|to understand|grasp, comprehend, perceive, strike|T:7, 7ma, 7mj
+z|iaraij'tEsI|vp:4ha'tEsI|4hu'sE, 7zEsI|to contract|to infect, to spread, to catch|T:7msI, 7masE, 7mjsE
+z|oamjca'tE|vi:4'tE|7H, 7fzE|to pour out|fill|T:7m, 7ma, 7mj
+z|nacipmf'k|m|G 8I;P 8j|mausoleum||L:8j, 8fc, 8In
+?|ra'lpcDk|a|6aI, 6pf|crawfish|crayfish, cancerous, cancer, cankerous|S:6, 6a, 6p, 7
+z|draepstrpj'tfmEoDk|a|16aI, 16pf|town-planning||S:14fo, 16a, 16p, 17
+?|qma'cop|w||smooth
+z|ofyf'stoDk|a|8aI, 8pf|dishonest||S:7fo, 4stoa', 8p, 9
+z|qpeop'hjf|n|G 8I;P 8I|foot, pedestal||L:8I, 8k, 8In
+s|bp'oD|pl|N2;G 5;P 5|cheques|vouchers, tokens, paper-money, boom|L:5, 2o, 4an
+z|nf'rla|f|G 5j;P 5j|measure|measuring rod, yardstick|L:5j, 4pl, 6n
+z|ofpbpsop'caooDk|a|13aI, 13pf|groundless|baseless, unfounded, ungrounded|S:12, 12a, 12p, 12D
+?|vraozj'ia|f|G 8D;P 8D|deductable||L:8D, 8, 9n
+z|qfwptj'ofx|m|G 8xa;P 8xD|infantryman||L:8xD, 8xfc, 8xan
+z|actpcplia'm|m|G 11a;P 11D|bus station||L:11D, 11pc, 11an
+z|spqf'rojxa|f|G 9D;P 9D|rival||L:9D, 9, 10n
+z|qpwnf'mEf|n|G 8I;P 8I|hangover||L:8I, 7jk, 8In
+z|qpytamEp'o|m|G 10a;P 10D|postman|letter-carrier|L:10D, 10pc, 10an
+z|lra'kopstE|f|G 9j;P 9j|extreme|extremity|L:9j, 9fk, 9In
+z|jicmfla'tE|vi:5'yE|8H, 8fzE|to extract|elicit, evoke|T:8m, 8ma, 8mj
+?|slma'ela|f|G 7j;P 7j|fold, plait|crease, pleat, tuck, wrinkle, flexure|L:7j, 6pl, 8n
+z|rasta'ItE|vp:ta'ItE|6H, 6fzE|to melt|thaw, melt away, wane, dwindle|T:7m, 7ma, 7mj
+z|wpmpstp'k|a|6a'I, 8f|unmarried|single, idle, free-running, blank|S:2'mpst, 6a', 2'mpstp, 2'mpstD
+z|efnpostratj'coDk|a|14aI, 14pf|demonstrative|as a deliberate protest|S:13fo, 14a, 14p, 15
+z|saep'cojl|m|G 9a;P 9j|gardener||L:9j, 9pc, 9an
+z|snu'toDk|a|6aI, 6pf|troubled|anxious, disturbing, vague, dim|L:7f
+z|drjn|m|G 3'na;P 3'nD|make-up|grease-paint|L:3'nD, 3'npc, 3'nan
+z|pbpsopca'tE|vp:6'cDcatE|5u'H, 5u'fzE|to ground|base, substantiate, give proof|T:9m, 9ma, 9mj
+z|bfipbra'ijf|n|G 10I;P 10I|ugliness|deformity, outrage|L:10I, 10k, 10In
+z|yudu'ooDk|a|7aI, 7pf|cast-iron||S:6fo, 7a, 7p, 8
+z|cmftf'tE|vp:4a'tE|3yu', 4j'zE|to fly in|fly, rush dash|T:6m, 6ma, 6mj
+z|qawou'tE|vp|6, 4gzE|to smell|reek, savour, smack, puff|T:6m, 6ma, 6mj
+z|qfrfqa'e|m|G 8a;P 8D|overfall||L:8D, 8pc, 8an
+z|ecjhp'l|m|G 4la';P 4lj'|slide, runner|small engine, wooden shovel|L:4lj', 4lp'c, 4la'n
+z|coferj'tE|vp:5I'tE|5H', 7zE|to inculcate|instil|T:7m, 7ma, 7mj
+z|cqustj'tE|vp:4la'tE|3Au', 3'stjzE|to let in|admit|T:7m, 7ma, 7mj
+z|dj'mEia|f|G 6D;P 6D|cartridge-case|cigarette-paper, tube, case, bushing|L:6D, 2mEi, 7n
+z|nadoa't|m|G 7a;P 7D|magnate, baron||L:7D, 7pc, 7an
+z|tu'mpcjAf|n|G 8a;P 8a|trunk, body|torso|L:8a, 8, 8an
+z|atmf't|m|G 6a;P 6D|athlete|Hercules|L:6D, 6pc, 6an

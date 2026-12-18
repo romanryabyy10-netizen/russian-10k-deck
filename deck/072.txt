@@ -1,0 +1,100 @@
+z|mjxfcp'k|a|5a'I, 7f|facial||L:5D'f
+z|nampmf'tojk|a|9II, 9ff|very young|of tender age, under age, juvenile|S:8fo, 9I, 9f, 10
+z|cmHbmI'tEsI|vi:4j'tEsI|7HsE, 7fzEsI|to fall in love||T:7msI, 7masE, 7mjsE
+z|astrpoa'ct|m|G 10a;P 10D|astronaut|spaceman|L:10D, 10pc, 10an
+?|brjdaej'r|m|G 9a;P 9D|brigade-leader|team-leader, brigadier|L:9D, 9pc, 9an
+z|ioa'HAjk|a|6aI, 6ff|learned|scholarly, erudite, skilful, competent|S:6, 6a, 6f, 7
+!|qrpcpmp'la|f|G 9j;P 9j|wire||L:9j, 9, 10n||Zaliznyak: про́волока
+z|scp'mpyE|f|G 7j;P 7j|Bastard, scum|swine|L:7j, 3mpyf'k, 3mpya'n
+z|qfrcpna'ksljk|a|11aI, 11pf|May-Day||S:11, 11a, 11p, 12
+z|ubjra'tEsI|vi:2ra'tEsI|6HsE, 6fzEsI|to tidy up|clean up, clear off, beat it|T:6msI, 6masE, 6mjsE
+z|cjiaotj'ksljk|a|11aI, 11pf|Byzantine||L:12f
+z|raszjrI'tEsI|vi:5'rjtEsI|8HsE, 8fzEsI|to widen|broaden, gain in breadth, dilate|T:8msI, 8masE, 8mjsE
+z|iawca'tDcaHAjk|a|12aI, 12ff|exciting, keen|gripping, thrilling, breathtaking|S:12, 12a, 12f, 13
+?|plp'oyfooDk|a|9aI, 9pf|finished|completed, finalized, graduated|S:8, 8p, 8a, 8D
+z|lmfk|m|G 3'I;P 3'j|glue||L:3'j, 3'fc, 3'In
+z|efvprna'xjI|f|G 10j;P 10j|deformation||L:10j, 10k, 11n
+z|ruj'oa|f|G 5D;P 5D|ruin||L:5D, 5, 6n
+z|erfcofru'ssljk|a|12aI, 12pf|Old Russian||L:13f
+z|sjnvp'ojI|f|G 8j;P 8j|symphony||L:8j, 8k, 9n
+z|qrplma'ela|f|G 9j;P 9j|laying|construction, washer, gasket, packing|L:9j, 8pl, 10n
+z|nftfprj't|m|G 9a;P 9D|meteorite||L:9D, 9pc, 9an
+z|sp'mEoDk|a|6aI, 6pf|solo||S:4fo, 6a, 6p, 7
+z|zu'ba|f|G 4D;P 4D|fur coat||L:4D, 2b, 5n
+z|hu'tlp|d||eerily, creepily
+z|baolrp't|m|G 8a;P 8D|bankrupt||L:8D, 8pc, 8an
+?|bfssnD'smfoop|w||senselessly|foolishly
+?|wprpoj'tE|vi:qpwprpoj'tE|5H', 4'ojzE|to bury|inter, hide, conceal, lay away|T:7m, 7ma, 7mj
+z|opla'ut|m|G 7a;P 7D|knock-out||L:7D, 7pc, 7an
+z|qrjcf'tstcjf|n|G 11I;P 11I|greeting, salute|salutation, salutatory address|L:11I, 11k, 11In
+z|qD'zoDk|a|5aI, 5pf;C 2zof'f|splendid|magnificent, luxuriant, fluffy, opulent|S:4fo, 2zoa', 5p, 6
+z|cpsqjta'tfmEoDk|a|13aI, 13pf|educational|educative|S:11fo, 13a, 13p, 14
+?|dpcop'|n|G 4a';P 2'coa|Shit||L:2'coa, 3go, 2'coan
+z|arbj'tr|m|G 7a;P 7D|arbiter|arbitrator, umpire|L:7D, 7pc, 7an
+z|pcpAop'k|a|5a'I, 7f|vegetable||L:5D'f
+z|qpwcama'|f|G 6D';P 6D'|praise||L:6D', 5'm, 8n
+z|vfrnf'ot|m|G 8a;P 8D|ferment, enzyme||L:8D, 8pc, 8an
+z|lpnspnp'm|m|G 9a;P 9D|Komsomol|Young Communist League|L:9D, 9pc, 9an
+z|qpstaopcj'tE|vp:8mI'tE|8mH', 7'cjzE|to decree|enact, decide, resolve|T:10m, 10ma, 10mj
+z|butfrbrp'e|m|G 10a;P 10D|sandwich||L:10D, 10pc, 10an
+z|wp'bbj|n|N3|hobby||N4
+z|ra'epstop|d||With joy|happily
+z|zfstEefsI't|num||sixty
+z|csH'eu|d||everywhere
+?|ptya'Ioop|w||desperately|awfully
+z|yfrfsyu'r|d||too, way over|too much
+z|dopn|m|G 3'na;P 3'nD|gnome||L:3'nD, 3'npc, 3'nan
+z|lusta'rojl|m|G 10a;P 10j|bushes, shrubs|shrubbery|L:10j, 10pc, 10an
+z|oacjda'xjI|f|G 9j;P 9j|navigation|pilotage proper|L:9j, 9k, 10n
+z|lrudpcp'k|a|6a'I, 8f|circular||L:6D'f
+z|qfrfcfrou'tEsI|vp:5grtDcatEsI|10sE, 8gzEsI|to turn over|capsize|T:10msI, 10masE, 10mjsE
+z|pbstrfmI'tE|vp:6'mjcatE|9H, 9fzE|to fire|centre fire, shell, machine-gun|T:9m, 9ma, 9mj
+z|qrjdrpij'tE|vp:drpij'tE|6hu', 9zE|to threaten||T:9m, 9ma, 9mj
+z|pscpbphea'tE|vi:6ej'tE|10H, 10fzE|to free|liberate, emancipate, set free, release|T:10m, 10ma, 10mj
+z|cprca'tEsI|vp:crDca'tEsI|4u'sE, 4gzEsI|to burst in|storm in|T:6msI, 5ma'sE, 6mjsE//5mj'sE
+z|ardfotj'osljk|a|11aI, 11pf|Argentine||L:12f
+z|qrjnjrf'ojf|n|G 10I;P 10I|reconciliation|conciliation|L:10I, 10k, 10In
+z|rfzj'tfmEop|d||resolutely|decidedly, positively, absolutely
+z|cpsstaopcj'tfmEoDk|a|16aI, 16pf|restoration||S:14fo, 16a, 16p, 17
+z|ejrf'lxjI|f|G 4lxjj;P 4lxjj|board|management|L:4lxjj, 4lxjk, 4lxjIn
+z|mf'lsjla|f|G 7j;P 7j|vocabulary||L:7j, 7, 8n
+?|euzj'tE|vi:iaeuzj'tE|3u', 2'zjzE|to smother|stifle, strangle, throttle, oppress|T:5m, 5ma, 5mj
+z|ruda'tE|vi:pbruda'tE|5H, 5fzE|to scold|rail, abuse, criticize severely|T:5m, 5ma, 5mj
+z|iabakla'mEsljk|a|12aI, 12pf|Transbaikal||S:12, 12a, 12p, 13
+z|uslp'rfooDk|a|9aI, 9pf|speeded up|rapid|S:8, 9a, 9p, 10
+z|unfoEza'tE|vi:3'oEzjtE|8H, 8fzE|to diminish|decrease, lessen, reduce, abate|T:8m, 8ma, 8mj
+z|stuqf'oEla|f|G 9j;P 9j|step, rung||L:9j, 7fl, 10n
+z|lrHl|m|G 4a';P 4j'|hook, detour||L:4j', 4p'c, 4a'n
+z|spslu'yjtEsI|vp|7usE, 6zEsI|to become bored|miss|T:8msI, 8masE, 8mjsE
+z|rjslou'tE|vp:4pca'tE|7, 5gzE|to run risks|take chances, risk, venture|T:7m, 7ma, 7mj
+z|qpeef'mEoDk|a|9aI, 9pf|false|counterfeit, sham, spurious, fake|S:7fo, 9a, 9p, 10
+z|lpmj'yfstcfooDk|a|13aI, 13pf|quantitative|numerical|L:14f
+z|xcftlp'cDk|a|8aI, 8pf|flowering||S:8, 8a, 8p, 9
+z|iaj'nstcpcaojf|n|G 13I;P 13I|adoption|borrowing, loan-word|L:13I, 13k, 13In
+z|dpmma'oefx|m|G 8xa;P 8xD|Dutchman|the Dutch|L:8xD, 8xfc, 8xan
+z|rasqrpea'ha|f|G 10j;P 10j|sale|clearance sale|L:10j, 10, 11n
+z|nD'zfyoDk|a|7aI, 7pf|muscular||S:6fo, 7a, 7p, 8
+z|oj'tla|f|G 5j;P 5j|thread, string||L:5j, 4pl, 6n
+z|iawp'e|m|G 6a;P 6D|stopping|calling, putting in, run, attempt|L:6D, 6pc, 6an
+z|ecuwmf'tojk|a|9II, 9ff|of two years|two-year, biennial, of two, two-year-old|S:8fo, 9I, 9f, 10
+z|qmastj'oa|f|G 8D;P 8D|plate||L:8D, 8, 9n
+z|I'sopstE|f|G 7j;N1|clearness|lucidity|U:7j, 7j, 8H
+z|wumjda'o|m|G 8a;P 8D|hooligan, rowdy||L:8D, 8pc, 8an
+z|qpsqfzj'tE|vp:sqf'zjtE|6u', 8zE|to hurry|make haste, hasten, be fast|T:8m, 8ma, 8mj
+z|cD'zla|f|G 5j;P 5j|tower||L:5j, 4fl, 6n
+?|zfrj'v|m|G 6a;P 6D|sheriff||L:6D, 6pc, 6an
+z|iahf'yE|vp:3jda'tE|3du', 3hgzE|to set fire|set on fire, light, kindle|T:3gd, 3dma', 3dmj'
+z|bHst|m|G 2'sta;P 2'stD|bust, bosom||L:2'stD, 2'stpc, 2'stan
+z|ptstraoj'tE|vp:7I'tE|7H', 9zE|to push aside|remove, dismiss, discharge, suspend|T:9m, 9ma, 9mj
+z|efba'tD|pl|G 6pc|debate||L:7, 6pc, 6an
+z|iarfdjstrj'rpcatE|vp:rfdjstrj'rpcatE|12uH, 12ufzE|to register||T:15m, 15ma, 15mj
+z|trfcp'hjtE|vi:qptrf'cphjtE|7u, 8zE|to disturb|worry, trouble, harass, make uneasy|T:8m, 8ma, 8mj
+z|spef'kstcpcatE|vi:qpspef'kstcpcatE|9uH, 9ufzE|to assist|help, further, promote contribute, make|T:12m, 12ma, 12mj
+z|jnfoop'k|a|5a'I, 7f|nominal||L:5D'f
+z|lpoEI'l|m|G 5la';P 5lj'|cognac, brandy||L:5lj', 5lp'c, 5la'n
+z|qfrj'nftr|m|G 9a;P 9D|perimeter||L:9D, 9pc, 9an
+z|tfmf'hla|f|G 7j;P 7j|small cart|hand-cart, trolley, bogie|L:7j, 6fl, 8n
+z|sfep'k|a|3a'I, 5f;C 3f'f|grey|grey-haired, flecked with white|S:3, 3a', 2'ep, 2'eD
+z|qaraep'ls|m|G 9a;P 9D|paradox||L:9D, 9pc, 9an
+z|ofpdraoj'yfooDk|a|13aI, 13pf|unlimited|unrestricted, unbounded, limitless|S:12, 13a, 13p, 14
+z|pAutj'nDk|a|7aI, 7pf|perceptible|tangible, palpable, appreciable|S:7, 7a, 7p, 8

@@ -1,0 +1,100 @@
+s|qp'jslj|pl||search
+?|qrjya'stoDk|a|9aI, 9pf|participating|concerned, involved, privy, participial|S:8fo, 9a, 9p, 10
+z|qrjnfya'ojf|n|G 10I;P 10I|note, comment|footnote, annotation|L:10I, 10k, 10In
+z|ofI'soDk|a|6aI, 6pf|vague||S:5fo, 3soa', 6p, 7
+z|tI'da|f|G 4j;P 4j|draught|traction, rod, thirst, craving|L:4j, 2d, 5n
+z|qfya'mEop|d||sadly|regrettably, unfortunately
+?|traejxjp'oop|w||traditionally
+z|jicjoj'tE|vp:5I'tE|5H', 7zE|to excuse|pardon|T:7m, 7ma, 7mj
+z|qprtvf'mE|m|G 8I;P 8j|briefcase, bag|portfolio|L:8j, 8fk, 8In
+z|irf'mjAf|n|G 7a;P 7a|sight, spectacle|show, performance, pageant|L:7a, 7, 7an
+z|ecustprp'oojk|a|11II, 11ff|double-sided|bilateral, two-way|L:12f
+z|tpdea'zojk|a|8II, 8ff|of that time||S:7fo, 8I, 8f, 9
+z|qrfea'tfmEstcp|n|G 13a;P 13a|treachery|betrayal, perfidy|L:13a, 13, 13an
+z|zlama'|f|G 4D';P 3'mD|scale||L:3'mD, 4, 3'man
+z|ptrfadj'rpcatE|vp:rfadj'rpcatE|9uH, 9ufzE|to react||T:12m, 12ma, 12mj
+z|la'bfmE|m|G 6I;P 6j|cable||L:6j, 6fk, 6In
+z|qfrfstrf'mla|f|G 11j;P 11j|exchange of fire|skirmish|L:11j, 10pl, 12n
+z|nfesfstra'|f|G 8D';P 4gstrD|nurse||L:4gstrD, 7gr, 4gstran
+z|qatrjptj'in|m|G 11a;P 11D|patriotism||L:11D, 11pc, 11an
+z|qp'mHs|m|G 6a;P 6D|pole||L:6D, 6pc, 6an
+z|ofqp'moDk|a|7aI, 7pf|incomplete|imperfect, not full|S:6po, 4moa', 4mop', 4moD'
+z|sfmf'ojf|n|G 7I;P 7I|settlement|village, hamlet|L:7I, 7k, 7In
+z|njmjxjpof'r|m|G 11a;P 11D|policeman|militiaman|L:11D, 11pc, 11an
+z|ljstE|f|G 2'stj;P 2'stj|brush, tassel|cluster, bunch, hand|L:2'stj, 4f'k, 4I'n
+z|mf'tpqjsE|f|G 8j;P 8j|chronicle|annals|L:8j, 8fk, 8In
+z|qpwprpoj'tE|vp:wprpoj'tE|7H', 6'ojzE|to bury|inter, hide, conceal, lay away|T:9m, 9ma, 9mj
+?|jsqp'mEipcatEsI|vi||to be used
+z|sj'eI|d||sitting
+z|stp'I|d||upright
+z|qrjnfya'tfmEoDk|a|13aI, 13pf|notable|noteworthy, remarkable|S:11fo, 13a, 13p, 14
+z|npra'mE|f|G 6j;P 6j|moral|moral philosophy, ethics, morals|L:6j, 6fk, 6In
+z|ptopsj'tfmEoDk|a|12aI, 12pf|relative|comparative|S:10fo, 12a, 12p, 13
+z|stfsoI'tEsI|vi|7HsE, 7fzEsI|to feel shy|be ashamed, crowd, restrict oneself|T:7msI, 7masE, 7mjsE
+z|racoj'oa|f|G 7D;P 7D|plain||L:7D, 7, 8n
+z|ofqrpstp'k|a|7a'I, 9f|not easy||S:5'st, 7a', 5'stp, 5'stD//7D'
+z|pwca'tDcatE|vi:4tj'tE|9H, 9fzE|to envelop|seize, grip, creep, comprehend, include|T:9m, 9ma, 9mj
+z|snf'mpstE|f|G 8j;N1|boldness|courage, audacity|U:8j, 8j, 9H
+z|erf'copstE|f|G 9j;P 9j|antiquity|antiquities|L:9j, 9fk, 9In
+z|qrjea'tE|vp:5ca'tE|6n, 6zE|to attribute|attach, assign, give, endow, confer|T:6m, 5ma', 6mj
+z|jiefca'tEsI|vi:qpjiefca'tEsI|7HsE, 7fzEsI|to jeer|scoff, mock, taunt|T:7msI, 7masE, 7mjsE
+z|lp'ooDk|a|5aI, 5pf|mounted|horse-drawn|S:4fo, 5a, 5p, 6
+z|lj'outE|vp:2ea'tE|5, 4fzE|to throw|cast, fling|T:5m, 5ma, 5mj
+z|ofjinf'ooDk|a|9aI, 9pf|invariable|immutable, unfailing, devoted, true|S:8fo, 9a, 9p, 10
+z|wraoj'mjAf|n|G 9a;P 9a|depository|storage, depot, storehouse, repository|L:9a, 9, 9an
+z|bfmpru's|m|G 8a;P 8D|Byelorussian||L:8D, 8pc, 8an
+z|urfdumj'rpcaojf|n|G 14I;P 14I|regulating|regulation, regularization, settlement|L:14I, 14k, 14In
+z|drueop'k|a|5a'I, 7f|pectoral||L:5D'f
+z|qrpmj'c|m|G 7a;P 7D|strait, sound||L:7D, 7pc, 7an
+z|ru'brjla|f|G 7j;P 7j|rubric, heading|column, section of tv show|L:7j, 7, 8n
+z|oatu'ra|f|G 6D;P 6D|nature, model|sitter|L:6D, 6, 7n
+z|jimj'zojk|a|7II, 7ff|superfluous|excessive, needless, unnecessary|S:6fo, 7I, 7f, 8
+z|bferp'|n|G 4a';P bgera|thigh, hip|leg, round|L:bgera, bgefr, bgeran
+z|matcj'ksljk|a|9aI, 9pf|Latvian||L:10f
+z|epl|m|G 2'la;P 2'lj|dock||L:2'lj, 2'lpc, 2'lan
+z|epbrp'ta|f|G 7D;P 7D|kindness|goodness|L:7D, 7, 8n
+?|jsqp'mofooDk|a|10aI, 10pf|full||S:9, 9a, 9p, 9D
+z|cpibuej'tE|vp:5hea'tE|5hu', 8zE|to excite|rouse, arouse, stir, stir up, instigate|T:8m, 8ma, 8mj
+z|taba'l|m|G 4la';P 4lj'|tobacco|tobacco-plant|L:4lj', 4lp'c, 4la'n
+z|qrpdrannj'rpcaojf|n|G 16I;P 16I|programming||L:16I, 16k, 16In
+z|ofsqracfemj'cDk|a|13aI, 13pf|unjust, unfair||S:13, 13a, 13p, 14
+z|iacpfca'ojf|n|G 10I;P 10I|conquest|winning, achievements, gains|L:10I, 10k, 10In
+z|ruda'tEsI|vi:qpruda'tEsI|5HsE, 5fzEsI|to swear|curse, use bad language, call names|T:5msI, 5masE, 5mjsE
+z|qrpbj'tE|vp:bjtE|4EH', 4EgzE|to penetrate|run, put in, struck|T:6m, 6ma, 6mj
+z|op'cfoEljk|a|8aI, 8pf|new, brand-new||L:9f
+z|pbBI'tjf|n|G 7I;P 7I|embrace, arms||L:7I, 7k, 7In
+z|sqfxjvj'yfsljk|a|12aI, 12pf|specific||L:13f
+z|scpe|m|G 3'ea;P 3'eD|arch, vault|code|L:3'eD, 3'epc, 3'ean
+z|qrfeBIcj'tE|vp:7mI'tE|7mH', 6'cjzE|to show|produce|T:9m, 9ma, 9mj
+z|qrftfoepca'tE|vi|7u'H, 7u'fzE|to pretend|lay claim, aspire, put in a claim|T:11m, 11ma, 11mj
+z|uepcmftcprj'tE|vp:10I'tE|10H', 12zE|to satisfy|content, comply, supply, victual, stock|T:12m, 12ma, 12mj
+z|ubfda'tE|vi:3ha'tE|6H, 6fzE|to run away|boil over|T:6m, 6ma, 6mj
+z|qp'zmjoa|f|G 7D;P 7D|duty, customs||L:7D, 7, 8n
+z|qpsmf'epcatfmEoDk|a|15aI, 15pf|successive|consecutive, consistent, logical|S:13fo, 15a, 15p, 16
+z|joef'fx|m|G 5kxa;P 5kxD|Indian||L:5kxD, 5kxfc, 5kxan
+?|qrjoxjqja'mEop|w||on principle|in the main, in essence
+z|tfstj'rpcaojf|n|G 12I;P 12I|testing||L:12I, 12k, 12In
+z|bjt|m|G 2'ta;P 2'tD|beat||L:2'tD, 2'tpc, 2'tan
+z|ejopia'cr|m|G 9a;P 9D|dinosaur||L:9D, 9pc, 9an
+z|dmu'qp|d||it is foolish|it is stupid, it is silly, foolishly
+z|qpedptp'cjtEsI|vp:dptp'cjtEsI|9mHsE, 10zEsI|to prepare|get ready|T:10msI, 10masE, 10mjsE
+z|lpocp'k|m|G 6I;P 6j|escort, convoy||L:6j, 6fc, 6In
+z|tIou'tEsI|vi:qptIou'tEsI|5sE, 2'ofzEsI|to stretch|stretch out, extend, drag on, crawl|T:5msI, 5masE, 5mjsE
+z|ofcDsp'ljk|a|8aI, 8pf|not high, low|short, shortish, not tall|S:8, 6la', 4'splp, 4'splj//6lj'
+z|pdraoj'yjtE|vp:9catE|8u, 9zE|to limit|restrict|T:9m, 9ma, 9mj
+z|xf'mpstopstE|f|G 11j;N1|integrity||U:11j, 11j, 12H
+z|spxjpmp'djI|f|G 10j;P 10j|sociology||L:10j, 10k, 11n
+z|dfrpj'yfsljk|a|10aI, 10pf|heroic||S:10, 10a, 10p, 11
+z|unpmI'tE|vi:4j'tE|6H, 6fzE|to supplicate|plead, entreat, beg, implore, yalvarmak|T:6m, 6ma, 6mj
+z|rpej'tfmEsljk|a|11aI, 11pf|paternal|parental|S:11, 11a, 11p, 12
+z|cDspya'kzjk|a|9aI, 9ff|highest, royal|imperial|S:9, 9a, 9f, 10
+z|saotjnf'tr|m|G 10a;P 10D|centimetre|tape-measure, tape-line|L:10D, 10pc, 10an
+?|qppbAa'tEsI|vp:pbAa'tEsI|7HsE, 7fzEsI|to communicate|interact|T:7msI, 7masE, 7mjsE
+z|ar|m|G a'ra;P a'rD|are||L:a'rD, a'rpc, a'ran
+z|cD'ljoutE|vp:2lj'eDcatE|7, 6fzE|to discard|chuck out, have a miscarriage, miscarry|T:7m, 7ma, 7mj
+z|qrfrca'tE|vp:4Dca'tE|5u', 5gzE|to interrupt|cut short, break off|T:7m, 7ma, 7mj
+z|oasD'AfooDk|a|9aI, 9pf;C 9ff|saturate, busy||S:8, 9a, 9p, 10
+z|qpeacmf'ojf|n|G 10I;P 10I|suppression|repression, neutralization|L:10I, 10k, 10In
+z|qrfcraAa'tE|vi:6tj'tE|9H, 9fzE|to turn|convert, transmute, reduce|T:9m, 9ma, 9mj
+?|phjea'tEsI|vi||to be expected
+z|rfij'opcDk|a|8aI, 8pf|rubber||L:9f

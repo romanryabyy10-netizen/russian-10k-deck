@@ -1,0 +1,100 @@
+z|qrf'hef|d||before, first|formerly, in former times
+z|pbD'yop|d||usually|generally, commonly, as a rule
+z|draheaoj'o|m|G 10a;P 3'heaof|citizen||L:3'heaof, 3'heao, 3'heaoan
+z|lrpcE|f|G 3'cj;P 3'cj|blood||L:3'cj, 4f'k, 4I'n
+z|euza'|f|G 3j';P 2'zj|soul||L:2'zj, 3, 2'zan
+z|ipmptp'k|a|5a'I, 7f|gold, golden|or, gold coin, sovereign|L:5D'f
+z|sta'oxjI|f|G 7j;P 7j|station||L:7j, 7k, 8n
+z|sptru'eojl|m|G 10a;P 10j|collaborator|employee, official|L:10j, 10pc, 10an
+?|ptopsj'tEsI|vi:3fstj'sE|4zu'sE, 4'sjzEsI|to treat|belong to|T:7msI, 7masE, 7mjsE
+z|p'qDt|m|G 5a;P 5D|experience|experiment, test, trial|L:5D, 5pc, 5an
+z|pstaca'tEsI|vi:4'tEsI|4H'sE, 4gzEsI|to remain|stay, be left|T:7msI, 7masE, 7mjsE
+?|qrpcpej'tE|vi:4fstj'|5hu', 5'ejzE|to spend|conduct, perform, lead, escort, show|T:8m, 8ma, 8mj
+z|ojlp'k|a|3a'I, 5f|no one||L:3j'f
+z|qpicp'mjtE|vp:5mI'tE|7H, 8zE|to allow|permit|T:8m, 8ma, 8mj
+z|fej'oDk|a|5aI, 5pf|united, common|indivisible|S:5, 5a, 5p, 6
+z|pzj'bla|f|G 6j;P 6j|mistake, error|blunder|L:6j, 5pl, 7n
+?|talj'|w||indeed|after all
+z|soaya'ma|d||firstly|at first, all over again, afresh
+z|cnf'stp|prep||instead of
+z|bmadpearI'|prep||thanks to|owing to, because of
+z|rpna'o|m|G 6a;P 6D|novel, romance|love affair|L:6D, 6pc, 6an
+z|qrjnf'r|m|G 7a;P 7D|example|instance|L:7D, 7pc, 7an
+z|scI'iaooDk|a|8aI, 8pf|connected|constrained|S:7, 8a, 8p, 9
+z|cidmIe|m|G 5'ea;P 5'eD|look, gaze|stare, glance, glare, view, opinion|L:5'eD, 5'epc, 5'ean
+z|qpsta'cjtE|vp:5cmI'tE|7mH, 8zE|to put||T:8m, 8ma, 8mj
+z|epdpcp'r|m|G 8a;P 8D|agreement|contract, treaty, pact|L:8D, 8pc, 8an
+z|laoa'm|m|G 6a;P 6D|canal, channel|duct, bore|L:6D, 6pc, 6an
+z|qrjwpej'tE|vi:3ktj'|5hu', 5'ejzE|to arrive||T:8m, 8ma, 8mj
+z|ep'mdp|d||a long time
+z|tf'wojla|f|G 7j;P 7j|engineering|technics, technique, equipment|L:7j, 7, 8n
+z|lrasj'cDk|a|7aI, 7pf;C 7ff|beautiful|handsome|S:7, 7a, 7p, 8
+z|qrfesta'cjtE|vp:7cmI'tE|9mH, 10zE|to imagine|present|T:10m, 10ma, 10mj
+z|baol|m|G 2'ola;P 2'olj|bank, faro||L:2'olj, 2'olpc, 2'olan
+z|ptef'm|m|G 6a;P 6D|department|section|L:6D, 6pc, 6an
+z|lpra'bmE|m|G 4bmI';P 4bmj'|ship, vessel|liner, vehicle, boat|L:4bmj', 4bmf'k, 4bmI'n
+z|tflst|m|G 2'lsta;P 2'lstD|text, words||L:2'lstD, 2'lstpc, 2'lstan
+z|syastmj'cDk|a|9aI, 9pf;C 9ff|happy, fortunate|lucky|S:3'stmjc, 3'stmjca, 3'stmjcp, 3'stmjcD
+z|rfa'mEoDk|a|7aI, 7pf|real, realizable|practicable, workable, practical|S:5fo, 7a, 7p, 8
+z|rulpcpej'tfmE|m|G 12I;P 12j|leader, manager|instructor|L:12j, 12fk, 12In
+z|fcrpqf'ksljk|a|10aI, 10pf|European||L:11f
+z|cplru'd|prep||around
+z|crp'ef|prep||sort of
+z|epnp'k|d||homeward|to ones home
+z|trf'ofr|m|G 7a;P 7D|trainer, coach||L:7D, 7pc, 7an
+z|iaIcj'tE|vp:4mI'tE|4mH', 3'cjzE|to declare|announce|T:6m, 6ma, 6mj
+z|p'strpc|m|G 7a;P pstrpca'|island, isle||L:pstrpca', pstrpcp'c, pstrpca'n
+z|ia'qae|m|G 6a;P 6D|west, the West|the Occident|L:6D, 6pc, 6an
+z|njojstf'rstcp|n|G 12a;P 12a|ministry, board|office, department|L:12a, 12, 12an
+?|ustaop'cmfooDk|a|12aI, 12pf|established|fixed, prescribed|S:11, 11a, 11p, 11D
+z|qrjcfstj'|vp:4pej'tE|5eu', 5egzE|to bring|to lead, to result, to reduce, to quote|T:4gm, 5ma', 5mj'
+z|vpoe|m|G 2'oea;P 2'oeD|fund, stock|funds, stocks|L:2'oeD, 2'oepc, 2'oean
+z|pdp'oE|m|G 2oI';P 2oj'|fire, light||L:2oj', 2of'k, 2oI'n
+z|qrpea'ha|f|G 7j;P 7j|sale, selling||L:7j, 7, 8n
+z|strultu'ra|f|G 9D;P 9D|structure||L:9D, 9, 10n
+?|lpdea'-tp|w||once, formerly
+z|stp'mElp|d||so much, so many
+z|copcE|d||again, afresh|anew
+z|cDstuqa'tE|vi:2'stuqjtE|8H, 8fzE|to step forth|step forward, protrude, jut out|T:8m, 8ma, 8mj
+z|qrfnEf'r|m|G 8a;P 8D|prime minister|premier, leading actor, leading man|L:8D, 8pc, 8an
+z|na'mDk|a|4aI, 4pf;C nf'oEzf|small|the little, fellow, boy, lad, guy|S:2m, 2ma', 2mp', 2mD'
+z|ianf'tjtE|vp:4ya'tE|5yu, 7zE|to notice|note, observe, sight, catch sight|T:7m, 7ma, 7mj
+z|na'mEyjl|m|G 8a;P 8j|boy, lad|apprentice|L:8j, 8pc, 8an
+z|yfnqjp'o|m|G 8a;P 8D|champion|title-holder|L:8D, 8pc, 8an
+z|ioal|m|G 3'la;P 3'lj|sign, token|symbol, mark, omen, signal|L:3'lj, 3'lpc, 3'lan
+z|lpnj'ssjI|f|G 8j;P 8j|commission|committee|L:8j, 8k, 9n
+z|csI'ljk|a|5aI, 5pf|every type of|every sort of, any type of, any sort of|L:6f
+z|cpinp'hoDk|a|8aI, 8pf|possible|feasible|S:7fo, 8a, 8p, 9
+?|qp'cpe|m|G 6a;P 6D|reason||L:6D, 6pc, 6an
+z|ofnf'xljk|a|7aI, 7pf|German||L:8f
+z|ya'stopstE|f|G 9j;P 9j|in part, detail||L:9j, 9fk, 9In
+z|oacf'ropf|d||Probably, Maybe
+z|lsta'tj|d||by the way|incidentally, besides, in fact
+z|ra'off|w||before
+z|smu'zatE|vi:qpsmu'zatE|6H, 6fzE|to listen|hear, attend, examine chest, auscultate|T:6m, 6ma, 6mj
+z|rphef'ojf|n|G 8I;P 8I|birth, delivery|birthday|L:8I, 8k, 8In
+z|qrfemphj'tE|vp:5ada'tE|7u', 6'hjzE|to offer|propose, suggest, order|T:9m, 9ma, 9mj
+?|dai|m|G 2'ia;P 2'iD|gas, wind|gauze, gossamer|L:2'iD, 2'ipc, 2'ian
+z|sueEba'|f|G 5D';P 2'eEbD|fate, fortune|destiny|L:2'eEbD, 2'efb, 2'eEban
+z|ptmj'yoDk|a|7aI, 7pf|awesome||S:6fo, 7a, 7p, 8
+z|ofpbwpej'nDk|a|10aI, 10pf;C 10ff|necessary|indispensable|S:10, 10a, 10p, 11
+z|eamEof'kzjk|a|9aI, 9ff|further|subsequent|L:10f
+z|epcp'mEop|d||quite, rather|pretty, fairly
+z|jopstra'ooDk|a|10aI, 10pf|foreign||S:9fo, 10a, 10p, 11
+z|vfefra'mEoDk|a|10aI, 10pf|federal||L:11f
+z|qpqD'tla|f|G 7j;P 7j|attempt|endeavour|L:7j, 6pl, 8n
+z|sj'mEop|d||strongly|violently, heavily, greatly, badly
+z|drahea'osljk|a|10aI, 10pf|civil, civilian||L:11f
+z|wpiI'kstcp|n|G 9a;P 9a|farm, economy||L:9a, 9, 9an
+z|sf'cfroDk|a|7aI, 7pf|north, northern||L:8f
+z|ptlaia'tEsI|vp:4'iDcatEsI|4hu'sE, 4'hfzEsI|to refuse|decline, repudiate, renounce, give up|T:7msI, 7masE, 7mjsE
+z|turoj'r|m|G 7a;P 7D|tournament||L:7D, 7pc, 7an
+z|spsta'cjtE|vp:5cmI'tE|7mH, 8zE|to amount to|compose, produce, create, keep|T:8m, 8ma, 8mj
+z|ustrp'kstcp|n|G 10a;P 10a|device|organization, equipment, facilities|L:10a, 10, 10an
+?|altj'coDk|a|7aI, 7pf;C 4cof'f|active||S:6fo, 7a, 7p, 8
+z|qrp'zmDk|a|6aI, 6pf|past, last||L:7f
+z|qpstpI'ooDk|a|9aI, 9pf|constant|invariable, permanent|S:8fo, 9a, 9p, 10
+z|tfwopmp'djI|f|G 10j;P 10j|technology||L:10j, 10k, 11n
+z|spo|m|G soa;P soD|dream, sleep||L:soD, sopc, soan
+z|bmj'iljk|a|6aI, 6pf;C 4hf|near, close||S:5pl, 3ila', 6p, 7
+z|mj'yoDk|a|5aI, 5pf|personal|private|S:4fo, 5a, 5p, 6

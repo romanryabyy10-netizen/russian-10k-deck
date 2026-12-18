@@ -1,0 +1,100 @@
+z|la'vfera|f|G 7D;P 7D|chair, rostrum|pulpit, department, sub-faculty|L:7D, 7, 8n
+z|na'lsjnun|m|G 9a;P 9D|maximum|upper limit, at most|L:9D, 9pc, 9an
+z|arfstpca'tE|vp:6'cDcatE|5u'H, 5u'fzE|to arrest||T:9m, 9ma, 9mj
+z|spwraoI'tE|vi:6j'tE|8H, 8fzE|to keep|preserve, retain, maintain|T:8m, 8ma, 8mj
+z|lpnqpof'ot|m|G 10a;P 10D|component||L:10D, 10pc, 10an
+z|a'tpnoDk|a|6aI, 6pf|atomic||L:7f
+?|smuya'tEsI|vi:4j'tEsI|6HsE, 6fzEsI|to happen|come to pass, come about, occur, befall|T:6msI, 6masE, 6mjsE
+z|vraoxu'i|m|G 8a;P 8D|Frenchman|the French|L:8D, 8pc, 8an
+?|pbraipca'tfmEoDk|a|14aI, 14pf|educational||S:12fo, 14a, 14p, 15
+z|actpop'noDk|a|9aI, 9pf|autonomous||S:8fo, 9a, 9p, 10
+s|rf'ktjod|m||rating, value|ranking
+z|oacf'rop|d||probably|most likely, for sure, certainly
+z|iara'off|d||beforehand|in good time
+z|ouhea'|f|G 4D';P 2'heD|need, want|indigence|L:2'heD, 4, 2'hean
+z|pltI'brEsljk|a|10aI, 10pf|October-||L:11f
+z|mHbj'tfmE|m|G 8I;P 4tfmI'|amateur|dilettante, lover|L:4tfmI', 4tfmf'k, 4tfmI'n
+z|vjmja'm|m|G 7a;P 7D|branch|subsidiary|L:7D, 7pc, 7an
+z|dmpba'mEoDk|a|9aI, 9pf|global||S:7fo, 9a, 9p, 10
+z|druipcj'l|m|G 7la';P 7lj'|lorry, truck||L:7lj', 7lp'c, 7la'n
+z|qpmup'strpc|m|G 11a;P 5strpca'|peninsula||L:5strpca', 5strpcp'c, 5strpca'n
+z|qpcD'sjtE|vp:4za'tE|5zu, 7zE|to promote||T:7m, 7ma, 7mj
+z|wcpst|m|G 5a';P 5D'|tail, train|brush, scut, end, tail-end, queue, line|L:5D', 5p'c, 5a'n
+z|pbBIsof'ojf|n|G 10I;P 10I|explanation|having things out|L:10I, 10k, 10In
+?|iaqustj'tE|vp:5la'tE|4Au', 4'stjzE|to launch|neglect, allow to deteriorate, let slide|T:8m, 8ma, 8mj
+z|spwraoj'tEsI|vp:6I'tEsI|6H'sE, 8zEsI|to To preserve||T:8msI, 8masE, 8mjsE
+z|cf'epnstcp|n|G 9a;P 9a|department||L:9a, 9, 9an
+z|ioalp'nstcp|n|G 10a;P 10a|acquaintance|circle of friends, acquaintances|L:10a, 10, 10an
+z|tj'tum|m|G 6a;P 6D|title||L:6D, 6pc, 6an
+z|uyj'mjAf|n|G 7a;P 7a|school, college||L:7a, 7, 7an
+z|ia'ctral|m|G 8a;P 8j|breakfast, lunch|luncheon|L:8j, 8pc, 8an
+z|qfrspoa'm|m|G 9a;P 9D|personnel, staff||L:9D, 9pc, 9an
+z|usta'mDk|a|6aI, 6pf|tired, weary|fatigued|S:6, 6a, 6p, 7
+z|ha'mpcatEsI|vi:qpha'mpcatEsI|4uHsE, 4ufzEsI|to complain|make complaints|T:7msI, 7masE, 7mjsE
+z|cpssta'ojf|n|G 9I;P 9I|uprising, revolt|insurrection|L:9I, 9k, 9In
+?|mfsa'|f|G 3D';P mgsD|scaffold|falsework, fishing-line|L:mgsD, mgs, mgsan
+z|lpmfsp'|n|G 5a';P 3gsa|wheel||L:3gsa, 3gs, 3gsan
+z|qpstf'mE|f|G 7j;P 7j|bed||L:7j, 7fk, 7In
+z|hjmEg|n|G 4I';N1|dwelling|habitation, domicile, lodging|U:4I', 4H', 5n
+z|strpk|m|G 4'I;P 4'j|system, order|pitch, harmony, formation|L:4'j, 4'fc, 4'In
+z|sqracfemj'cpstE|f|G 14j;P 14j|justice, equity|fairness, truth, correctness|L:14j, 14fk, 14In
+z|jdru'zla|f|G 7j;P 7j|toy, plaything||L:7j, 6fl, 8n
+z|natfnatj'yfsljk|a|13aI, 13pf|mathematical||S:13, 13a, 13p, 14
+z|ulaia'tE|vp:4Dca'tE|3hu', 3'hfzE|to show|indicate, point, point out|T:6m, 6ma, 6mj
+z|loj'hla|f|G 6j;P 6j|book|third stomach, omasum, psalterium|L:6j, 5fl, 7n
+z|udrpha'tE|vi|7H, 7fzE|to threaten|menace|T:7m, 7ma, 7mj
+z|eprp'hoDk|a|7aI, 7pf|road, traffic|travelling|L:8f
+z|lprjep'r|m|G 8a;P 8D|corridor|hallway|L:8D, 8pc, 8an
+z|qpfej'opl|m|G 7la;P 7lj|duel|single combat|L:7lj, 7lpc, 7lan
+z|ofvtIop'k|a|6a'I, 8f|oil||L:6D'f
+z|bf'datE|vi:qpbf'datE|5H, 5fzE|to run|run about, be shifty, rove|T:5m, 5ma, 5mj
+z|qptra'tjtE|vp:tra'tjtE|6yu, 8zE|to spend|waste|T:8m, 8ma, 8mj
+z|qrjcmf'yE|vp:6la'tE|6lu', 6ygzE|to To attract|draw in|T:5gl, 6lma', 6lmj'
+?|ejsxjqmj'oa|f|G 10D;P 10D|discipline|branch of science|L:10D, 10, 11n
+z|uojytphf'ojf|n|G 11I;P 11I|destruction|annihilation, extermination, abolishment|L:11I, 11k, 11In
+z|joej'ksljk|a|8aI, 8pf|Indian||L:9f
+z|drI'ioDk|a|6aI, 6pf;C 3iof'f|dirty, muddy|miry, filthy, sordid|S:5fo, 3ioa', 6p, 7
+z|iaqp'nojtE|vp:qp'nojtE|7H, 8zE|to memorize|remember, keep in mind|T:8m, 8ma, 8mj
+z|rp'cop|d||equally, sharp|exactly, smoothly, absolutely, regularly
+z|smfdla'|d||somewhat|slightly, gently
+z|irI|d||to no purpose|for nothing
+z|su|w||sou
+z|ljsmpta'|f|G 6D';P 5'tD|sourness|acidity, acid|L:5'tD, 5't, 5'tan
+z|qrjwp'e|m|G 7a;P 7D|coming, arrival|advent, receipts, parish|L:7D, 7pc, 7an
+z|nj'stfr|m|G 7a;P 7D|mister||L:7D, 7pc, 7an
+z|dfpdra'vjI|f|G 9j;P 9j|geography||L:9j, 9k, 10n
+z|qptrIsa'HAjk|a|10aI, 10ff|staggering|stupendous, tremendous, startling|S:10, 10a, 10f, 11
+z|eralp'o|m|G 7a;P 7D|dragon||L:7D, 7pc, 7an
+z|tjzjoa'|f|G 5D';N1|silence||U:5D', 5f', 5p'k
+z|qrjstuqj'tE|vp:7a'tE|7mH', 6'qjzE|to set about|start, proceed, to begin|T:9m, 9ma, 9mj
+z|qptrfbmf'ojf|n|G 11I;P 11I|consumption, use||L:11I, 11k, 11In
+z|epsta'cjtE|vp:5cmI'tE|7mH, 8zE|to deliver|supply, furnish|T:8m, 8ma, 8mj
+z|qracj'tfmEstcfooDk|a|16aI, 16pf|governmental|government|S:15fo, 16a, 16p, 17
+z|ofcf'sta|f|G 7D;P 7D|bride, fiancee||L:7D, 7, 8n
+z|oaqrIhf'ojf|n|G 10I;P 10I|effort / tension|voltage, strain, stress|L:10I, 10k, 10In
+z|dpsqp'eE|m|G Гpsqpea;N1|God, the Lord||U:Гpsqpea, Гpsqpeu, Гpsqpepn
+z|qrjnfoI'tE|vi:6j'tE|8H, 8fzE|to apply|employ, use, start using, adopt|T:8m, 8ma, 8mj
+z|cp'josljk|a|7aI, 7pf|military|martial|S:7, 7a, 7p, 8
+z|lprqpra'xjI|f|G 10j;P 10j|corporation||L:10j, 10k, 11n
+?|iarfdjstrj'rpcaooDk|a|17aI, 17pf|registered||S:16, 16p, 16a, 16D
+z|fcrf'ksljk|a|8aI, 8pf|Jewish, Hebrew|Hebraic|L:9f
+z|johfof'roDk|a|9aI, 9pf|engineering||S:8fo, 9a, 9p, 10
+?|cD'hjtE|vp:2hjca'tE|5cu, 5cfzE|to survive||T:5m, 5ma, 5mj
+z|cf'yop|d||forever
+z|lma'ebjAf|n|G 8a;P 8a|cemetery|burial-ground, graveyard, church yard|L:8a, 8, 8an
+z|ucf'rfoopstE|f|G 11j;N1|confidence|certainty|U:11j, 11j, 12H
+z|spefrha'tEsI|vi|6u'sE, 4'rhjzEsI|to contain||T:8msI, 8masE, 8mjsE
+z|pejoa'lpcDk|a|9aI, 9pf|identical|the same|L:10f
+z|ofqpsrf'estcfooDk|a|15aI, 15pf|immediate|direct, first-hand, spontaneous|S:14fo, 15a, 15p, 16
+z|sfrha'ot|m|G 8a;P 8D|sergeant||L:8D, 8pc, 8an
+?|spcfrzf'ooDk|a|10aI, 10pf;C 10ff|perfect|absolute|S:9fo, 10a, 10p, 11
+z|qpefmj'tEsI|vp:efmj'tEsI|5H'sE, 4'mjzEsI|to divide|share, tell, communicate, impart|T:7msI, 7masE, 7mjsE
+z|jm|m|G j'ma;P j'mD|silt||L:j'mD, j'mpc, j'man
+?|srp'yop|w||quickly|urgently
+z|rfsqubmjla'osljk|a|14aI, 14pf|republican||S:14, 14a, 14p, 15
+z|jejp't|m|G 6a;P 6D|idiot, imbecile|dolt, dunce|L:6D, 6pc, 6an
+z|pteaca'tE|vi:4'tE|4H', 4gzE|to give out|give, realize|T:7m, 7ma, 7mj
+z|snfsE|f|G 3'sj;P 3'sj|mixture, blend|medley|L:3'sj, 3'sfk, 3'sIn
+z|dpmubp'k|a|5a'I, 7f;C 5f'f|blue, pale blue|sky-blue, azure, idealised|L:5D'f
+z|ijnp'k|d||in winter
+z|iasmu'hjcatE|vi:5hj'tE|10H, 10fzE|to deserve|merit, be worthy of|T:10m, 10ma, 10mj

@@ -1,0 +1,100 @@
+z|c|prep||in, at|into, to, for, on, within
+z|j|c||and
+z|oa|prep||on, to|onto, upon, at
+z|of|q||not
+z|s|prep||with, from|since, off, remove from
+?|ytp|pron||what
+h|быть|vi|бу'ду, бу'дешь · был, была', бы'ло|to be|to exist; to happen|За'втра я бу'ду до'ма.|Tomorrow I'll be home.|In the present 'is' is dropped: Я студе́нт.
+?|I|pron||I
+z|qp|prep||along, down|on the subject of, by the means of
+z|a|c||and, but|yet, oh, ah, oh well
+z|lal|d||how
+z|F'tpt|pron|3a, 4|this||L:3j
+z|ji|prep||from, out of
+z|ia|prep||behind, at|for, following after, chasing after
+z|emI|prep||for
+z|F'tp|pron||this is, that is|it
+z|p|prep||about, of|on, against
+z|lptp'rDk|pron|6aI, 6pf|which, that|who|L:7f
+z|l|prep||towards, to|visit someone
+?|op|c||but
+z|u|prep||by, at|with, from
+z|tp|c||then
+h|год|m|в году' · pl. го'ды · 5 лет|year||Я живу' здесь два го'да.|I've lived here for two years.|After 5 and up, and with мно́го: лет.
+?|po|pron||he, it
+z|pt|prep||from, for|against a purpose
+z|fdp'|pron||genitive of 'he'|genitive of 'it'
+z|tpt|pron|ta, 2|that, the other|the right|L:tf
+z|csf|pron||everybody
+z|scpk|pron|3I', 3g|my, your|his, her, our, their|L:3j'
+?|tal|d||so, thus|like this, this way, then
+h|мочь|vi:смочь|могу', мо'жешь, мо'гут · мог, могла'|can, be able|to be able to|Я не могу' сего'дня.|I can't today.|Be able. 'Know how to' is уме́ть.
+h|челове'к|m|pl. лю'ди, люде'й · пять челове'к|person, human|man, human being|Он хоро'ший челове'к.|He's a good person.|Animate. Its plural is another word: лю́ди.|person
+?|cfsE|pron|csI, csg|all|the whole of, everything, everybody|L:csf
+z|talp'k|pron|3a'I, 5f|such, so|that sort of|L:3j'f
+z|nD|pron||we
+h|же|q||(emphasis)|after all, really; тот же = the same|Я же говори'л!|I told you so!|Never stressed. Stresses the word before it.
+z|ep|prep||to, before|until, up to
+z|tD|pron||you
+z|tp'mElp|q||only, just|simply
+h|вре'мя|n|gen. вре'мени · pl. времена', времён|time|era; tense|У меня' нет вре'мени.|I don't have time.|Neuter despite -я, like и́мя.
+h|е'сли|c||if||Е'сли хо'чешь, приходи'.|Come over if you want.|For 'whether' use ли, not е́сли.
+h|когда'|d||when||Когда' ты придёшь?|When will you come?
+?|nof|w||dative of 'I'
+?|nfoI'|w||genitive of I
+h|бы|q||would (if)|conditional particle|Я бы хоте'л ко'фе.|I'd like a coffee.|бы + past tense = would.
+z|j'mj|c||or
+h|уже'|d||already|by now|Уже' по'здно.|It's already late.|уже́ не = no longer.
+?|jw|pron||their, them
+z|poj'|pron||they
+h|но'вый|a|но'вая, но'вое, но'вые|new||У меня' но'вый телефо'н.|I have a new phone.
+z|qrj|prep||at|in the presence of, in the time of, with
+z|qf'rcDk|a|5aI, 5pf|first, front|former, earliest|L:6f
+z|npk|pron|2I', 2g|my, mine|my people|L:2j'
+z|ltp|pron||who
+z|erudp'k|a|4a'I, 6f|other, another|different, another thing, something else|L:4j'f
+z|lalp'k|pron|3a'I, 5f|which, what|what kind of|L:3j'f
+h|что'бы|c||in order to|so that|Я пришёл, что'бы помо'чь.|I came to help.|With a new subject it takes the past: что́бы ты знал.
+z|poa'|pron||she, it|he
+z|cD|pron||you
+z|qp'smf|prep||after|afterwards, later
+z|oft|q||no, not
+h|день|m|gen. дня · pl. дни, дней|day|днём = in the afternoon|Хоро'шего дня!|Have a good day!|The е drops out: день, дня.
+h|хоте'ть|vi:захоте'ть|хочу', хо'чешь, хоти'м, хотя'т|to want||Я хочу' ко'фе.|I want coffee.|Irregular: singular like -е- verbs, plural like -и-.
+z|san|pron|3a', 3p'|ourselves|yourself, thyself, yourselves, himself|L:2'nj
+h|о'чень|d||very|very much|Мне о'чень нра'вится.|I like it very much.
+h|рабо'та|f|на рабо'те = at work|work, job||Я ещё на рабо'те.|I'm still at work.|At work is на рабо́те, not в.
+z|ta'lhf|d||also, as well|too, either
+h|сказа'ть|vp:говори'ть|скажу', ска'жешь · imper. скажи'|to say, to tell||Скажи' мне пра'вду.|Tell me the truth.|Perfective: one act of saying.|say
+z|cpt|q||there, here|there is
+h|де'ло|n|pl. дела', дел|matter, affair|business, deed, case|Как дела'?|How are you?|Как дела́? is literally 'how are things'.|matter
+h|жизнь|f|gen. жи'зни · pl. жи'зни|life||Жизнь коротка'.|Life is short.|Feminine: nouns in -ь can be either gender.
+z|ep'mhoDk|a|6aI, 6pf|must||S:5fo, 2mhoa', 2mhop', 2mhoD'
+z|qpe|prep||under, below|underneath, to go down/below
+h|где|d||where||Где туале'т?|Where is the bathroom?|Where to is куда́.
+h|говори'ть|vi:сказа'ть|говорю', говори'шь, говоря'т|to speak, talk|to say, to tell|Ты говори'шь по-ру'сски?|Do you speak Russian?|For 'have a talk' the pair is поговори́ть.|say
+h|знать|vi|зна'ю, зна'ешь, зна'ют|to know||Я не зна'ю, где он.|I don't know where he is.|знать = know a fact; уме́ть = know how to.
+h|ме'сто|n|pl. места', мест|place, seat|room, spot|Э'то ме'сто свобо'дно?|Is this seat free?
+?|cas|w||you
+z|ea|q||yes
+z|ea'hf|q||even
+h|мо'жно|pr||may, allowed|one can; it's possible|Мо'жно войти'?|May I come in?|Takes the dative: мне мо́жно.
+?|rai|m|G 2'ia;P 3D'|time, one|once|L:3D', 3, 3a'n
+z|bp'mEzf|d||bigger, larger|greater, more
+z|qrp'stp|d||it is simple|it is easy, simply, just, just only
+h|сейча'с|d||now|right now; in a moment|Я сейча'с за'нят.|I'm busy right now.
+?|njr|m|G 2'ra;P 3D'|world, peace||L:3D', 3p'c, 3a'n
+z|bp'mff|w||more
+z|sa'nDk|a|4aI, 4pf|the most||L:5f
+z|ou|x||well
+?|ecuw|a|2f, 2a|both
+h|большо'й|a|больша'я, большо'е · comp. бо'льше|big, large|great|Спаси'бо большо'е!|Thank you very much!
+z|bfi|prep||without, to
+h|го'род|m|pl. города', городо'в|city, town||Мне нра'вится э'тот го'род.|I like this city.|Plural in stressed -а́.
+z|sef'matE|vp:ef'matE|6H, 6fzE|to make|do|T:6m, 6ma, 6mj
+z|oj|q||neither, no
+z|tan|d||there, later|by and by
+z|pb|prep||about|concerning
+?|oas|w||genitive of 'we'
+z|sfbI'|pron||ourselves|yourselves, himself, herself, itself
+z|p'bmastE|f|G 7j;P 7j|oblast, province|region, sphere, field|L:7j, pbmastf'k, pbmastI'n

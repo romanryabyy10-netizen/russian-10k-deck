@@ -1,0 +1,100 @@
+z|qa'sta|f|G 5D;P 5D|paste||L:5D, 2st, 6n
+z|qrpemj'tEsI|vp:emj'tEsI|5H'sE, 7zEsI|to last||T:7msI, 7masE, 7mjsE
+z|sqrpcpxj'rpcatE|vp:qrpcpxj'rpcatE|10uH, 10ufzE|to provoke||T:13m, 13ma, 13mj
+?|qrjdptp'cmfooDk|a|13aI, 13pf|prepared||S:7cmfo, 7cmfoa, 7cmfop, 7cmfoD
+z|qpemp'ela|f|G 8j;P 8j|submarine||L:8j, 7pl, 9n
+z|npoa'rw|m|G 7a;P 7j|monarch|sovereign|L:7j, 7pc, 7an
+z|ustu'qla|f|G 7j;P 7j|concession|abatement, reduction|L:7j, 6pl, 8n
+z|qprI'epyoDk|a|9aI, 9pf|decent, honest|upstanding|S:8fo, 9a, 9p, 10
+z|erpha'tE|vi:3'doutE|4u', 4j'zE|to shiver|tremble, quiver, shake, quaver|T:6m, 6ma, 6mj
+z|trI'qla|f|G 6j;P 6j|rag, duster|floor-cloth, clothes, finery, milksop|L:6j, 5pl, 7n
+!|smabp|pr||faintly, feebly|weakly, bad, poorly|||Zaliznyak: сла́бо or слабо́
+z|uqra'ca|f|G 6D;P 6D|justice, board||L:6D, 6, 7n
+z|takda'|f|G 4j';P 4j'|taiga||L:4j', 4, 6n
+z|sfqaratj'st|m|G 11a;P 11D|separatist||L:11D, 11pc, 11an
+z|cfrwu'zla|f|G 8j;P 8j|top, apex|summit, leadership, leaders|L:8j, 7fl, 9n
+z|qrjlrD'tE|vp:6ca'tE|5p'H, 5p'fzE|to cover||T:7m, 7ma, 7mj
+z|cD'mfitj|vp:2mfia'tE|6u, 6fzE|to come out|climb out, scramble out, crawl out|T:6, 6ma, 6mj
+z|sf'lta|f|G 5D;P 5D|sect||L:5D, 2lt, 6n
+z|scpfcrf'nfooDk|a|12aI, 12pf|timely|opportune, well-timed|S:11fo, 12a, 12p, 13
+z|raba'|f|G 3D';P 3D'|slave, serf|bondmaid, bondwoman|L:3D', 3, 5n
+z|qrfesta'tE|vp:7ca'tE|7H', 7gzE|to appear||T:8m, 8ma, 8mj
+z|aoatp'njI|f|G 8j;N1|anatomy||U:8j, 8j, 8fk
+z|raicpej'tE|vi:4fstj'|5hu', 5'ejzE|to take along|bring, conduct, part, move apart, pull|T:8m, 8ma, 8mj
+?|cofeprp'hojl|m|G 12a;P 12j|SUV||L:12j, 12pc, 12an
+z|wra'brpstE|f|G 9j;N1|bravery, courage|valour|U:9j, 9j, 10H
+z|sma'epstE|f|G 8j;P 8j|sweetness|delights, sweets, sweetmeats, candies|L:8j, 8fk, 8In
+z|vjdurj'rpcatE|vi|8uH, 8ufzE|to figure|appear|T:11m, 11ma, 11mj
+z|qrfcDzf'ojf|n|G 10I;P 10I|exceeding|excess|L:10I, 10k, 10In
+z|dprH'yjk|a|6aI, 6ff|combustible|inflammable|S:6, 6a, 6f, 7
+z|wama't|m|G 6a;P 6D|dressing-gown|oriental robe, overall, bathrobe|L:6D, 6pc, 6an
+?|qubmj'yop|w||publicly|in public, openly
+z|iasu'outE|vp:3p'cDcatE|7, 6fzE|to push in|shove in, thrust in|T:7m, 7ma, 7mj
+z|actpnatjia'xjI|f|G 13j;P 13j|automation||L:13j, 13k, 14n
+z|qrpdrannj'st|m|G 12a;P 12D|programmer||L:12D, 12pc, 12an
+z|vjdu'rla|f|G 7j;P 7j|statuette|figurine, porcelain-figure|L:7j, 6pl, 8n
+z|oacfstj'tE|vp:4Aa'tE|4Au', 8zE|to visit|call on, come to see|T:8m, 8ma, 8mj
+z|qrjsoj'tEsI|vp:soj'tEsI|5H'sE, 7zEsI|to dream||T:7msI, 7masE, 7mjsE
+z|rainDzmI'tE|vi|9H, 9fzE|to reflect|meditate, ponder, muse|T:9m, 9ma, 9mj
+?|ef'mEta|f|G 6D;P 6D|delta||L:6D, 2mEt, 7n
+z|larq|m|G 2'rqa;P 2'rqD|carp||L:2'rqD, 2'rqpc, 2'rqan
+z|talsj'st|m|G 5sta;P 5stD|taxi-driver||L:5stD, 5stpc, 5stan
+z|mHbpqD'tstcp|n|G 11a;P 11a|curiosity||L:11a, 11, 11an
+z|mjstp'cla|f|G 8j;P 8j|leaflet||L:8j, 7pl, 9n
+?|ta'yla|f|G 5j;P 5j|wheelbarrow||L:5j, 4fl, 6n
+z|u'iojl|m|G 6a;P 6j|Prisoner||L:6j, 6pc, 6an
+z|qsjw|m|G 3'wa;P 3'wj|madman, loony|nut|L:3'wj, 3'wpc, 3'wan
+z|epbrpef'tfmE|f|G 11j;P 11j|virtue||L:11j, 11fk, 11In
+z|lp'kla|f|G 5j;P 5j|cot, bunk|berth, bed|L:5j, 3fl, 6n
+z|qatru'mE|m|G 5mI';P 5mj'|patrol||L:5mj', 5mf'k, 5mI'n
+z|iaqpep'irjtE|vp:qpepirfca'tE|9H, 10zE|to suspect|be suspicious|T:10m, 10ma, 10mj
+z|qmatp'l|m|G 4la';P 4lj'|shawl|handkerchief, headscarf|L:4lj', 4lp'c, 4la'n
+z|dravj'oI|f|G 7j;P 7j|countess||L:7j, 7E, 8n
+z|kp'da|f|G 4j;N1|yoga||U:4j, 4f, 4pk
+?|qrfef'mEop|w||completely|extremely
+?|qpmphj'tfmEop|w||positively|absolutely
+z|atana'o|m|G 7a;P 7D|ataman, leader|chief|L:7D, 7pc, 7an
+z|clma'eDcatE|vi:cmphj'tE|9H, 9fzE|to put in|insert, invest|T:9m, 9ma, 9mj
+z|qfeadp'djla|f|G 10j;P 10j|pedagogy|pedagogics|L:10j, 10, 11n
+z|ejslrjnjoa'xjI|f|G 13j;P 13j|discrimination||L:13j, 13k, 14n
+z|dpcI'ejoa|f|G 8D;N1|beef||U:8D, 8f, 8pk
+z|la'qsuma|f|G 7D;P 7D|capsule||L:7D, 7, 8n
+z|ejltatu'ra|f|G 9D;P 9D|dictatorship||L:9D, 9, 10n
+z|lplaj'o|m|G 7a;P 7D|cocaine||L:7D, 7pc, 7an
+z|ofqrjlpsopcf'oopstE|f|G 18j;N1|inviolability|immunity|U:18j, 18j, 19H
+z|bazlj'rsljk|a|9aI, 9pf|Bashkir||S:9, 9a, 9p, 10
+z|aip't|m|G 5a;P 5D|nitrogen||L:5D, 5pc, 5an
+z|astfrp'je|m|G 9a;P 9D|asteroid||L:9D, 9pc, 9an
+z|pscp'jtE|vp:3a'jcatE|5H, 6zE|to master|assimilate, cope|T:6m, 6ma, 6mj
+z|oaqa'rojl|m|G 9a;P 9j|fellow worker|workmate|L:9j, 9pc, 9an
+z|bfiraimj'yoDk|a|11aI, 11pf|indifferent|nonchalant|S:10fo, 11a, 11p, 12
+z|oamj'tE|vp:4ca'tE|3EH', 3EgzE|to pour out|fill|T:5m, 4ma', 5mj
+z|cD'rfiatE|vp:9|5hu, 5hfzE|to cut out|excise, engrave, carve, slaughter|T:7m, 7ma, 7mj
+z|sxfoj'yfsljk|a|10aI, 10pf|stage||S:10, 10a, 10p, 11
+z|psuhef'ojf|n|G 9I;P 9I|blame, censure|conviction|L:9I, 9k, 9In
+z|a'esljk|a|5aI, 5pf|hellish|infernal, frightful, awful, terrible|L:6f
+z|oaqfya'tatE|vp:qfya'tatE|9H, 9fzE|to print|type|T:9m, 9ma, 9mj
+z|zp'rtD|pl|G 2rt|shorts||L:6, 2rt, 5an
+z|qrpjicp'eoaI|f|G 10pk;P 10Df|derivative||L:10Df, 10Dw, 10Dn
+z|zfkw|m|G 2'kwa;P 2'kwj|sheikh||L:2'kwj, 2'kwpc, 2'kwan
+z|lurEf'r|m|G 7a;P 7D|messenger|courier, express|L:7D, 7pc, 7an
+?|bpmda'rjI|f||Bulgaria
+z|oacf'rw|d||up, upward|upstairs, to the top
+z|sfrb|m|G 2'rba;P 2'rbD|Serb, Serbian||L:2'rbD, 2'rbpc, 2'rban
+z|npoa'rwjI|f|G 8j;P 8j|monarchy||L:8j, 8k, 9n
+z|dfof'tjla|f|G 8j;N1|genetics||U:8j, 8f, 8pk
+z|qmastj'yfsljk|a|11aI, 11pf|plastic||S:11, 11a, 11p, 12
+z|ljrdj'isljk|a|9aI, 9pf|Kirghiz||L:10f
+z|tpmla'tE|vi:4ou'tE|6H, 6fzE|to push|shove, jog, push on, incite, instigate|T:6m, 6ma, 6mj
+z|ej'ifmE|m|G 6I;N1|diesel engine||U:6I, 6H, 6fn
+z|ammfrdj'I|f|G 8j;P 8j|allergy||L:8j, 8k, 9n
+z|atmaotj'yfsljk|a|12aI, 12pf|Atlantic||S:12, 12a, 12p, 13
+z|qpebjra'tE|vi:3pbra'tE|8H, 8fzE|to pick up|tuck up, sort out, select, glean|T:8m, 8ma, 8mj
+z|ehfotmEnf'o|m|G 11a;P 11D|gentleman||L:11D, 11pc, 11an
+z|lpzfmgl|m|G 5Ela';P 5Elj'|wallet, purse||L:5Elj', 5Elp'c, 5Ela'n
+?|stul|m|G 3'la;P 3'lj|knock, tap|noise|L:3'lj, 3'lpc, 3'lan
+z|pbmjda'xjI|f|G 9j;P 9j|bond||L:9j, 9k, 10n
+z|qpqrpAa'tEsI|vp:qrpAa'tEsI|8HsE, 8fzEsI|to say goodbye|take leave, bid adieu, bid farewell|T:8msI, 8masE, 8mjsE
+z|anoj'stjI|f|G 8j;P 8j|amnesty|free pardon|L:8j, 8k, 9n
+z|staru'wa|f|G 7j;P 7j|old woman|old lady|L:7j, 7, 8n
+?|uqp'rop|w||persistently

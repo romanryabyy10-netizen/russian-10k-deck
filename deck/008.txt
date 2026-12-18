@@ -1,0 +1,100 @@
+z|vptpdra'vjI|f|G 10j;P 10j|photography|photograph, photo, picture|L:10j, 10k, 11n
+z|trf'bpcatE|vi:qptrf'bpcatE|5uH, 5ufzE|to demand|need, require|T:8m, 8ma, 8mj
+z|tuea'|d||there
+z|qpnpda'tE|vi:4'yE|7H, 7fzE|to help|assist, aid|T:7m, 7ma, 7mj
+z|dpsqpej'o|m|G 9a;P 6a'|gentleman|Monsieur, Signor, Herr, the master|L:6a', 5'e, 6a'n
+z|na'stfr|m|G 7a;P 2stfra'|foreman, master|expert|L:2stfra', 2stfrp'c, 2stfra'n
+z|nuif'k|m|G 5I;P 5j|museum||L:5j, 5fc, 5In
+z|lprp'mE|m|G 4mI';P 4mj'|king||L:4mj', 4mf'k, 4mI'n
+z|qrjcf't|m|G 7a;P 7D|hello, hi||L:7D, 7pc, 7an
+z|qpmuyj'tEsI|vp:5a'tEsI|5u'sE, 4'yjzEsI|to come in|to arrive, to result, to prove|T:7msI, 7masE, 7mjsE
+z|lpotrp'mE|m|G 6mI';P 6mj'|control||L:6mj', 6mf'k, 6mI'n
+z|trf'bpcaojf|n|G 10I;P 10I|demand, request|claim, requirement, aspirations, wants|L:10I, 10k, 10In
+z|qrpcfef'ojf|n|G 10I;P 10I|construction|building, laying, installation|L:10I, 10k, 10In
+z|plop'|n|G 3a';P p'loa|window|casement-window, window-sill, gap|L:p'loa, p'lpo, p'loan
+z|bpfcp'k|a|4a'I, 6f|fighting|martial, bellicose, militant, war|L:4D'f
+z|hfma'ojf|n|G 7I;P 7I|wishes||L:7I, 7k, 7In
+z|ioayj'tfmEoDk|a|11aI, 11pf|considerable|sizeable, substantial, significant|S:9fo, 11a, 11p, 12
+z|bpmEoj'xa|f|G 8D;P 8D|hospital||L:8D, 8, 9n
+z|ptcfya'tE|vi:4'tjtE|7H, 7fzE|to answer|reply, respond|T:7m, 7ma, 7mj
+z|psopca'ojf|n|G 9I;P 9I|foundation|founding, base, bed, bedding, root|L:9I, 9k, 9In
+z|rfla'|f|G 3j';P 2'lj|river, stream||L:2'lj, 3, 2'lan
+z|ucfmjyf'ojf|n|G 10I;P 10I|increase|augmentation, extension, expansion|L:10I, 10k, 10In
+z|slp'rpstE|f|G 8j;P 8j|speed, rate|velocity|L:8j, 8fk, 8In
+z|qrjktj'sE|vp:3wpej'tEsI|3eu'sE, 3egzEsI|to have to|to come|T:3zgmsI, 3zma'sE, 3zmj'sE
+z|lp'olurs|m|G 8a;P 8D|contest|competition|L:8D, 8pc, 8an
+z|sf'mEsljk|a|7aI, 7pf|rural||L:8f
+z|ia'qjsE|f|G 6j;P 6j|record|writing down, booking, entry|L:6j, 6fk, 6In
+z|cof'zojk|a|6II, 6ff|outward|external, outer, superficial, surface|S:5fo, 6f, 6I, 7
+z|cp'kslp|n|G 6a;P 2ksla'|army, forces||L:2ksla', 2ksl, 2ksla'n
+z|tpca'r|m|G 6a;P 6D|commodity|article, goods, wares|L:6D, 6pc, 6an
+z|raidpcp'r|m|G 9a;P 9D|conversation||L:9D, 9pc, 9an
+z|rairabp'tla|f|G 10j;P 10j|cultivation|working, exploitation, mine workings|L:10j, 9pl, 11n
+?|spcfrzf'oop|w||totally
+z|qrj'oxjq|m|G 8a;P 8D|principle||L:8D, 8pc, 8an
+z|qpha'muksta|x||please|you are welcome, here you go
+z|qp'ihf|w||later
+z|qpwp'hjk|a|6aI, 6ff|similar|resembling, alike|S:6, 6a, 6f, 7
+z|qpstpI'oop|d||constantly|continually, always
+z|qptfrI'tE|vp:tfrI'tE|7H, 7fzE|to lose|shed|T:7m, 7ma, 7mj
+z|qpicpmI'tE|vi:5'mjtE|8H, 8fzE|to allow|permit|T:8m, 8ma, 8mj
+z|rI'epn|d||near, next to|side by side, beside, by, next
+z|laqjta'o|m|G 8a;P 8D|captain, master||L:8D, 8pc, 8an
+z|yj'stDk|a|5aI, 5pf|clean, neat|tidy, pure, straight, clear, net, mere|S:2st, 2sta', 5p, 6
+z|cmjI'ojf|n|G 7I;P 7I|influence|impact, authority, ascendancy|L:7I, 7k, 7In
+z|vutbp'm|m|G 7a;P 7D|football, soccer||L:7D, 7pc, 7an
+z|ya'stoDk|a|6aI, 6pf|private||S:5fo, 6a, 6p, 7
+z|lrud|m|G 3'da;P 4j'|circle, sphere|range, scope, reach, lap|L:4j', 4p'c, 4a'n
+z|cwpej'tE|vi:cpktj'|3hu', 3'ejzE|to enter|go in, come in, go, come, be a member|T:6m, 6ma, 6mj
+z|dpra'|f|G 3D';P 2'rD|mountain, hill||L:2'rD, 3, 5n
+z|nprslp'k|a|5a'I, 7f|marine, maritime|naval, nautical|L:5j'f
+z|qmp'wp|d||it is bad
+z|jop'k|a|2a'I, 4f|different, other|some|L:2D'f
+z|oj'hojk|a|5II, 5ff|lower||S:—, 5I, 5f, 6
+z|ef'kstcpcatE|vi:qpef'kstcpcatE|7uH, 7ufzE|to act|operate, function, work, run|T:10m, 10ma, 10mj
+z|dpstE|m|G 2'stI;P 2'stj|visitor, guest||L:2'stj, 4f'k, 4I'n
+z|qrpjicfef'ojf|n|G 12I;P 12I|work, production|product, work of art|L:12I, 12k, 12In
+?|qra'cjmEop|w||right, rightly|correctly, regularly, properly
+z|uyf'boDk|a|6aI, 6pf|educational|school, training|S:5fo, 6a, 6p, 7
+z|ofpbwpej'np|pr||it is necessary
+z|cerud|d||suddenly|all of a sudden
+z|qrjnf'rop|d||around|approximately, roughly
+z|mj'efr|m|G 6a;P 6D|leader|flotilla leader, destroyer leader|L:6D, 6pc, 6an
+?|fstE|vi:sBfstE|fn, fzE|to eat||T:fm, f'ma, f'mj
+h|спроси'ть|vp:спра'шивать|спрошу', спро'сишь|to ask||Спроси' его'.|Ask him.|Ask a question: спроси́ть. Ask for: попроси́ть.
+z|sqfxjamj'st|m|G 11a;P 11D|specialist|expert|L:11D, 11pc, 11an
+z|qrfemada'tE|vi:5phj'tE|9H, 9fzE|to suggest||T:9m, 9ma, 9mj
+?|cp'ieuw|m|G 7a;N1|air, veil||U:7a, 7u, 7pn
+?|qa'qa|m|G 4D;P 4D|dad, Pope||L:4D, 2q, 5n
+z|rassla'iDcatE|vi:6ia'tE|11H, 11fzE|to tell||T:11m, 11ma, 11mj
+z|qra'ieojl|m|G 9a;P 9j|holiday, feast|a festive occasion|L:9j, 9pc, 9an
+?|ubj'tE|vp:3ca'tE|2EH', 2EgzE|to kill|murder, assassinate, slay|T:4m, 4ma, 4mj
+z|vraoxu'isljk|a|10aI, 10pf|French||L:11f
+z|ptnf'tjtE|vp:4ya'tE|5yu, 7zE|to mark|note, mark off, mention, register|T:7m, 7ma, 7mj
+z|bratE|vi:ciItE|bfru', bfrgzE|to take||T:3m, 3ma', 3'mj
+z|qfrfcp'e|m|G 8a;P 8D|transference|transfer, remittance, conversion|L:8D, 8pc, 8an
+z|ljop'|n|N3|cinema, pictures|movies|N4
+z|nf'tpe|m|G 6a;P 6D|method||L:6D, 6pc, 6an
+z|wuep'hojl|m|G 9a;P 9j|artist, painter||L:9j, 9pc, 9an
+z|un|m|G 2a';P 2D'|mind, brains|wit, intellect|L:2D', 2p'c, 2a'n
+z|snpd|m|G 3'da|smog
+?|ztat|m|G 3'ta;P 3'tD|state, staff|establishment, list of members of staff|L:3'tD, 3'tpc, 3'tan
+z|npid|m|G 2'ida;P 4j'|brain, marrow|brains|L:4j', 4p'c, 4a'n
+z|lu'bpl|m|G 4la;P 4lj|goblet, bowl|beaker, cup, race-cup|L:4lj, 4lpc, 4lan
+z|qfrfea'ya|f|G 8j;P 8j|transmission|parcel, gear, drive, broadcast, relaying|L:8j, 8, 9n
+z|qrjnfof'ojf|n|G 10I;P 10I|application, use||L:10I, 10k, 10In
+z|stuef'ot|m|G 8a;P 8D|student||L:8D, 8pc, 8an
+z|epqpmoj'tfmEoDk|a|13aI, 13pf|additional||S:11fo, 13a, 13p, 14
+z|dfofra'm|m|G 8a;P 8D|general, General||L:8D, 8pc, 8an
+z|qjsa'tfmE|m|G 8I;P 8j|writer, author||L:8j, 8fk, 8In
+z|spmea't|m|G 7a;P 7D|soldier, regular|private|L:7D, 7, 7an
+z|spbra'ojf|n|G 8I;P 8I|meeting|gathering, assembly, collection|L:8I, 8k, 8In
+z|sta'rzjk|a|6aI, 6ff|elder, oldest|eldest, senior, chief, man in charge|L:7f
+z|qrpeu'lxjI|f|G 9j;P 9j|production|produce, output|L:9j, 9k, 10n
+z|ptefmf'ojf|n|G 9I;P 9I|separation|compartment, section, pigeon-hole|L:9I, 9k, 9In
+z|su'nna|f|G 5D;P 5D|sum||L:5D, 2nn, 6n
+?|a'lxjI|f|G 5j;P 5j|share, stock|action, sale|L:5j, 5k, 6n
+z|qra'ltjla|f|G 8j;P 8j|practice||L:8j, 8, 9n
+z|hf'osljk|a|6aI, 6pf|female|womanlike, womanly, feminine|L:7f
+z|swf'na|f|G 5D;P 5D|scheme, system|pattern, framework, diagram, chart|L:5D, 3n, 6n
+z|usmu'da|f|G 6j;P 6j|service, favor||L:6j, 6, 7n

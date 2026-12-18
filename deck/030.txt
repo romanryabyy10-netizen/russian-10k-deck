@@ -1,0 +1,100 @@
+z|efcyp'ola|f|G 5olj;P 5olj|girl|young thing, kid, slip of a girl|L:5olj, 7pl, 5olan
+s|psa'elj|pl|N2;G 3elpc|precipitation|rainfall|L:3elj, 3elpc, 3elan
+z|mfyE|vp:mphj'tEsI|mI'du, mI'hfzE|to lie down|go to bed|T:mgd, 2dma', 2dmj'
+?|ral|m|G 2'la;P 2'lj|Cancer, crawfish|crayfish, cancer, canker|L:2'lj, 2'lpc, 2'lan
+z|ofuea'ya|f|G 7j;P 7j|failure|misfortune, rebuff, reverse|L:7j, 7, 8n
+z|qrpecjhf'ojf|n|G 11I;P 11I|advancement|progress, advance|L:11I, 11k, 11In
+z|slp'raI|f|G 5pk;P 5Df|ambulance||L:5Df, 5Dw, 5Dn
+z|xa'rsljk|a|6aI, 6pf|royal, regal|tsarist, czarist|L:7f
+?|la'l-mjbp|w||somehow
+z|qrjcD'yla|f|G 8j;P 8j|habit||L:8j, 7fl, 9n
+z|soarI'e|m|G 7a;P 7D|projectile|shell, contrivance, gear|L:7D, 7pc, 7an
+z|rairabp'tyjl|m|G 12a;P 12j|developer||L:12j, 12pc, 12an
+z|rasqpmada'tEsI|vi:6phj'tEsI|10HsE, 10fzEsI|to settle|make oneself comfortable|T:10msI, 10masE, 10mjsE
+z|wu'ezjk|a|5aI, 5ff|worse, the worst||L:6f
+z|zpssf'|n|N3|highway|macadam road|N4
+z|talsj'|n|N3|taxi||N4
+z|mf'ej|f|N3|lady||N4
+z|scf'rwu|d||from above|from top, on top
+z|xjvrpcp'k|a|6a'I, 8f|digital||L:6D'f
+z|scjea'ojf|n|G 8I;P 8I|meeting|appointment, rendezvous, date|L:8I, 8k, 8In
+z|qfrp'|n|G 3a';P 2'rEI|feather, plume|pen|L:2'rEI, 2'rEfc, 2'rEIn
+?|cojna'tfmEop|w||attentively|carefully, intently
+?|pvjxja'mEop|w||officially
+z|rairD'c|m|G 7a;P 7D|break, gap|rupture of blood-vessel, burst|L:7D, 7pc, 7an
+z|ptbp'r|m|G 6a;P 6D|selection||L:6D, 6pc, 6an
+z|iaqrp's|m|G 7a;P 7D|inquiry|overcharging, Request|L:7D, 7pc, 7an
+z|stala'o|m|G 7a;P 7D|glass||L:7D, 7pc, 7an
+z|arsfoa'm|m|G 8a;P 8D|arsenal, armoury|a store, stores|L:8D, 8pc, 8an
+?|ialaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to order|book, reserve|T:7m, 7ma, 7mj
+z|strpla'|f|G 5j';P 4'lj|line||L:4'lj, 5, 7n
+z|eDwa'ojf|n|G 7I;P 7I|breathing|respiration, breath|L:7I, 7k, 7In
+z|sf'nI|n|G 4foj;P 2nfoa'|seed, semen|sperm|L:2nfoa', 2nI'o, 2nfoa'n
+z|sqf'zjtE|vp:6catE|5u, 6zE|to hurry||T:6m, 6ma, 6mj
+z|yrficDya'koDk|a|11aI, 11pf|extraordinary|extreme|S:9fo, 11a, 11p, 12
+z|vakm|m|G 2'kma;P 2'kmD|file||L:2'kmD, 2'kmpc, 2'kman
+z|qrpAa'tE|vi:3stj'tE|6H, 6fzE|to forgive|to excuse, to pardon|T:6m, 6ma, 6mj
+z|draoE|f|G 3'oj;P 3'oj|border, verge|brink, side, facet, edge|L:3'oj, 3'ofk, 3'oIn
+s|p'cpAj|pl|N2;G pcpAf'k|vegetables||L:6, pcpAf'k, pcpAa'n
+z|yastj'xa|f|G 7D;P 7D|fraction, part|particle|L:7D, 7, 8n
+z|qfosjp'ooDk|a|9aI, 9pf|pensionary||S:8fo, 9a, 9p, 10
+z|dru'bDk|a|5aI, 5pf|rude||S:3b, 3ba', 5p, 6
+?|soI'tDk|a|5aI, 5pf|shot, taken|filmed, photographed|S:3t, 3ta', 5p, 6
+z|rfza'HAjk|a|7aI, 7ff|decisive||S:7, 7a, 7f, 8
+z|ofqmp'wp|d||not bad|rather well, quite good
+z|qpephea'tE|vp:heatE|6u', 6gzE|to wait||T:8m, 7ma', 8mj
+z|dubf'rojI|f|G 8j;P 8j|province||L:8j, 8k, 9n
+z|yj'stp|d||it is clean|cleanly, neatly, purely, merely
+z|tjqj'yoDk|a|7aI, 7pf|typical|characteristic, model|S:6fo, 7a, 7p, 8
+z|tpou'tE|vi:qptpou'tE|5, 2'ofzE|to sink|go down, drown, be lost|T:5m, 5ma, 5mj
+z|cf'rop|d||rightly|correctly, probably, likely
+z|sfnf'kstcp|n|G 9a;P 9a|family||L:9a, 9, 9an
+z|drjb|m|G 4a';P 4D'|mushroom, fungus|toadstool|L:4D', 4p'c, 4a'n
+z|qpepirf'ojf|n|G 10I;P 10I|suspicion||L:10I, 10k, 10In
+?|vf'rna|f|G 5D;P 5D|farm, girder|truss|L:5D, 2rn, 6n
+z|ru'yla|f|G 5j;P 5j|pen, ballpoint|handle, knob, grip|L:5j, 4fl, 6n
+z|macr|m|G 2'cra;P 2'crD|laurel, bay||L:2'crD, 2'crpc, 2'cran
+z|nfwaoj'yfsljk|a|11aI, 11pf|mechanical|power-driver, automatic|L:12f
+z|slrD'tDk|a|6aI, 6pf|secret|concealed, latent|S:4t, 6a, 6p, 7
+z|latamp'd|m|G 8a;P 8j|catalogue||L:8j, 8pc, 8an
+z|qrfeqpmphf'ojf|n|G 13I;P 13I|supposition|assumption, intention|L:13I, 13k, 13In
+z|qpeif'noDk|a|8aI, 8pf|underground|subterranean|L:9f
+z|lpnf'ejI|f|G 7j;P 7j|comedy, farce||L:7j, 7k, 8n
+z|cmaef'ojf|n|G 8I;P 8I|ownership|proprietorship, possession, property|L:8I, 8k, 8In
+?|jsqpmoI'tE|vi:4'mojtE|8H, 8fzE|to carry out|fulfil, execute, perform, suffuse, fill|T:8m, 8ma, 8mj
+z|sqra'cpyojl|m|G 11a;P 11j|reference book||L:11j, 11pc, 11an
+z|sj|n|N3|B, si||N4
+z|cbmjij'|d||close by, nearby
+z|csmf'estcjf|prep||as a result of|owing to, on account of
+?|sanpstpI'tfmEop|w||independently|without assistance
+z|stD'eop|pr||it is a shame
+z|tabmf'tla|f|G 8j;P 8j|tablet, pill||L:8j, 7pl, 9n
+z|batarf'I|f|G 7j;P 7j|battery|radiator|L:7j, 7k, 8n
+?|bama'os|m|G 7a;P 7D|balance|balance-sheet, pulpwood, paper wood|L:7D, 7pc, 7an
+z|dp'repstE|f|G 8j;P 8j|pride||L:8j, 8fk, 8In
+z|stpmf'tjf|n|G 8I;P 8I|century|centenary, centennial|L:8I, 8k, 8In
+z|oarIeu'|d||alongside
+?|lpdea'-ojbueE|w||some time|some day, ever
+z|tama'otmjcDk|a|10aI, 10pf|gifted, talented|clever|S:10, 10a, 10p, 11
+?|pqj'saooDk|a|8aI, 8pf|circumscribed||S:7, 7a, 7p, 7D
+z|lprnj'tE|vi:oalprnj'tE|4mH', 2'rnjzE|to feed|suckle, nurse|T:6m, 6ma, 6mj
+z|cjop'coDk|a|7aI, 7pf|guilty||S:6fo, 7a, 7p, 8
+z|cDsla'iDcaojf|n|G 12I;P 12I|expression|utterance, statement, dictum, opinion|L:12I, 12k, 12In
+z|qmfo|m|G 3'oa;P 3'oD|captivity||L:3'oD, 3'opc, 3'oan
+z|epsta'cla|f|G 8j;P 8j|delivery||L:8j, 7pl, 9n
+z|rasqrfefmf'ojf|n|G 13I;P 13I|distribution|assessment, assignment|L:13I, 13k, 13In
+z|sqfxja'mEopstE|f|G 13j;P 13j|speciality|profession|L:13j, 13fk, 13In
+z|qpmfcp'k|a|5a'I, 7f|field||L:5D'f
+z|tprhf'stcfooDk|a|12aI, 12pf|solemn|ceremonial, festive, gala|S:11fo, 12a, 12p, 13
+z|qrphjca'tE|vi:5'tE|8H, 8fzE|to live|reside, stay, sojourn, spend|T:8m, 8ma, 8mj
+z|rasqrpstraoI'tEsI|vi:11j'tEsI|13HsE, 13fzEsI|to spread|enlarge, expatiate, dilate, to apply|T:13msI, 13masE, 13mjsE
+z|cp'ela|f|G 5j;P 5j|vodka||L:5j, 4pl, 6n
+z|qptfoxja'mEoDk|a|12aI, 12pf|potential||S:10fo, 12a, 12p, 13
+z|qpytp'cDk|a|7aI, 7pf|post, postal||L:8f
+z|npmj'tca|f|G 7D;P 7D|prayer||L:7D, 7, 8n
+z|acjalpnqa'ojI|f|G 12j;P 12j|airline||L:12j, 12k, 13n
+z|qf'rfyfoE|m|G 6oI;P 6oj|enumeration|list|L:6oj, 6ofk, 6oIn
+z|rab|m|G 3a';P 3D'|slave, serf|bondman, bondslave|L:3D', 3p'c, 3a'n
+z|wpllfj'st|m|G 9a;P 9D|hockey player|ice-hockey player|L:9D, 9pc, 9an
+z|lrfstEI'osljk|a|11aI, 11pf|peasantish||L:12f
+z|qptrfbj'tfmE|m|G 11I;P 11j|consumer, user||L:11j, 11fk, 11In

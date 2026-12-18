@@ -1,0 +1,100 @@
+z|lpnjssa'r|m|G 9a;P 9D|commissar|commissioner|L:9D, 9pc, 9an
+?|zar|m|G 2'ra;P 3D'|ball, sphere|ballon|L:3D', 3p'c, 3a'n
+z|ptepwou'tE|vp:3Dwa'tE|8, 6gzE|to rest|be resting, be on holiday|T:8m, 8ma, 8mj
+?|oaqa'stE|vp:4ea'tE|4eu', 4egzE|to attack|misfortune, disaster|T:5m, 5ma, 5mj
+z|narz|m|G 2'rza;P 2'rzj|march|flight of stairs|L:2'rzj, 2'rzfk, 2'rzan
+z|ulra'stE|vp:lrastE|4eu', 4egzE|to steal|pilfer|T:5m, 5ma, 5mj
+z|ztrav|m|G 4'va;P 4'vD|fine, penalty||L:4'vD, 4'vpc, 4'van
+z|ofcfrpI'toDk|a|10aI, 10pf|incredible|unbelievable, inconceivable, fabulous|S:9fo, 10a, 10p, 11
+z|npmp'yoDk|a|7aI, 7pf|milky, lactic||S:6fo, 4yoa', 7p, 8
+z|jsl|m|G j'sla;P j'slj|action, suit||L:j'slj, j'slpc, j'slan
+z|ufiha'tE|vi:2'watE|6H, 6fzE|to leave|depart|T:6m, 6ma, 6mj
+z|slcpiE|prep||through
+z|cpo|q||out, there|over there
+?|wa|w||ha
+z|oalaou'of|d||the day before|on the eve
+z|alaef'njl|m|G 9a;P 9j|academician||L:9j, 9pc, 9an
+z|Icj'tEsI|vp:2mI'tEsI|2mH'sE, I'cjzEsI|to appear|present oneself, report, register|T:4msI, 4masE, 4mjsE
+z|ygrt|m|G 4a;P yf'rtj|devil, deuce||L:yf'rtj, yfrtf'k, yfrtI'n
+z|ofqmpwp'k|a|6a'I, 8f|not bad|quite good|S:6, 6a', 5'wp, 5'wj
+z|cstuqmf'ojf|n|G 10I;P 10I|entry, joining|introduction, prelude, preamble|L:10I, 10k, 10In
+z|pbAj'oa|f|G 6D;P 6D|community|commune|L:6D, 6, 7n
+?|iaqrfAgooDk|a|9aI, 9pf|foul||S:8, 6foa', 6fop', 6foD'
+z|qpsmf'epcatE|vp:smf'epcatE|7uH, 7ufzE|to follow||T:10m, 10ma, 10mj
+z|za'wta|f|G 5D;P 5D|mine, pit|shaft|L:5D, 2wt, 6n
+z|mpcj'tE|vi:qpkna'tE|3mH', 2'cjzE|to catch|pick up|T:5m, 5ma, 5mj
+z|qrjdmazf'ojf|n|G 11I;P 11I|invitation|invitation card, offer|L:11I, 11k, 11In
+z|qpeojna'tE|vi:4I'tE|8H, 8fzE|to raise|to elevate, to increase|T:8m, 8ma, 8mj
+z|zutj'tE|vi:qpzutj'tE|2yu', 2'tjzE|to joke|jest, make fun, play a joke, be in jest|T:5m, 5ma, 5mj
+z|qrjlmHyf'ojf|n|G 11I;P 11I|adventure||L:11I, 11k, 11In
+z|jostru'lxjI|f|G 10j;P 10j|directions|instructions|L:10j, 10k, 11n
+z|ialp'ooDk|a|7aI, 7pf|legal, lawful|valid, legitimate|S:6fo, 7a, 7p, 8
+z|qpeojna'tEsI|vi:4I'tEsI|8HsE, 8fzEsI|to rise|climb, ascend|T:8msI, 8masE, 8mjsE
+z|qu'zla|f|G 5j;P 5j|gun, cannon|lies|L:5j, 4fl, 6n
+z|era'la|f|G 5j;P 5j|fight, scuffle||L:5j, 3l, 6n
+?|smf'euHAff|n|G 9dp;N1|the following||U:9dp, 9nu, 8jn
+z|stum|m|G 3'ma;P 3'mEI|chair, stool||L:3'mEI, 3'mEfc, 3'mEIn
+z|qrp'vjmE|m|G 7I;P 7j|profile|sideview, section, the lie of the land|L:7j, 7fk, 7In
+z|qppbfAa'tE|vp:pbfAa'tE|8H, 8fzE|to promise||T:8m, 8ma, 8mj
+z|qara'e|m|G 6a;P 6D|parade, review|ceremonial get-up|L:6D, 6pc, 6an
+z|bpb|m|G 3a';P 3D'|bean, beans||L:3D', 3p'c, 3a'n
+z|smphj'tEsI|vp:slma'eDcatEsI|4u'sE, 3'hjzEsI|to turn-out|get, have|T:6msI, 6masE, 6mjsE
+z|xcftop'k|a|5a'I, 7f|coloured, colour||L:5D'f
+z|tuamf't|m|G 7a;P 7D|toilet, lavatory|loo, bathroom, restroom, dress, attire|L:7D, 7pc, 7an
+z|nakea'o|m|G 7a;P 7D|market|market place|L:7D, 7pc, 7an
+z|rak|m|G 2'I;P 2'j|paradise, Eden|Elysium|L:2'j, 2'fc, 2'In
+z|stpmlou'tEsI|vp:2a'mljcatEsI|8sE, 6gzEsI|to bump into|run into, come across paths|T:8msI, 8masE, 8mjsE
+z|dptp'copstE|f|G 10j;P 10j|readiness|preparedness, willingness|L:10j, 10fk, 10In
+z|ciaj'noDk|a|7aI, 7pf|mutual|reciprocal|S:6fo, 7a, 7p, 8
+z|qrfeuqrfej'tE|vp:8hea'tE|8hu', 11zE|to warn|forewarn, give advance notice|T:11m, 11ma, 11mj
+z|sanpmgt|m|G 7a;P 7D|aircraft|aeroplane, airplane, plane, air-liner|L:7D, 7pc, 7an
+z|qrfestpI'tE|vi|7'H, 7j'zE|to remain|be remaining, lie ahead|T:9m, 9ma, 9mj
+z|sbjtE|vp:3ca'tE|spbEH', spbEgzE|to cause to fall|shake down, put out, knock together|T:3m, 3'ma, 3'mj
+z|iaraba'tDcatE|vi:5p'tatE|11H, 11fzE|to earn||T:11m, 11ma, 11mj
+z|bmj'ilp|d||near, close by|nearly
+z|arwjtfltu'ra|f|G 11D;N1|architecture||U:11D, 11f, 11pk
+?|ptqracmI'tE|vi:5'cjtE|9H, 9fzE|to send|forward, dispatch, post, mail, perform|T:9m, 9ma, 9mj
+z|nftp'ejla|f|G 8j;P 8j|method||L:8j, 8, 9n
+z|qpsfAa'tE|vi:4tj'tE|7H, 7fzE|to visit|attend|T:7m, 7ma, 7mj
+z|altjcj'st|m|G 9a;P 9D|active worker||L:9D, 9pc, 9an
+z|sqrps|m|G 4'sa;P 4'sD|demand, run||L:4'sD, 4'spc, 4'san
+z|lmj'ojla|f|G 7j;P 7j|clinic||L:7j, 7, 8n
+z|sp'cfstE|f|G 7j;P 7j|conscience||L:7j, 7fk, 7In
+z|raibj'tE|vp:5ca'tE|3pbEH', 3pbEgzE|to break|crash, smash, divide, lay out, pitch|T:6m, 6ma, 6mj
+z|druij'osljk|a|9aI, 9pf|Georgian||L:10f
+z|pbpha'tE|vi|6H, 6fzE|to adore|worship|T:6m, 6ma, 6mj
+z|pteDwa'tE|vi:3pwou'tE|7H, 7fzE|to rest|be resting, be on holiday|T:7m, 7ma, 7mj
+z|yf'tcfrtE|f|G 8j;P 8j|a quarter|a fourth, crotchet, term|L:8j, 2tcfrtf'k, 2tcfrtI'n
+z|iaIcmI'tE|vi:4j'tE|7H, 7fzE|to declare|announce|T:7m, 7ma, 7mj
+z|ptrjxa'tfmEoDk|a|12aI, 12pf|negative, bad|unfavourable|S:10fo, 12, 12p, 13
+z|qustj'tE|vp:3la'tE|2Au', 2'stjzE|to let|allow, set in motion, put in action|T:6m, 6ma, 6mj
+z|qpmdp'ea|m|G 3udpea;P 3udpeD|half a year|six months|L:3udpeD, 3udpepc, 3udpean
+z|tru'bla|f|G 6j;P 6j|tube, pipe|roll, scroll, telephone receiver|L:6j, 5pl, 7n
+z|qrpsnp'tr|m|G 9a;P 9D|survey|examination, review|L:9D, 9pc, 9an
+?|ytp'-mjbp|w||anything|something
+z|qfcf'x|m|G 3xa';P 3xD'|singer||L:3xD', 3xp'c, 3xa'n
+z|nftammj'yfsljk|a|12aI, 12pf|metallic, metal||L:13f
+z|dp'mpe|m|G 6a;N1|hunger|starvation, famine, dearth|U:6a, 6u, 6pn
+z|ba'ipcDk|a|6aI, 6pf|basic||S:6, 6a, 6p, 7
+z|qrpf'ie|m|G 7a;P 7D|journey, passage|thoroughfare|L:7D, 7pc, 7an
+z|pqrfefmI'tEsI|vi:7j'tEsI|9HsE, 9fzEsI|to take shape|clarify itself, find a place|T:9msI, 9masE, 9mjsE
+z|cf'oa|f|G 4D;P 4D|vein||L:4D, 2o, 5n
+?|qpmpcp'k|a|5a'I, 7f|floor, sexual|sex|L:5D'f
+z|strpj'tfmE|m|G 9I;P 9j|builder||L:9j, 9fk, 9In
+z|ra'epcatEsI|vi:pbra'epcatEsI|4uHsE, 4ufzEsI|to rejoice||T:7msI, 7masE, 7mjsE
+z|eja'nftr|m|G 8a;P 8D|diameter||L:8D, 8pc, 8an
+z|dumI'tE|vi:qpdumI'tE|5H, 5fzE|to walk||T:5m, 5ma, 5mj
+z|lpotrp'mEoDk|a|10aI, 10pf|test||L:11f
+?|stao|m|G 3'oa;P 3'oD|figure, stature|camp, mill|L:3'oD, 3'opc, 3'oan
+z|qrpwphef'ojf|n|G 11I;P 11I|passing, passage||L:11I, 11k, 11In
+z|josqf'ltpr|m|G 10a;P 10D|inspector||L:10D, 10pc, 10an
+z|xfqE|f|G 2'qj;P 2'qj|chain, fetters|shackles, bonds, row, series, range|L:2'qj, 3f'k, 3I'n
+z|pbDdra'tE|vp:3'drDcatE|7H, 7fzE|to beat|use with effect, play up, make play|T:7m, 7ma, 7mj
+z|cpiojlopcf'ojf|n|G 13I;P 13I|origin|beginnings|L:13I, 13k, 13In
+z|lpnqpij'tpr|m|G 11a;P 11D|composer||L:11D, 11pc, 11an
+z|cpr|m|G 2'ra;P 2'rD|thief, pilferer||L:2'rD, 3p'c, 3a'n
+z|cpmzf'boDk|a|8aI, 8pf|magic|bewitching, enchanting|S:7fo, 8a, 8p, 9
+z|oaef'tE|vp:4ca'tE|5ou, 5ofzE|to put on||T:5m, 5ma, 5mj
+?|ba'ba|f|G 4D;P 4D|woman, milksop|molly-coddle, old woman, wife, ram, baba|L:4D, 2b, 5n
+z|lp'oyjtEsI|vp:2oya'tEsI|5usE, 6zEsI|to end|finish|T:6msI, 6masE, 6mjsE
+z|qrjcmfla'tE|vi:6'yE|9H, 9fzE|to attract|to draw|T:9m, 9ma, 9mj

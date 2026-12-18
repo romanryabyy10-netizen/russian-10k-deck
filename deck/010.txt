@@ -1,0 +1,100 @@
+z|vjoa'ospcDk|a|9aI, 9pf|financial||L:10f
+z|rpeop'k|a|4a'I, 6f|native, home|dear, darling, relatives, relations|L:4D'f
+z|ptea'tE|vp:4ca'tE|5n, 5zE|to give back|to return, to give away, to hand over|T:p'team, 4ma', p'teamj
+z|hjcp'topf|n|G 8dp;P 7Df|animal, beast|brute|L:7Df, 7Dw, 7Dn
+z|qarl|m|G 2'rla;P 2'rlj|park, fleet|stock, yard, depot|L:2'rlj, 2'rlpc, 2'rlan
+z|lmjf'ot|m|G 7a;P 7D|client, customer||L:7D, 7pc, 7an
+z|la'nfoE|m|G 4oI;P 4oj|stone, rock||L:4oj, 2nof'k, 2noI'n
+z|cD'icatE|vp:2iDca'tE|4pcu, 4pcfzE|to call|to send for, to challenge, to defy|T:6m, 6ma, 6mj
+z|sqprtj'coDk|a|9aI, 9pf|sporting|athletic|S:8fo, 9a, 9p, 10
+?|srfea'|f|G 4D';P 3'eD|Wednesday|environment, surroundings, milieu|L:3'eD, 4, 6n
+z|bpmf'ioE|f|G 7j;P 7j|illness||L:7j, 7fk, 7In
+z|qpmuyf'ojf|n|G 9I;P 9I|receipt||L:9I, 9k, 9In
+z|cD'bratE|vp:2bjra'tE|4fru, 4frfzE|to choose|select, pick out, elect, take out|T:6m, 6ma, 6mj
+z|csqp'nojtE|vp:4njoa'tE|7H, 8zE|to remember|recollect, recall, think of|T:8m, 8ma, 8mj
+z|cfrwp'coDk|a|8aI, 8pf|supreme||S:7fo, 8a', 8p, 9
+z|oj'iljk|a|5aI, 5pf;C 3hf|low, base|mean|S:4pl, 2ila', 5p, 6
+z|vjoa'm|m|G 6a;P 6D|finale, ending|denouement, final|L:6D, 6pc, 6an
+z|ptlrD'tjf|n|G 8I;P 8I|discovery|throwing open, opening|L:8I, 8k, 8In
+z|euw|m|G 2'wa;P 2'wj|spirit, courage|heart, breath, spectre, ghost|L:2'wj, 2'wpc, 2'wan
+z|oprna'mEoDk|a|9aI, 9pf;C 9ff|normal, sane||S:7fo, 9a, 9p, 10
+z|vjij'yfsljk|a|9aI, 9pf|physical||L:10f
+z|vrpot|m|G 3'ota';P 3'otD'|front|battle-front|L:3'otD', 3'otp'c, 3'ota'n
+z|spptcf'tstcjf|n|G 12I;P 12I|accordance|conformity, compliance, correspondence|L:12I, 12k, 12In
+z|tru'eop|d||difficult
+z|cD'cpe|m|G 6a;P 6D|conclusion||L:6D, 6pc, 6an
+z|Fmfnf'ot|m|G 8a;P 8D|element, cell||L:8D, 8pc, 8an
+z|uyj'tEsI|vi:cD'uyjtEsI|2u'sE, u'yjzEsI|to learn|study, be an apprentice|T:4msI, 4masE, 4mjsE
+z|nj'mDk|a|4aI, 4pf;C 2mf'f|cute||S:2m, 2ma', 4p, 5
+z|qp'fie|m|G 6a;P 2fiea'|train||L:2fiea', 2fiep'c, 2fiea'n
+z|yfrta'|f|G 4D';P 4D'|line, trait|feature, streak, boundary, precinct|L:4D', 4, 6n
+z|ptlu'ea|d||from where
+z|sHea'|d||here
+z|rfcpmH'xjI|f|G 9j;P 9j|revolution||L:9j, 9k, 10n
+z|qpqrpsj'tE|vp:qrpsj'tE|5zu', 5'sjzE|to request|ask for|T:8m, 8ma, 8mj
+z|huroamj'st|m|G 10a;P 10D|journalist|pressman|L:10D, 10pc, 10an
+z|ep'mdjk|a|5aI, 5pf;C 4Ezf|long|of long duration|S:4pd, 2mda', 5p, 6
+z|sprfcopca'ojf|n|G 12I;P 12I|contest|competition, emulation, event|L:12I, 12k, 12In
+z|cpktj'|vp:cwpej'tE|3eu', 3egzE|to enter|go in, come in|T:2zgm, 2zma', 2zmj'
+z|lpoxf'rt|m|G 8a;P 8D|concert, recital|concerto|L:8D, 8pc, 8an
+z|mfs|m|G 2'sa;P 3a'|wood, forest|timber, lumber|L:3a', 3p'c, 3a'n
+z|jicf'stop|pr||it is known
+z|qpstuqj'tE|vp:6a'tE|6mH', 5'qjzE|to enter|join, matriculate, enroll|T:8m, 8ma, 8mj
+z|pwra'oa|f|G 6D;P 6D|guarding|protection, guard|L:6D, 6, 7n
+z|stpmj'xa|f|G 7D;P 7D|capital|metropolis|L:7D, 7, 8n
+z|pef'hea|f|G 6D;P 6D|clothes|garments, surfacing, top dressing|L:6D, 6, 7n
+z|sae|m|G 2'ea;P 3D'|garden||L:3D', 3p'c, 3a'n
+z|ofpbwpej'npstE|f|G 13j;P 13j|necessity, need||L:13j, 13fk, 13In
+z|oj'hf|c||lower, below
+z|wuep'hfstcfooDk|a|13aI, 13pf|artistic||S:12fo, 13a, 13p, 14
+z|eacmf'ojf|n|G 8I;P 8I|pressure||L:8I, 8k, 8In
+z|tprdp'cmI|f|G 8j;P 8j|trade, commerce||L:8j, 7fmE, 9n
+z|vfstjca'mE|m|G 9I;P 9j|festival, fete||L:9j, 9fk, 9In
+z|bp'mEzjk|a|6aI, 6ff|greater||L:7f
+?|uh|q||really
+z|pbBIcj'tE|vp:5mI'tE|5mH', 4'cjzE|to declare|to announce|T:7m, 7ma, 7mj
+z|syjta'tEsI|vi:qpsyjta'tEsI|6HsE, 6fzEsI|to be considered|thought to be, take into consideration|T:6msI, 6masE, 6mjsE
+z|qjtE|vi:cD'qjtE|qEH, qEgzE|to drink||T:2m, 2ma', 2'mj
+z|spptcf'tstcuHAjk|a|14aI, 14ff|proper|appropriate, suitable|L:15f
+z|usqf'tE|vp:4ca'tE|5H, 5fzE|to have time|to find time, to manage, to succeed|T:5m, 5ma, 5mj
+z|rabp'yjk|m|G 6fdp;P 7f|worker, workman|working man, labourer, hand, working|L:7f, 7w, 7n
+z|pioaya'tE|vi|7H, 7fzE|to mean|signify, stand|T:7m, 7ma, 7mj
+z|cD'stuqjtE|vp:2stuqa'tE|7mH, 8zE|to step forth|step forward, protrude, jut out|T:8m, 8ma, 8mj
+s|ra'ea|f|G 4D;P 4D|glad||L:4D, 2e, 5n
+z|qp'mEipcatEsI|vi:cpsqp'mEipcatEsI|6uHsE, 6ufzEsI|to make use of|profit, enjoy|T:9msI, 9masE, 9mjsE
+z|pbpru'epcaojf|n|G 12I;P 12I|equipment|equipping, outfit|L:12I, 12k, 12In
+z|unf'tE|vi:sunf'tE|4H, 4fzE|to be able|know, can, be good, be a good hand|T:4m, 4ma, 4mj
+z|qptf'rI|f|G 6j;P 6j|loss, waste|losses|L:6j, 6E, 7n
+z|Fof'rdjI|f|G 7j;P 7j|energy||L:7j, 7k, 8n
+z|oaruzf'ojf|n|G 9I;P 9I|breach|violation, infringement|L:9I, 9k, 9In
+z|laoejea't|m|G 9a;P 9D|candidate|applicant, Candidate|L:9D, 9pc, 9an
+z|pvjxf'r|m|G 7a;P 7D|officer||L:7D, 7pc, 7an
+z|lprp'tljk|a|7aI, 7pf;C 5yf|short||S:6pl, 4tla', 7p, 8
+z|spdmazf'ojf|n|G 10I;P 10I|agreement|understanding, covenant|L:10I, 10k, 10In
+z|sya'stEf|n|G 7I;P 7I|happiness, luck|good fortune|L:7I, 6jk, 7In
+z|iaIcmf'ojf|n|G 9I;P 9I|statement|declaration, application|L:9I, 9k, 9In
+z|pbBIsoj'tE|vp:6I'tE|6H', 8zE|to explain|account|T:8m, 8ma, 8mj
+z|uqa'stE|vp:qa'eatE|3eu', 3egzE|to fall|drop, to sink, decline|T:4m, 4ma, 4mj
+z|p'ba|num||both
+z|zfstE|num||six, 6
+z|straoj'xa|f|G 8D;P 8D|page||L:8D, 8, 9n
+?|ptqra'cjtE|vp:5cmI'tE|7mH, 8zE|to send|forward, dispatch, post, mail, perform|T:8m, 8ma, 8mj
+z|bf'mDk|m|G 4pdp;P 5f|white||L:5f, 5w, 5n
+z|epstjhf'ojf|n|G 10I;P 10I|achievement|attainment, progress, successes achieved|L:10I, 10k, 10In
+z|qrj'oItDk|a|7aI, 7pf|accepted|adopted|S:7, 7a, 7p, 8
+?|jinfoj'tE|vp:5I'tE|5H', 4'ojzE|to change|alter, vary, betray|T:7m, 7ma, 7mj
+z|qpea'rpl|m|G 6la;P 6lj|present, gift||L:6lj, 6lpc, 6lan
+z|nfrpqrjI'tjf|n|G 11I;P 11I|activity||L:11I, 11k, 11In
+z|lpotra'lt|m|G 9a;P 9D|contract|agreement|L:9D, 9pc, 9an
+z|qra'cjmEoDk|a|9aI, 9pf;C 9ff|correct, true|regular, proper, rectilinear, levelling|S:7fo, 9a, 9p, 10
+?|lmHy|m|G 4a';P 4j'|key, clue|clef, source, spring|L:4j', 4f'k, 4a'n
+z|ya'Aa|f|G 4j;P 4j|thicket||L:4j, 2A, 5n
+z|qpoI'top|d||it is clear|naturally, of course, clearly, plainly
+?|iaoI'tE|vp:3jna'tE|2knu', 2kngzE|to borrow|occupy, take|T:2'oIm, 4ma', 2'oImj
+z|cDstuqmf'ojf|n|G 11I;P 11I|performance|speech, taking a stance, departure|L:11I, 11k, 11In
+z|qmatj'tE|vi:cD'qmatjtE|3yu', 3'tjzE|to pay||T:6m, 6ma, 6mj
+z|a'erfs|m|G 6a;P aerfsa'|address||L:aerfsa', aerfsp'c, aerfsa'n
+z|cf'ra|f|G 4D;P 4D|faith, belief|trust|L:4D, 2r, 5n
+z|cstrf'tjtE|vp:5ya'tE|6yu, 8zE|to meet||T:8m, 8ma, 8mj
+z|aoa'mji|m|G 7a;P 7D|analysis||L:7D, 7pc, 7an
+?|j'i-qpe|prep||from under|out of, from

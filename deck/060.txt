@@ -1,0 +1,100 @@
+z|pbprpoj'tfmEoDk|a|13aI, 13pf|defensive||S:11fo, 13a, 13p, 14
+z|baolj'r|m|G 7a;P 7D|banker||L:7D, 7pc, 7an
+z|pbfrou'tEsI|vp:2pra'yjcatEsI|7sE, 5gzEsI|to turn around|look back|T:7msI, 7masE, 7mjsE
+z|cDyjsmf'ojf|n|G 10I;P 10I|calculation||L:10I, 10k, 10In
+z|dmI'outE|vp:3ef'tE|6, 5fzE|to glance||T:6m, 6ma, 6mj
+z|opra'|f|G 3D';P 2'rD|burrow, hole|form|L:2'rD, 3, 2'ran
+z|lmI'tca|f|G 6D;P 6D|vow, oath||L:6D, 3tc, 7n
+z|alxjpof'r|m|G 9a;P 9D|shareholder|stockholder|L:9D, 9pc, 9an
+z|jdma'|f|G 3D';P j'dmD|needle, quill|spine, thorn, prickle, spire, steeple|L:j'dmD, 3, j'dman
+z|qsjwja'tr|m|G 9a;P 9D|psychiatrist|psychiater|L:9D, 9pc, 9an
+?|qrjmfda'HAjk|a|10aI, 10ff|close-fitting|tight-fitting, adjoining, adjacent|L:11f
+?|da'nna|f|G 5D;P 5D|scale, gamut|range, gamma|L:5D, 2nn, 6n
+z|qfrfhjca'ojf|n|G 11I;P 11I|experience|feeling, emotional experience|L:11I, 11k, 11In
+z|cD'ouejtE|vp:2ouhea'tE|5hu, 7zE|to force|compel, oblige, make|T:7m, 7ma, 7mj
+z|cpmzf'bojl|m|G 10a;P 10j|magician|sorcerer, wizard|L:10j, 10pc, 10an
+z|cpicfef'ojf|n|G 10I;P 10I|erection||L:10I, 10k, 10In
+?|qp'mpstE|f|G 7j;P 7j|cavity, rug|lap-robe, sleigh robe|L:7j, 7fk, 7In
+z|qpwprp'ooDk|a|9aI, 9pf|funeral|funereal|S:8fo, 9a, 9p, 10
+z|qpdraoj'yojl|m|G 12a;P 12j|frontier guard||L:12j, 12pc, 12an
+z|jotfroa't|m|G 9a;P 9D|boarding school|school boarding house|L:9D, 9pc, 9an
+z|cD'cpi|m|G 6a;P 6D|removal, export||L:6D, 6pc, 6an
+z|qrpnfhu'tpl|m|G 9la;P 9lj|interval, space|span|L:9lj, 9lpc, 9lan
+z|ehai|m|G 3'ia;N1|jazz, jazz band||U:3'ia, 3'iu, 3'ipn
+z|qItjmf'tojk|a|9II, 9ff|of five years|five-year, of five, five-year-old|S:8fo, 9I, 9f, 10
+z|qjsa'tEsI|vi:oaqjsa'tEsI|2zu'sE, 2'zfzEsI|to spell|be spelt|T:5msI, 5masE, 5mjsE
+z|pyfcj'efx|m|G 7xa;P 7xD|eyewitness||L:7xD, 7xfc, 7xan
+z|iaoItp'k|a|5a'I, 7f|very busy||L:5D'f
+z|cma'hopstE|f|G 9j;N1|humidity|moisture, dampness|U:9j, 9j, 10H
+z|epbD'tE|vp:4ca'tE|3u'eu, 3u'efzE|to manage to get|obtain, procure, extract, mine|T:5m, 5ma, 5mj
+z|rHlia'l|m|G 5la';P 5lj'|backpack||L:5lj', 5lp'c, 5la'n
+z|lrasa'cyjl|m|G 10a;P 10j|dandy|pretty boy|L:10j, 10pc, 10an
+z|psuAfstcmf'ojf|n||realization|accomplishment, implementation
+z|sbfrba'ol|m||Savings Bank
+?|qra'cDk|m||right-winger
+z|qpbmj'ipstj|d||near at hand|hereabout, close by
+?|tfprftj'yfslj|w||in theory|theoretically
+z|pdurf'x|m|G 4xa';P 4xD'|cucumber||L:4xD', 4xp'c, 4xa'n
+?|cicpe|m|G 4'ea;P 4'eD|platoon, section|troop, recess, notch|L:4'eD, 4'epc, 4'ean
+z|lpnqa'rtjI|f|G 9j;P 9j|Communist Party||L:9j, 9k, 10n
+z|sucfrfojtf't|m|G 12a;P 12D|sovereignty||L:12D, 12pc, 12an
+z|cpinuAf'ojf|n|G 10I;P 10I|indignation|resentment, rebellion, insurrection|L:10I, 10k, 10In
+z|oaofsf'ojf|n|G 9I;P 9I|drawing|plotting, marking|L:9I, 9k, 9In
+z|Fzfmp'o|m|G 7a;P 7D|echelon|special train, troop train|L:7D, 7pc, 7an
+z|qrff'nojl|m|G 9a;P 9j|successor||L:9j, 9pc, 9an
+z|mftu'yjk|a|6aI, 6ff|flying, volatile||S:6, 6a, 6f, 7
+z|suwpqu'toDk|a|9aI, 9pf|land, by land||S:8fo, 9a, 9p, 10
+z|sfoEp'r|m|G 7a;P 7D|seignior|seigneur|L:7D, 7pc, 7an
+z|uqracmI'fnDk|a|10aI, 10pf|dirigible||S:10, 10a, 10p, 11
+z|zpc|m|G zca;P zcD|seam, stitch|suture, joint, junction|L:zcD, zcpc, zcan
+z|npodp'mEsljk|a|10aI, 10pf|Mongolian||L:11f
+z|ubmH'epl|m|G 6la;P 6lj|cur, mongrel||L:6lj, 6lpc, 6lan
+z|rp'slpzE|f|G 7j;N1|luxury|splendour|U:7j, 7j, 8H
+?|iaqusla'tE|vi:5tj'tE|8H, 8fzE|to launch|neglect, allow to deteriorate, let slide|T:8m, 8ma, 8mj
+z|spsu'ejstDk|a|9aI, 9pf|vascular||S:9, 9a, 9p, 10
+s|trusD'|pl|N2;G 4pc|underpants|underwear, under garments|L:5, 4pc, 4an
+?|rp'ha|f|G 4j;P 4j|mug, ugly mug|erysipelas|L:4j, 2h, 5n
+z|smuhf'ojf|n|G 8I;P 8I|service||L:8I, 8k, 8In
+z|allunumI'tpr|m|G 12a;P 12D|accumulator||L:12D, 12pc, 12an
+z|dra'nptoDk|a|8aI, 8pf|literate|grammatical, competent|S:7fo, 8a, 8p, 9
+z|lrfejtp'r|m|G 9a;P 9D|creditor|mortgagee|L:9D, 9pc, 9an
+z|lrf'ksfr|m|G 8a;P 3ksfra'|cruiser||L:3ksfra', 3ksfrp'c, 3ksfra'n
+z|aoamjij'rpcatE|vi:qrpaoamjij'rpcatE|9uH, 9ufzE|to analyse||T:12m, 12ma, 12mj
+z|smuya'kopstE|f|G 11j;P 11j|chance, fortuity|fortuitousness|L:11j, 11fk, 11In
+z|staxjpoa'roDk|a|11aI, 11pf|stationary|permanent, fixed|S:10fo, 11a, 11p, 12
+z|qpha'mpcatEsI|vp:ha'mpcatEsI|6uHsE, 6ufzEsI|to complain|make complaints|T:9msI, 9masE, 9mjsE
+z|rfbrp'|n|G 4a';P rgbra|rib, edge|verge|L:rgbra, rgbfr, rgbran
+?|syfstE|vp:2jta'tE|spytu', spytgzE|to consider|deem, find, think|T:2gm, spyma', spymj'
+z|mjwpra'ela|f|G 9j;P 9j|fever||L:9j, 8pl, 10n
+z|iawprpof'ojf|n|G 11I;P 11I|burial|burial place|L:11I, 11k, 11In
+z|za'wnatoDk|a|8aI, 8pf|chess||S:7fo, 8a, 8p, 9
+z|oalrD'tE|vp:5ca'tE|4p'H, 4p'fzE|to cover||T:6m, 6ma, 6mj
+z|qpctprI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to repeat|recur, be repeated|T:8msI, 8masE, 8mjsE
+z|bDtjf'|n|G 4I';P 4I'|being, existence|objective reality|L:4I', 4'k, 4I'n
+?|bu'wta|f|G 5D;P 5D|bay, coil||L:5D, 2wt, 6n
+z|qassj'coDk|a|8aI, 8pf|passive||S:7fo, 8a, 8p, 9
+z|natrp's|m|G 7a;P 7D|seaman, sailor||L:7D, 7pc, 7an
+z|lpoya'tEsI|vi:2'oyjtEsI|6HsE, 6fzEsI|to end|finish, come to an end|T:6msI, 6masE, 6mjsE
+z|plruha'tE|vi:5j'tE|7H, 7fzE|to surround|gather round, encircle, ring in|T:7m, 7ma, 7mj
+z|qsjwjatrj'yfsljk|a|14aI, 14pf|psychiatric||L:15f
+z|cwphef'ojf|n|G 9I;P 9I|entry||L:9I, 9k, 9In
+z|lpnnfota'tpr|m|G 12a;P 12D|commentator||L:12D, 12pc, 12an
+z|raidrpnj'tE|vp:drpnj'tE|7mH', 9zE|to raid|sack, loot, smash up, defeat, destroy|T:9m, 9ma, 9mj
+?|mjyj'ola|f|G 7j;P 7j|larva, grub|maggot, bolt head, elevator|L:7j, 6pl, 8n
+?|ofianf'top|w||it does not show|it does not look as if, imperceptibly
+z|npojtp'r|m|G 8a;P 8D|monitor||L:8D, 8pc, 8an
+z|nazj'ola|f|G 7j;P 7j|typewriter|sewing-machine, clipper|L:7j, 6pl, 8n
+z|djnoa'stjla|f|G 10j;P 10j|gymnastics||L:10j, 10, 11n
+?|scpbp'eop|w||freely, easily
+z|hjcpqj'soDk|a|9aI, 9pf|pictorial|picturesque, scenic, vivid|S:8fo, 9a, 9p, 10
+z|ef'tEsI|vp:2ca'tEsI|3ousE, 3ofzEsI|to happen to|get to|T:3msI, 3masE, 3mjsE
+z|qpecpej'tE|vi:4fstj'|5hu', 5'ejzE|to let down|do an ill, a bad, turn, fail|T:8m, 8ma, 8mj
+z|oastp'mEoDk|a|9aI, 9pf|table, desk||S:7fo, 9p, 9a, 10
+z|sDop'l|m|G 3la';P 3lj'|son, sonny||L:3lj', 3lp'c, 3la'n
+z|wjAf'ojf|n|G 7I;P 7I|theft|embezzlement, misappropriation|L:7I, 7k, 7In
+z|ciDsla'ojf|n|G 9I;P 9I|penalty|punishment, recovery, exaction|L:9I, 9k, 9In
+z|rp'sqjsE|f|G 7j;P 7j|painting, mural||L:7j, 7fk, 7In
+z|wrfop'cDk|a|7aI, 7pf|lousy, shitty||S:7, 7a, 7p, 8
+z|swca'tla|f|G 7j;P 7j|skirmish, melee|close fight, close engagement|L:7j, 6pl, 8n
+z|mjza'tE|vi:3j'tE|5H, 5fzE|to deprive|rob, bereave|T:5m, 5ma, 5mj
+z|ofmp'clp|d||embarrassing|uncomfortably, awkwardly

@@ -1,0 +1,100 @@
+z|narzru'tla|f|G 9j;P 9j|Small van|autobus for transport|L:9j, 8pl, 10n
+z|sracoj'nDk|a|8aI, 8pf|comparable||S:8, 8a, 8p, 9
+z|tra'ltproDk|a|9aI, 9pf|tractor||S:8fo, 9a, 9p, 10
+z|u'roa|f|G 4D;P 4D|urn, ballot-box|refuse bin, litter receptacle|L:4D, uro, 5n
+z|cjbra'xjI|f|G 8j;P 8j|vibration||L:8j, 8k, 9n
+z|wa'ItE|vi:pwa'ItE|3H, 3fzE|to find fault|pick on, run down|T:4m, 4ma, 4mj
+z|lp'nqas|m|G 7a;P 7D|compass||L:7D, 7pc, 7an
+z|cD'strpjtE|vp:2stra'jcatE|7H, 8zE|to build||T:8m, 8ma, 8mj
+z|udrpha'HAjk|a|9aI, 9ff|threatening|menacing|S:9, 9a, 9f, 10
+z|bueej'in|m|G 8a;N1|Buddhism||U:8a, 8u, 8pn
+z|npopmp'd|m|G 8a;P 8j|monologue|soliloquy|L:8j, 8pc, 8an
+z|qrjtIhf'ojf|n|G 10I;P 10I|attraction||L:10I, 10k, 10In
+?|mp'ha|f|G 4j;P 4j|box, lodge|gun rifle stock|L:4j, 2h, 5n
+z|ptrfnpotj'rpcatE|vp:rfnpotj'rpcatE|11uH, 11ufzE|to repair|refit, recondition|T:14m, 14ma, 14mj
+z|lrj'ijsoDk|a|8aI, 8pf|crisis||S:7fo, 8a, 8p, 9
+z|lra'sjtE|vi:cD'lrasjtE|4zu, 6zE|to colour|paint, dye, stain, make up, adorn|T:6m, 6ma, 6mj
+z|sqa'mEoDk|a|7aI, 7pf|sleeping||S:5fo, 7a, 7p, 8
+z|njojatH'roDk|a|10aI, 10pf|tiny, diminutive||L:11f
+z|jiDsla'ojf|n|G 9I;P 9I|finding|procuring, investigation, research|L:9I, 9k, 9In
+z|udmubmf'ojf|n|G 10I;P 10I|deeping|intensification, hollow, depression|L:10I, 10k, 10In
+z|uoasmf'epcatE|vp:oasmf'epcatE|8uH, 8ufzE|to inherit||T:11m, 11ma, 11mj
+z|cpicpej'tE|vi:4fstj'|5hu', 5'ejzE|to erect|raise, elevate, lift up, derive, trace|T:8m, 8ma, 8mj
+z|pyjAa'tE|vi:3'stjtE|6H, 6fzE|to clean|cleanse, clear, free, vacate, refine|T:6m, 6ma, 6mj
+z|qpna'ea|f|G 6D;P 6D|pomade, pomatum|lipstick|L:6D, 6, 7n
+z|xjlmp'o|m|G 7a;P 7D|cyclone||L:7D, 7pc, 7an
+z|epqrpsj'tE|vp:4a'zjcatE|5zu', 5'sjzE|to interrogate|question, examine|T:8m, 8ma, 8mj
+z|sqjra'mE|f|G 7j;P 7j|spiral||L:7j, 7fk, 7In
+z|cfrtjla'mE|f|G 9j;P 9j|vertical line|file, down|L:9j, 9fk, 9In
+z|eprpdpstp'IAjk|a|12aI, 12ff|expensive||S:12, 12a, 12f, 13
+z|qpnpmj'tEsI|vp:npmj'tEsI|5H'sE, 4'mjzEsI|to pray|offer prayers, adore, idolize|T:7msI, 7masE, 7mjsE
+z|spioa'tEsI|vp:5ca'tEsI|6HsE, 6fzEsI|to confess||T:6msI, 6masE, 6mjsE
+z|spqpstacj'nDk|a|11aI, 11pf|comparable||S:11, 11a, 11p, 12
+z|ca'luun|m|G 7a;N1|vacuum||U:7a, 7u, 7pn
+z|mjstp'yfl|m|G 7la;P 7lj|small leaf|small sheet|L:7lj, 7lpc, 7lan
+z|raiDsla'tE|vp:4'sljcatE|4Au', 4'AfzE|to look|search, find|T:8m, 8ma, 8mj
+z|epip'r|m|G 6a;P 6D|patrol, round||L:6D, 6pc, 6an
+?|laqp't|m|G 6a;P 6D|house-coat, cowl|bonnet|L:6D, 6pc, 6an
+z|uqrpstj'tE|vp:4Aa'tE|4Au', 8zE|to simplify|oversimplify|T:8m, 8ma, 8mj
+z|ejcf'rsjI|f|G 8j;P 8j|diversion|sabotage, subversive activity|L:8j, 8k, 9n
+z|lpnqftf'otoDk|a|11aI, 11pf|competent||S:10fo, 11a, 11p, 12
+?|lpf-def'|w||here and there
+z|juef'k|m|G 5I;P 5j|Israelite||L:5j, 5fc, 5In
+z|surp'l|m|G 3la';P 3lj'|marmot||L:3lj', 3lp'c, 3la'n
+z|qrj'tya|f|G 6j;P 6j|parable||L:6j, 3ty, 7n
+z|dje|m|G 2'ea;P 2'eD|guide||L:2'eD, 2'epc, 2'ean
+z|qrpqa'ha|f|G 7j;P 7j|loss||L:7j, 7, 8n
+z|rasygt|m|G 6a;P 6D|calculation|estimate, settlement of accounts|L:6D, 6pc, 6an
+z|I'bmpoI|f|G 6j;P 6j|apple-tree||L:6j, 6E, 7n
+z|qprf'iatE|vp|5hu, 5hfzE|to cut||T:7m, 7ma, 7mj
+z|nDsmj'tfmE|m|G 9I;P 9j|thinker||L:9j, 9fk, 9In
+?|vj'tofs|m|N3|fitness||N4
+z|qItEsp't|num||five hundred
+z|sbfda'tE|vi:3ha'tE|6H, 6fzE|to escape|run away, flee, run down|T:6m, 6ma, 6mj
+z|larjlatu'ra|f|G 10D;P 10D|caricature|cartoon, parody|L:10D, 10, 11n
+z|dmubj'ooDk|a|8aI, 8pf|deep, deep-water|deep-sea, abyssal, hypogene, remote|S:7fo, 8a, 8p, 9
+z|dpmpcpmp'nla|f|G 11j;P 11j|puzzle|conundrum|L:11j, 8npl, 12n
+?|nprd|m|G 2'rda;P 2'rdj|morgue, mortuary||L:2'rdj, 2'rdpc, 2'rdan
+z|cpk|m|G 2'I;P 2'j|howl, howling|whine, wail|L:2'j, 2'fc, 2'In
+z|latj'tE|vi:qplatj'tE|2yu', 2'tjzE|to roll|drive, push along|T:5m, 5ma, 5mj
+?|ofcDopsj'np|w||unbearably|unsufferably
+z|xcftp'yfl|m|G 7la;P 7lj|flower, floweret||L:7lj, 7lpc, 7lan
+z|IiD'yfsljk|a|8aI, 8pf;C bp'mff 10|heathen, pagan||L:9f
+z|bumEp'o|m|G 7a;P 7D|broth|clear soup|L:7D, 7pc, 7an
+z|spica'tE|vp:3Dca'tE|3pcu', 3pcgzE|to call|summon, convoke, convene, invite|T:6m, 5ma', 6mj
+z|wmp'qatE|vi:5outE|6H, 6fzE|to clap|flap|T:6m, 6ma, 6mj
+z|qrj'irayoDk|a|9aI, 9pf|spectral|phantasmal, shadowy, ghostly, unreal|S:8fo, 9a, 9p, 10
+z|bfidraoj'yoDk|a|11aI, 11pf|infinite|boundless|S:10fo, 11a, 11p, 12
+?|ma'cpyla|f|G 7j;P 7j|clique, gang|Long seat without a back|L:7j, 6fl, 8n
+z|bf'rlut|m|G 7a;P 7D|golden eagle||L:7D, 7pc, 7an
+z|arfstp'cDcatE|vi:6ca'tE|11H, 11fzE|to arrest||T:11m, 11ma, 11mj
+z|qmpcf'x|m|G 4xa';P 4xD'|swimmer||L:4xD', 4xp'c, 4xa'n
+z|rassta'cjtE|vp:6cmI'tE|8mH, 9zE|to place|arrange, move apart, let out|T:9m, 9ma, 9mj
+z|jejp'tsljk|a|8aI, 8pf|idiotic|imbecile|S:8, 8a, 8p, 9
+z|sphra'tE|vp:hratE|4u', 4gzE|to gorge|guzzle, gobble|T:6m, 5ma', 6mj
+z|jf'oa|f|G 4D;P 4D|yen||L:4D, 4, 5n
+z|ia'ctralatE|vi:qpia'ctralatE|9H, 9fzE|to breakfast|lunch|T:9m, 9ma, 9mj
+z|oaxj'in|m|G 7a;N1|nazism||U:7a, 7u, 7pn
+z|ptstraof'ojf|n|G 11I;P 11I|pushing aside|dismissal, discharge|L:11I, 11k, 11In
+z|qfrfyjsmI'tE|vi:6'smjtE|10H, 10fzE|to enumerate|transfer|T:10m, 10ma, 10mj
+z|qrjqp'nojtE|vp:5njoa'tE|8H, 9zE|to remember|to recall, to get even, to revenge|T:9m, 9ma, 9mj
+z|euwp'cla|f|G 7j;P 7j|oven||L:7j, 6pl, 8n
+z|sD'Ajl|m|G 6a;P 6j|detective|police spy, sleuth, plain-clothes man|L:6j, 6pc, 6an
+z|qrjha'tE|vp:4jna'tE|4nu', 4ngzE|to press|clasp|T:6m, 6ma, 6mj
+z|trf'ojf|n|G 6I;P 6I|friction|rubbing, clashes, conflicts|L:6I, 6k, 6In
+z|darefrp'b|m|G 9a;P 9D|cloak-room|wardrobe, clothes|L:9D, 9pc, 9an
+z|cD'saejtE|vp:2sa'hjcatE|5hu, 7zE|to drop off|plant|T:7m, 7ma, 7mj
+z|qrpecj'outDk|a|10aI, 10pf|advanced|sophisticated|S:10, 10a, 10p, 11
+z|ialpopea'tfmE|m|G 12I;P 12j|legislator|law-giver, law-maker, arbiter|L:12j, 12fk, 12In
+z|qma'coDk|a|6aI, 6pf|smooth, liquid||S:5fo, 6a//3coa', 6p, 7
+z|qrfhefcrf'nfooDk|a|14aI, 14pf|premature|untimely|S:13fo, 14a, 14p, 15
+?|talt|m|G 2'lta;P 2'ltD|time, measure|bar, tact|L:2'ltD, 2'ltpc, 2'ltan
+z|eprphj'tE|vi|5u', 7zE|to cherish||T:7m, 7ma, 7mj
+z|jdp'mla|f|G 6j;P 6j|needle||L:6j, 5pl, 7n
+z|jstfla'tE|vi:4'yE|7H, 7fzE|to elapse|expire|T:7m, 7ma, 7mj
+z|slptj'oa|f|G 7D;P 7D|brute, beast||L:7D, 7, 8n
+z|lp'hoDk|a|5aI, 5pf|skin, cutaneous||S:4fo, 5a, 5p, 6
+z|qrjma'cpl|m|G 7la;P 7lj|counter||L:7lj, 7lpc, 7lan
+z|pqfrfha'tE|vi:5ej'tE|8H, 8fzE|to pass ahead|outstrip, take the lead, leave behind|T:8m, 8ma, 8mj
+z|ofepstp'koDk|a|10aI, 10pf|unworthy|worthless, mean|S:8jo, 10a, 10p, 11
+z|spsa'tE|vi:qpspsa'tE|3u', 3gzE|to suck|gnaw, nag|T:5m, 5ma, 5mj

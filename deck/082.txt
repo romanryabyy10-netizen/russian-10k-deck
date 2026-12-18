@@ -1,0 +1,100 @@
+z|pioalpnmf'ojf|n|G 12I;P 12I|acquaintance||L:12I, 12k, 12In
+z|hjcpqj'sfx|m|G 8xa;P 8xD|painter||L:8xD, 8xfc, 8xan
+z|pcra'd|m|G 6a;P 6j|ravine, gully||L:6j, 6pc, 6an
+z|qrfifrcatj'c|m|G 12a;P 12D|condom||L:12D, 12pc, 12an
+s|bu'eoj|pl|N2;G 5fk|week-day|working days, workaday routine|L:6, 5fk, 5In
+z|spbma'io|m|G 8a;P 8D|temptation||L:8D, 8pc, 8an
+z|craoEg|n|G 5I';N1|fib, lies|nonsense, rot|U:5I', 5H', 6n
+z|snDtE|vp:3ca'tE|2p'H, 2p'fzE|to wash off|whitewash|T:3m, 3'ma, 3'mj
+z|arbu'i|m|G 6a;P 6D|water-melon||L:6D, 6pc, 6an
+z|cma'da|f|G 5j;N1|moisture||U:5j, 5f, 5pk
+z|qpmjtbHrp'|n|N3|political bureau||N4
+z|qjaoj'op|n|N3|piano||N4
+z|cqmptou'H|d||close|in real earnest
+z|sqjsa'tE|vp:3'sDcatE|3zu', 3'zfzE|to copy|copy off, crib, write off|T:6m, 6ma, 6mj
+z|qrjcIia'tE|vp:5'iDcatE|5hu', 5'hfzE|to tie|bind, fasten, tether, attach|T:8m, 8ma, 8mj
+z|efcj'yjk|a|6EI, 6Ef|girlish|maidenly|L:6Ej
+?|varap'o|m|G 7a;P 7D|Pharaoh, faro||L:7D, 7pc, 7an
+?|nfot|m|G 4a';P 4D'|cop||L:4D', 4p'c, 4a'n
+z|quzp'l|m|G 3la';P 3lj'|fluff, bloom||L:3lj', 3lp'c, 3la'n
+z|scItj'tfmE|m|G 9I;P 9j|saint||L:9j, 9fk, 9In
+?|yjoj'tE|vi:qpyjoj'tE|3H', 2'ojzE|to repair|mend, point, sharpen, cause|T:5m, 5ma, 5mj
+z|iaba'ca|f|G 6D;P 6D|amusement, fun|pastime|L:6D, 6, 7n
+z|qu'stDooDk|a|8aI, 8pf|desert|uninhabited, deserted|S:7fo, 8a, 8p, 9
+z|qaopra'na|f|G 8D;P 8D|panorama|panoramic sight|L:8D, 8, 9n
+z|sfemp'|n|G 4a';P sgema|saddle||L:sgema, sgefm, sgeman
+z|qpefmj'tE|vp:efmj'tE|5H', 4'mjzE|to divide||T:7m, 7ma, 7mj
+z|qrpbf'd|m|G 7a;P 7j|run||L:7j, 7pc, 7an
+z|hjiofef'ItfmEopstE|f|G 17j;P 17j|vital functions|vital activity|L:17j, 17fk, 17In
+z|nfnbra'oa|f|G 8D;P 8D|membrane|diaphragm|L:8D, 8, 9n
+z|ecp'rojl|m|G 8a;P 8j|Janitor|street cleaner, windscreen wiper|L:8j, 8pc, 8an
+z|eruhp'l|m|G 4la';P 4lj'|pal, my dear||L:4lj', 4lp'c, 4la'n
+z|lruhj'tEsI|vi|4u'sE, 3'hjzEsI|to whirl|spin, go round|T:6msI, 6masE, 6mjsE
+z|joef'kla|f|G 7j;P 7j|turkey||L:7j, 5fl, 8n
+?|pzj'bpyop|w||by mistake|erroneously
+z|lpolurf'otoDk|a|11aI, 11pf|competitive||S:10fo, 11a, 11p, 12
+z|a'ibula|f|G 6j;P 6j|alphabet|the ABC, ABC-book|L:6j, 6, 7n
+z|latu'zla|f|G 7j;P 7j|reel, bobbin|spool, coil|L:7j, 6fl, 8n
+z|qrjla'iDcatE|vi:5ia'tE|10H, 10fzE|to order|command, direct|T:10m, 10ma, 10mj
+z|epqpmoI'tE|vi:4'mojtE|8H, 8fzE|to supplement|amplify|T:8m, 8ma, 8mj
+?|qjlf't|m|G 6a;P 6D|picket, piquet|picquet|L:6D, 6pc, 6an
+z|na'npot|m|G 7a;P 7D|mammoth||L:7D, 7pc, 7an
+z|lu'yla|f|G 5j;P 5j|small group||L:5j, 4fl, 6n
+z|vma'dnao|m|G 8a;P 8D|flag-officer|flagship, leader|L:8D, 8pc, 8an
+?|la'nfroDk|a|7aI, 7pf|chamber||S:6fo, 7a, 7p, 8
+z|ofiabDca'fnDk|a|11aI, 11pf|unforgettable||S:11, 11a, 11p, 12
+z|ejsxjqmjoa'roDk|a|13aI, 13pf|disciplinary||S:12fo, 13a, 13p, 14
+z|ia'qpcfeE|f|G 8j;P 8j|commandment|precept|L:8j, 8fk, 8In
+z|qpesla'ila|f|G 9j;P 9j|prompt||L:9j, 8pl, 10n
+z|wpeEba'|f|G 5D';N1|walking, pacing|walk|U:5D', 5f', 5p'k
+z|cDtfla'tE|vi:2'tfyE|7H, 7fzE|to flow|stream, leak|T:7m, 7ma, 7mj
+z|qrptjcpqpmp'hopstE|f|G 17j;P 17j|contrast|opposition, opposite, antipode|L:17j, 17fk, 17In
+?|bmpl-aqqara't|m|G 13a;P 13D|signal-box||L:13D, 13pc, 13an
+?|qfrfopsj'tEsI|vp:5fstj'sE|6zu'sE, 6'sjzEsI|to be carried|be carried away|T:9msI, 9masE, 9mjsE
+z|qrpwp'hjk|a|7aI, 7ff|passenger||L:8f
+z|bfk|m|G 2'I;P 2'j|bey||L:2'j, 2'fc, 2'In
+z|iatrueof'ojf|n|G 11I;P 11I|difficulty|impediment, embarrassment|L:11I, 11k, 11In
+z|rfcj'ijI|f|G 7j;P 7j|inspection|revision, revise|L:7j, 7k, 8n
+!|aqplamj'qsjs|m|G 5'mjqsjsa;P 5'mjqsjsD|Apocalypse|the Revelation|L:5'mjqsjsD, 5'mjqsjspc, 5'mjqsjsan||Zaliznyak: апока́липсис
+z|rfota'bfmEopstE|f|G 14j;N1|profitability|profitableness|U:14j, 14j, 15H
+z|pst|m|G p'sta;P p'stD|east||L:p'stD, p'stpc, p'stan
+z|npota'hoDk|a|8aI, 8pf|assembly||S:7fo, 8a, 8p, 9
+z|wmp'qptD|pl|G 3qp't|trouble, efforts|cares, bustle, fuss|L:8, 3qp't, 7an
+z|cDIsof'ojf|n|G 9I;P 9I|elucidation|clearing up|L:9I, 9k, 9In
+z|cpinuAa'tEsI|vi:5tj'tEsI|8HsE, 8fzEsI|to be indignant|be filled with indignation|T:8msI, 8masE, 8mjsE
+z|xfmfoaqra'cmfooDk|a|15aI, 15pf|single-minded|purposeful|S:14, 15a, 15p, 16
+z|ofwprp'zjk|a|8aI, 8ff|bad||S:8, 6za', 6zp', 6zj'
+z|dpoI'tE|vi:qpdpoI'tE|5H, 5fzE|to drive|drive away, make run errands|T:5m, 5ma, 5mj
+z|ejadra'nna|f|G 9D;P 9D|graph, diagram||L:9D, 9, 10n
+z|plru'dmDk|a|7aI, 7pf|rounded|roundish|S:7, 7a, 7p, 8
+z|rainfAa'tE|vi:5stj'tE|8H, 8fzE|to place|put, accommodate, house, stow, quarter|T:8m, 8ma, 8mj
+z|ulrD'tEsI|vp:4ca'tEsI|3p'HsE, 3p'fzEsI|to hide|shelter, take shelter|T:5msI, 5masE, 5mjsE
+z|mp'cmI|f|G 5j;P 5j|catching|hunting|L:5j, 4fmE, 6n
+z|qrpstu'ea|f|G 8D;P 8D|cold, chill||L:8D, 8, 9n
+z|csqmfsl|m|G 5'sla;P 5'slj|splash||L:5'slj, 5'slpc, 5'slan
+z|qptrIsf'ojf|n|G 10I;P 10I|shock||L:10I, 10k, 10In
+z|iamj'tE|vp:4ca'tE|3EH', 3EgzE|to flood|inundate, saturate, pour, spill, put out|T:5m//2'mjm, 4ma', 5mj//2'mjmj
+?|pbAf'stcfoop|w||socially
+z|qpmuya'tfmE|m|G 10I;P 10j|recipient||L:10j, 10fk, 10In
+z|udpca'rjcatE|vi:4prj'tE|10H, 10fzE|to persuade|talk into, convince|T:10m, 10ma, 10mj
+z|bamfrj'oa|f|G 8D;P 8D|ballet-dancer|ballerina|L:8D, 8, 9n
+z|draoj't|m|G 7a;P 7D|granite||L:7D, 7pc, 7an
+z|unf'mDk|a|5aI, 5pf|able, skilful||S:5, 5a, 5p, 6
+z|wman|m|G 3'na;P 3'nD|rubbish, trash|lumber|L:3'nD, 3'npc, 3'nan
+z|arfoea'tpr|m|G 10a;P 10D|leaseholder|lessee, tenant|L:10D, 10pc, 10an
+z|zcf'koDk|a|6aI, 6pf|sewing||S:4fo, 6a, 6p, 7
+z|laya'tE|vi:qplaya'tE|5H, 5fzE|to rock|shake, dandle, lift up, chair, pump|T:5m, 5ma, 5mj
+z|dpsuea'rstcfoopstE|f|G 17j;P 17j|State system|State organization, statehood|L:17j, 17fk, 17In
+z|jotfroaxjpoa'mEoDk|a|16aI, 16pf|international||S:14fo, 16a, 16p, 17
+z|Fnbmf'na|f|G 7D;P 7D|emblem||L:7D, 7, 8n
+z|sa'oj|pl|G 4fk|sledge, sleigh|toboggan, luge|L:5, 4fk, 4In
+z|xjoj'yoDk|a|7aI, 7pf|cynical||S:, 7a, 7p, 8
+z|nfep'cDk|a|6aI, 6pf|Adjective of мёд|honeyed|S:6, 6a, 6p, 7
+z|ipmptj'stDk|a|9aI, 9pf|goldish||S:9, 9a, 9p, 10
+z|qpebp'rla|f|G 8j;P 8j|selection, set||L:8j, 7pl, 9n
+s|stf'rca|f|G 6D;P 6D|stinker||L:6D, 3rc, 7n
+?|tai|m|G 2'ia;P 3D'|basin|wash-hand-basin, preserving pan, pelvis|L:3D', 3p'c, 3a'n
+z|uojta'i|m|G 7a;P 7D|lavatory pan|toilet|L:7D, 7pc, 7an
+z|umEtjna'tun|m|G 11a;P 11D|ultimatum||L:11D, 11pc, 11an
+z|nu'yfojl|m|G 8a;P 8j|martyr||L:8j, 8pc, 8an
+z|sha'tjf|n|G 6I;P 6I|pressing|pressure, grasp, grip, compression|L:6I, 6k, 6In

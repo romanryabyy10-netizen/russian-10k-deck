@@ -1,0 +1,100 @@
+z|epf'watE|vp:3iha'tE|4eu, 4efzE|to reach|arrive, pester, worry to death|T:6m, 6ma, 6mj
+z|oj'izjk|a|5aI, 5ff|lower|the lowest, inferior|S:2iz, 5a, 5f, 6
+z|cpsqrjoI'tE|vp:7jna'tE|6nu', 6'nfzE|to take|perceive, apprehend|T:6'oIm, 8ma', 6'oImj
+z|cpibuhegooDk|a|10aI, 10pf;C 10ff|excited||S:9, 7foa', 7fop', 7foD'
+z|vpmElmp'r|m|G 9a;P 9D|folklore||L:9D, 9pc, 9an
+z|qrprabp'tatE|vp:6a'tDcatE|10H, 10fzE|to work|spend working|T:10m, 10ma, 10mj
+z|ejsqmf'k|m|G 7I;P 7j|display||L:7j, 7fc, 7In
+z|pbIia'tE|vp:3'iDcatE|3hu', 3'hfzE|to oblige|bind, make it incumbent|T:6m, 6ma, 6mj
+z|astrpop'n|m|G 9a;P 9D|astronomer||L:9D, 9pc, 9an
+?|dma'soDk|a|6aI, 6pf|vowel, public|open, member of the city duma|S:5fo, 6a, 6p, 7
+z|dranna'tjla|f|G 10j;P 10j|grammar||L:10j, 10, 11n
+z|ptoH'eE|d||by no means|not at all
+z|oaqpmpcj'ou|d||half
+?|npra'mEop|w||morally
+z|ptyfdp'|d||why
+z|pyarpca'tfmEoDk|a|13aI, 13pf|charming|fascinating|S:11fo, 13a, 13p, 14
+z|slrj'qla|f|G 7j;P 7j|violin, fiddle||L:7j, 6pl, 8n
+z|ep'cpe|m|G 6a;P 6D|reason, argument||L:6D, 6pc, 6an
+z|tpzoj'tE|vi:stpzoj'tE||to vomit|throw up, puke
+?|qpmada'tEsI|vi:3phj'tEsI|7HsE, 7fzEsI|to rely|be due|T:7msI, 7masE, 7mjsE
+z|cpswjtj'tfmEoDk|a|13aI, 13pf|delightful|ravishing, exquisite, heavenly|S:11fo, 13a, 13p, 14
+s|pdrabmf'ojf|n|G 10I;N1|robbery|burglary, hold-up|U:10I, 10H, 11n
+z|actp'drav|m|G 9a;P 9D|autograph||L:9D, 9pc, 9an
+z|rasqrpstraoI'tE|vi:11j'tE|13H, 13fzE|to spread|diffuse, disseminate, propagate|T:13m, 13ma, 13mj
+z|orac|m|G 3'ca;P 3'cD|disposition|temper|L:3'cD, 3'cpc, 3'can
+z|trubpqrpcp'e|m|G 12a;P 12D|conduit, piping|tubing, pipeline|L:12D, 12pc, 12an
+z|stpl|m|G 3'la;P 3'lj|flow, flowing|drainage, drain, gutter, sewer|L:3'lj, 3'lpc, 3'lan
+z|spxjpmpdj'yfsljk|a|14aI, 14pf|sociological||S:14, 14a, 14p, 15
+z|raicfrou'tEsI|vp:4grtDcatEsI|9sE, 7gzEsI|to unroll|unfold, come unwrapped, show oneself|T:9msI, 9masE, 9mjsE
+?|ianfya'tfmEop|w||it is remarkable|it is wonderful, remarkably, wonderfully
+?|nfw|m|G 2'wa;P 3a'|fur, furs|bellows, wineskin, water-skin|L:3a', 3p'c, 3a'n
+z|ptsta'jcatE|vi:4pI'tE|9H, 9fzE|to defend|stand up, vindicate|T:9m, 9ma, 9mj
+z|starjoa'|f|G 6D';P 5'oD|old times|antiquity, antiquities, antique|L:5'oD, 5'o, 5'oan
+z|lpmpoja'mEoDk|a|11aI, 11pf|colonial||L:12f
+z|p'ea|f|G 3D;P 3D|ode||L:3D, pe, 4n
+z|peoplma'ssojl|m|G 13a;P 13j|class-mate|form-mate|L:13j, 13pc, 13an
+z|lrfAf'ojf|n|G 8I;P 8I|baptism|christening, Epiphany|L:8I, 8k, 8In
+z|lpnvp'rt|m|G 8a;P 8D|comfort||L:8D, 8pc, 8an
+z|buwda'mtfrsljk|a|12aI, 12pf|book-keeping|account|S:12, 12a, 12p, 13
+z|va'ra|f|G 4D;P 4D|headlight||L:4D, 2r, 5n
+z|qfrfstaca'tE|vi:7'tE|7H', 7gzE|to stop|cease|T:10m, 10ma, 10mj
+z|sjotftj'yfsljk|a|12aI, 12pf|synthetic||S:12, 12a, 12p, 13
+z|plluqa'ot|m|G 9a;P 9D|occupier|invader|L:9D, 9pc, 9an
+z|scjoj'oa|f|G 7D;N1|pork meat||U:7D, 7f, 7pk
+z|ptbj'tE|vp:4ca'tE|2pbEH', 2pbEgzE|to repulse|repel, win over, retake, recapture|T:5m, 5ma, 5mj
+z|jotj'noDk|a|7aI, 7pf|intimate||S:6fo, 7a, 7p, 8
+z|cphef'ojf|n|G 8I;P 8I|driving|navigation, steering, flying, piloting|L:8I, 8k, 8In
+z|bfrmj'osljk|a|9aI, 9pf|Berlin||S:9, 9a, 9p, 10
+z|ptwp'eD|pl|G 6pc|waste products|waste, scrap|L:7, 6pc, 6an
+z|tralt|m|G 3'lta;P 3'ltD|high road|highway, route, section|L:3'ltD, 3'ltpc, 3'ltan
+z|lpnqmjnf'ot|m|G 11a;P 11D|compliment||L:11D, 11pc, 11an
+z|hfstp'lp|d||cruelly, nastily|viciously
+z|sphamf'tE|vi|7H, 7fzE|to regret|deplore, be sorry, pity|T:7m, 7ma, 7mj
+z|brjmmja'ot|m|G 10a;P 10D|diamond|brilliant|L:10D, 10pc, 10an
+z|bfmEdj'ksljk|a|10aI, 10pf|Belgian||L:11f
+z|dusE|m|G 2'sI;P 2'sj|goose||L:2'sj, 3f'k, 3I'n
+z|iarahf'ojf|n|G 9I;P 9I|infection||L:9I, 9k, 9In
+z|slaoea'mEoDk|a|10aI, 10pf|scandalous|quarrelsome, rowdy|S:8fo, 10a, 10p, 11
+z|qpsa'epyoDk|a|9aI, 9pf|planting|landing, alighting|S:8fo, 9a, 9p, 10
+z|sFlpop'njtE|vp:Flpop'njtE|8mH, 9zE|to economize|use sparingly, husband, save|T:9m, 9ma, 9mj
+z|qrjbDca'tE|vi:5'tE|8H, 8fzE|to arrive|rise - water, wax - moon|T:8m, 8ma, 8mj
+z|pcmaef'tE|vp:6ca'tE|7H, 7fzE|to capture|seize, master, become proficient|T:7m, 7ma, 7mj
+z|xarj'xa|f|G 6D;P 6D|tsarina, czarina|queen|L:6D, 6, 7n
+z|ha'mpstE|f|G 7j;N1|compassion, pity||U:7j, 7j, 8H
+z|qrfecarj'tfmEop|d||beforehand|preliminarily, as a preliminary
+z|qpcf'rwopstoDk|a|12aI, 12pf|surface|superficial, shallow, perfunctory|S:11fo, 12a, 12p, 13
+z|nazjoj'st|m|G 9a;P 9D|machinist|engineer, driver, operator|L:9D, 9pc, 9an
+z|qmf'ooDk|a|6aI, 6pf|captive|prisoner|S:5fo, 6a, 6p, 7
+z|lprrf'lxjI|f|G 9j;P 9j|correction||L:9j, 9k, 10n
+z|cjiua'mEoDk|a|9aI, 9pf|visual||L:10f
+z|hjmj'Af|n|G 6a;P 6a|dwelling|quarters, abode, habitation|L:6a, 6, 6an
+z|starzjoa'|m|G 7D';P 7D'|foreman|sergeant-major, master sergeant|L:7D', 6'o, 9n
+z|pstaoa'cmjcatE|vi:5pcj'tE|12H, 12fzE|to stop|bring to stop|T:12m, 12ma, 12mj
+z|bpl|m||side, flank
+z|ljta'ksljk|m||Chinese Person
+z|cfrof'f|w||or rather
+?|wuk|w||dick, fuck|fucking
+z|trHl|m|G 3'la;P 3'lj|trick|sleight-of-hand, stunt, feat|L:3'lj, 3'lpc, 3'lan
+z|ea'tsljk|a|6aI, 6pf|Danish||L:7f
+z|pqra'ceDcatE|vi:4cea'tE|10H, 10fzE|to justify|warrant, acquit, discharge, excuse|T:10m, 10ma, 10mj
+z|raibp'r|m|G 7a;P 7D|analysis|investigation, parsing, critique|L:7D, 7pc, 7an
+z|baia'r|m|G 6a;P 6D|market, bazaar|fair, sale, uproar, row|L:6D, 6pc, 6an
+z|cala'osjI|f|G 8j;P 8j|vacancy||L:8j, 8k, 9n
+z|na'vjI|f|G 5j;P 5j|mafia||L:5j, 5k, 6n
+z|racopeu'zoDk|a|10aI, 10pf|indifferent||S:9fo, 10a, 10p, 11
+z|oaxjpoamjstj'yfsljk|a|17aI, 17pf|nationalistic||L:18f
+z|jotfosj'copstE|f|G 13j;P 13j|intensity||L:13j, 13fk, 13In
+?|sqftE|vp:qftE|3'H, 3'fzE|to sing|ripen|T:3m, 3'ma, 3'mj
+z|pwp'tjtEsI|vi|4yusE, 6zEsI|to hunt|shoot|T:6msI, 6masE, 6mjsE
+z|qpsf'c|m|G 6a;P 6D|sowing, crops||L:6D, 6pc, 6an
+z|I'cla|f|G 4j;P 4j|appearance|presence, attendance, secret address|L:4j, 3pl, 5n
+z|lu'ra|f|G 4D;P 4D|chicken|chicken meat|L:4D, 2r, 5n
+z|arwfp'mpd|m|G 9a;P 9j|archaeologist||L:9j, 9pc, 9an
+z|cDiDca'HAjk|a|9aI, 9ff|defiant|provocative, aggressive|S:9, 9a, 9f, 10
+z|Fofrdj'yoDk|a|9aI, 9pf|energetic|vigorous|S:8fo, 9a, 9p, 10
+z|trueI'AjksI|a|7aIsI, 7ffsI|worker, workers|work people, working-people|S:7sI, 7asI, 7fsI, 8sI
+z|rasqpmphj'tEsI|vp:6ada'tEsI|8u'sE, 7'hjzEsI|to settle|make oneself comfortable|T:10msI, 10masE, 10mjsE
+z|ya'koDk|a|5aI, 5pf|tea||L:6f
+z|njmmjaref'r|m|G 11a;P 11D|billionaire||L:11D, 11pc, 11an
+z|stp'kljk|a|6aI, 6pf|firm, steadfast|steady, staunch, stanch, stable|S:4fl, 6a//3kla', 6p, 7

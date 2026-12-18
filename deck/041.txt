@@ -1,0 +1,100 @@
+s|laoj'lumD|pl|N2;G 8|student vacation||L:9, 8, 8an
+z|pbcjoI'fnDk|a|9aI, 9pf|the accused|defendant, prisoner at the bar|L:10f
+z|qrjnfoj'tE|vp:6I'tE|6H', 5'ojzE|to apply|employ, start using, put|T:8m, 8ma, 8mj
+z|jsyfia'tE|vi:4'ioutE|7H, 7fzE|to disappear|vanish, wear off|T:7m, 7ma, 7mj
+?|oalaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to Punish||T:7m, 7ma, 7mj
+z|europ'k|a|4a'I, 6f;C 4f'f|bad, evil|ugly|S:3go, 4a', 2'rop, 2'roD
+z|lprj'yofcDk|a|9aI, 9pf|brown||S:9, 9a, 9p, 10
+z|ubp'rla|f|G 6j;P 6j|harvesting|gathering in, tidying up, cleaning|L:6j, 5pl, 7n
+z|qrjf'ie|m|G 7a;P 7D|arrival, coming||L:7D, 7pc, 7an
+z|hfoj'w|m|G 4wa';P 4wj'|fiance|bridegroom, eligible bachelor, suitor|L:4wj', 4wp'c, 4wa'n
+z|sp'bstcfoop|w||actually, truely|honestly
+z|valtj'yfsljk|a|10aI, 10pf|actual, real|factual, virtual|L:11f
+z|ubD'tpl|m|G 5la;P 5lj|loss||L:5lj, 5lpc, 5lan
+?|na'kla|f|G 5j;P 5j|T-shirt|sports-jersey, vest, undershirt|L:5j, 3fl, 6n
+z|xjta'ta|f|G 6D;P 6D|quotation|citation|L:6D, 6, 7n
+z|iaba'coDk|a|7aI, 7pf|amusing, funny||S:6fo, 7a, 7p, 8
+z|ciI'tla|f|G 6j;P 6j|bribe, graft|palm-oil, hush-money, trick|L:6j, 5pl, 7n
+z|scfya'|f|G 4j';P 3'yj|candle, light|taper, candle-power, suppository|L:3'yj, 4f'k, 6n
+z|strfmlp'cDk|a|9aI, 9pf|rifle, infantry|shooting|S:9, 9a, 9p, 10
+z|vjmEtr|m|G 2'mEtra;P 2'mEtrD|filter, sifter||L:2'mEtrD, 2'mEtrpc, 2'mEtran
+z|cpqrflj'|prep||in spite of|despite, notwithstanding, against
+z|cecp'f|d||twice, half|in half
+?|lalp'k-ojbueE|w||some|some kind of, any, about
+z|eranatj'yfsljk|a|12aI, 12pf|dramatic, strong||S:12, 12a, 12p, 13
+z|jsqDta'tE|vp:4'tDcatE|7H, 7fzE|to try|test, experience, feel|T:7m, 7ma, 7mj
+z|qjrp'd|m|G 4da';P 4dj'|pie, tart||L:4dj', 4dp'c, 4da'n
+?|mul|m|G 2'la;P 2'lj|onion, bow||L:2'lj, 2'lpc, 2'lan
+z|qpsmf'epcatfmEopstE|f|G 18j;P 18j|succession|sequence, consistency|L:18j, 18fk, 18In
+z|mjvt|m|G 2'vta;P 2'vtD|lift, elevator||L:2'vtD, 2'vtpc, 2'vtan
+z|qpmptop'|n|G 6a';P 4'toa|linen, road-bed|canvas|L:4'toa, 4'tfo, 4'toan
+z|ptmphj'tE|vp:2lma'eDcatE|5u', 4'hjzE|to set aside|postpone, delay, put off, adjourn|T:7m, 7ma, 7mj
+z|trp'kla|f|G 6j;P 6j|three, troika|carriage-and-three, three-piece suit|L:6j, 4fl, 7n
+z|trfojrpca'tEsI|vi|6u'HsE, 6u'fzEsI|to train|coach, be in training|T:10msI, 10masE, 10mjsE
+z|bj'tEsI|vi:qpbj'tEsI|bEHsE, bEgzEsI|to fight|knock, hit, strike, beat, struggle|T:3msI, 3masE, 3mjsE
+z|nptpxj'lm|m|G 9a;P 9D|motor cycle|motor bike|L:9D, 9pc, 9an
+z|cDcpej'tE|vi:2'cfstj|4hu', 4'ejzE|to take out|lead out, help out, make go out|T:7m, 7ma, 7mj
+z|raiefmI'tE|vi:6j'tE|8H, 8fzE|to divide|separate, part, share|T:8m, 8ma, 8mj
+z|lrDtE|vi:qplrD'tE|2p'H, 2p'fzE|to cover|roof, thatch, tile, coat, trump, scold|T:3m, 3'ma, 3'mj
+z|qrpemj'tE|vp:5fca'tE|5H', 7zE|to prolong|extend|T:7m, 7ma, 7mj
+z|jocf'stpr|m|G 9a;P 9D|investor||L:9D, 9pc, 9an
+z|nassj'c|m|G 7a;P 7D|massif|mountain-mass|L:7D, 7pc, 7an
+z|hjcp'toDk|a|7aI, 7pf|animal, organic|bestial, brutal, brute|S:6fo, 7a, 7p, 8
+z|pep'brjtE|vp:3brI'tE|6H, 7zE|to approve|agree, endorse, encourage|T:7m, 7ma, 7mj
+z|mfeIop'k|a|5a'I, 7f|ice, glacial|ice-cold, chilling, icy|L:5D'f
+?|raicjca'HAjksI|a|10aIsI, 10ffsI|developing||L:11fsI
+z|la'qoutE|vp:4atE|6, 5fzE|to drop|let fall a drop|T:2q, 4ma, 4mj
+z|usj'mjtE|vp:6catE|5H, 6zE|to strengthen|reinforce, intensify, amplify|T:6m, 6ma, 6mj
+?|zcfkxa'rsljk|a|10aI, 10pf|Swiss||L:11f
+z|Flpmp'djI|f|G 8j;P 8j|ecology||L:8j, 8k, 9n
+z|ep'ia|f|G 4D;P 4D|dose, draught||L:4D, 2i, 5n
+z|qrjtp'l|m|G 7a;P 7j|tributary|inflow, indraught, indraft, influx|L:7j, 7pc, 7an
+z|aosa'nbmE|m|G 8I;P 8j|ensemble||L:8j, 8fk, 8In
+z|ubfha'tE|vp:3da'tE|3du', 4j'zE|to run away|boil over|T:6m, 6ma, 6mj
+z|dama'ltjla|f|G 9j;P 9j|Galaxy||L:9j, 9, 10n
+z|qau'l|m|G 3la';P 3lj'|spider||L:3lj', 3lp'c, 3la'n
+z|saojta'roDk|a|9aI, 9pf|sanitary|medical|S:8fo, 9a, 9p, 10
+z|lpolurf'ot|m|G 10a;P 10D|competitor|rival|L:10D, 10pc, 10an
+z|pboI'tE|vp:3jna'tE|3jnu', 3j'nfzE|to embrace||T:p'boIm, 4ma', p'boImj
+z|jimuyf'ojf|n|G 9I;P 9I|radiation|emanation|L:9I, 9k, 9In
+z|efnpostrj'rpcatE|vi:qrpefnpostrj'rpcatE|11uH, 11ufzE|to demonstrate|take part in a demonstration, show|T:14m, 14ma, 14mj
+z|sjnqtp'n|m|G 8a;P 8D|symptom||L:8D, 8pc, 8an
+z|wrp'ojla|f|G 7j;P 7j|chronicle|news items, newsreel|L:7j, 7, 8n
+z|nf'ejl|m|G 6a;P 6j|medical man|doctor, physician, medical student|L:6j, 6pc, 6an
+z|cp'mEoDk|a|6aI, 6pf|free|unrestricted, free-style, familiar|S:4fo, 2mEoa', 6p, 7
+z|spH'ioDk|a|6aI, 6pf|allied, union|Union, of the Union, conjunctional|S:5fo, 6a, 6p, 7
+z|spieaca'tEsI|vi:5'tEsI|5H'sE, 5gzEsI|to be created|arise, spring up|T:8msI, 8masE, 8mjsE
+z|sojha'tEsI|vi:3'ijtEsI|6HsE, 6fzEsI|to descend|lose height, be reduced, sink, fall|T:6msI, 6masE, 6mjsE
+z|jmmH'ijI|f|G 7j;P 7j|illusion||L:7j, 7k, 8n
+z|lrjnjoa'mEoDk|a|11aI, 11pf|criminal||S:9fo, 11a, 11p, 12
+z|pqtj'yfsljk|a|9aI, 9pf|optical||S:9, 9a, 9p, 10
+z|tata'rsljk|a|8aI, 8pf|Tatar||S:8, 8a, 8p, 9
+z|ta'olpcDk|a|7aI, 7pf|tank, armoured||S:7, 7a, 7p, 8
+z|tpca'roDk|a|7aI, 7pf|goods, commodity|marketable, freight|S:6fo, 7a, 7p, 8
+z|qfrff'ie|m|G 8a;P 8D|journey, passage|crossing, highway crossing, crossroads|L:8D, 8pc, 8an
+z|ia'Ix|m|G 3kxa;P 3kxD|hare, hare fur|stowaway, gate-crasher|L:3kxD, 3kxfc, 3kxan
+z|ia'ctrazojk|a|9II, 9ff|tomorrow's||S:8fo, 9I, 9f, 10
+z|qfrfu'mpl|m|G 7la;P 7lj|side-street|alley, lane|L:7lj, 7lpc, 7lan
+z|tgqmDk|a|4aI, 4pf;C tfqmf'f|warm, mild|cordial, kindly, affectionate|S:3fm, tfqma', tfqmp', tfqmD'
+z|qrptjcpstpI'ojf|n|G 14I;P 14I|opposition||L:14I, 14k, 14In
+z|lpotjof'ot|m|G 10a;P 10D|continent|mainland|L:10D, 10pc, 10an
+z|brp'oia|f|G 6D;N1|bronze, bronzes||U:6D, 6f, 6pk
+z|qrpwp'e|m|G 7a;P 7D|passage, pass|passageway, gangway, aisle|L:7D, 7pc, 7an
+z|Flpop'njI|f|G 8j;P 8j|economy, estate||L:8j, 8k, 9n
+z|hu'tljk|a|5aI, 5pf|terrible|terrifying, awe-inspiring, uncanny|S:4pl, 2tla', 5p, 6
+z|qpeBf'ie|m|G 8a;P 8D|porch, entrance|doorway, approach|L:8D, 8pc, 8an
+z|bu'roDk|a|5aI, 5pf;C 2rof'f|stormy, rough|heavy, impetuous, rapid, violent, wild|S:4fo, 5a//2roa', 5p, 6
+z|jra'osljk|a|7aI, 7pf|Iranian||L:8f
+z|iaef'rhla|f|G 8j;P 8j|delay, hold-up||L:8j, 7fl, 9n
+z|qrpf'ltoDk|a|8aI, 8pf|designed||S:7fo, 8a, 8p, 9
+z|dfrpj'oI|f|G 7j;P 7j|heroine|female hero|L:7j, 7E, 8n
+z|sma'coDk|a|6aI, 6pf;C 3cof'f|glorious, famous|renowned, nice|S:5fo, 3coa', 6p, 7
+z|qaxa'o|m|G 4oa';P 4oD'|boy, lad||L:4oD', 4op'c, 4oa'n
+z|epbrpcp'mfx|m|G 9Exa;P 9ExD|volunteer||L:9ExD, 9Exfc, 9Exan
+?|prdaoj'yfsljk|a|11aI, 11pf|organic||S:11, 11a, 11p, 12
+z|jipbrftf'ojf|n|G 11I;P 11I|invention||L:11I, 11k, 11In
+?|sra'cojcatE|vi:3coj'tE|9H, 9fzE|to compare|equal, level|T:9m, 9ma, 9mj
+z|soI'tjf|n|G 6I;P 6I|taking down||L:6I, 6k, 6In
+z|stamEop'k|a|6a'I, 8f|steel, iron||S:—, 6a', 8, 6D'
+z|sta'rtpcDk|a|8aI, 8pf|starting|launching|S:8, 8a, 8p, 9
+z|cD'dpea|f|G 6D;P 6D|advantage|benefit, gain, profit, interest|L:6D, 6, 7n

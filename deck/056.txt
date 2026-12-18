@@ -1,0 +1,100 @@
+z|rassma'bjtEsI|vp:6bmI'tEsI|8mHsE, 9zEsI|to relax||T:9msI, 9masE, 9mjsE
+z|runD'osljk|a|8aI, 8pf|Romanian||S:8, 8a, 8p, 9
+z|iajotfrfspca'tE|vp:jotfrfspca'tE|9u'H, 9u'fzE|to interest||T:13m, 13ma, 13mj
+z|dmasj'tE|vi|3zu', 6zE|to say|run, read|T:6m, 6ma, 6mj
+z|vjdoI'|f|G 4j';N1|Issue, problem|Nonsense, rubbish|U:4j', 4f', 4gk
+z|ofmf'qDk|a|6aI, 6pf|absurd, odd|ridiculous, nonsensical, incongruous|S:6, 6a, 6p, 7
+z|rD'bla|f|G 5j;P 5j|small fish||L:5j, 4pl, 6n
+z|qrjba'cjtE|vp:5cmI'tE|7mH, 8zE|to add|increase, widen, lengthen, lay in on|T:8m, 8ma, 8mj
+z|uslp'rjtE|vp:4rI'tE|6H, 7zE|to hasten|quicken, accelerate, expedite, speed up|T:7m, 7ma, 7mj
+z|qprpzp'l|m|G 5la';P 5lj'|powder||L:5lj', 5lp'c, 5la'n
+z|raicfrou'tE|vp:4grtDcatE|9, 7gzE|to unroll|unwind, unfold, unwrap, show, display|T:9m, 9ma, 9mj
+z|actpop'njI|f|G 9j;P 9j|autonomy|self-government|L:9j, 9k, 10n
+z|mabjrj'ot|m|G 9a;P 9D|labyrinth, maze||L:9D, 9pc, 9an
+z|npefmj'rpcaojf|n|G 13I;P 13I|modelling|simulation, analogue computation|L:13I, 13k, 13In
+?|bpmta'tE|vi:qpbpmta'tE|6H, 6fzE|to chat|stir|T:6m, 6ma, 6mj
+z|wjrurdj'yfsljk|a|12aI, 12pf|surgical||S:12, 12a, 12p, 13
+?|cfstE|f|G 2'stj;P 2'stj|news|piece of news|L:2'stj, 4f'k, 4I'n
+z|spxjamj'st|m|G 10a;P 10D|socialist||L:10D, 10pc, 10an
+z|squsla'tEsI|vi:4tj'tEsI|7HsE, 7fzEsI|to come down||T:7msI, 7masE, 7mjsE
+z|qrptfla'tE|vi:5'yE|8H, 8fzE|to flow|run, leak, ooze, be leaky, elapse, fly|T:8m, 8ma, 8mj
+z|efhu'roDk|a|7aI, 7pf|on duty|man on duty, orderly officer|S:6fo, 7a, 7p, 8
+z|ofna'mDk|a|6aI, 6pf|sizable|considerable|S:6, 4ma', 6p, 7
+z|cDyjsmj'tfmEoDk|a|13aI, 13pf|calculating|computing|S:11fo, 13a, 13p, 14
+z|jnnuojtf't|m|G 10a;P 10D|immunity||L:10D, 10pc, 10an
+z|raslrD'tjf|n|G 9I;P 9I|opening|disclosing, exposure|L:9I, 9k, 9In
+z|fcrpqf'fx|m|G 7kxa;P 7kxD|European||L:7kxD, 7kxfc, 7kxan
+z|vf'I|f|G 3j;P 3j|fairy||L:3j, 2k, 4n
+z|uibf'lsljk|a|8aI, 8pf|Uzbek||L:9f
+z|tjqpdra'vjI|f|G 10j;P 10j|printing-house|printing-works, press|L:10j, 10k, 11n
+z|qfya'tatE|vi:oaqfya'tatE|7H, 7fzE|to print|type|T:7m, 7ma, 7mj
+z|ptlmpof'ojf|n|G 10I;P 10I|deviation|deflection, divergence, declining|L:10I, 10k, 10In
+?|sfcfrp-cpstp'yoDk|a|15aI, 15pf|north-east|north-eastern, north-easterly|S:2`cfrp-cpstp'yfo, 2`cfrp-cpstp'yoa, 2`cfrp-cpstp'yop, 2`cfrp-cpstp'yoD
+z|vjdu'roDk|a|7aI, 7pf|figured||L:8f
+z|sj'mpk|d||by force
+z|trpqa'|f|G 4D';P 3'qD|path||L:3'qD, 4, 3'qan
+z|assjstf'ot|m|G 10a;P 10D|assistant|lecture|L:10D, 10pc, 10an
+z|dfpmp'djI|f|G 8j;P 8j|geology||L:8j, 8k, 9n
+z|efI'ojf|n|G 6I;P 6I|deed, act||L:6I, 6k, 6In
+?|buot|m|G 2'ota;P 2'otD|riot, rebellion|mutiny, bale, packet, bundle|L:2'otD, 2'otpc, 2'otan
+z|oacpeof'ojf|n|G 10I;P 10I|flood|inundation|L:10I, 10k, 10In
+z|pqa'sop|d||dangerously|perilously
+z|qa'rus|m|G 6a;P 2rusa'|sail||L:2rusa', 2rusp'c, 2rusa'n
+z|slanf'kla|f|G 8j;P 8j|bench|Long seat with a back|L:8j, 6fl, 9n
+z|stj'num|m|G 7a;P 7D|stimulus|incentive|L:7D, 7pc, 7an
+z|assprtjnf'ot|m|G 12a;P 12D|assortment, set||L:12D, 12pc, 12an
+z|psmphof'ojf|n|G 10I;P 10I|complication||L:10I, 10k, 10In
+z|if'mfoE|f|G 6j;P 6j|greenery|verdure, greens, vegetables, green, vert|L:6j, 6fk, 6In
+z|qrjioaca'tEsI|vi:6'tEsI|6H'sE, 6gzEsI|to confess|admit|T:9msI, 9masE, 9mjsE
+z|pqa'ieDcatE|vi:2piea'tE|9H, 9fzE|to be late|be overdue|T:9m, 9ma, 9mj
+z|susta'c|m|G 7a;P 7D|joint|articulation|L:7D, 7pc, 7an
+z|raslp'qlj|pl|G 7pl|excavations||L:9, 7pl, 8an
+z|snjrj'tEsI|vp:4I'tEsI|4H'sE, 6zEsI|to deal with|make peace with|T:6msI, 6masE, 6mjsE
+z|squ'tojlpcDk|a|10aI, 10pf|satellite||L:11f
+?|yfrcE|m|G 4I';P 2'rcj|worm||L:2'rcj, 4f'k, 4I'n
+z|cjoj'tE|vi:pbcjoj'tE|3H', 5zE|to blame|accuse|T:5m, 5ma, 5mj
+z|rfabjmjta'xjI|f|G 12j;P 12j|rehabilitation||L:12j, 12k, 13n
+z|cruyf'ojf|n|G 8I;P 8I|handing|delivery, serving, investiture|L:8I, 8k, 8In
+z|starf'kzjk|a|8aI, 8ff|oldest||S:8, 8a, 8f, 9
+z|cstrf'yoDk|a|8aI, 8pf|oncoming||L:9f
+z|ptlrD'tla|f|G 8j;P 8j|postcard|picture postcard|L:8j, 7pl, 9n
+z|eru'hfsljk|a|8aI, 8pf|friendly||L:9f
+z|cpipbopcmf'ojf|n|G 13I;P 13I|renewal|resumption, recommencement, revival|L:13I, 13k, 13In
+z|dj'bljk|a|5aI, 5pf|flexible, lithe|lissom, supple, pliable, pliant|S:4pl, 2bla', 5p, 6
+z|lrfejtpca'ojf|n|G 12I;P 12I|crediting||L:12I, 12k, 12In
+z|qpqpmof'ojf|n|G 10I;P 10I|replenishment|reinforcement, draft, reinforcements|L:10I, 10k, 10In
+z|rfcpmHxjpof'r|m|G 13a;P 13D|revolutionary||L:13D, 13pc, 13an
+?|ptopsj'tE|vi:3fstj'|4zu', 4'sjzE|to take|bring, carry|T:7m, 7ma, 7mj
+z|ca'rcar|m|G 7a;P 7D|barbarian||L:7D, 7pc, 7an
+z|qrf'eaooDk|a|8aI, 8pf|betrayed|devoted, stanch|S:7fo, 8a, 8p, 9
+z|bpmp'toDk|a|7aI, 7pf|marsh||S:6fo, 7a, 7p, 8
+z|ehf'rsj|n|N3|jersey||N4
+z|csmuw|d||aloud
+z|euda'|f|G 3j';P 2'dj|arc, arch|shaft-bow|L:2'dj, 3, 2'dan
+?|raswpej'tEsI|vi:2ipktj'sE|5hu'sE, 5'ejzEsI|to diverge|split up, beak up|T:8msI, 8masE, 8mjsE
+z|lrutj'tE|vi|3yu', 3'tjzE|to twist|twirl, roll up, turn, whirl|T:6m, 6ma, 6mj
+z|pbpstrf'ojf|n|G 10I;P 10I|intensification|sharpening, worsening, aggravation|L:10I, 10k, 10In
+z|zta'toDk|a|6aI, 6pf|regular||S:5fo, 6a, 6p, 7
+z|epbacmf'ojf|n|G 10I;P 10I|addition|appendix, addendum, rider|L:10I, 10k, 10In
+z|slfmf't|m|G 7a;P 7D|skeleton|framework|L:7D, 7pc, 7an
+z|raxjpoa'mEoDk|a|11aI, 11pf|rational||S:9fo, 11a, 11p, 12
+z|uep'bstcp|n|G 8a;P 8a|comfort|convenience|L:8a, 8, 8an
+z|lpmfba'tEsI|vi:qplpmfba'tEsI|4'bmHsE, 4'bmfzEsI|to hesitate|vacillate, waver|T:4'bamsI, 4'bamasE, 4'bamjsE
+z|qrp'qusl|m|G 8a;P 3qusla'|admission|absence, non-attendance, omission, lapse|L:3qusla', 3quslp'c, 3qusla'n
+z|druipcp'k|a|6aI, 7f|cargo, freight||L:6Df
+z|rfprdaojia'xjI|f|G 13j;P 13j|reorganization||L:13j, 13k, 14n
+z|ma'kofr|m|G 7a;P 7D|liner, air liner||L:7D, 7pc, 7an
+z|qrjbmj'ijtEsI|vp:6ha'tEsI|7husE, 9zEsI|to approach||T:9msI, 9masE, 9mjsE
+z|sla'ipyoDk|a|8aI, 8pf|fairy-tale|fantastic, improbable, dreamlike|S:7fo, 8a, 8p, 9
+z|trf'icDk|a|6aI, 6pf|sober, abstinent||S:3ic, 3ica', 6p, 7
+z|oadrahef'ojf|n|G 11I;P 11I|rewarding|decorating|L:11I, 11k, 11In
+z|utra'ta|f|G 6D;P 6D|loss||L:6D, 6, 7n
+z|qrjpstaopcj'tE|vp:8a'cmjcatE|10mH', 9'cjzE|to hold up|stop, call a halt, check, suspend|T:12m, 12ma, 12mj
+z|pdraoj'yjcatEsI|vi:9tEsI|11HsE, 11fzEsI|to limit oneself|confine oneself|T:11msI, 11masE, 11mjsE
+z|cD'rcatEsI|vp:2rDca'tEsI|5usE, 5fzEsI|to break loose|tear oneself away, burst|T:6msI, 6masE, 6mjsE
+z|rDya'd|m|G 4da';P 4dj'|lever|key factor|L:4dj', 4dp'c, 4da'n
+z|yftcgrtDk|a|7aI, 7pf|fourth||L:8f
+z|qpsmf'epcatfmE|m|G 13I;P 13j|follower||L:13j, 13fk, 13In
+z|qatf'ot|m|G 7a;P 7D|patent, licence||L:7D, 7pc, 7an
+z|naoea't|m|G 7a;P 7D|mandate, warrant||L:7D, 7pc, 7an
+z|darojip'o|m|G 9a;P 9D|garrison||L:9D, 9pc, 9an

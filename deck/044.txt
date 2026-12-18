@@ -1,0 +1,100 @@
+z|lata'ojf|n|G 7I;P 7I|drive, rolling|skating|L:7I, 7k, 7In
+z|lpnbjoa'xjI|f|G 10j;P 10j|combination|slip, combinations, merger, manoeuvre|L:10j, 10k, 11n
+z|ha'rljk|a|5aI, 5pf;C 4yf|hot, ardent||S:4pl, 2rla', 5p, 6
+z|lpmfba'ojf|n|G 9I;P 9I|oscillation|vibration, fluctuation, variation|L:9I, 9k, 9In
+z|ciajnpptopzf'ojf|n|G 15I;P 15I|interrelation|mutual relation, relations|L:15I, 15k, 15In
+z|bprpea'|f|G 5D';P 2'rpeD|beard below chin||L:2'rpeD, 4'e, 7n
+z|oaif'noDk|a|7aI, 7pf|ground, surface||S:6fo, 7a, 7p, 8
+z|xfmpca'tE|vi:qpxfmpca'tE|3u'H, 3u'fzE|to kiss|give a kiss|T:7m, 7ma, 7mj
+z|uqptrfbmI'tE|vi:7j'tE|10H, 10fzE|to use|make use, take, apply|T:10m, 10ma, 10mj
+z|sjoerp'n|m|G 8a;P 8D|syndrome||L:8D, 8pc, 8an
+z|qrptjcpstpI'tE|vi:9a'tE|10H', 10j'zE|to resist|withstand, be opposed, oppose|T:12m, 12ma, 12mj
+z|acstrj'ksljk|a|10aI, 10pf|Austrian||L:11f
+z|psta'olj|pl|G 7pc|remains||L:8, 7pc, 7an
+z|rairaba'tDcatE|vi:6p'tatE|12H, 12fzE|to design|develop, devise, draw up, work out|T:12m, 12ma, 12mj
+z|nf'emfooDk|a|8aI, 8pf;C 8ff|slow||S:7fo, 8a, 8p, 9
+z|qrD'datE|vi:qpqrD'datE|6H, 6fzE|to spring|jump, leap, bound, bounce|T:6m, 6ma, 6mj
+z|ofioalp'nDk|a|9aI, 9pf|unknown|unfamiliar, unconversant|S:9, 9a, 9p, 10
+!|sptp'cDk|a|6aI, 6pf|mobile, wireless|cell phone|L:7f||Zaliznyak: со́товый
+z|slu'yop|d||boringly|tediously
+z|braij'mEsljk|a|10aI, 10pf|Brazilian||L:11f
+z|sf'tla|f|G 5j;P 5j|net, netting|gauze, rack, butterfly-net, sweep-net|L:5j, 4pl, 6n
+z|mpcu'zla|f|G 7j;P 7j|snare, trap||L:7j, 6fl, 8n
+z|oasmf'estcp|n|G 10a;P 10a|inheritance|legacy|L:10a, 10, 10an
+z|pbsmf'epcaojf|n|G 12I;P 12I|inspection|inquiry, investigation|L:12I, 12k, 12In
+z|raiopdma'sjf|n|G 11I;P 11I|disagreement|difference of opinion, discord|L:11I, 11k, 11In
+z|vutbp'mla|f|G 8j;P 8j|T-Shirt|sport shirt, football-jersey|L:8j, 7pl, 9n
+z|iabD'tDk|a|6aI, 6pf|lost, forgotten||S:6, 6a, 6p, 7
+z|acaoda're|m|G 9a;P 9D|advance-guard|advanced guard, van, vanguard|L:9D, 9pc, 9an
+z|slumEqtu'ra|f|G 10D;P 10D|sculpture||L:10D, 10, 11n
+!|qrpsDqa'tEsI|vp:4ou'tEsI|8HsE, 8fzEsI|to wake up|awake, spill, get spilled|T:8msI, 8masE, 8mjsE||Zaliznyak: просы́паться
+z|lpsnpoa'ct|m|G 10a;P 10D|cosmonaut|astronaut, spaceman|L:10D, 10pc, 10an
+z|ofuep'boDk|a|8aI, 8pf|uncomfortable|awkward, inconvenient|S:7fo, 8a, 8p, 9
+z|jslmHya'tE|vi:6j'tE|8H, 8fzE|to exclude|except, rule out, eliminate, expel|T:8m, 8ma, 8mj
+z|bfsqplp'jtE|vi:qpbfsqplp'jtE|8H, 9zE|to worry|disquiet, perturb, disturb, trouble|T:9m, 9ma, 9mj
+z|fdj'qftsljk|a|9aI, 9pf|Egyptian||S:9, 9a, 9p, 10
+z|epdaea'tEsI|vp:4'eDcatEsI|7HsE, 7fzEsI|to guess|suspect, surmise, conjecture|T:7msI, 7masE, 7mjsE
+z|qphamf'tE|vp:hamf'tE|7H, 7fzE|to feel sorry|pity, be sorry, regret, spare, grudge|T:7m, 7ma, 7mj
+z|strp'kla|f|G 7j;P 7j|building|construction, building sit|L:7j, 5fl, 8n
+z|uef'rhjcatE|vi:3rha'tE|9H, 9fzE|to retain|hold, not let fast, hold back, keep|T:9m, 9ma, 9mj
+z|uejcj'tEsI|vp:4mI'tEsI|4mH'sE, 6zEsI|to be surprised||T:6msI, 6masE, 6mjsE
+z|ubfhef'ojf|n|G 9I;P 9I|belief||L:9I, 9k, 9In
+z|lpzna'r|m|G 7a;P 7D|nightmare||L:7D, 7pc, 7an
+z|stpmb|m|G 5a';P 5D'|post, pole|pillar, column|L:5D', 5p'c, 5a'n
+z|cj'ejnpstE|f|G 9j;N1|visibility|outward appearances, semblance|U:9j, 9j, 10H
+z|qpeca'm|m|G 7a;P 7D|basement, vault|cellar, lower half of the page|L:7D, 7pc, 7an
+z|cfsgmDk|a|5aI, 5pf;C 3fmf'f|merry, cheerful|happy, funny|S:2'sfm, 3fma', 2'sfmp, 2'sfmD
+z|hfst|m|G 2'sta;P 2'stD|gesture||L:2'stD, 2'stpc, 2'stan
+z|qpsyjta'tE|vp:syjta'tE|8H, 8fzE|to count|compute, consider, deem, find, think|T:8m, 8ma, 8mj
+z|pra'ohfcDk|a|8aI, 8pf|orange||S:8, 8a, 8p, 9
+z|qrjioaca'tE|vi:6'tE|6H', 6gzE|to admit||T:9m, 9ma, 9mj
+z|aulxjp'o|m|G 8a;P 8D|auction||L:8D, 8pc, 8an
+z|cpibuhef'ojf|n|G 11I;P 11I|excitation|excitement, agitation|L:11I, 11k, 11In
+z|oasflp'npf|n|G 9dp;P 8Df|insect||L:8Df, 8Dw, 8Dn
+z|ejssfrta'xjI|f|G 11j;P 11j|thesis|dissertation|L:11j, 11k, 12n
+z|artjmmf'rjI|f|G 10j;N1|artillery||U:10j, 10j, 10fk
+z|sta'tuI|f|G 6j;P 6j|statue||L:6j, 6k, 7n
+z|ptpbra'tE|vp:2bjra'tE|2bfru', 2bfrgzE|to take away|choose, select, pick out|T:7m, 6ma', 7mj
+z|spstacmf'ojf|n|G 11I;P 11I|composition|compiling, working out, drawing up|L:11I, 11k, 11In
+z|ba'bpyla|f|G 7j;P 7j|butterfly|bow-tie, dicky-tie|L:7j, 6fl, 8n
+z|rfif'rcoDk|a|8aI, 8pf|reserve||S:7fo, 8a, 8p, 9
+z|qamEtp'|n|N3|coat, topcoat||N4
+z|yf'tcfrp|num||four
+?|actpnatj'yfslj|w||automatically|independently
+z|bmji|prep||near, close to
+z|eradpxf'ooDk|a|10aI, 10pf|precious||S:9fo, 10a, 10p, 11
+z|lpocf'oxjI|f|G 9j;P 9j|convention||L:9j, 9k, 10n
+z|raod|m|G 2'oda;P 2'odj|class, rank||L:2'odj, 2'odpc, 2'odan
+z|pmf'oE|m|G 5I;P 5j|deer, reindeer||L:5j, 5fk, 5In
+?|qfyE|f|G 2'yj;P 2'yj|oven||L:2'yj, 3f'k, 3a'n
+z|jotfrEf'r|m|G 9a;P 9D|interior|interieur|L:9D, 9pc, 9an
+z|pbpktj'|vp:2wpej'tE|4eu', 4egzE|to go around|travel around, get around, evade|T:3zgm, 3zma', 3zmj'
+z|qfrfnfAf'ojf|n|G 11I;P 11I|transference|shift, displacement, dislocation, travel|L:11I, 11k, 11In
+z|jinf'oa|f|G 6D;P 6D|treason|treachery, faithlessness, betrayal|L:6D, 6, 7n
+?|rastcp'r|m|G 8a;P 8D|solution|mixture, liquid|L:8D, 8pc, 8an
+z|aoamj'tjl|m|G 9a;P 9j|analyst||L:9j, 9pc, 9an
+z|ra'epstoDk|a|8aI, 8pf|glad, joyous|joyful|S:2e, 4a, 5, 4D
+z|qrpepcp'mEstcjf|n|G 14I;P 14I|foodstuffs|rations, supply of provisions|L:14I, 14k, 14In
+z|qptp'npl|m|G 6la;P 6lj|descendant|offspring, progeny|L:6lj, 6lpc, 6lan
+z|sca'efboDk|a|8aI, 8pf|wedding, nuptial||S:7fo, 8a, 8p, 9
+z|lprqpratj'coDk|a|12aI, 12pf|corporative||S:11fo, 12a, 12p, 13
+z|Iyf'kla|f|G 6j;P 6j|cell, rifle-pit|foxhole|L:6j, 4fl, 7n
+z|tprpqj'tEsI|vi:qptprpqj'tEsI|5mH'sE, 4'qjzEsI|to hurry|be in a hurry, hasten|T:7msI, 7masE, 7mjsE
+z|copsj'tE|vi:2fstj'|3zu', 3'sjzE|to contribute|bring, make|T:6m, 6ma, 6mj
+z|qrjdpej'tEsI|vp|5hu'sE, 8zEsI|to prove useful|be of use|T:8msI, 8masE, 8mjsE
+z|oumfcp'k|a|5a'I, 7f|zero||L:5D'f
+z|qrI'tatEsI|vi:sqrI'tatEsI|4yusE, 4yfzEsI|to hide|conceal oneself|T:6msI, 6masE, 6mjsE
+z|nu'wa|f|G 4j;P 4j|fly||L:4j, 2w, 5n
+z|aFrperp'n|m|G 9a;P 9D|airfield|aerodrome, airdrome|L:9D, 9pc, 9an
+z|qma'opcDk|a|7aI, 7pf|systematic|planned, planning|S:7, 7a, 7p, 8
+z|jtp'dpcDk|a|7aI, 7pf|total|concluding, final|S:7, 7a, 7p, 8
+z|amEI'os|m|G 7a;P 7D|alliance, union||L:7D, 7pc, 7an
+z|iabastp'cla|f|G 10j;P 10j|strike||L:10j, 9pl, 11n
+?|op'ta|f|G 4D;P 4D|note||L:4D, 2t, 5n
+z|qpbmadpearj'tE|vp:bmadpearj'tE|10H', 12zE|to thank||T:12m, 12ma, 12mj
+z|F'lstrfooDk|a|9aI, 9pf|special|extraordinary, urgent, emergency|S:8, 9a, 9p, 10
+z|pbBIcmI'tE|vi:5j'tE|8H, 8fzE|to declare||T:8m, 8ma, 8mj
+z|lpltf'kmE|m|G 8I;P 8j|cocktail||L:8j, 8fk, 8In
+z|sprca'tE|vp:srDca'tE|4u', 4gzE|to tear away|tear down, tear off, pick, pluck, vent|T:6m, 5ma', 6mj
+?|bpmj't|vi||to sore
+z|spbmHea'tE|vi:5stj'|8H, 8fzE|to observe|keep, honor, follow|T:8m, 8ma, 8mj

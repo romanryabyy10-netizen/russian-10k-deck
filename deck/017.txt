@@ -1,0 +1,100 @@
+z|iaAjAa'tE|vi:4tj'tE|7H, 7fzE|to protect||T:7m, 7ma, 7mj
+?|yfstE|vp:syjta'tE|ytu, ytgzE|to honour|regard, respect|T:ygm, yma, ymj
+z|irj'tfmE|m|G 7I;P 7j|audience||L:7j, 7fk, 7In
+?|sta'cla|f|G 6j;P 6j|rate, salary|bet, stakes|L:6j, 5pl, 7n
+z|spnof'ojf|n|G 8I;P 8I|doubt||L:8I, 8k, 8In
+z|epstu'qoDk|a|8aI, 8pf|accessible|easy of access, available, open|S:7fo, 8a, 8p, 9
+z|qrjbD'tE|vp:5ca'tE|4u'eu, 4u'efzE|to arrive||T:3'bDm, 5ma', 6mj
+z|bfmpru'ssljk|a|10aI, 10pf|Byelorussian||S:10, 10a, 10p, 11
+z|bfrf'yE|vi:sbfrf'yE|4du', 4hgzE|to conserve|save, care|T:3gd, 4dma', 4dmj'
+z|bf'eoDk|a|5aI, 5pf;C 2eof'f|poor||S:4fo, 2eoa', 5p, 6
+?|ioatE|f|G 3'tj;N1|nobility|noble people|U:3'tj, 3'tj, 3'tEH
+z|spbjra'tE|vi:3ra'tE|7H, 7fzE|to gather|collect, convoke, assemble, equip|T:7m, 7ma, 7mj
+z|pqrfefmj'tE|vp:7I'tE|7H', 9zE|to define|determine|T:9m, 9ma, 9mj
+z|j'oejk|m|G 5I;P 5j|indium||L:5j, 5fc, 5In
+z|ygroDk|a|4aI, 4pf|black||S:3fo, yfroa', yfrop', yfroD'
+z|f'iejtE|vi:qpf'iejtE|3hu, 5zE|to go|ride, drive|T:5m, 5ma, 5mj
+z|rfdjstra'xjI|f|G 11j;P 11j|registration||L:11j, 11k, 12n
+z|mabpratp'rjI|f|G 11j;P 11j|laboratory||L:11j, 11k, 12n
+z|qjmp't|m|G 6a;P 6D|pilot||L:6D, 6pc, 6an
+z|scf'hjk|a|5aI, 5ff|fresh, latest||S:3h, 3ha', 3hp', 3hj'
+z|qpmlp'cojl|m|G 10a;P 10j|colonel||L:10j, 10pc, 10an
+?|yf'stop|w||honestly, fairly|frankly
+z|drueE|f|P 3'ej|breast, chest|bosom, bust, front, shirt-front|L:3'ej, 4f'k
+z|ejoa'np|n|N3|dynamo||N4
+z|cp'sfnE|num||eight, 8
+z|rflma'na|f|G 7D;P 7D|publicity|advertising, advertisement|L:7D, 7, 8n
+z|Flra'o|m|G 6a;P 6D|screen, shield||L:6D, 6pc, 6an
+z|cpe|m|G 2'ea;P 2'eD|waters|medicinal waters, watering-place, spa|L:2'eD, 2'epc, 2'ean
+z|tIhfmp'|d||hardly
+z|ptla'i|m|G 6a;P 6D|refusal|repudiation, rejection, nonsuit, natural|L:6D, 6pc, 6an
+z|sxfoa'rjk|m|G 8I;P 8j|script|screenplay, scenario|L:8j, 8fc, 8In
+z|sla'ila|f|G 6j;P 6j|tale, fairy tale|story|L:6j, 5pl, 7n
+z|sef'mla|f|G 6j;P 6j|transaction|deal, bargain|L:6j, 5pl, 7n
+z|lpstH'n|m|G 7a;P 7D|costume, dress|suit|L:7D, 7pc, 7an
+z|spieaca'tE|vi:5'tE|5H', 5gzE|to create|found, originate, set up, establish|T:8m, 8ma, 8mj
+z|pxfoj'tE|vp:3'ojcatE|4H', 3'ojzE|to fix the price|state the value, value, estimate|T:6m, 6ma, 6mj
+z|pdraojyf'ojf|n|G 11I;P 11I|limitation|restriction|L:11I, 11k, 11In
+z|tp'mstDk|a|6aI, 6pf;C 4Af|thick, heavy|stout, fat, corpulent|S:2mst, 2msta', 6p, 7
+z|sbp'roaI|f||combined team|the national team
+?|lpostaotj'o|m|G Кpostaotj'oa;P Кpostaotj'oD|Constantine|Konstantin|L:Кpostaotj'oD, Кpostaotj'opc, Кpostaotj'oan
+z|qrjrp'eoDk|a|8aI, 8pf|natural, born|inborn, innate|L:9f
+z|vjdu'ra|f|G 6D;P 6D|figure|picture-card, face-card, court-card|L:6D, 6, 7n
+?|qpyfnu'-tp|w||for some reason
+z|bjtE|vi:qpbj'tE|bEH, bEgzE|to beat|hit, strike, to chime, to clap|T:2m, 2'ma, 2'mj
+z|zu'tla|f|G 5j;P 5j|joke, jet|trick, prank, jest, farce|L:5j, 4pl, 6n
+z|eplaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to prove|demonstrate|T:7m, 7ma, 7mj
+z|ula'i|m|G 5a;P 5D|decree, edict|ukase|L:5D, 5pc, 5an
+z|lpostru'lxjI|f|G 11j;P 11j|construction|design, structure|L:11j, 11k, 12n
+z|rassna'trjcatE|vi:5ptrf'tE|12H, 12fzE|to examine|consider|T:12m, 12ma, 12mj
+z|sunf'tE|vp:unf'tE|5H, 5fzE|to be able|manage, succeed|T:5m, 5ma, 5mj
+z|qpsma'tE|vp:3Dma'tE|2zmH', 2zmgzE|to send|dispatch|T:6m, 6ma, 6mj
+z|oD'ofzojk|a|7II, 7ff|present|present-day|S:7I, 7f, 8
+z|qpdp'ea|f|G 6D;P 6D|weather||L:6D, 6, 7n
+z|ptsta'cla|f|G 8j;P 8j|dismissal|discharge, resignation, retirement|L:8j, 7pl, 9n
+z|sf'ltpr|m|G 7a;P 2ltpra'|sector|department|L:2ltpra', 2ltprp'c, 2ltpra'n
+z|fstf'stcfooDk|a|11aI, 11pf|natural||S:10fo, 11a, 11p, 12
+z|qma'tEf|n|G 6I;P 6I|dress, gown|clothes, clothing|L:6I, 7c, 6In
+z|qpstuqa'tE|vi:6j'tE|8H, 8fzE|to act|behave, enter, join, matriculate, enroll|T:8m, 8ma, 8mj
+z|u'hjo|m|G 5a;P 5D|supper||L:5D, 5pc, 5an
+z|ofiacj'sjnpstE|f|G 13j;N1|independence|sovereignty|U:13j, 13j, 14H
+z|oapbprp't|d||inside out|back to front, the wrong way
+z|cof|prep||out of, outside
+?|sfcfrp|w||North
+z|sBfie|m|G 3'iea;P 3'ieD|congress|conference, convention, arrival, descent|L:3'ieD, 3'iepc, 3'iean
+z|turf'xljk|a|7aI, 7pf|Turkish||S:7, 7a, 7p, 8
+z|ej'ljk|a|4aI, 4pf|wild, barbarous|savage, shy, unsociable, strange, queer|S:2l, 2la', 4p, 5
+z|cfsoa'|f|G 4D';P cgsoD|spring|springtime|L:cgsoD, cgsfo, cgsoan
+z|lrjya'tE|vi:3'loutE|4u', 4j'zE|to shout||T:6m, 6ma, 6mj
+z|iacfef'ojf|n|G 9I;P 9I|institution|establishment, custom, habit|L:9I, 9k, 9In
+z|lmassj'yfsljk|a|11aI, 11pf|classic||L:12f
+z|qfrspoa'h|m|G 9a;P 9j|character|personage|L:9j, 9fk, 9an
+z|efrha'tEsI|vi:qpefrha'tEsI|4u'sE, 2'rhjzEsI|to keep|keep oneself|T:6msI, 6masE, 6mjsE
+?|oau'yop|w||scientifically
+z|ofepsta'tpyoDk|a|12aI, 12pf|insufficient|inadequate, scanty|S:11fo, 12a, 12p, 13
+z|uyj'tE|vi:cD'uyjtE|2u', u'yjzE|to study|learn, teach, instruct, drill|T:4m, 4ma, 4mj
+z|hfmfiopeprp'hoDk|a|14aI, 14pf|railway|railroad|L:15f
+z|qpdpcprj'tE|vp:dpcprj'tE|7H', 9zE|to have a talk|talk|T:9m, 9ma, 9mj
+z|spp'bAfstcp|n|G 10a;P 10a|association|community|L:10a, 10, 10an
+z|iabj'tE|vp:4ca'tE|3EH', 3EgzE|to beat|score, make a goal|T:5m, 5ma, 5mj
+?|iawpej'tE|vi:2ktj'|4hu', 4'ejzE|to go in|call in at, drop in, pop in, sun sets|T:7m, 7ma, 7mj
+z|sta'ejI|f|G 6j;P 6j|stage||L:6j, 6k, 7n
+z|qpofef'mEojl|m|G 12a;P 12j|Monday||L:12j, 12pc, 12an
+z|altj'copstE|f|G 10j;P 10j|activity||L:10j, 10fk, 10In
+z|trf'bpcatEsI|vi:qptrf'bpcatEsI|5uHsE, 5ufzEsI|to need|require, take|T:8msI, 8masE, 8mjsE
+z|arf'st|m|G 6a;P 6D|arrest|sequestration, seizure, attachment|L:6D, 6pc, 6an
+z|eru'hba|f|G 6D;P 6D|friendship|amity|L:6D, 3hb, 7n
+z|qpmjxf'ksljk|a|10aI, 10pf|police|policeman, police-officer|L:11f
+z|ta'koDk|a|5aI, 5pf|secret, covert|veiled, clandestine|S:3fo, 5a, 5p, 6
+z|lrj'tjla|f|G 7j;P 7j|criticism|critique|L:7j, 7, 8n
+z|zlp'mEoDk|a|7aI, 7pf|school|scholastic|S:5fo, 7a, 7p, 8
+z|iabra'tE|vp:3jra'tE|3fru', 3frgzE|to pick up|collect|T:6m, 5ma', 6mj
+?|uh|m|G 2a';P 2j'|grass snake||L:2j', 2f'k, 2a'n
+z|cstuqj'tE|vp:5a'tE|5mH', 4'qjzE|to enter|march, join, start|T:7m, 7ma, 7mj
+z|muoa'|f|G 3D';P 2'oD|moon||L:2'oD, 3, 2'oan
+z|sqprtsnf'o|m|G 10a;P 10D|sportsman||L:10D, 10pc, 10an
+z|oanop'dp|d||way more
+z|prdaojipca'tE|vp:8'cDcatE|7u'H, 7u'fzE|to organize||T:11m, 11ma, 11mj
+z|ioayj'tfmEop|d||considerably|significantly
+z|joejcjeua'mEoDk|a|13aI, 13pf|individual||L:14f
+z|iaktj'|vp:2wpej'tE|3eu', 3egzE|to go in|call in at, drop in, pop in|T:2zgm, 2zma', 2zmj'

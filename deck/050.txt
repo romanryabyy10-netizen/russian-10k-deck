@@ -1,0 +1,100 @@
+z|wpmm|m|G 2'mma;P 2'mmD|hall, lobby||L:2'mmD, 2'mmpc, 2'mman
+?|tfst-sjstf'na|f|G 12D;P 12D|test-system||L:12D, 12, 13n
+z|cD'strfmjtE|vp:strfmI'tE|8H, 9zE|to fire|shoot|T:9m, 9ma, 9mj
+?|cjea'tE|vi:qpcjea'tE||to see||T:5m, 5ma, 5mj
+z|pqf'la|f|G 5j;P 5j|guardianship|wardship, tutelage, trusteeship|L:5j, 5, 6n
+z|qartjia'osljk|a|11aI, 11pf|Partisan||S:11, 11a, 11p, 12
+z|uqpnjoa'tE|vi:4Iou'tE|8H, 8fzE|to mention||T:8m, 8ma, 8mj
+z|sjncpmj'yfsljk|a|12aI, 12pf|symbolic|symbolistic|S:12, 12a, 12p, 13
+z|qp'emjooDk|a|8aI, 8pf|authentic|genuine, original, true, real|S:7fo, 8a, 8p, 9
+z|uqpnjoa'ojf|n|G 10I;P 10I|mention|mentioning, allusion|L:10I, 10k, 10In
+z|ustp'kyjcpstE|f|G 12j;N1|steadiness|firmness, stability|U:12j, 12j, 13H
+z|lposfrcatj'coDk|a|13aI, 13pf;C 13ff|conservative||S:12fo, 13a, 13p, 14
+z|ea'cojk|a|2coaI, 2copk|old, ancient|bygone, long-standing, of long standing|L:2cojf
+?|iabrp'zfooDk|a|10aI, 10pf|derelict|neglected, deserted|S:9, 9a, 9p, 9D
+z|la'tfr|m|G 6a;P 2tfra'|boat||L:2tfra', 2tfrp'c, 2tfra'n
+z|lpostrultj'coDk|a|13aI, 13pf|constructive||S:12fo, 13a, 13p, 14
+z|pstprp'hoDk|a|9aI, 9pf|careful|cautious, wary, prudent|S:8fo, 9a, 9p, 10
+z|zfrstE|f|G 2'rstj;N1|hair, wool|woollen cloth, worsted|U:2'rstj, 2'rstj, 2'rstEH
+z|eru'hoDk|a|6aI, 6pf|friendly|amicable, unanimous, harmonious|S:5fo, 3hoa', 6p, 7
+z|sqp'roDk|a|6aI, 6pf|questionable|disputable, debatable, arguable, moot|S:5fo, 6a, 6p, 7
+z|pslp'mpl|m|G 6la;P 6lj|splinter|fragment, sliver, shiver|L:6lj, 6lpc, 6lan
+z|jipbraha'tE|vi:6ij'tE|9H, 9fzE|to depict|picture, portray, represent, imitate|T:9m, 9ma, 9mj
+z|trfudp'mEojl|m|G 12a;P 12j|triangle||L:12j, 12pc, 12an
+z|I'wta|f|G 4D;P 4D|yacht||L:4D, Iwt, 5n
+z|cfsf'mEf|n|G 7I;P 7I|merriment, mirth|gaiety, merry-making|L:7I, 6jk, 7In
+s|ra'bstcp|n|G 7a;P 7a|slavery|servitude, bondage, thraldom|L:7a, 2bstc, 7an
+z|cfrpI'toDk|a|8aI, 8pf|probable, likely||S:7fo, 8a, 8p, 9
+z|spdmaspca'ojf|n|G 12I;P 12I|concord|agreement, congruence|L:12I, 12k, 12In
+?|qpecp'eoDk|a|8aI, 8pf|submarine|underwater|S:7fo, 8a, 8p, 9
+z|stflmI'ooDk|a|9aI, 9pf|glass||S:8fo, 9a, 9p, 10
+z|xfoiu'ra|f|G 7D;N1|censorship||U:7D, 7f, 7pk
+?|qrp'nDsfm|m|G 7ma;P 7mD|trade, business||L:7mD, 7mpc, 7man
+?|ptwp'e|m|G 6a;P 6D|departure|sailing, withdrawal, retirement|L:6D, 6pc, 6an
+?|drae|m|G 3'ea;N1|hail, torrent|shower, volley|U:3'ea, 3'eu, 3'epn
+z|unf'oEzjtEsI|vp:3oEza'tEsI|7usE, 8zEsI|to reduce|diminish, lower, fall|T:8msI, 8masE, 8mjsE
+z|maep'oE|f|G 6j;P 6j|palm||L:6j, 6fk, 6In
+?|Hdp-ia'qaeoDk|a|11aI, 11pf|south-west||S:H`dp-ia'qaefo, H`dp-ia'qaeoa, H`dp-ia'qaeop, H`dp-ia'qaeoD
+z|barp'o|m|G 6a;P 6D|baron||L:6D, 6pc, 6an
+z|naravp'o|m|G 8a;P 8D|marathon||L:8D, 8pc, 8an
+?|epmphj'tE|vp:2lma'eDcatE|5u', 4'hjzE|to report||T:7m, 7ma, 7mj
+z|nuojxjqamjtf't|m|G 14a;P 14D|municipality||L:14D, 14pc, 14an
+z|bamlp'o|m|G 7a;P 7D|balcony||L:7D, 7pc, 7an
+z|rfijef'oxjI|f|G 10j;P 10j|residence||L:10j, 10k, 11n
+z|qracpsu'ejf|n|G 10I;P 10I|justice||L:10I, 10k, 10In
+z|ofcpinp'hopstE|f|G 13j;P 13j|impossibility||L:13j, 13fk, 13In
+z|dp'oAjl|m|G 7a;P 7j|racer, rafter||L:7j, 7pc, 7an
+z|taoxfca'mEoDk|a|11aI, 11pf|dancing, dance||S:9fo, 11a, 11p, 12
+z|ptqra'cla|f|G 8j;P 8j|sending off|forwarding, dispatch, shipping|L:8j, 7pl, 9n
+z|qrpcamj'tEsI|vp:5'mjcatEsI|6H'sE, 5'mjzEsI|to fail||T:8msI, 8masE, 8mjsE
+z|uqracmI'HAjk|m||manager, steward
+z|vraoxu'isljk|m||French
+z|ecfoa'exatE|num||twelve
+z|soaru'hj|d||outside
+?|slprfk|w||rather, sooner
+z|dprpha'ojo|m|G 10a;P 8f|townsman|town-dweller, city-dweller|L:8f, 8, 8an
+z|sqrI'tatE|vp:qrI'tatE|5yu, 5yfzE|to hide|conceal|T:7m, 7ma, 7mj
+z|spsrfeptp'yjtEsI|vp:8a'yjcatEsI|11usE, 12zEsI|to concentrate|focus|T:12msI, 12masE, 12mjsE
+z|eubmE|m|G 2'bmI;P 2'bmj|take, double|reserves|L:2'bmj, 2'bmfk, 2'bmIn
+z|zjla'roDk|a|7aI, 7pf|chic, smart|fancy, fine, splendid, grand|S:6fo, 7a, 7p, 8
+z|ptracmf'ojf|n|G 10I;P 10I|poisoning||L:10I, 10k, 10In
+z|psuhea'tE|vi:3ej'tE|7H, 7fzE|to condemn|blame, censure, convict|T:7m, 7ma, 7mj
+z|iera'cDk|a|6aI, 6pf;C 6ff|sensible||S:4c, 6a, 6p, 7
+z|vmaod|m|G 3'oda;P 3'odj|flank, wing||L:3'odj, 3'odpc, 3'odan
+z|wrjstja'ostcp|n|G 12a;P 12a|Christianity||L:12a, 12, 12an
+?|camj'tE|vi:qpcamj'tE|3H', 2'mjzE|to bring down|get out, leave, pile, stack, lay, heap|T:5m, 5ma, 5mj
+?|wuep'k|a|3a'I, 5f;C 3f'f|lean, thin|skinny, emaciated|S:3, 3a', 2'ep, 3D'
+?|uqpnjoatEsI|vi|7HsE, 7fzEsI|to be mentioned||T:7msI, 7masE, 7mjsE
+z|baraba'o|m|G 8a;P 8D|drum, barrel||L:8D, 8pc, 8an
+z|dp'rla|f|G 5j;P 5j|hill, hillock|steep climb, cabinet|L:5j, 4pl, 6n
+z|vuoea'nfot|m|G 10a;P 10D|foundation, base||L:10D, 10pc, 10an
+z|ra'na|f|G 4D;P 4D|frame, chassis|carriage|L:4D, 2n, 5n
+z|qfsoE|f|G 2'soj;P 2'soj|canto||L:2'soj, 2'sofk, 2'soIn
+z|brasmf't|m|G 8a;P 8D|bracelet, bangle||L:8D, 8pc, 8an
+z|npzf'oojl|m|G 9a;P 9j|swindler|fraudster|L:9j, 9pc, 9an
+z|H'bla|f|G 4j;P 4j|skirt||L:4j, 3pl, 5n
+z|lpotf'kofr|m|G 10a;P 10D|container||L:10D, 10pc, 10an
+z|njou'czjk|a|7aI, 7ff|past, last||S:7, 7a, 7f, 8
+z|npopdra'vjI|f|G 10j;P 10j|monograph||L:10j, 10k, 11n
+z|pqpiea'tE|vp:2a'ieDcatE|7H, 7fzE|to be late|be overdue|T:7m, 7ma, 7mj
+z|cDhjca'ojf|n|G 9I;P 9I|survival||L:9I, 9k, 9In
+z|qrfea'tfmE|m|G 9I;P 9j|traitor|betrayer|L:9j, 9fk, 9In
+z|qpraij'tE|vp:4ha'tE|4hu', 7zE|to strike|engage, hit, startle, stagger, affect|T:7m, 7ma, 7mj
+z|hj'tfmEstcp|n|G 10a;P 10a|residence, stay|sojourn|L:10a, 10, 10an
+z|oaru'hoDk|a|7aI, 7pf|external|outward, ostensible, affected|L:8f
+z|arnIoj'o|m|G 8a;P 4'of|Armenian||L:4'of, 4'o, 4'oan
+z|qpeacmI'HAjk|a|10aI, 10ff|overwhelming|overpowering|S:10, 10a, 10f, 11
+z|swp'estcp|n|G 8a;P 8a|similarity|likeness, resemblance|L:8a, 3estc, 8an
+z|jostru'ltpr|m|G 11a;P 11D|instructor||L:11D, 11pc, 11an
+z|dpsuea'rE|m|G 8I;P 8j|sovereign|Your Majesty, Sire|L:8j, 8fk, 8In
+z|ofou'hoDk|a|7aI, 7pf|unnecessary|needless, useless|S:6fo, 7a, 7p, 8
+z|epdoa'tE|vp:3poI'tE|3poH', 3p'ojzE|to catch up|overtake, come up, run down, overhaul|T:6m, 5ma', 6mj
+z|urp'e|m|G 5a;P 5D|freak, monster|monstrosity, ugly person, fright|L:5D, 5pc, 5an
+z|op'dptE|m|G 4tI;P 4tj|nail|finger-nail, thumb-nail, toe-nail|L:4tj, 2dtf'k, 2dtI'n
+z|josqf'lxjI|f|G 9j;P 9j|inspection||L:9j, 9k, 10n
+z|Ilu'tsljk|a|7aI, 7pf|Yakut||S:7, 7a, 7p, 8
+z|dma'eljk|a|6aI, 6pf;C 4hf|smooth, sleek|well-nourished, plain, unfigured|S:5pl, 3ela', 6p, 7
+z|uslprf'ojf|n|G 9I;P 9I|acceleration|speeding-up|L:9I, 9k, 9In
+z|ora'cstcfooDk|a|11aI, 11pf|moral||S:10fo, 11a, 11p, 12
+z|qrflraAa'tE|vi:6tj'tE|9H, 9fzE|to stop|cease, discontinue, put an end|T:9m, 9ma, 9mj
+z|drpia'|f|G 4D';P 3'iD|thunderstorm|terror|L:3'iD, 4, 3'ian

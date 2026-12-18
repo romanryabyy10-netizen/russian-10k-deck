@@ -1,0 +1,100 @@
+z|nftammu'rd|m|G 10a;P 10j|metallurgist||L:10j, 10pc, 10an
+z|cD'brpsjtE|vp:2bra'sDcatE|6zu, 8zE|to throw out|reject, discard|T:8m, 8ma, 8mj
+z|npmf'luma|f|G 8D;P 8D|molecule||L:8D, 8, 9n
+z|qustpta'|f|G 6D';P 5'tD|emptiness, void|futility, frivolousness, vacuum|L:5'tD, 5't, 5'tan
+z|sppbrahf'ojf|n|G 11I;P 11I|consideration|understanding, reason|L:11I, 11k, 11In
+z|lpsou'tEsI|vp:lasa'tEsI|6sE, 4gzEsI|to touch|concern, apply|T:6msI, 6masE, 6mjsE
+z|dustp'k|a|4a'I, 6f|thick, dense|rich, deep|S:4, 4a', 2'stp, 2'stD
+z|ra'ojtE|vi:qpra'ojtE|4H, 5zE|to injure||T:5m, 5ma, 5mj
+z|smphj'tE|vp:slma'eDcatE|4u', 3'hjzE|to fold|stack, add|T:6m, 6ma, 6mj
+z|qf'ojf|n|G 5I;P 5I|singing, song|pipe, crowing|L:5I, 5k, 5In
+z|ialmHya'tE|vi:6j'tE|8H, 8fzE|to conclude|infer, close, wind up, contract, make|T:8m, 8ma, 8mj
+z|lu'ipc|m|G 6a;P 2ipca'|basket, body||L:2ipca', 2ipcp'c, 2ipca'n
+z|qfrfstrp'kla|f|G 11j;P 11j|rebuilding|reconstruction, reorientation|L:11j, 9fl, 12n
+z|df'rxpd|m|G 7a;P 7j|duke||L:7j, 7pc, 7an
+z|assanbmf'I|f|G 9j;P 9j|assembly||L:9j, 9k, 10n
+z|ciops|m|G 4'sa;P 4'sD|payment, fee|due|L:4'sD, 4'spc, 4'san
+z|mfla'rstcfooDk|a|12aI, 12pf|medicinal|officinal|S:11fo, 12a, 12p, 13
+z|prjfotj'rpcaooDk|a|14aI, 14pf|competent|knowledgeable|S:13, 14a, 14p, 15
+?|iaqjslj|f|G 4'spl|notes, memoirs|transactions|L:4'slj, 4'spl, 4'slan
+z|laijop'|n|N3|casino|gambling-house|N4
+z|iapeop'|d||at the same time
+z|oaqrInu'H|d||Directly
+?|qpea'mEzf|w||somewhat|a little, as far as possible, away
+z|ra'ofoDk|m|G 6pdp;P 7f|injured man|casualty, wounded man, casualties|L:7f, 7w, 7n
+z|nf'sIyoDk|a|7aI, 7pf|monthly||S:6fo, 7a, 7p, 8
+?|qfrcpoaya'mEop|w||originally
+z|bfsqplp'kstcp|n|G 12a;N1|anxiety, concern|uneasiness, nervousness, agitation|U:12a, 12u, 13n
+z|iadru'ila|f|G 8j;P 8j|loading|employment of machine, charging|L:8j, 7pl, 9n
+z|lu'qpm|m|G 6a;P 2qpma'|cupola, dome|big top|L:2qpma', 2qpmp'c, 2qpma'n
+z|ofcf'roDk|a|7aI, 7pf|incorrect|unfaithful, faithless, disloyal, false|S:6fo, 4roa', 7p, 8
+z|spmpcf'k|m|G 5EI';P 5Ej'|nightingale||L:5Ej', 5Ef'c, 5EI'n
+z|ofep'mdp|d||not long
+z|tfnatj'yfsljk|a|11aI, 11pf|subject|thematic|S:11, 11a, 11p, 12
+z|njdra'xjI|f|G 8j;P 8j|migration||L:8j, 8k, 9n
+z|lumEt|m|G 2'mEta;P 2'mEtD|cult, worship||L:2'mEtD, 2'mEtpc, 2'mEtan
+z|ofqrjI'topstE|f|G 12j;P 12j|trouble|nuisance, annoyance, unpleasantness|L:12j, 12fk, 12In
+z|ofspcfrzfoopmf'tojk|a|17II, 17ff|under age, minor||L:18f
+z|drpn|m|G 3'na;P 3'nD|thunder||L:3'nD, 4p'c, 4a'n
+z|sj'otfi|m|G 7a;P 7D|synthesis||L:7D, 7pc, 7an
+z|ha'hea|f|G 5D;N1|thirst, craving||U:5D, 5f, 5pk
+z|bara'l|m|G 6a;P 6j|barrack, hut||L:6j, 6pc, 6an
+z|lcaera't|m|G 8a;P 8D|square||L:8D, 8pc, 8an
+z|ya'kla|f|G 5j;P 5j|gull, mew||L:5j, 3fl, 6n
+z|zanqa'oslpf|n|G 10dp;N1|champagne, fizz||U:10dp, 10nu, 9jn
+?|ta'l-talj|w||really
+z|lrD'zla|f|G 6j;P 6j|lid, cover||L:6j, 5fl, 7n
+z|laioa'|f|G 4D';P 4D'|exchequer|treasury, the State, money|L:4D', 4, 6n
+z|qra'cIAjk|a|7aI, 7ff|ruling||S:7, 7a, 7f, 8
+s|la'erD|pl||personnel, cadre
+z|bfsqpmf'ioDk|a|10aI, 10pf|useless|unavailing, vain|S:9fo, 10a, 10p, 11
+z|yao|m|G 2'oa;P 3D'|vat, tub|tun|L:3D', 3p'c, 3a'n
+z|op'hla|f|G 5j;P 5j|leg, stem|stalk|L:5j, 4fl, 6n
+z|plluqa'xjI|f|G 9j;P 9j|occupation||L:9j, 9k, 10n
+z|qmp'slpstE|f|G 9j;P 9j|flatness, plane|platitude, commonplace remark|L:9j, 3slpstf'k, 3slpstI'n
+z|qrfeqpytf'ojf|n|G 12I;P 12I|preference|predilection|L:12I, 12k, 12In
+z|slaia'tEsI|vp:3'iDcatEsI|3hu'sE, 3'hfzEsI|to affect|tell, report oneself|T:6msI, 6masE, 6mjsE
+z|rpk|m|G 2'I;P 2j'|swarm||L:2j', 2gc, 2I'n
+z|unf'oEzjtE|vp:3oEza'tE|7u, 8zE|to diminish|decrease, lessen, reduce, abate|T:8m, 8ma, 8mj
+z|saep'cDk|a|6aI, 6pf|garden|cultivated|S:6, 6a, 6p, 7
+z|qubmjlpca'tE|vi:pqubmjlpca'tE|6u'H, 6u'fzE|to publish||T:10m, 10ma, 10mj
+z|qfrfmp'n|m|G 8a;P 8D|break, breaking|fracture, sudden change, crisis|L:8D, 8pc, 8an
+z|sfrtjvjla't|m|G 11a;P 11D|certificate||L:11D, 11pc, 11an
+z|vazj'in|m|G 7a;P 7D|fascism||L:7D, 7pc, 7an
+z|qpsqa'tE|vp|4mH', 4j'zE|to have a nap|sleep|T:6m, 5ma', 6mj
+z|cruyj'tE|vp:4a'tE|4u', 6zE|to hand|deliver, present, entrust|T:6m, 6ma, 6mj
+z|npzf'oojyfstcp|n|G 13a;P 13a|swindle, fraud|cheating|L:13a, 13, 13an
+z|ptcratj'tfmEoDk|a|13aI, 13pf|disgusting|detestable, abominable, repulsive|S:11fo, 13a, 13p, 14
+?|mjof'kla|f|G 7j;P 7j|line, ruler|rule, brake, break, large wagonette|L:7j, 5fl, 8n
+z|eaoE|f|G 2'oj;P 2'oj|tribute|contribution|L:2'oj, 2'ofk, 2'oIn
+z|bptj'opl|m|G 6la;P 6lj|boot, shoe||L:6lj, 8, 6lan
+z|qrI'tatE|vi:sqrI'tatE|4yu, 4yfzE|to hide|conceal|T:6m, 6ma, 6mj
+z|joeustrja'mEoDk|a|13aI, 13pf|industrial||S:11fo, 13a, 13p, 14
+z|qpt|m|G 2'ta;P 3D'|sweat|perspiration|L:3D', 3p'c, 3a'n
+z|rfmEs|m|G 2'mEsa;P 2'mEsD|rail, rails|metals|L:2'mEsD, 2'mEspc, 2'mEsan
+z|csqpnpda'tfmEoDk|a|14aI, 14pf|auxiliary|subsidiary|S:12fo, 14a, 14p, 15
+z|qfyf'oEf|n|G 7I;P 7I|cookie||L:7I, 6jk, 7In
+z|aqtf'la|f|G 6j;P 6j|pharmacy|drug-store|L:6j, 6, 7n
+z|sp'oI|m|G 4j;P 4j|sleepyhead|drowsy-head, dormouse|L:4j, 2oE, 5n
+z|rairfza'tE|vi:6j'tE|8H, 8fzE|to allow|permit, authorize, resolve, settle|T:8m, 8ma, 8mj
+z|qrfea'tE|vp:5ca'tE|6n, 6zE|to betray|hand over|T:6m, 5ma', 6mj
+z|lmastE|vi:qpmphj'tE|3eu', 3egzE|to lay|put, place|T:3m, 3ma, 3mj
+z|qrjouej'tfmEoDk|a|13aI, 13pf|compulsory|forced, positive|S:11fo, 13a, 13p, 14
+s|za'wnatD|pl|N2;G 7|chess, chess-men||L:8, 7, 7an
+z|ctprj'yoDk|a|8aI, 8pf|second|secondary|S:7fo, 8a, 8p, 9
+z|mpna'tE|vi:smpna'tE|5H, 5fzE|to break|fracture, quarry|T:5m, 5ma, 5mj
+z|qrp'icjAf|n|G 8a;P 8a|nickname|sobriquet|L:8a, 8, 8an
+z|wrpoj'yfsljk|a|10aI, 10pf|chronic||L:11f
+z|qrjmphj'tE|vp:3lma'eDcatE|6u', 5'hjzE|to put|invest, spend|T:8m, 8ma, 8mj
+z|nra'yoDk|a|6aI, 6pf;C 3yof'f|gloomy, sombre|dark, dismal, dreary|S:5fo, 3yoa', 6p, 7
+s|qpsrfej'|d||in the middle
+z|oD'oyf|d||nowadays
+z|pejoa'lpcp|d||equally
+z|trj'heD|d||three times|thrice
+?|luea'-mjbp|w||somewhere|anywhere
+z|nadj'yfsljk|a|9aI, 9pf|magic, magical||S:9, 9a, 9p, 10
+z|tprdpca'tE|vi|4u'H, 4u'fzE|to deal|trade, sell, be engaged in commerce|T:8m, 8ma, 8mj
+z|raieraha'tE|vi:7j'tE|9H, 9fzE|to annoy||T:9m, 9ma, 9mj
+z|smfitE|vp:4a'tE|3'iu, 3'ifzE|to dismount|get out, get off, alight|T:4, 3'ima, 3'imj
+z|oaxj'st|m|G 7a;P 7D|Nazi||L:7D, 7pc, 7an
+z|ialrD'tEsI|vp:5ca'tEsI|4p'HsE, 4p'fzEsI|to close||T:6msI, 6masE, 6mjsE

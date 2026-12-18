@@ -1,0 +1,100 @@
+z|bf'estcjf|n|G 8I;P 8I|calamity|disaster, distress|L:8I, 8k, 8In
+z|ptoD'of|d||henceforth|henceforward, from now on
+z|iaqp'mojtE|vp:4moI'tE|7H, 8zE|to fill|pack|T:8m, 8ma, 8mj
+z|nptjca'xjI|f|G 9j;P 9j|motivation||L:9j, 9k, 10n
+z|spsf'ela|f|G 7j;P 7j|neighbour||L:7j, 6pl, 8n
+z|qrpyE|d||away, off
+z|namf'kzjk|a|7aI, 7ff|the least|the slightest|L:8f
+z|pepbrf'ojf|n|G 9I;P 9I|approval||L:9I, 9k, 9In
+?|qrfemp'd|m|G 8a;P 8j|pretext, excuse|preposition|L:8j, 8pc, 8an
+z|rfqrf'ssjI|f|G 9j;P 9j|repression||L:9j, 9k, 10n
+?|vp'lus|m|G 6a;P 6D|focus, trick|double-dealing, trickery, whim, freak|L:6D, 6pc, 6an
+z|uqma'ta|f|G 6D;P 6D|payment, paying||L:6D, 6, 7n
+z|cBfie|m|G 3'iea;P 3'ieD|entry, enterance||L:3'ieD, 3'iepc, 3'iean
+z|pqpmyf'ofx|m|G 8xa;P 8xD|militiarist||L:8xD, 8xfc, 8xan
+z|strah|m|G 4'ha;P 4'hj|guard, guardsman||L:4'hj, 4'hfk, 4'han
+z|rpej'tfmE|m|G 8I;P 8j|parent||L:8j, 8fk, 8In
+z|ofjibf'hoDk|a|9aI, 9pf|inevitable|unavoidable, inescapable|S:8fo, 9a, 9p, 10
+z|epstpcf'roDk|a|10aI, 10pf|valid||S:9fo, 10a, 10p, 11
+z|sqp'ra|f|G 5D;P 5D|spore||L:5D, 3r, 6n
+z|qrfpbmaea'tE|vi|10H, 10fzE|to prevail|predominate|T:10m, 10ma, 10mj
+z|la'za|f|G 4j;P 4j|kasha, porridge|jumble, mess|L:4j, 2z, 5n
+z|mdatE|vi:spmda'tE|2u, mhgzE|to lie|tell lies|T:3m, 3ma', 3'mj
+z|tfnop'|d||it is dark
+z|efmfda't|m|G 8a;P 8D|delegate||L:8D, 8pc, 8an
+z|iabjca'tE|vi:4'tE|7H, 7fzE|to drive in|hammer in, ram in, choke up|T:7m, 7ma, 7mj
+z|jnqfratrj'xa|f|G 11D;P 11D|empress||L:11D, 11, 12n
+z|jstp'l|m|G 6a;P 6j|river-head|source|L:6j, 6pc, 6an
+z|lpimp'cDk|a|7aI, 7pf|goatskin||S:7, 7a, 7p, 8
+z|lpotjofota'mEoDk|a|14aI, 14pf|continental||S:12fo, 14a, 14p, 15
+z|dpmp'cla|f|G 7j;P 7j|leadership|heads, big shots, head, vamp|L:7j, 6pl, 8n
+z|qrjrp'st|m|G 8a;P 8D|increase|accretion|L:8D, 8pc, 8an
+z|arpna't|m|G 7a;P 7D|aroma, fragrance||L:7D, 7pc, 7an
+z|spcplu'qopstE|f|G 12j;P 12j|totality|the aggregate, the sum total|L:12j, 12fk, 12In
+z|cD'luq|m|G 6a;P 6D|redemption|redeeming, ransom|L:6D, 6pc, 6an
+z|jibra'ojf|n|G 8I;P 8I|election||L:8I, 8k, 8In
+z|yucstcj'tfmEoDk|a|13aI, 13pf;C 13ff|sensible|apprehensible, perceptible, felt|S:11fo, 13a, 13p, 14
+?|wrfoE|f|G 3'oj;N1|Crap||U:3'oj, 3'oj, 3'oEH
+z|jipmI'xjI|f|G 8j;P 8j|isolation|insulation, quarantine|L:8j, 8k, 9n
+z|cwpeop'k|a|5a'I, 7f|entrance||L:5D'f
+!|rabp'tpeatfmE|m|G 4tpea'tfmI;P 4tpea'tfmj|employer||L:4tpea'tfmj, 4tpea'tfmfk, 4tpea'tfmIn||Zaliznyak: работода́тель
+z|raidrp'n|m|G 8a;P 8D|defeat, rout|devastation, havoc, mess|L:8D, 8pc, 8an
+z|baolrp'tstcp|n|G 11a;P 11a|bankruptcy|insolvency|L:11a, 11, 11an
+z|tjwpplfa'osljk|a|12aI, 12pf|Pacific||S:12, 12a, 12p, 13
+z|rf'yla|f|G 5j;P 5j|small river|brook, rivulet|L:5j, 4fl, 6n
+z|npbjmjia'xjI|f|G 11j;P 11j|mobilization||L:11j, 11k, 12n
+z|as|m|G a'sa;P a'sD|ace, past master||L:a'sD, a'spc, a'san
+z|oputbu'l|m|G 8a;P 8j|laptop, notebook||L:8j, 8pc, 8an
+z|rainDzmf'ojf|n|G 11I;P 11I|thought|reflection, meditation|L:11I, 11k, 11In
+z|pbsmu'hjcatE|vi:5hj'tE|10H, 10fzE|to attend|serve, supply, cater, operate|T:10m, 10ma, 10mj
+z|bumEca'r|m|G 8a;P 8D|avenue|boulevard|L:8D, 8pc, 8an
+z|yuep'cjAf|n|G 8a;P 8a|monster||L:8a, 8, 8an
+z|wpea'takstcp|n|G 11a;P 11a|application|solicitation, petition, intercession|L:11a, 11, 11an
+z|qmaA|m|G 4a';P 4j'|cloak|mackintosh, waterproof, raincoat|L:4j', 4f'k, 4a'n
+z|zcfe|m|G 3'ea;P 3'eD|Swede||L:3'eD, 3'epc, 3'ean
+z|iae|m|G 3a';P 3D'|back part, back|seat, bottom, hind quarters, rump, croup|L:3D', 3p'c, 3a'n
+z|iastrp'kla|f|G 9j;P 9j|building||L:9j, 7fl, 10n
+z|qpepirj'tfmEoDk|a|13aI, 13pf|suspicious|suspect, shady, fishy, mistrustful|S:11fo, 13a, 13p, 14
+z|ioa'yjnpstE|f|G 10j;N1|meaningfulness|significance, importance|U:10j, 10j, 11H
+z|qpbj'tE|vp:bjtE|3EH', 3EgzE|to beat down|lay, nip|T:5m, 5ma, 5mj
+z|rfqprta'h|m|G 9a;P 9j|reporting|account, piece of reporting, commentary|L:9j, 9fk, 9an
+z|Fmfnfota'roDk|a|11aI, 11pf|elementary||S:10fo, 11a, 11p, 12
+z|bf'eopstE|f|G 8j;N1|poverty|poorness, indigence, penury|U:8j, 8j, 9H
+z|qrftfoef'ot|m|G 11a;P 11D|pretender|claimant, aspirant, contender|L:11D, 11pc, 11an
+z|bra'tEsI|vi:ciI'tEsI|bfru'sE, bfrgzEsI|to undertake|begin, start, take up, touch, seize|T:4msI, 3ma'sE, 4mjsE
+z|bHmmftf'oE|m|G 9I;P 9j|bulletin|ballot-paper, sick-leave certificate|L:9j, 9fk, 9In
+z|tp'rnpi|m|G 7a;P 2rnpia'|brake, obstacle|hindrance, drag|L:2rnpia', 2rnpip'c, 2rnpia'n
+z|vprnumjrp'cla|f|G 12j;P 12j|formulating|formulation, formula, wording|L:12j, 11pl, 13n
+z|quyp'l|m|G 3la';P 3lj'|bundle, bunch|fascicle, bun, knot|L:3lj', 3lp'c, 3la'n
+z|qpmf'iop|d||it is useful|it is healthy, it is wholesome
+z|qrjlrD'tjf|n|G 9I;P 9I|cover, escort|screen, cloak|L:9I, 9k, 9In
+z|zlu'ra|f|G 5D;P 5D|skin, hide|fell|L:5D, 3r, 6n
+z|ptrD'cpl|m|G 6la;P 6lj|fragment|extract, passage|L:6lj, 6lpc, 6lan
+z|qpstprp'oojk|a|10II, 10ff|strange, outside|stranger, outsider|S:9fo, 10I, 10f, 11
+z|doatE|vi:qpdoa'tE|dpoH', dp'ojzE|to pursue|chase, distill|T:3m, 3ma', 3'mj
+?|rairfzgooDk|a|9aI, 9pf|permitted|allowed|S:8, 6foa', 6fop', 6foD'
+z|brH'lj|pl|G 3l|trousers, pants|breeches, plus-fours, knickerbockers|L:6, 3l, 5an
+z|cpiraha'tE|vi:5ij'tE|8H, 8fzE|to object|raise an objection, take exception|T:8m, 8ma, 8mj
+z|sqplp'kstcjf|n||calm, calmness|quiet, tranquillity, composure
+z|ofiaep'mdp|d||shortly|not long
+z|wraoj'tfmE|m|G 9I;P 9j|keeper|custodian, curator|L:9j, 9fk, 9In
+z|zqjp'o|m|G 6a;P 6D|spy||L:6D, 6pc, 6an
+z|qptf'rIooDk|a|9aI, 9pf|lost|embarrassed, perplexed|S:8fo, 9a, 9p, 10
+z|oayjoa'HAjk|a|9aI, 9ff|beginner||S:9, 9a, 9f, 10
+z|jicjof'ojf|n|G 9I;P 9I|pardon, apology|excuse|L:9I, 9k, 9In
+z|la'oxmfr|m|G 8a;P 8D|chancellor||L:8D, 8pc, 8an
+?|sfcfrp-ia'qaeoDk|a|14aI, 14pf|north-west|north-western, north-westerly|S:2`cfrp-ia'qaefo, 2`cfrp-ia'qaeoa, 2`cfrp-ia'qaeop, 2`cfrp-ia'qaeoD
+?|iacpej'tE|vi:3fstj'|4hu', 4'ejzE|to acquire|buy, establish, introduce, start|T:7m, 7ma, 7mj
+z|stfqE|f|G 3'qj;P 3'qj|steppe||L:3'qj, 4f'k, 4I'n
+z|ejcjijp'o|m|G 9a;P 9D|flotilla|squadron, division|L:9D, 9pc, 9an
+z|iaep'mhfoopstE|f|G 13j;P 13j|debts|liabilities, arrears|L:13j, 13fk, 13In
+z|oftfrqf'ojf|n|G 10I;P 10I|impatience||L:10I, 10k, 10In
+z|qa'rpyla|f|G 7j;P 7j|couple||L:7j, 6fl, 8n
+z|qpcf'stla|f|G 8j;P 8j|notice, summons|writ, subpoena, call-up papers|L:8j, 7pl, 9n
+z|pefca'tEsI|vi:3'tEsI|6HsE, 6fzEsI|to dress||T:6msI, 6masE, 6mjsE
+z|smpna'tEsI|vp:mpna'tEsI|6HsE, 6fzEsI|to break|crack, pose, mince, put on airs|T:6msI, 6masE, 6mjsE
+z|njlrprakp'o|m|G 11a;P 11D|micro-district||L:11D, 11pc, 11an
+z|uejcmI'tE|vi:4j'tE|7H, 7fzE|to surprise|astonish, amaze|T:7m, 7ma, 7mj
+z|qpmjlmj'ojla|f|G 11j;P 11j|polyclinic||L:11j, 11, 12n
+z|urada'o|m|G 7a;P 7D|hurricane|tornado|L:7D, 7pc, 7an
+z|p'dofooDk|a|7aI, 7pf|flame-coloured|fiery|L:8f

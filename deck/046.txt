@@ -1,0 +1,100 @@
+?|plf'k|w||okay, ok
+z|nfstE|f|G 2'stj;P 2'stj|vengeance|revenge|L:2'stj, 2'stfk, 2'stIn
+z|vf'rnfr|m|G 7a;P 7D|farmer||L:7D, 7pc, 7an
+z|qpcsfeof'coDk|a|11aI, 11pf|daily, everyday||S:10fo, 11a, 11p, 12
+z|qrjlmaeop'k|a|8a'I, 10f|applied||L:8D'f
+z|pvp'rnjtE|vp:3rnmI'tE|6mH, 7zE|to mount|put into shape, get up, design|T:7m, 7ma, 7mj
+?|oaopsj'tE|vi:3fstj'|4zu', 4'sjzE|to inflict|deal, apply, pay|T:7m, 7ma, 7mj
+z|jdoprj'rpcatE|vi:qrpjdoprj'rpcatE|8uH, 8ufzE|to ignore|disregard|T:11m, 11ma, 11mj
+z|iaqrfAa'tE|vi:5tj'tE|8H, 8fzE|to forbid|prohibit, ban|T:8m, 8ma, 8mj
+z|uygoDk|a|4aI, 4pf|scientist||S:4, 4a, 4p, 5
+z|ustrp'jtEsI|vp:4a'jcatEsI|6HsE, 7zEsI|to get oneself|arrange onself|T:7msI, 7masE, 7mjsE
+z|qphj'iofooDk|a|10aI, 10pf|lifelong||S:9, 10a, 10p, 11
+z|qarp'mE|m|G 6I;P 6j|password, parole|countersign, watchword|L:6j, 6fk, 6In
+z|psnp'tr|m|G 7a;P 7D|examination|inspection, survey|L:7D, 7pc, 7an
+z|sa'nla|f|G 5j;P 5j|female, she-|cow, doe, hen|L:5j, 4pl, 6n
+z|acstramj'ksljk|a|12aI, 12pf|Australian||L:13f
+?|jswpej'tE|vi|4hu', 4'ejzE|to issue|come, originate, proceed|T:7m, 7ma, 7mj
+z|tfrrprj'in|m|G 10a;P 10D|terrorism||L:10D, 10pc, 10an
+z|ofsya'stEf|n|G 9I;P 9I|misfortune|accident|L:9I, 8jk, 9In
+z|ofepcp'mEstcp|n|G 12a;P 12a|dissatisfaction|discontent, displeasure, resentment|L:12a, 12, 12an
+z|lartp'zla|f|G 8j;P 8j|potatoes||L:8j, 7fl, 9n
+z|tfmfcjijp'ooDk|a|12aI, 12pf|television||L:13f
+z|qmfnI'oojl|m|G 10a;P 10j|nephew||L:10j, 10pc, 10an
+z|vpota'o|m|G 7a;P 7D|fountain||L:7D, 7pc, 7an
+z|oaya'mEstcp|n|G 10a;P 10a|command|authorities, heads, the chief|L:10a, 10, 10an
+z|qrptjcprf'yjf|n|G 12I;P 12I|contradiction|opposition|L:12I, 12k, 12In
+s|qaza'|m|G 3j';P 3j'|pasha||L:3j', 3f'k, 5n
+z|Flsqrf'ss|m|G 9a;P 9D|express||L:9D, 9pc, 9an
+z|qpqaea'ojf|n|G 9I;P 9I|hit||L:9I, 9k, 9In
+z|ioalp'njtEsI|vi:qpioalp'njtEsI|7mHsE, 8zEsI|to meet|make the acquaintance, get to know|T:8msI, 8masE, 8mjsE
+z|srfeofcflp'cDk|a|12aI, 12pf|medieval||S:12, 12a, 12p, 13
+?|lrao|m|G 3'oa;P 3'oD|tap / faucet|stop-cock, crane|L:3'oD, 3'opc, 3'oan
+?|qperp'bop|w||in detail|at length, minutely
+?|slp'mElp-ojbueE|w||any
+z|taj'ostcfooDk|a|11aI, 11pf|mysterious|enigmatic, secret, secretive|S:10fo, 11a, 11p, 12
+z|dofiep'|n|G 5a';P 2giea|nest, eyrie|nidus, cluster, socket, housing|L:2giea, 2gie, 2giean
+z|jmmHstra'xjI|f|G 11j;P 11j|illustration||L:11j, 11k, 12n
+z|uyj'tfmEojxa|f|G 11D;P 11D|teacher||L:11D, 11, 12n
+z|rfxf'oijI|f|G 8j;P 8j|review, notice||L:8j, 8k, 9n
+z|tfna'tjla|f|G 8j;P 8j|subjects, themes|subject-matter|L:8j, 8, 9n
+z|qjta'tEsI|vi|5HsE, 5fzEsI|to feed|live|T:5msI, 5masE, 5mjsE
+?|rasqpmada'tE|vi|10H, 10fzE|to dispose|have available, intend, propose, set|T:10m, 10ma, 10mj
+z|nftpej'yfsljk|a|11aI, 11pf|systematic|methodic|S:11, 11a, 11p, 12
+z|qrp'ia|f|G 5D;P 5D|prose||L:5D, 3i, 6n
+z|pbmp'npl|m|G 6la;P 6lj|fragment, debris|wreckage, flotsam|L:6lj, 6lpc, 6lan
+z|spiD'c|m|G 6a;P 6D|convocation||L:6D, 6pc, 6an
+z|qpcf'sjtE|vp:cf'zatE|5zu, 7zE|to hang up|hang|T:7m, 7ma, 7mj
+z|pyj'stjtE|vp:3Aa'tE|4Au, 7zE|to clean|cleanse, clear, free, vacate, refine|T:7m, 7ma, 7mj
+z|Foxjlmpqf'ejI|f|G 12j;P 12j|encyclopaedia||L:12j, 12k, 13n
+z|qutfzf'stcfoojl|m|G 15a;P 15j|traveller||L:15j, 15pc, 15an
+z|qrjsI'hoDk|a|8aI, 8pf|born, juror|juryman|S:7fo, 8a, 8p, 9
+z|p'quwpmE|f|G 7j;P 7j|swelling, tumour||L:7j, 7fk, 7In
+z|wa'ps|m|G 5a;P 5D|chaos, mess||L:5D, 5pc, 5an
+?|sprp'la|f|G 6j;P 6j|magpie||L:6j, 6, 7n
+z|uefmI'tE|vi:4j'tE|6H, 6fzE|to allot|allocate, spare|T:6m, 6ma, 6mj
+z|ljrqj'y|m|G 5ya';P 5yj'|brick||L:5yj', 5yf'k, 5ya'n
+z|mjtr|m|G 2'tra;P 2'trD|litre||L:2'trD, 2'trpc, 2'tran
+z|uepcmftcprf'ojf|n|G 14I;P 14I|satisfaction|gratification|L:14I, 14k, 14In
+z|pbpmp'yla|f|G 8j;P 8j|shell, cover|jacket, envelope, casing, capsule, form|L:8j, 7fl, 9n
+z|epbrpcp'mEoDk|a|11aI, 11pf|voluntary|free-will|S:9fo, 11a, 11p, 12
+z|ia'nDsfm|m|G 6ma;P 6mD|project, plan|intention, scheme, conception|L:6mD, 6mpc, 6man
+z|epstacmI'tE|vi:5'cjtE|9H, 9fzE|to supply|furnish, deliver, convey, cause, give|T:9m, 9ma, 9mj
+z|dprjip'ot|m|G 9a;P 9D|horizon, skyline|level|L:9D, 9pc, 9an
+z|sqfrca'|d||at first|firstly
+z|qpoaya'mu|d||at first|firstly, in the beginning
+z|jslmHyj'tfmEoDk|a|13aI, 13pf|exceptional||S:11fo, 13a, 13p, 14
+z|qrf'mfstE|f|G 8j;P 8j|charm|fascination, delights|L:8j, 8fk, 8In
+z|qrflratj'tEsI|vp:6Aa'tEsI|6Au'sE, 9zEsI|to Stop|finish|T:9msI, 9masE, 9mjsE
+z|iadptp'cla|f|G 9j;P 9j|State purchases|purveyance, procurement, laying-in|L:9j, 8pl, 10n
+z|djnoa'ijI|f|G 8j;P 8j|gymnasia||L:8j, 8k, 9n
+z|lp'njls|m|G 7a;P 7D|comic book||L:7D, 7pc, 7an
+z|qa'mpyla|f|G 7j;P 7j|line, stroke|bacillus, stick|L:7j, 6fl, 8n
+z|iala'oyjcatE|vi:3p'oyjtE|10H, 10fzE|to finish|end|T:10m, 10ma, 10mj
+z|tfrrprjstj'yfsljk|a|15aI, 15pf|terrorist||S:15, 15a, 15p, 16
+z|soa'kqfr|m|G 8a;P 8D|sniper|sharpshooter|L:8D, 8pc, 8an
+z|tfrnjoa'm|m|G 9a;P 9D|terminal||L:9D, 9pc, 9an
+z|vpoa'rE|m|G 4rI';P 4rj'|lantern, lamp|light, skylight, bay, black eye|L:4rj', 4rf'k, 4rI'n
+z|za'kba|f|G 5D;P 5D|washer, puck||L:5D, 2kb, 6n
+z|scf'tsljk|a|7aI, 7pf|secular|temporal, worldly|L:8f
+z|qp'mefoE|m|G 2mu'eoI;P 5oj|noon, midday||L:5oj, 5ofk, 2mu'eoIn
+z|qama'tla|f|G 7j;P 7j|tent, marquee|stall, booth|L:7j, 6pl, 8n
+z|mjtE|vi:qpmj'tE|mEH, mEgzE|to pour|run, cast, mould, found|T:2m, 2ma', 2'mj
+z|pbrfstj'|vp:4ta'tE|4tu', 4tgzE|to find|realize|T:3gm, 4ma', 4mj'
+z|eruhj'tE|vi|4u', 3'hjzE|to be friends|be on friendly terms|T:6m, 6ma, 6mj
+z|qItoa'exatE|f|G 5exatj;N1|fifteen||U:5exatj, 5exatj, 5exatEH
+z|bj'bmjI|f|G 6j;P 6j|the Bible, bible||L:6j, 6k, 7n
+z|cmjI'tfmEoDk|a|10aI, 10pf|influential||S:8fo, 10a, 10p, 11
+z|udmpcp'k|a|5a'I, 7f|angle, corner|angular|L:5D'f
+z|j'nqumEs|m|G 8a;P 8D|impulse, impetus|urge, pulse|L:8D, 8pc, 8an
+z|bra'tstcp|n|G 8a;P 8a|brotherhood|fraternity, community|L:8a, 3tstc, 8an
+z|saqp'd|m|G 4da';P 4dj'|boot, top-boot|jackboot, waders, boots, very long boots|L:4dj', 6, 4da'n
+z|ptofstj'|vp:3psj'tE|5u', 5gzE|to carry||T:3gs, 5ma', 5mj'
+z|nprp'hfopf|n|G 4hfopdp;N1|ice-cream||U:4hfopdp, 4hfopnu, 4hfoDn
+z|oalpqmf'ojf|n|G 10I;P 10I|accumulation|piling|L:10I, 10k, 10In
+z|iabj'tDk|a|6aI, 6pf|Be full of|clogged, downtrodden|S:6, 6a, 6p, 7
+z|hj'eljk|a|5aI, 5pf|liquid, fluid|watery, thin, scanty, weak|S:4pl, 2ela', 5p, 6
+s|oamj'yoDf|pl|N2;G 8w|cash||L:9, 8w, 8n
+z|uqalp'cla|f|G 8j;P 8j|packing|wrapping, wrapper, packaging|L:8j, 7pl, 9n
+z|udpmp'l|m|G 4la';P 4lj'|corner||L:4lj', 4lp'c, 4la'n
+z|rfa'ltpr|m|G 8a;P 8D|reactor||L:8D, 8pc, 8an

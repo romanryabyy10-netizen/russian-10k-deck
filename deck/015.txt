@@ -1,0 +1,100 @@
+?|rae|a||am, is|glad|S:3, 2'ea, 2'ep, 2'eD
+z|sppbAa'tE|vi:5j'tE|7H, 7fzE|to report|let know, communicate, impart, inform|T:7m, 7ma, 7mj
+z|lp'ha|f|G 4j;P 4j|skin, leather||L:4j, 2h, 5n
+z|vp'rnuma|f|G 7D;P 7D|formula||L:7D, 7, 8n
+z|nIy|m|G 3a';P 3j'|ball||L:3j', 3f'k, 3a'n
+z|sfls|m|G 2'lsa;P 2'lsD|sex||L:2'lsD, 2'lspc, 2'lsan
+z|epo|m|G 2'oa;P 2'oD|don, dong|bong|L:2'oD, 2'opc, 2'oan
+z|uyfoj'l|m|G 5la';P 5lj'|pupil|apprentice, learner, disciple, follower|L:5lj', 5lp'c, 5la'n
+z|vanj'mjI|f|G 7j;P 7j|last name|family name|L:7j, 7k, 8n
+z|cDqpmoI'tE|vi:2'qpmojtE|8H, 8fzE|to implement|fulfil, carry out, execute, accomplish|T:8m, 8ma, 8mj
+z|pqfra'tpr|m|G 9a;P 9D|operator|operative, surgeon|L:9D, 9pc, 9an
+z|dmubp'ljk|a|7aI, 7pf;C 3'bhf|deep, profound||S:7, 5la', 7p, 8
+z|ef'kstcuHAjk|a|10aI, 10ff|active, valid|functioning|S:10, 10a, 11
+?|qpluqa'tE|vi:luqj'tE|7H, 7fzE|to buy|purchase, bathe, bath|T:7m, 7ma, 7mj
+?|jnf'HAjk|a|6aI, 6ff|having||L:7f
+z|qama'ta|f|G 6D;P 6D|chamber, house|ward, palace, hospital room|L:6D, 6, 7n
+z|stfoa'|f|G 4D';P 3'oD|wall||L:3'oD, 4, 3'oan
+z|ianfya'tfmEoDk|a|12aI, 12pf|remarkable|splendid, wonderful, outstanding|S:10fo, 12a, 12p, 13
+z|ialp'oyjtE|vp:3a'oyjcatE|7u, 8zE|to finish|end|T:8m, 8ma, 8mj
+z|nfoI'tE|vi:qpnfoI'tE|5H, 5fzE|to change|exchange|T:5m, 5ma, 5mj
+z|lpolrf'toDk|a|9aI, 9pf|specific||L:10f
+z|qpioalp'njtEsI|vp:ioalp'njtEsI|9mHsE, 10zEsI|to meet|make the acquaintance, get to know|T:10msI, 10masE, 10mjsE
+z|waraltfrj'stjla|f|G 14j;P 14j|description|testimonial, reference, characteristic|L:14j, 14, 15n
+z|bpmEop'k|a|5a'I, 7f;C 5|sick, diseased|sore, morbid|S:2'mfo, 5a', 7, 5D'
+z|rastj'|vi:cD'rastj|4u', 4gzE|to increase|grow, rise|T:rps, rpsma', rpsmj'
+z|cp'mI|f|G 4j;P 4j|will, power|freedom|L:4j, 2mE, 5n
+z|nFr|m|G 2'ra;P 2'rD|mayor||L:2'rD, 2'rpc, 2'ran
+s|pylj'|pl|N2;G 3p'c|glasses|spectacles, goggles|L:5, 3p'c, 3a'n
+z|qpqDta'tEsI|vp:qDta'tEsI|7HsE, 7fzEsI|to tried to||T:7msI, 7masE, 7mjsE
+z|epbj'tEsI|vp:4ca'tEsI|3EH'sE, 3EgzEsI|to achieve|to attain, to get, to reach|T:5msI, 5masE, 5mjsE
+?|cp'moa|f|G 5D;N1|wave||U:5D, 5f, 5pk
+z|nma'ezjk|a|6aI, 6ff|younger|youngest, junior|L:7f
+z|cDbjra'tE|vi:2'bratE|7H, 7fzE|to choose|select, pick out, elect, take out|T:7m, 7ma, 7mj
+z|qrj'ioal|m|G 8a;P 8j|sign, indication||L:8j, 8pc, 8an
+z|np'AoDk|a|5aI, 5pf|powerful, strong|vigorous, high-capacity, high-powered|S:4fo, 2Aoa', 5p, 6
+z|rfea'lxjI|f|G 8j;P 8j|editorial staff|editorial office, editorship, wording|L:8j, 8k, 9n
+z|oastrpf'ojf|n|G 10I;P 10I|mood, humour|sentiments, mindset|L:10I, 10k, 10In
+z|qfya'tE|f|G 6j;P 6j|seal, stamp|press, print, type|L:6j, 6fk, 6In
+z|qpnp'Aojl|m|G 9a;P 9j|assistant, help|helper|L:9j, 9pc, 9an
+z|ops|m|G 2'sa;P 3D'|nose, beak|bow, head, prow|L:3D', 3p'c, 3a'n
+z|cjop'|n|G 3a';P 2'oa|wine, liquor|spirits|L:2'oa, 3, 2'oan
+z|pbI'iaooDk|a|8aI, 8pf|obliged|indebted|S:7, 7a, 7p, 7D
+z|Ikxp'|n|G 3a';P I'kxa|egg, ovum||L:I'kxa, Ij'x, I'kxan
+z|pbraAa'tEsI|vi:4tj'tEsI|7HsE, 7fzEsI|to appeal to|address, turn to, treat|T:7msI, 7masE, 7mjsE
+z|nftrp'|n|N3|metro, subway|underground|N4
+z|smp'cop|c||as if, like
+z|cp'imf|prep||near, beside|by
+?|ralf'ta|f|G 6D;P 6D|rocket, missile|flare, hydrofoil|L:6D, 6, 7n
+z|ba'buzla|f|G 7j;P 7j|grandmother|grandmamma, grandma, granny|L:7j, 6fl, 8n
+z|vmpt|m|G 3'ta;P 3'tD|fleet, Navy||L:3'tD, 3'tpc, 3'tan
+z|ecprf'x|m|G 4xa';P 4xD'|palace||L:4xD', 4xp'c, 4xa'n
+z|qftE|vi:sqftE|qpH', qpgzE|to sing|chant, intone|T:2m, 2'ma, 2'mj
+z|qp'mEipcatfmE|m|G 12I;P 12j|user||L:12j, 12fk, 12In
+z|plfa'o|m|G 6a;P 6D|ocean||L:6D, 6pc, 6an
+z|laqjta'm|m|G 8a;P 8D|capital||L:8D, 8pc, 8an
+z|qpeefrha'tE|vp:7jca'tE|7u', 5'rhjzE|to support|back, second, maintain, keep up, bear|T:9m, 9ma, 9mj
+z|tp'yoDk|a|5aI, 5pf|exact, precise|accurate, punctual|S:4fo, 2yoa', 5p, 6//2yoD'
+z|qrj'bDmE|f|G 7j;P 7j|profit, gain|return, increase, rise, runner, riser|L:7j, 7fk, 7In
+z|rpt|m|G rta;P rtD|mouth||L:rtD, rtpc, rtan
+z|icpoj'tE|vi:qpicpoj'tE|4H', 6zE|to call||T:6m, 6ma, 6mj
+z|pqa'sopstE|f|G 9j;P 9j|danger, peril|jeopardy|L:9j, 9fk, 9In
+?|qpwp'hf|w||probably|it seems
+z|qrflratj'tE|vp:6Aa'tE|6Au', 9zE|to stop|cease, discontinue, put an end|T:9m, 9ma, 9mj
+z|qpewp'e|m|G 7a;P 7D|way||L:7D, 7pc, 7an
+z|lpnnfota'rjk|m|G 11I;P 11j|comment||L:11j, 11fc, 11In
+z|pstaopcj'tEsI|vp:5a'cmjcatEsI|7mH'sE, 6'cjzEsI|to stop|stay|T:9msI, 9masE, 9mjsE
+z|qpdj'bzjk|a|7aI, 7ff|lost||S:7, 7a, 7f, 8
+z|spptcf'tstcpcatE|vi|11uH, 11ufzE|to match|correspond, conform, be consistent with|T:14m, 14ma, 14mj
+z|Fta'h|m|G 3ha';P 3hj'|floor, storey||L:3hj', 3hf'k, 3ha'n
+z|qpf'iela|f|G 7j;P 7j|journey, trip|excursion, outing, tour|L:7j, 6pl, 8n
+?|yak|m|G 2'I;P 2j'|tea, tea-party|methinks, maybe|L:2j', 2gc, 2I'n
+z|qpcf'rjtE|vp:cf'rjtE|6H, 7zE|to believe||T:7m, 7ma, 7mj
+z|jipbrahf'ojf|n|G 11I;P 11I|representation|portrayal, picture, image, imprint|L:11I, 11k, 11In
+z|sofd|m|G 3'da;P 4a'|snow||L:4a', 4p'c, 4a'n
+z|of'nfx|m|G 4xa;P 4xD|German|German man|L:4xD, 4xfc, 4xan
+z|efta'mE|f|G 6j;P 6j|detail||L:6j, 6fk, 6In
+z|wjnj'yfsljk|a|9aI, 9pf|chemical, gas||L:10f
+z|sqflta'lmE|m|G 9I;P 9j|play|performance|L:9j, 9fk, 9In
+z|qrpjdra'tE|vp:4'drDcatE|8H, 8fzE|to lose|be defeated|T:8m, 8ma, 8mj
+?|na'rla|f|G 5j;P 5j|stamp, mark|sign, brand, grade, sort, counter|L:5j, 4pl, 6n
+z|aoampdj'yoDk|a|10aI, 10pf|analogous||S:9fo, 10a, 10p, 11
+?|mfc|m|G mEca;P mEcD|lion, Leo|lew, lev|L:mEcD, mEcpc, mEcan
+z|sfmp'|n|G 3a';P sgma|village||L:sgma, sgm, sgman
+z|iawptf'tE|vp:wptf'tE|4yu', 4'yfzE|to want|like|T:7m, 7ma, 7mj
+z|qpmphj'tfmEoDk|a|12aI, 12pf|positive, sedate|staid, complete, absolute|S:10fo, 12, 12p, 13
+z|tfrI'tE|vi:qptfrI'tE|5H, 5fzE|to lose|to waste, to shed|T:5m, 5ma, 5mj
+z|iaqa's|m|G 6a;P 6D|stock, supply|reserve, double seams, spare cloth|L:6D, 6pc, 6an
+z|qrptIhf'ojf|n|G 10I;P 10I|duration, length|extent, course|L:10I, 10k, 10In
+z|nDtE|vi:qpnD'tE|np'H, np'fzE|to wash||T:2m, 2'ma, 2'mj
+z|cD'qustjtE|vp:2qusla'tE|5Au, 8zE|to let out||T:8m, 8ma, 8mj
+z|npbj'mEoDk|a|8aI, 8pf;C 8ff|mobile||S:6fo, 8a, 8p, 9
+z|ep'stuq|m|G 7a;P 7D|access|admittance, admission|L:7D, 7pc, 7an
+z|spefrha'tE|vi|6u', 4'rhjzE|to contain|to hold, keep, maintain, support|T:8m, 8ma, 8mj
+z|nopdpyj'smfooDk|a|13aI, 13pf|numerous||S:12, 13a, 13p, 14
+z|uea'ya|f|G 5j;P 5j|good luck|success, good fortune|L:5j, 5, 6n
+z|dp'roDk|a|5aI, 5pf|mountainous|mining, rock|S:4fo, 5a, 5p, 6
+z|pstaopcj'tE|vp:5a'cmjcatE|7mH', 6'cjzE|to stop|bring to stop|T:9m, 9ma, 9mj
+z|spxjamjstj'yfsljk|a|15aI, 15pf|socialist||L:16f
+z|nuojxjqa'mEoDk|a|12aI, 12pf|municipal||L:13f
+z|plruha'HAjk|a|9aI, 9ff|surrounding|milieu, social surroundings|L:10f

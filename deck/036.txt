@@ -1,0 +1,100 @@
+z|bmadpea'roDk|a|10aI, 10pf|grateful|thankful, gratifying|S:9fo, 10a, 10p, 11
+z|qpxfmu'k|m|G 7I;P 7j|kiss||L:7j, 7fc, 7In
+z|umu'yzjtE|vp:3yza'tE|6u, 7zE|to improve|make better, ameliorate, amend, grade up|T:7m, 7ma, 7mj
+z|cjrtua'mEoDk|a|10aI, 10pf|virtual||S:8fo, 10a, 10p, 11
+z|qrj'iral|m|G 8a;P 8j|spectre, ghost|phantom, apparition, spook|L:8j, 8pc, 8an
+z|qfya'mEoDk|a|8aI, 8pf;C 8ff|sad, mournful|doleful, wistful, grievous|S:6fo, 8a, 8p, 9
+z|ptf'yfstcp|n|G 9a;P 9a|native land|motherland, fatherland|L:9a, 9, 9an
+z|dpsqpha'|f|G 6j';P 6j'|lady, Miss|Madame, Mademoiselle, Signora, Signorina|L:6j', 5'h, 8n
+?|qplrDtDk|a|5'taI, 5'tpf|covered||S:5't, 5'ta, 5'tp, 5'tD
+z|joxjef'ot|m|G 9a;P 9D|incident||L:9D, 9pc, 9an
+z|ioa'yjnDk|a|7aI, 7pf|meaningful|significant, important|S:7, 7a, 7p, 8
+z|qp'wprpoD|pl|G 2wprp'o|burial, funeral||L:9, 2wprp'o, 2wprpoa'n
+z|ruba'zla|f|G 7j;P 7j|shirt, chemise|jacket, casing, back|L:7j, 6fl, 8n
+z|lpmmfltj'coDk|a|11aI, 11pf|collective|joint|S:10fo, 11a, 11p, 12
+z|slama'|f|G 4D';P 3'mD|rock||L:3'mD, 4, 3'man
+z|oasta'tE|vp:5ca'tE|6ou, 6ofzE|to come|begin|T:6m, 6ma, 6mj
+z|utcfrej'tE|vp:5hea'tE|5hu', 8zE|to affirm|maintain, assert, contend, allege|T:8m, 8ma, 8mj
+z|ucfmj'yjcatEsI|vi:8tEsI|10HsE, 10fzEsI|to increase|rise|T:10msI, 10masE, 10mjsE
+z|ef'npo|m|G 6a;P 6D|demon||L:6D, 6pc, 6an
+z|wraoj'tEsI|vi:spwraoj'tEsI|4H'sE, 6zEsI|to be kept||T:6msI, 6masE, 6mjsE
+z|wp'mpe|m|G 6a;P 2mpea'|cold, coldness|cold weather|L:2mpea', 2mpep'c, 2mpea'n
+z|FcpmH'xjI|f|G 8j;P 8j|evolution||L:8j, 8k, 9n
+z|lposumEta'xjI|f|G 12j;P 12j|consultation|tutorial, consulting room, advice bureau|L:12j, 12k, 13n
+s|lpoxfotra'xjI|f|G 12j;P 12j|concentration||L:12j, 12k, 13n
+z|npmya'ojf|n|G 8I;P 8I|silence||L:8I, 8k, 8In
+z|ej'oa|f|G 4D;P 4D|dyne||L:4D, 2o, 5n
+z|ofepcp'mEoDk|a|10aI, 10pf|dissatisfied|discontented, displeased, malcontent|S:8fo, 10a, 10p, 11
+?|tcprj'tE|vi|4H', 6zE|to create|do, make, knead|T:6m, 6ma, 6mj
+z|xjcjmjia'xjI|f|G 11j;P 11j|civilization||L:11j, 11k, 12n
+z|mjbfra'mEoDk|a|10aI, 10pf|liberal||S:8fo, 10a, 10p, 11
+z|baoej't|m|G 7a;P 7D|gunman, bandit|gangster, armed robber|L:7D, 7pc, 7an
+z|rfquta'xjI|f|G 9j;P 9j|reputation|image|L:9j, 9k, 10n
+?|spefrha'Ajk|a|9aI, 9ff|containing||L:10f
+z|ef'ofhoDk|a|2ofhoaI, 2ofhopf|money, monetary|pecuniary|L:2ofhoDf
+z|npostr|m|G 2'ostra;P 2'ostrD|monster||L:2'ostrD, 2'ostrpc, 2'ostran
+z|ep'njl|m|G 6a;P 6j|cottage||L:6j, 6pc, 6an
+z|oasmf'eojl|m|G 10a;P 10j|heir, legatee|successor|L:10j, 10pc, 10an
+z|eprp'hla|f|G 7j;P 7j|path, walk|strip of carpet, stair-carpet, runner|L:7j, 6fl, 8n
+!|qp'myasa|w||half an hour||||Zaliznyak: полчаса́
+?|fhfeof'cop|w||daily, every day
+z|pzjbj'tEsI|vp:4a'tEsI|4u'sE, 4gzEsI|to make mistakes|be mistaken, make a mistake, err|T:3'bsI, 3'bmasE, 3'bmjsE
+z|raszj'rjtE|vp:5rI'tE|7H, 8zE|to extend||T:8m, 8ma, 8mj
+z|mjzf'ojf|n|G 7I;P 7I|deprivation|privation, hardship|L:7I, 7k, 7In
+z|ngrtcDk|a|5aI, 5pf|dead, lifeless||S:5, nfrtca', 5p, 6
+?|FmE|m|G F'mI;P F'mj|ale||L:F'mj, F'mfk, F'mIn
+z|maurfa't|m|G 8a;P 8D|laureate|prizewinner|L:8D, 8pc, 8an
+z|pef'tDk|a|5aI, 5pf|dressed||S:5, 5a, 5p, 6
+z|oaqracmI'tEsI|vi:5'cjtEsI|9HsE, 9fzEsI|to be headed||T:9msI, 9masE, 9mjsE
+z|lpnnuojla'xjI|f|G 12j;P 12j|communication|line of communication|L:12j, 12k, 13n
+z|nD'smjtE|vi|5H, 6zE|to think|conceive|T:2smj'm, 2smj'ma, 2smj'mj
+z|eofcop'k|a|5a'I, 7f|day, daily||L:5D'f
+z|stf'ola|f|G 6j;P 6j|wall, side|sea-wall|L:6j, 5pl, 7n
+z|qDmE|f|G 2'mj;P 2'mj|dust, spray||L:2'mj, 2'mfk, 2'mIn
+?|qpstacmfooDk|a|10aI, 12|posed, raised|set|L:11f
+z|qrjspfejof'ojf|n|G 13I;P 13I|addition|joining, annexation, connection|L:13I, 13k, 13In
+z|sFr|m|G 2'ra;P 2'rD|sir||L:2'rD, 2'rpc, 2'ran
+z|qpecfrda'tEsI|vi:5'rdoutEsI|9HsE, 9fzEsI|to undergo||T:9msI, 9masE, 9mjsE
+z|u'trfoojk|a|7II, 7ff|morning||L:8f
+z|vaota'ijI|f|G 8j;P 8j|fantasy, fancy|imagination, fib, fabrication, whim|L:8j, 8k, 9n
+z|cmHbj'tEsI|vp:4mI'tEsI|4mH'sE, 3'bjzEsI|to fall in love||T:6msI, 6masE, 6mjsE
+z|arwjtf'ltpr|m|G 11a;P 11D|architect||L:11D, 11pc, 11an
+z|cpmopca'tE|vi:cicpmopca'tE|4u'H, 4u'fzE|to agitate|trouble, excite, stir, disturb, worry|T:8m, 8ma, 8mj
+z|stp'IAjk|a|3IAaI, 3IAff|worthwhile|worth doing, standing, not seated|L:3IAjf
+z|qrfpepmf'tE|vp:8ca'tE|9H, 9fzE|to overcome|get the better, get over, surmount|T:9m, 9ma, 9mj
+z|oabmHea'tfmE|m|G 11I;P 11j|observer||L:11j, 11fk, 11In
+z|rassta'tEsI|vp:6ca'tEsI|7ousE, 7ofzEsI|to part|leave, break up|T:7msI, 7masE, 7mjsE
+z|seaca'tE|vi:3tE|3H', 3gzE|to rent out|let out, take an exam, pass an exam|T:6m, 6ma, 6mj
+z|F'wp|n|G 3a;P 3a|echo||L:3a, Fw, 3an
+z|a'mEva|f|G 5D;P 5D|alpha||L:5D, amEv, 6n
+z|zturn|m|G 3'rna;P 3'rnD|assault, storm||L:3'rnD, 3'rnpc, 3'rnan
+z|peopioa'yoDk|a|10aI, 10pf|unambiguous|monosemantic, unequivocal|S:9fo, 10a, 10p, 11
+z|cDwpeop'k|a|6a'I, 8f|exit-, free||L:6D'f
+z|qpha'roDk|a|7aI, 7pf|fire|related to fire|L:8f
+z|cpsEnp'k|a|5a'I, 7f|eighth||L:5D'f
+z|matj'osljk|a|8aI, 8pf|Latin||L:9f
+z|mfyj'tE|vi:qpmfyj'tE|3u', 2'yjzE|to heal|treat|T:5m, 5ma, 5mj
+z|adrfssj'coDk|a|10aI, 10pf|aggressive|belligerent|S:9fo, 10a, 10p, 11
+z|brfe|m|G 3'ea;N1|delirium|gibberish|U:3'ea, 3'eu, 3'epn
+z|zfv|m|G 2'va;P 2'vD|chief, boss|patron|L:2'vD, 2'vpc, 2'van
+z|nusumEna'ojo|m|G 12a;P 10f|Mussulman|Moslem, Muslim|L:10f, 10, 10an
+z|qmatgh|m|G 4fha';P 4fhj'|payment||L:4fhj', 4fhf'k, 4fha'n
+z|lprfoop'k|a|6a'I, 8f|native, radical|basic, fundamental|L:6D'f
+z|mjtp'csljk|a|8aI, 8pf|Lithuanian||S:8, 8a, 8p, 9
+z|oajnfopca'ojf|n|G 12I;P 12I|name|appellation, denomination, designation|L:12I, 12k, 12In
+z|cftcE|f|G 2'tcj;P 2'tcj|branch, bough||L:2'tcj, 4f'k, 4I'n
+z|epstj'doutE|vp:5da'tE|9, 8fzE|to reach|attain, achieve, mount|T:7, 7ma, 7mj
+z|nars|m|G 2'rsa;P 2'rsD|Mars, top||L:2'rsD, 2'rspc, 2'rsan
+z|lpamj'xjI|f|G 8j;P 8j|coalition||L:8j, 8k, 9n
+z|oatura'mEoDk|a|10aI, 10pf;C 10ff|natural||S:8fo, 10a, 10p, 11
+z|I'na|f|G 3D;P 3D|pit|hole in the ground|L:3D, In, 4n
+z|dra'eus|m|G 7a;P 7D|degree||L:7D, 7pc, 7an
+z|rfza'tEsI|vi:3j'tEsI|5HsE, 5fzEsI|to decide|determine, resolve, bring oneself|T:5msI, 5masE, 5mjsE
+z|nptp'r|m|G 6a;P 6D|motor, engine||L:6D, 6pc, 6an
+z|plp'oyjtE|vp:2a'oyjcatE|6u, 7zE|to finish|end, graduate|T:7m, 7ma, 7mj
+z|cD'taAjtE|vp:2ta'sljcatE|6u, 7zE|to take out|drag out, pull out, extract, fish out|T:7m, 7ma, 7mj
+z|luiof'x|m|G 5xa';P 5xD'|smith, farrier||L:5xD', 5xp'c, 5xa'n
+z|ofea'cojk|a|7II, 7ff|recent||L:8f
+z|hj'roDk|a|5aI, 5pf|fat, plump|rich, greasy|S:4fo, 2roa', 5p, 6
+z|plrf'stopstE|f|G 11j;P 11j|environs|environment, vicinity, neighbourhood|L:11j, 11fk, 11In
+z|qustD'oI|f|G 7j;P 7j|desert, waste|wilderness|L:7j, 7E, 8n

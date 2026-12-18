@@ -1,0 +1,100 @@
+?|of'hop|w||tenderly|delicately
+z|ofptmp'hoDk|a|9aI, 9pf|pressing, urgent||S:8fo, 9a, 9p, 10
+z|ptyuhef'ojf|n|G 10I;P 10I|alienation|estrangement|L:10I, 10k, 10In
+z|nftf'mE|f|G 6j;P 6j|snowstorm||L:6j, 6fk, 6In
+?|raiea'tE|vp:5ca'tE|6n, 6zE|to distribute|give out, serve out, dispense|T:6m, 5ma', 6mj
+?|qpcsfnf'stop|w||everywhere
+z|oasj'mEojl|m|G 10a;P 10j|violator, tyrant|oppressor, rapist|L:10j, 10pc, 10an
+z|zjvr|m|G 2'vra;P 2'vrD|cipher, cypher|code, press-mark, monogram|L:2'vrD, 2'vrpc, 2'vran
+z|bulca'mEoDk|a|9aI, 9pf|literal|word for word|S:7fo, 9a, 9p, 10
+z|sbra'sDcatE|vi:3p'sjtE|9H, 9fzE|to throw down|drop, throw off, shed|T:9m, 9ma, 9mj
+z|yu'heDk|a|5aI, 5pf|alien, stranger||S:2he, 2hea', 5p, 6
+z|matD'zsljk|a|8aI, 8pf|Lettish||S:8, 8a, 8p, 9
+z|jipbj'mjf|n|G 8I;P 8I|abundance|plenty, profusion|L:8I, 8k, 8In
+z|uqrpAf'ojf|n|G 9I;P 9I|simplification||L:9I, 9k, 9In
+z|ptefmI'tE|vi:5j'tE|7H, 7fzE|to separate|detach, disjoin, divorce, divide|T:7m, 7ma, 7mj
+z|ba'rDzoI|f|G 7j;P 7j|young mistress|girl, young lady, miss|L:7j, 6foE, 8n
+z|cDqj'sDcatE|vi:2'qjsatE|9H, 9fzE|to extract|copy out, write out, trace out, write|T:9m, 9ma, 9mj
+z|iaqI'stEf|n|G 8I;P 8I|carpus, wrist|bracelet, bangle|L:8I, 7jk, 8In
+z|qpsa'e|m|G 6a;P 6D|trading quarter|suburb|L:6D, 6pc, 6an
+z|iaqrf'toDk|a|8aI, 8pf|forbidden||S:7fo, 8a, 8p, 9
+z|urp'emjcDk|a|8aI, 8pf|deformed|misshapen, abnormal, ugly|L:9f
+z|rasj'in|m|G 7a;N1|racism||U:7a, 7u, 7pn
+z|qru'ssljk|a|7aI, 7pf|Prussian||S:3ssl, 7a, 7p, 8
+z|uqracmI'tEsI|vi:4'cjtEsI|8HsE, 8fzEsI|to manage|cope|T:8msI, 8masE, 8mjsE
+z|wprp'zfoEljk|a|10aI, 10pf|pretty, nice||L:11f
+z|smpca'xljk|a|8aI, 8pf|Slovak|Slovakian|L:9f
+z|jnfopca'tEsI|vi|4u'HsE, 4u'fzEsI|to be named|be termed called|T:8msI, 8masE, 8mjsE
+z|qpdp'o|m|G 6a;P 6D|should-strap||L:6D, 6, 6an
+z|qjrp'da|f|G 6j;P 6j|pirogue||L:6j, 6, 7n
+z|qpmnjmmjp'oa|m|G 3unjmmjp'oa;P 3unjmmjp'oD|half a million||L:3unjmmjp'oD, 3unjmmjp'opc, 3unjmmjp'oan
+z|rjslp'caooDk|a|10aI, 10pf|risky|venturesome, speculative, risque|S:9, 10a, 10p, 11
+z|tfoojsj'st|m|G 10a;P 10D|tennis-player||L:10D, 10pc, 10an
+z|cD'wpela|f|G 7j;P 7j|trick, freak|escapade, prank|L:7j, 6pl, 8n
+?|opcf'mma|f|G 7D;P 7D|short story|novel|L:7D, 7, 8n
+z|tD'sIyoDk|a|7aI, 7pf|thousandth|millesimal, of many thousands|S:6fo, 7a, 7p, 8
+z|rpna'os|m|G 7a;P 7D|romance||L:7D, 7pc, 7an
+z|su'zla|f|G 5j;P 5j|drying, sooshka||L:5j, 4fl, 6n
+z|oarp'yop|d||on purpose
+z|jtpdp'|d||in all|altogether, total
+z|drf'bfoE|m|G 5oI;P 5oj|comb, tooth-comb|crest, card, hackle, hatchel|L:5oj, 5ofk, 5oIn
+z|lrasoparnf'fx|m|G 11kxa;P 11kxD|Red Army man||L:11kxD, 11kxfc, 11kxan
+z|nfm|m|G 2'ma;N1|chalk, whiting|whitewash|U:2'ma, 2'mu, 2'mpn
+z|sca'rla|f|G 6j;P 6j|weld||L:6j, 5pl, 7n
+z|qppArI'tE|vi:5j'tE|7H, 7fzE|to encourage|give an incentive|T:7m, 7ma, 7mj
+z|dojmp'k|a|4a'I, 6f;C 4f'f|rotten, putrid|decomposed, foul, decayed, carious|S:4, 4a', 3'mp, 3'mD
+z|nfmpera'na|f|G 9D;P 9D|melodrama||L:9D, 9, 10n
+z|npoa'wjoI|f|G 8j;P 8j|nun||L:8j, 8E, 9n
+z|pstrpu'noDk|a|9aI, 9pf|witty||S:8fo, 9a, 9p, 10
+z|hjtjf'|n|G 4I';P 4I'|life, existence||L:4I', 4'k, 4I'n
+z|iaqfrf'tE|vp:3jra'tE|3ru', 3rgzE|to lock|lock in, close up, bar, block up|T:2'qfr, 5ma', 2'qfrmj
+z|sjmuF't|m|G 7a;P 7D|silhouette||L:7D, 7pc, 7an
+z|qrfecpej'tfmE|m|G 12I;P 12j|leader|ringleader|L:12j, 12fk, 12In
+z|qpnfrf'tE|vp:3jra'tE|3ru', 3rgzE|to die||T:2'nfr, 2'nfrma, 2'nfrmj
+z|rpI'mE|m|G 5I;P 5j|grand piano||L:5j, 5fk, 5In
+z|ma'stpyla|f|G 8j;P 8j|swallow||L:8j, 7fl, 9n
+z|sanura'k|m|G 7I;P 7j|Samurai||L:7j, 7fc, 7In
+z|crfej'tfmE|m|G 9I;P 9j|pest, vermin|wrecker, saboteur|L:9j, 9fk, 9In
+z|slp'bla|f|G 6j;P 6j|bracket||L:6j, 5pl, 7n
+z|xcftu'Ajk|a|7aI, 7ff|blooming|blossoming, flowering, very healthy|S:7, 7a, 7f, 8
+z|rtutE|f|G 3'tj;P 3'tj|quicksilver||L:3'tj, 3'tfk, 3'tIn
+z|tfqmpwp'e|m|G 9a;P 9D|motor ship||L:9D, 9pc, 9an
+z|cpqmptj'tE|vp:5Aa'tE|5'Au, 8zE|to incarnate|embody, personify, realize|T:8m, 8ma, 8mj
+?|snfrtf'mEop|w||mortally
+z|lma'ela|f|G 6j;P 6j|laying||L:6j, 5pl, 7n
+z|ianfAf'ojf|n|G 9I;P 9I|substitution||L:9I, 9k, 9In
+z|ecprp'cDk|a|7aI, 7pf|menial|house-serf|S:7, 7a, 7p, 8
+z|yfroj'ma|pl|G 7|ink||L:8, 7, 8n
+z|stDl|m|G 3'la;P 3'lj|joint, junction||L:3'lj, 3'lpc, 3'lan
+z|stp'rph|m|G 7a;P 3rpha'|watch, guard||L:3rpha', 3rphf'k, 3rpha'n
+z|iacf'epnp|d||wittingly|deliberately
+z|cpsqrpjicfef'ojf|n|G 15I;P 15I|reproduction||L:15I, 15k, 15In
+z|qrjstra'stjf|n|G 11I;P 11I|liking|predilection, partiality, bias|L:11I, 11k, 11In
+z|ptcf'tyjl|m|G 9a;P 9j|defendant|respondent|L:9j, 9pc, 9an
+z|qfrfef'matE|vp:8DcatE|9H, 9fzE|to do||T:9m, 9ma, 9mj
+z|qpssp'rjtEsI|vp:ssp'rjtEsI|7HsE, 8zEsI|to Argue|quarrel|T:8msI, 8masE, 8mjsE
+?|nfta'tE|vi:3ou'tE|5H, 5fzE|to throw|cast, fling, baste|T:5m, 5ma, 5mj
+z|cj'ljod|m|G 7a;P 7j|viking||L:7j, 7pc, 7an
+z|irf'mpstE|f|G 8j;P 8j|ripeness|maturity, coming of age|L:8j, 8fk, 8In
+z|uqusla'tE|vi:4tj'tE|7H, 7fzE|to miss|overlook|T:7m, 7ma, 7mj
+z|couzj'tfmEoDk|a|11aI, 11pf|imposing|impressive|S:9fo, 11a, 11p, 12
+z|harlp'f|n|G 6dp;N1|roast||U:6dp, 6nu, 4j'n
+z|cpmpsp'l|m|G 5la';P 5lj'|hairspring|filament, hair|L:5lj', 5lp'c, 5la'n
+z|qrjsnp'tr|m|G 9a;N1|care, tending|looking after, superintendence|U:9a, 9u, 9pn
+z|ialrjya'tE|vp|6u', 6j'zE|to shout|cry, scream|T:8m, 8ma, 8mj
+z|smpcpspyfta'ojf|n|G 14I;P 14I|word-combination|phrase|L:14I, 14k, 14In
+z|ztanq|m|G 3'nqa;P 3'nqD|punch, stamp|cliche, stock phrase|L:3'nqD, 3'nqpc, 3'nqan
+z|icp'oljk|a|6aI, 6pf|ringing, clear|resonant, voiced|S:5pl, 3ola', 6p, 7
+z|mpdj'yoDk|a|7aI, 7pf|logical||S:6fo, 7a, 7p, 8
+z|qpnfAa'tE|vi:4stj'tE|7H, 7fzE|to place|put, locate, invest, lodge, accommodate|T:7m, 7ma, 7mj
+z|jsqp'ryfooDk|a|10aI, 10pf|spoiled, spoilt|gone bad, tainted, bad, depraved|S:9, 10a, 10p, 11
+z|qpdmIef'tE|vp:dmIef'tE|5hu', 6j'zE|to have a look|look for a while|T:8m, 8ma, 8mj
+z|bfiDnI'ooDk|a|9aI, 9pf|nameless|anonymous, index, pointer|S:8fo, 9a, 9p, 10
+z|ofjsqra'copstE|f|G 13j;P 13j|error, disrepair|faultiness, carelessness|L:13j, 13fk, 13In
+z|sBf'watE|vp:3iha'tE|4eu, 4efzE|to go down|come down, move|T:6m, 6ma, 6mj
+z|ofqpecj'hoDk|a|10aI, 10pf;C 10ff|immovable|motionless, still, fixed, stationary|S:9fo, 10a, 10p, 11
+z|sjef'ojf|n|G 7I;P 7I|seat||L:7I, 7k, 7In
+z|rDtE|vi:cD'rDtE|rp'H, rp'fzE|to dig|burrow, paw, nuzzle, root up, rummage|T:2m, 2'ma, 2'mj
+z|laraotj'o|m|G 9a;P 9D|quarantine||L:9D, 9pc, 9an
+z|qrpsjef'tE|vp:sjef'tE|5hu', 6j'zE|to stay|remain|T:8m, 8ma, 8mj
+z|yfroplp'hjk|a|9aI, 9ff|black|black-skinned, black man|L:10f

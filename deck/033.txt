@@ -1,0 +1,100 @@
+z|ialrD'tjf|n|G 8I;P 8I|closing|shutting, close, cover|L:8I, 8k, 8In
+z|npra'mEoDk|a|8aI, 8pf|moral, ethical|spiritual, mental|L:9f
+z|pbfAa'ojf|n|G 8I;P 8I|promise||L:8I, 8k, 8In
+?|rfa'm|m|G 5a;P 5D|real|composing frame|L:5D, 5pc, 5an
+z|lartj'ola|f|G 8j;P 8j|picture||L:8j, 7pl, 9n
+z|xfoj'tE|vi:pxfoj'tE|3H', 2'ojzE|to value|estimate, appreciate|T:5m, 5ma, 5mj
+z|nj'maI|f|G 4pk;P 4Df|sweetheart|darling|L:4Df, 4Dw, 4Dn
+z|sfrEgioDk|a|7aI, 7pf|serious, earnest|grave|S:6fo, 7a, 7p, 8
+z|nprI'l|m|G 4la';P 4lj'|seaman, sailor||L:4lj', 4lp'c, 4la'n
+z|ofrc|m|G 2'rca;P 2'rcD|nerve||L:2'rcD, 2'rcpc, 2'rcan
+z|starj'ooDk|a|8aI, 8pf|antique, age-old|old, old-fashioned, ancient|S:7fo, 8a, 8p, 9
+z|iaqj'sla|f|G 7j;P 7j|note||L:7j, 6pl, 8n
+z|tata'rjo|m|G 8a;P 6D|Tatar||L:6D, 6, 6an
+?|ltp'-mjbp|w||somebody|someone, anybody, anyone
+z|strp'jtEsI|vi:qpstrp'jtEsI|5HsE, 6zEsI|to be built|be under construction|T:6msI, 6masE, 6mjsE
+z|usqplp'jtEsI|vp:5a'jcatEsI|7HsE, 8zEsI|to calm down||T:8msI, 8masE, 8mjsE
+z|hamf'tE|vi:qphamf'tE|5H, 5fzE|to feel sorry|pity, be sorry, regret, spare, grudge|T:5m, 5ma, 5mj
+z|stuef'oyfsljk|a|11aI, 11pf|student|student's|S:11, 11a, 11p, 12
+z|bpda'tstcp|n|G 9a;P 9a|riches, wealth|richness, resplendence, gorgeousness|L:9a, 9, 9an
+z|pzjba'tEsI|vi:4j'tEsI|6HsE, 6fzEsI|to make mistakes|be mistaken, make a mistake, err|T:6msI, 6masE, 6mjsE
+z|iaeu'natEsI|vp:6DcatEsI|7HsE, 7fzEsI|to consider|ponder, wonder, to be lost in thought|T:7msI, 7masE, 7mjsE
+z|jira'jmEsljk|a|10aI, 10pf|Israeli||L:11f
+z|qptfrqf'tE|vp:tfrqf'tE|6mH', 4'rqjzE|to suffer|endure, stand, bear, put up with|T:8m, 8ma, 8mj
+z|bmadptcprj'tfmEoDk|a|16aI, 16pf|charitable|philanthropic|S:14fo, 16a, 16p, 17
+?|def'-ojbueE|w||somewhere|anywhere
+z|stcpm|m|G 5a';P 5D'|gun, trunk|stem, bole, barrel, mine shaft, tube|L:5D', 5p'c, 5a'n
+z|mgdljk|a|4aI, 4pf;C mf'dyf|light, easy|slight, lung|S:3pl, mfdla', mfdlp', mfdlj'
+z|amta'ksljk|a|8aI, 8pf|Altai, Altaic|Altaian|L:9f
+?|iamp'd|m|G 6a;P 6j|collateral|deposit, pledge, security, voice|L:6j, 6pc, 6an
+z|raicjtp'k|a|6a'I, 8f|developed|well-developed, intelligent|S:2'icjt, 6a', 2'icjtp, 2'icjtD[//2'icjtDk]
+z|jibjra'tfmE|m|G 10I;P 10j|elector, voter|the electorate, constituency|L:10j, 10fk, 10In
+z|sHrqrj'i|m|G 8a;P 8D|surprise||L:8D, 8pc, 8an
+?|qpijtj'coDk|a|9aI, 9pf|positive||S:8fo, 9a, 9p, 10
+z|qf'rcpf|w||first course
+z|qpdraoj'yoDk|a|10aI, 10pf|frontier||S:9fo, 10a, 10p, 11
+z|smf'ca|d||to the left
+z|ojdef'|d||nowhere
+z|tfra'lt|m|G 7a;P 7D|act of terrorism||L:7D, 7pc, 7an
+z|qphjmp'k|a|5a'I, 7f|elderly||L:5D'f
+z|mf'cDk|m|G 4pdp;P 5f|left-winger|leftist, the left|L:5f, 5w, 5n
+z|nj'mI|f|G 4j;P 4j|mile||L:4j, 2mE, 5n
+z|Hbjmf'k|m|G 6I;P 6j|anniversary|jubilee, anniversary celebrations|L:6j, 6fc, 6In
+z|qperp'boDk|a|8aI, 8pf|detailed, minute||S:7fo, 8a, 8p, 9
+z|ofrf'elp|d||not infrequently|quite often
+z|sof'hoDk|a|6aI, 6pf|snow, snowy||S:5fo, 6a, 6p, 7
+z|asqf'lt|m|G 7a;P 7D|aspect||L:7D, 7pc, 7an
+z|laioE|f|G 2'ioj;P 2'ioj|execution|capital punishment, torture|L:2'ioj, 2'iofk, 2'ioIn
+z|dpmpspca'tE|vi:qrpdpmpspca'tE|5u'H, 5u'fzE|to vote|put to the vote, vote on, hitch a lift|T:9m, 9ma, 9mj
+z|mp'hoDk|a|5aI, 5pf;C 5ff|false, dummy||S:4fo, 5a, 5p, 6
+?|bf'mEdjI|f|G Бf'mEdjj;P Бf'mEdjj|Belgium||L:Бf'mEdjj, Бf'mEdjk, Бf'mEdjIn
+z|mjzj'tE|vp:3a'tE|3u', 5zE|to deprive|rob, bereave|T:5m, 5ma, 5mj
+z|qpsmuhj'tE|vp:smuhj'tE|6u', 5'hjzE|to serve||T:8m, 8ma, 8mj
+z|nu'la|f|G 4j;P 4j|torment, torture|pangs|L:4j, 2l, 5n
+z|bfrf't|m|G 6a;P 6D|beret cap||L:6D, 6pc, 6an
+z|ardunf'ot|m|G 9a;P 9D|argument||L:9D, 9pc, 9an
+z|qrjdptpcmf'ojf|n|G 13I;P 13I|preparation||L:13I, 13k, 13In
+z|ofbf'soDk|a|7aI, 7pf|celestial|heavenly, divine|L:8f
+z|qrpepmhj'tfmEopstE|f|G 17j;P 17j|duration||L:17j, 17fk, 17In
+z|ejqmp'n|m|G 7a;P 7D|diploma|certificate of degree, award, prize|L:7D, 7pc, 7an
+?|oasta'jcatE|vi:4pI'tE|9H, 9fzE|to insist||T:9m, 9ma, 9mj
+z|nD'zxa|f|G 5D;P 5D|muscle||L:5D, 2zx, 6n
+z|qpnfoI'tE|vp:nfoI'tE|7H, 7fzE|to change|exchange|T:7m, 7ma, 7mj
+z|qphfma'tE|vp:hfma'tE|7H, 7fzE|to wish|desire, covet|T:7m, 7ma, 7mj
+z|pspioa'tE|vp:6ca'tE|7H, 7fzE|to realize||T:7m, 7ma, 7mj
+z|drf'yfsljk|a|8aI, 8pf|Greek, Grecian||L:9f
+z|qp'cfstE|f|G 7j;P 7j|narrative, tale|story|L:7j, 2cfstf'k, 2cfstI'n
+z|sanpuqracmf'ojf|n|G 14I;P 14I|self-government||L:14I, 14k, 14In
+z|pscfAf'ojf|n|G 9I;P 9I|lighting|illumination, elucidation|L:9I, 9k, 9In
+z|qpetcfrhef'ojf|n|G 13I;P 13I|confirmation|corroboration|L:13I, 13k, 13In
+z|qpeaca'tE|vi:4'tE|4H', 4gzE|to give|serve, drive up, feed|T:7m, 7ma, 7mj
+z|uqptrfbmf'ojf|n|G 12I;P 12I|use, usage|application, consumption|L:12I, 12k, 12In
+z|clmHyf'ojf|n|G 9I;P 9I|inclusion|insertion, engaging, switching on|L:9I, 9k, 9In
+z|pwra'oojl|m|G 9a;P 9j|guard, okhrannik||L:9j, 9pc, 9an
+z|bamf't|m|G 6a;P 6D|ballet||L:6D, 6pc, 6an
+z|ueamf'ojf|n|G 8I;P 8I|sending away|removal, ablation|L:8I, 8k, 8In
+z|qrpdpmpspca'tE|vp:dpmpspca'tE|8u'H, 8u'fzE|to vote||T:12m, 12ma, 12mj
+z|pbBfltj'coDk|a|10aI, 10pf|objective|unbiassed, impartial|S:9fo, 10a, 10p, 11
+z|smacI'osljk|a|9aI, 9pf|Slavonic, Slavic||L:10f
+z|epla'iDcatE|vi:4ia'tE|9H, 9fzE|to prove|demonstrate|T:9m, 9ma, 9mj
+z|iasmu'da|f|G 7j;P 7j|merit, desert|services|L:7j, 7, 8n
+z|damfrf'I|f|G 7j;P 7j|gallery||L:7j, 7k, 8n
+z|mjof'koDk|a|7aI, 7pf|linear, line||S:5fo, 7a, 7p, 8
+z|lprp'ca|f|G 6D;P 6D|cow||L:6D, 6, 7n
+z|numEtvj'mEn|m|G 11a;P 11D|cartoon||L:11D, 11pc, 11an
+z|Flpopnj'st|m|G 10a;P 10D|economist||L:10D, 10pc, 10an
+z|quda'tE|vi:jsquda'tE|5H, 5fzE|to frighten|scare, intimidate|T:5m, 5ma, 5mj
+z|ef'euzla|m|G 7j;P 7j|grandfather|grandad, grand-dad, grandpa, old man|L:7j, 6fl, 8n
+z|lpFvvjxjf'ot|m|G 12a;P 12D|coefficient|factor|L:12D, 12pc, 12an
+?|qrpla't|m|G 7a;P 7D|hire, rolling|rolled metal|L:7D, 7pc, 7an
+z|rD'xarE|m|G 6I;P 6j|knight||L:6j, 6fk, 6In
+z|sunaszf'ezjk|a|10aI, 10ff|lunatic, madman|mentally ill person, madwoman, crazy|L:11f
+z|qpmuvjoa'm|m|G 10a;P 10D|semi-final||L:10D, 10pc, 10an
+?|bmpd|m|G 3'da;P 3'dj|blog||L:3'dj, 3'dpc, 3'dan
+z|ubfej'tEsI|vp:3hea'tEsI|3hu'sE, 6zEsI|to make sure||T:6msI, 6masE, 6mjsE
+z|slj'ela|f|G 6j;P 6j|discount|reduction|L:6j, 5pl, 7n
+z|ofcpinp'hoDk|a|10aI, 10pf|impossible|insufferable, the impossible|S:9fo, 10a, 10p, 11
+z|raibjra'tEsI|vi:3pbra'tEsI|8HsE, 8fzEsI|to manage|deal, come apart, unpack, investigate|T:8msI, 8masE, 8mjsE
+z|nastfrstcp'|n|G 9a';P 9a'|handicraft|trade, skill, craftsmanship, workmanship|L:9a', 5'rstc, 9a'n
+z|oa'bfrfhoaI|f|G 9pk;P 9Df|embankment, quay|sea-front|L:9Df, 9Dw, 9Dn
+z|qpsfAf'ojf|n|G 9I;P 9I|visit|visitation, attendance|L:9I, 9k, 9In

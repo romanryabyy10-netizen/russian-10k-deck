@@ -1,0 +1,100 @@
+z|qrpecjda'tE|vi:6'outE|9H, 9fzE|to move|push, promote, further, advance|T:9m, 9ma, 9mj
+z|ephemj'cDk|a|8aI, 8pf|rainy, wet||L:9f
+z|ofbDca'mDk|a|8aI, 8pf|unprecedented|fantastic, imaginary|S:8, 8a, 8p, 9
+z|struI'|f|G 4j';P 4'j|stream, jet|spurt, spirt, current|L:4'j, 4k, 4'In
+z|smphf'ojf|n|G 8I;P 8I|adding|composing, addition, constitution, build|L:8I, 8k, 8In
+z|ephjea'tEsI|vi:3ea'tEsI|7HsE, 7fzEsI|to wait|await|T:7msI, 7masE, 7mjsE
+z|tfqmj'xa|f|G 7D;P 7D|hothouse|greenhouse, conservatory|L:7D, 7, 8n
+z|jnjta'xjI|f|G 8j;P 8j|mimicking|imitation|L:8j, 8k, 9n
+z|cD'eunla|f|G 7j;P 7j|fictitious idea|device, inventiveness, invention|L:7j, 6pl, 8n
+z|rpif'tla|f|G 7j;P 7j|rosette|jam dish, socket|L:7j, 6pl, 8n
+z|raswp'epcaojf|n|G 12I;N1|expense|expenditure, consumption|U:12I, 12H, 13n
+z|kp'durt|m|G 7a;P 7D|yoghurt||L:7D, 7pc, 7an
+z|qrptjcpcf's|m|G 11a;P 11D|counterbalance|counterpoise|L:11D, 11pc, 11an
+z|stahjrp'cla|f|G 10j;P 10j|internship||L:10j, 9pl, 11n
+z|opta'rjus|m|G 9a;P 9D|notary||L:9D, 9pc, 9an
+z|lf'qla|f|G 5j;P 5j|cloth-cap||L:5j, 4pl, 6n
+z|qrfvfltu'ra|f|G 10D;P 10D|prefecture||L:10D, 10, 11n
+z|pbI'iDcatE|vi:3ia'tE|8H, 8fzE|to bind|make it incumbent, oblige|T:8m, 8ma, 8mj
+z|yu'cstcfooDk|a|10aI, 10pf|perceptible|sensible, sensual, sexy|S:9fo, 10a, 10p, 11
+z|ulma'ela|f|G 7j;P 7j|piling, stacking|packing, stowage, laying, arranging|L:7j, 6pl, 8n
+z|jocamj'eopstE|f|G 12j;P 12j|disablement|disability|L:12j, 12fk, 12In
+z|nftfprpmpdj'yfsljk|a|16aI, 16pf|meteorological||S:16, 16a, 16p, 17
+z|qpIsof'ojf|n|G 9I;P 9I|explanation|elucidation|L:9I, 9k, 9In
+z|sD'cprptla|f|G 9j;P 9j|whey, buttermilk|serum|L:9j, 8pl, 10n
+z|lptgopl|m|G 5la;P 3I'ta|kitten||L:3I'ta, 3I't, 3I'tan
+z|qj'zuAjk|a|6aI, 6ff|writing||S:6, 6a, 6f, 7
+z|qrjcj'cpl|m|G 7la;P 7lj|Inoculations||L:7lj, 7lpc, 7lan
+z|oasnf'zla|f|G 8j;P 8j|mockery, sneer|gibe|L:8j, 7fl, 9n
+z|qplmpoI'tEsI|vi|8HsE, 8fzEsI|to worship||T:8msI, 8masE, 8mjsE
+z|epwp'eopstE|f|G 10j;P 10j|profitableness|remunerativeness, income|L:10j, 10fk, 10In
+z|ofefkstcj'tfmEoDk|a|15aI, 15pf|inefficacious|invalid, void, null, ineffective|S:13fo, 15a, 15p, 16
+z|dfp'drav|m|G 8a;P 8D|geographer|geography teacher|L:8D, 8pc, 8an
+z|hjmf't|m|G 6a;P 6D|waistcoat, vest||L:6D, 6pc, 6an
+z|cpsl|m|G 2'sla;N1|wax, beeswax||U:2'sla, 2'slu, 2'slpn
+z|rfvfra't|m|G 8a;P 8D|abstract|synopsis, paper, essay|L:8D, 8pc, 8an
+z|iaqu'taooDk|a|9aI, 9pf|tangled|intricate, involved|S:8, 9a, 9p, 10
+z|jefp'mpd|m|G 8a;P 8j|ideologist||L:8j, 8pc, 8an
+z|npdu'Afstcp|n|G 10a;P 10a|power, might||L:10a, 10, 10an
+z|nu'toDk|a|5aI, 5pf|turbid, dull|lacklustre, cloudy, muddy|S:4fo, 5a, 5p, 6
+z|udmfcp'e|m|G 8a;P 8D|carbohydrate||L:8D, 8pc, 8an
+z|aerfoamj'o|m|G 10a;P 10D|adrenalin||L:10D, 10pc, 10an
+z|hfmu'epyoDk|a|9aI, 9pf|gastric|stomachic|S:8fo, 9a, 9p, 10
+z|lppqfratj'coDk|a|12aI, 12pf|co-operative||S:11fo, 12a, 12p, 13
+?|oarf'yjf|n|G 7I;P 7I|dialect, adverb||L:7I, 7k, 7In
+z|ejcfrsa'ot|m|G 10a;P 10D|saboteur|wrecker|L:10D, 10pc, 10an
+z|rj'spcDk|a|6aI, 6pf|rice||S:6, 6a, 6p, 7
+z|dj'tmfrpcfx|m|G 9xa;P 9xD|Hitlerite, Nazi||L:9xD, 9xfc, 9xan
+?|pejop'lp|w||lonely
+z|raicIia'tE|vp:5'iDcatE|5hu', 5'hfzE|to untie|unbind, undo, unleash, liberate|T:8m, 8ma, 8mj
+s|lma'ssD|pl||hopscotch
+z|lpqj'tE|vi:oalpqj'tE|3mH', 2'qjzE|to accumulate|lay up, store up, put by, save up|T:5m, 5ma, 5mj
+?|ofqrfrD'cop|w||uninterruptedly|continuously
+z|iabpmfca'fnpstE|f|G 14j;P 14j|morbidity|sickness rate, prevalence|L:14j, 14fk, 14In
+z|qarj'l|m|G 4la';P 4lj'|wig||L:4lj', 4lp'c, 4la'n
+z|djqptftj'yfsljk|a|13aI, 13pf|hypothetic||S:13, 13a, 13p, 14
+z|jsqra'coDk|a|8aI, 8pf|in good repair|careful, industrious, punctilious|S:7fo, 8a, 8p, 9
+z|npounfota'mEoDk|a|13aI, 13pf|monumental||S:11fo, 13a, 13p, 14
+z|joejcjeua'mEopstE|f|G 16j;P 16j|individuality||L:16j, 16fk, 16In
+z|lrpt|m|G 4a';P 4D'|mole, moleskin||L:4D', 4p'c, 4a'n
+z|peoprp'eoDk|a|9aI, 9pf|homogeneous|uniform|S:8fo, 9a, 9p, 10
+z|nj'ooDk|a|5aI, 5pf|mine||S:4fo, 5a, 5p, 6
+z|lusa'tE|vi:ulusj'tE|5H, 5fzE|to bite|sting, bite off, nibble|T:5m, 5ma, 5mj
+z|iaIcj'tfmE|m|G 9I;P 9j|declarant||L:9j, 9fk, 9In
+z|qpwca'statEsI|vp:wca'statEsI|9HsE, 9fzEsI|to show off||T:9msI, 9masE, 9mjsE
+z|tfmf'da|f|G 6j;P 6j|cart, waggon||L:6j, 6, 7n
+?|allp're|m|G 7a;P 7D|chord||L:7D, 7pc, 7an
+z|cf'sljk|a|5aI, 5pf|reasonable|valid, weighty, strong, persuasive|S:4pl, 5a, 5p, 6
+z|scI'ioDk|a|6aI, 6pf|connected|coherent|S:5fo, 6a, 6p, 7
+z|uslprj'tfmE|m|G 10I;P 10j|accelerator|accelerant|L:10j, 10fk, 10In
+z|sxfqmf'ojf|n|G 9I;P 9I|cohesion|adhesion, coupling, clutch|L:9I, 9k, 9In
+z|iahjda'mla|f|G 9j;P 9j|lighter|incendiary|L:9j, 8pl, 10n
+z|spmIop'k|a|5a'I, 7f|salt||L:5D'f
+?|ptcpej'tE|vi|4hu', 4'ejzE|to lead|take, parry, ward off, remove, reject|T:7m, 7ma, 7mj
+z|oa'dmpstE|f|G 8j;P 8j|impudence|insolence, effrontery, cheek|L:8j, 8fk, 8In
+z|traozf'I|f|G 7j;P 7j|trench||L:7j, 7k, 8n
+z|pbpioaya'tEsI|vi:6'yjtEsI|9HsE, 9fzEsI|to show|appear|T:9msI, 9masE, 9mjsE
+z|raswphef'ojf|n|G 11I;P 11I|divergence|discrepancy|L:11I, 11k, 11In
+z|qpmjnf'roDk|a|9aI, 9pf|polymeric|polymerous|S:8fo, 9a, 9p, 10
+z|slp'mEiljk|a|8aI, 8pf|slippery||S:7pl, 8a, 8p, 9
+z|cmastfmj'o|m|G 10a;P 10D|lord, ruler|master, sovereign|L:10D, 10pc, 10an
+z|ptlmHya'tE|vi:6j'tE|8H, 8fzE|to cut off|disconnect|T:8m, 8ma, 8mj
+z|lpolurj'rpcatE|vi|9uH, 9ufzE|to compete|rival|T:12m, 12ma, 12mj
+z|cftfrp'l|m|G 5la';P 5lj'|breeze||L:5lj', 5lp'c, 5la'n
+z|phjcj'tE|vp:4mI'tE|4mH', 6zE|to revive|enliven, vivify, animate, brighten up|T:6m, 6ma, 6mj
+z|ioanfoa'tfmEoDk|a|13aI, 13pf|significant|portentous, momentous, categorematic|S:11fo, 13a, 13p, 14
+z|qrpmj'tE|vp:5ca'tE|4EH', 4EgzE|to spill||T:6m, 5ma', 6mj
+?|lFz|m|G 2'za;P 2'zj|cash, money|cache storage|L:2'zj, 2'zfk, 2'zan
+z|bHrplratj'yfsljk|a|14aI, 14pf|bureaucratic||L:15f
+z|uqpmopnp'yfooDk|m||commissioner|plenipotentiary, representative
+z|eiHep'|n|N3|judo||N4
+z|ru'zjtEsI|vi:3woutE|4usE, 5zEsI|to fall in|fall to the ground, collapse|T:5msI, 5masE, 5mjsE
+z|f'hfmj|c||if
+z|iastrfmj'tEsI|vp|7H'sE, 6'mjzEsI|to shoot oneself||T:9msI, 9masE, 9mjsE
+z|lmDl|m|G 4a';P 4j'|canine, fang||L:4j', 4p'c, 4a'n
+z|loI'hfsljk|a|8aI, 8pf|princely||S:8, 8a, 8p, 9
+z|npw|m|G nwa;P nwj|moss||L:nwj, nwpc, nwan
+z|FtH'e|m|G 5a;P 5D|study, sketch|etude, exercise|L:5D, 5pc, 5an
+z|qfrfbp'r|m|G 8a;P 8D|running over|fingering, excess, surplus|L:8D, 8pc, 8an
+z|mpna'tEsI|vi:smpna'tEsI|5HsE, 5fzEsI|to break|crack, pose, mince, put on airs|T:5msI, 5masE, 5mjsE
+z|qrjcf'rhfoopstE|f|G 14j;P 14j|adherence|devotion, fidelity|L:14j, 14fk, 14In

@@ -1,0 +1,100 @@
+z|sf'nEefsIt|num||seventy
+z|cqra'cp|d||to the right
+z|cqra'ceu|d||really|really and truly
+z|cmf'cp|d||to the left
+z|bjp'mpd|m|G 7a;P 7j|biologist||L:7j, 7pc, 7an
+z|lara'tfmEoDk|a|10aI, 10pf|punitive||S:8fo, 10a, 10p, 11
+z|cD'slpyjtE|vp:2sla'ljcatE|7u, 8zE|to jump out|leap out, spring out, dart out, fall out|T:8m, 8ma, 8mj
+z|pbj'mjf|n|G 6I;P 6I|abundance|plenty|L:6I, 6k, 6In
+z|tamjsna'o|m|G 9a;P 9D|talisman, charm||L:9D, 9pc, 9an
+z|njrpcpiirf'ojf|n|G 13I;P 13I|world outlook|ideology, attitude, Weltanschauung|L:13I, 13k, 13In
+z|rfamj'in|m|G 8a;N1|realism||U:8a, 8u, 8pn
+z|qmfnfoop'k|a|7a'I, 9f|tribal, pedigree||L:7D'f
+z|raiopxcf'toDk|a|11aI, 11pf|many-coloured|motley, variegated|S:10fo, 11a, 11p, 12
+z|oj'Ajk|a|4aI, 4ff|beggarly|destitute, indigent, poverty-ridden|S:2A, 2Aa', 4f, 5
+z|qrfecj'eftE|vi|7hu, 8jzE|to foresee|foreknow|T:9m, 9ma, 9mj
+z|qrpdrfnf'tE|vp:drfnf'tE|7mH', 7j'zE|to thunder||T:9m, 9ma, 9mj
+z|lpotraba'oea|f|G 11D;P 11D|contraband|smuggling|L:11D, 11, 12n
+z|efhu'rstcp|n|G 9a;P 9a|duty, watch||L:9a, 9, 9an
+z|pbj'hfooDk|a|8aI, 8pf|having a grudge|offended, resentful, hurt|S:7, 7a, 7p, 7D
+z|su'tpyoDk|a|7aI, 7pf|daily||S:6fo, 7a, 7p, 8
+z|darE|f|G 2'rj;P 2'rj|cinder|burnt out place in forest|L:2'rj, 2'rfk, 2'rIn
+z|cDrasta'tE|vi:2'rastj|8H, 8fzE|to grow|grow up, increase|T:8m, 8ma, 8mj
+z|psca'jcatE|vi:3p'jtE|8H, 8fzE|to master|assimilate, cope|T:8m, 8ma, 8mj
+z|jibD'tpl|m|G 6la;P 6lj|surplus|redundancy, abundance, plenty|L:6lj, 6lpc, 6lan
+z|iaofstj'|vp:3psj'tE|5u', 5gzE|to drop in|bring, put down, note down, enter|T:3gs, 5ma', 5mj'
+z|pbBfejoI'tEsI|vi:7j'tEsI|9HsE, 9fzEsI|to unite|join hands|T:9msI, 9masE, 9mjsE
+z|cDqma'yjcatE|vi:2'qmatjtE|10H, 10fzE|to pay|pay off, pay in full|T:10m, 10ma, 10mj
+z|ef'kstcfooDk|a|10aI, 10pf|effective|efficacious, active, effectual|S:9fo, 10a, 10p, 11
+z|rfcpmEcf'r|m|G 10a;P 10D|revolver, pistol||L:10D, 10pc, 10an
+z|allura'toDk|a|9aI, 9pf|exact, punctual|careful, thorough, painstaking|S:8fo, 9a, 9p, 10
+z|qpeqp'mEf|n|G 8I;P 8I|cellar|underground|L:8I, 9c, 8In
+z|zabmp'o|m|G 7a;P 7D|template|pattern, stencil, mould, strickle|L:7D, 7pc, 7an
+z|rasstaca'ojf|n|G 11I;P 11I|parting|separation, break-up|L:11I, 11k, 11In
+z|qpsnfI'tEsI|vp:snfI'tEsI|5H'sE, 5gzEsI|to laugh||T:7msI, 7masE, 7mjsE
+z|oflrasj'cDk|a|9aI, 9pf|plain|not beautiful, not good-looking, ugly|S:9, 9, 9p, 10
+z|qrjsmu'zjcatEsI|vi:8atEsI|11HsE, 11fzEsI|to listen|lend ear, cock an ear|T:11msI, 11masE, 11mjsE
+z|epstpcf'ropstE|f|G 13j;P 13j|trustworthiness|truth, authenticity|L:13j, 13fk, 13In
+z|ptstaca'tE|vi:5'tE|5H', 5gzE|to lag behind|be backward, be behind, be behindhand|T:8m, 8ma, 8mj
+z|nuta'xjI|f|G 7j;P 7j|mutation||L:7j, 7k, 8n
+z|mHbpca'tEsI|vi:qpmHbpca'tEsI|3u'HsE, 3u'fzEsI|to admire|contemplate|T:7msI, 7masE, 7mjsE
+z|dracjta'xjI|f|G 10j;P 10j|gravitation||L:10j, 10k, 11n
+z|oadp'roDk|a|7aI, 7pf|upland, highland|mountainous|S:6fo, 7a, 7p, 8
+z|sD'tDk|a|4aI, 4pf|satisfied|replete, full|S:2t, 2ta', 4p, 5
+z|iacf'toDk|a|7aI, 7pf|cherished|intimate, hidden, sacred|S:6fo, 7a, 7p, 8
+z|ofsqpsp'bopstE|f|G 13j;P 13j|lack of ability|inability|L:13j, 13fk, 13In
+?|cD'cfsla|f|G 7j;P 7j|sign, signboard|mask, weighing|L:7j, 6pl, 8n
+?|pbBfejogooDk|a|10aI, 10pf|united|amalgamated|S:9, 7foa', 7fop', 7foD'
+z|jicmfyf'ojf|n|G 10I;P 10I|extraction|extract|L:10I, 10k, 10In
+z|iaeuzj'tE|vp:euzj'tE|5u', 4'zjzE|to smother|stifle, strangle, throttle, oppress|T:7m, 7ma, 7mj
+z|sucfrf'ooDk|a|9aI, 9pf|sovereign||S:8fo, 9a, 9p, 10
+z|su'outE|vp:spca'tE|5, 4fzE|to slip|poke, thrust, shove|T:5m, 5ma, 5mj
+z|ta'kop|d||secretly|in secret, in an underhand way
+z|jqptf'yoDk|a|8aI, 8pf|hypothecary||S:7fo, 8a, 8p, 9
+z|iatD'mpl|m|G 6la;P 6lj|back of the head|occiput, neck|L:6lj, 6lpc, 6lan
+z|ejoanj'yoDk|a|9aI, 9pf|dynamic||S:8fo, 9a, 9p, 10
+z|mjs|m|G 2'sa;P 2'sD|dog-fox||L:2'sD, 2'spc, 2'san
+z|cj'tIiE|m|G 6I;P 6j|knight, hero||L:6j, 6fk, 6In
+z|qrjsmu'zatEsI|vp:8jcatEsI|9HsE, 9fzEsI|to listen|lend ear, cock an ear|T:9msI, 9masE, 9mjsE
+z|tra'ta|f|G 5D;P 5D|expenditure||L:5D, 3t, 6n
+z|qrfesla'iDcatE|vi:7ia'tE|12H, 12fzE|to foretell|predict, prognosticate, forecast|T:12m, 12ma, 12mj
+z|npmmH'sl|m|G 8a;P 8j|mollusc|shellfish|L:8j, 8pc, 8an
+z|oaqp'mojtE|vp:4moI'tE|7H, 8zE|to fill||T:8m, 8ma, 8mj
+z|lu'rsD|w||courses
+z|spfejoI'tE|vi:6j'tE|8H, 8fzE|to join|unite, connect, put through, combine|T:8m, 8ma, 8mj
+?|qpha'tE|vp:hatE|3nu', 3ngzE|to shake|shrug, reap|T:5m, 5ma, 5mj
+z|qrpytf'ojf|n|G 9I;P 9I|reading, perusal||L:9I, 9k, 9In
+z|suqru'hfsljk|a|10aI, 10pf|matrimonial|conjugal|L:11f
+z|jibfha'ojf|n|G 9I;P 9I|avoidance||L:9I, 9k, 9In
+z|dfrpj'in|m|G 8a;N1|heroism||U:8a, 8u, 8pn
+z|oaojna'tE|vi:3I'tE|7H, 7fzE|to hire|recruit, employ|T:7m, 7ma, 7mj
+z|qrp'jdrDz|m|G 9a;P 9j|loss||L:9j, 9fk, 9an
+z|ptcraAf'ojf|n|G 10I;P 10I|aversion|repugnance, disgust, loathing|L:10I, 10k, 10In
+z|jibj'tDk|a|6aI, 6pf|well-trodden|hackneyed, trite|S:6, 6a, 6p, 7
+z|bmplop't|m|G 8a;P 8D|note-book|writing-pad|L:8D, 8pc, 8an
+z|qjtp'nfx|m|G 6xa;P 6xD|Pet||L:6xD, 6xfc, 6xan
+z|squstj'tE|vp:4la'tE|3Au', 3'stjzE|to lower|down, launch, release, let out, drain|T:7m, 7ma, 7mj
+z|qrpktj'sE|vp:3wa'hjcatEsI|4eu'sE, 4egzEsI|to walking||T:3zgmsI, 3zma'sE, 3zmj'sE
+z|vpoa'rjl|m|G 8a;P 8j|flashlight|paper lantern, small lantern, small lamp|L:8j, 8pc, 8an
+?|ofjinf'oop|w||invariable
+z|oastuqa'tfmEoDk|a|13aI, 13pf|offensive||S:11fo, 13a, 13p, 14
+z|qjsa'ojf|n|G 7I;P 7I|writing||L:7I, 7k, 7In
+z|rp'ba|f|G 4D;P 4D|overalls||L:4D, 2b, 5n
+z|mjtrp'cDk|a|7aI, 7pf|litre||S:7, 7a, 7p, 8
+z|ep'rpdp|d||expensive, dear|dearly
+z|j'slrfoopstE|f|G 11j;N1|sincerity|candour|U:11j, 11j, 12H
+z|wpmst|m|G 5a';P 5D'|canvas, linen|flax, cloth, sackcloth, sacking|L:5D', 5p'c, 5a'n
+z|qpsmp'cjxa|f|G 9D;P 9D|proverb, saying||L:9D, 9, 10n
+?|dp'sqpea|w||gentlemen|ladies and gentlemen, Messrs
+z|drpna'eoDk|a|8aI, 8pf|huge, enormous|immense, colossal, vast|S:7fo, 8a, 8p, 9
+z|ptxp'csljk|a|8aI, 8pf|father's|of father|S:8, 8a, 8p, 9
+z|arfa'm|m|G 6a;P 6D|natural habitat|area|L:6D, 6pc, 6an
+z|dpoya'r|m|G 5ra';P 5rD'|potter||L:5rD', 5rp'c, 5ra'n
+z|qrpjicp'm|m|G 9a;P 9D|tyranny|arbitrary rule, arbitrariness|L:9D, 9pc, 9an
+z|ha'heatE|vi|5u, 5fzE|to thirst|crave, hunger|T:6m, 6ma, 6mj
+z|qrp'boDk|a|6aI, 6pf|trial, test|hallmarked|S:5fo, 6a, 6p, 7
+?|qa'eaHAjk|a|7aI, 7ff|incident||L:8f
+z|zfqta'tE|vi:qrpzfqta'tE|3yu', 2'qyfzE|to whisper||T:6m, 6ma, 6mj
+z|Fmfda'otoDk|a|9aI, 9pf|elegant, smart||S:8fo, 9a, 9p, 10
+z|rfdj'str|m|G 8a;P 8D|register||L:8D, 8pc, 8an
+z|slprqjp'o|m|G 9a;P 9D|scorpion||L:9D, 9pc, 9an

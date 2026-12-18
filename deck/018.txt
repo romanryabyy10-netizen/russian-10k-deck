@@ -1,0 +1,100 @@
+z|p'ifrp|n|G 5a;P pigra|lake||L:pigra, pigr, pigran
+z|tj'wjk|a|4aI, 4pf;C 3zf|quiet, low|silent, still, soft, peaceful, unhurried|S:2w, 2wa', 4p, 5
+z|nj'ssjI|f|G 6j;P 6j|mission|legation|L:6j, 6k, 7n
+z|oabp'r|m|G 6a;P 6D|kit, set|assortment, recruitment|L:6D, 6pc, 6an
+z|smf'estcjf|n|G 9I;P 9I|consequence|corollary, investigation, inquest|L:9I, 9k, 9In
+z|qpsmf'euHAjk|a|10aI, 10ff|following|subsequent, posterior, next, consequent|L:11f
+z|qpetcfrej'tE|vp:7hea'tE|7hu', 10zE|to confirm|corroborate|T:10m, 10ma, 10mj
+z|qp'yta|f|G 5D;P 5D|post, mail|post-office|L:5D, 2yt, 6n
+z|nfyta'tE|vi:qpnfyta'tE|6H, 6fzE|to dream||T:6m, 6ma, 6mj
+?|ba'ola|f|G 5j;P 5j|jar, pot|tin, cupping-glass, can, shoal, thwart|L:5j, 4pl, 6n
+z|rfa'mEopstE|f|G 10j;P 10j|reality||L:10j, 10fk, 10In
+?|iastacmI'tE|vi:5'cjtE|9H, 9fzE|to force|compel, make, cram, fill, block up|T:9m, 9ma, 9mj
+z|jssmf'epcatfmE|m|G 13I;P 13j|investigator|explorer|L:13j, 13fk, 13In
+z|uha'soDk|a|6aI, 6pf;C 6ff|terrible|horrible|S:5fo, 6a, 6p, 7
+z|qrp'yjk|a|5aI, 5ff|other||L:6f
+z|H'oDk|a|3aI, 3pf|youthful||S:Ho, Hoa', 3p, 4
+z|csqpnjoa'tE|vi:4'nojtE|9H, 9fzE|to recall|to recollect, to remember|T:9m, 9ma, 9mj
+z|xf'oopstE|f|G 8j;P 8j|value, valuables|values|L:8j, 8fk, 8In
+z|staejp'o|m|G 8a;P 8D|stadium||L:8D, 8pc, 8an
+z|uyf'ojf|n|G 6I;P 6I|studies|learning, apprenticeship, teaching|L:6I, 6k, 6In
+z|jojxjatj'ca|f|G 10D;P 10D|initiative||L:10D, 10, 11n
+z|qrjsu'tstcpcatE|vi|10uH, 10ufzE|to be present|assist, attend|T:13m, 13ma, 13mj
+z|ptlrD'tEsI|vp:5ca'tEsI|4p'HsE, 4p'fzEsI|to open|to be opened|T:6msI, 6masE, 6mjsE
+z|qpstraea'tE|vp:straea'tE|9H, 9fzE|to be injured||T:9m, 9ma, 9mj
+z|Fvj'r|m|G 5a;P 5D|ether|live stream|L:5D, 5pc, 5an
+z|lprpmf'ca|f|G 8D;P 8D|queen||L:8D, 8, 9n
+z|anfrjla'ofx|m|G 9xa;P 9xD|American, Yankee|Yank|L:9xD, 9xfc, 9xan
+z|efnplratj'yfsljk|a|14aI, 14pf|democratic||L:15f
+z|rjsu'opl|m|G 6la;P 6lj|drawing, picture|illustration, design, tracery|L:6lj, 6lpc, 6lan
+z|lpmmf'lxjI|f|G 9j;P 9j|collection||L:9j, 9k, 10n
+z|tabmj'xa|f|G 7D;P 7D|table, plate||L:7D, 7, 8n
+z|dmubjoa'|f|G 6D';P 5'oD|depth, intensity|profundity, heart, interior|L:5'oD, 5'o, 5'oan
+z|ra'ejp|n|N3|radio, radio set|wireless|N4
+?|of'yfdp|w||nothing
+z|oacsfdea'|d||for ever|for good
+?|valtj'yfslj|w||practically|actually, in fact, virtually
+?|bmjhf|w||nearer, closer|more intimate
+z|nj'ojnun|m|G 8a;P 8D|minimum||L:8D, 8pc, 8an
+z|unjra'tE|vi:2frf'tE|6H, 6fzE|to die|pass away|T:6m, 6ma, 6mj
+z|cD'qjtE|vp:qjtE|4EH, 4EfzE|to drink|take a drink|T:5m, 5ma, 5mj
+z|dpmpspca'ojf|n|G 11I;P 11I|voting, poll||L:11I, 11k, 11In
+z|tfst|m|G 2'sta;P 2'stD|test||L:2'stD, 2'stpc, 2'stan
+z|pbAf'ojf|n|G 7I;P 7I|intercourse|communication, socialising|L:7I, 7k, 7In
+z|rfmjdjp'ioDk|a|10aI, 10pf|religious, pious||S:9fo, 10a, 10p, 11
+z|bu'lca|f|G 5D;P 5D|letter||L:5D, 2lc, 6n
+z|lpof'yoDk|a|7aI, 7pf|final, last|ultimate, eventual|S:6fo, 7a, 7p, 8
+z|qaxjf'ot|m|G 8a;P 8D|patient||L:8D, 8pc, 8an
+z|csfnj'roDk|a|8aI, 8pf|world|world-wide, universal|S:7fo, 8a, 8p, 9
+z|bfsqma'toDk|a|9aI, 9pf|free, gratuitous|rent-free|S:8fo, 9a, 9p, 10
+z|pbsuhea'tE|vi:4ej'tE|8H, 8fzE|to discuss|talk over|T:8m, 8ma, 8mj
+z|rflp're|m|G 7a;P 7D|record||L:7D, 7pc, 7an
+z|spwraof'ojf|n|G 10I;P 10I|preservation|conservation, reservation|L:10I, 10k, 10In
+z|uojla'mEoDk|a|9aI, 9pf;C 9ff|unique||S:7fo, 9a, 9p, 10
+z|bprt|m|G 2'rta;P 4a'|aboard, side|coat-breast, lapel, cushion|L:4a', 4p'c, 4a'n
+z|vjmpsp'vjI|f|G 9j;P 9j|philosophy||L:9j, 9k, 10n
+z|ianf'oa|f|G 6D;P 6D|substitution|replacement, substitute, equivalent|L:6D, 6, 7n
+z|rubf'h|m|G 4ha';P 4hj'|boundary, border|line|L:4hj', 4hf'k, 4ha'n
+?|nfza'tE|vi:rainfza'tE|5H, 5fzE|to disturb||T:5m, 5ma, 5mj
+z|ae|m|G a'ea;N1|hell, Hades|the Underworld|U:a'ea, a'eu, a'epn
+z|mfktfoa'ot|m|G 10a;P 10D|lieutenant||L:10D, 10pc, 10an
+z|starj'l|m|G 5la';P 5lj'|old man||L:5lj', 5lp'c, 5la'n
+z|sj'ncpm|m|G 7a;P 7D|symbol||L:7D, 7pc, 7an
+z|strfnj'tEsI|vi:ustrfnj'tEsI|5mH'sE, 7zEsI|to Aspire|speed, rush, seek, aim, aspire, strive|T:7msI, 7masE, 7mjsE
+z|slpoya'tEsI|vp|7HsE, 7fzEsI|to pass away|decease|T:7msI, 7masE, 7mjsE
+?|nj'oa|f|G 4D;P 4D|mine|mortar shell bomb, countenance|L:4D, 2o, 5n
+z|ra'oa|f|G 4D;P 4D|wound, injury||L:4D, 2o, 5n
+z|raszjrf'ojf|n|G 10I;P 10I|broadening|expansion, dilation, distension|L:10I, 10k, 10In
+z|qfrsqfltj'ca|f|G 11D;P 11D|perspective|vista, prospect, outlook|L:11D, 11, 12n
+z|pstacmI'tE|vi:4'cjtE|8H, 8fzE|to leave||T:8m, 8ma, 8mj
+z|ejsl|m|G 2'sla;P 2'slj|disk, disc|discus, drum|L:2'slj, 2'slpc, 2'slan
+z|ia'eojk|a|5II, 5ff;C bp'mff 7|back, rear|hind|L:6f
+z|oalaia'ojf|n|G 9I;P 9I|punishment|penalty|L:9I, 9k, 9In
+z|dj'bfmE|f|G 6j;P 6j|death|destruction, loss, wreck, fall, downfall|L:6j, 6fk, 6In
+z|iacfrzj'tE|vp:6a'tE|6u', 8zE|to complete|conclude, crown|T:8m, 8ma, 8mj
+z|ptlrDca'tE|vi:5'tE|8H, 8fzE|to open|clear, uncover, bare, inaugurate|T:8m, 8ma, 8mj
+z|lpostjtu'xjI|f|G 11j;P 11j|constitution||L:11j, 11k, 12n
+?|Fljqa'h|m|G 7a;P 7j|carriage, crew||L:7j, 7fk, 7an
+z|talpcp'k|a|5a'I, 7f|such, the same||S:4'c, 5a', 7, 5D'
+z|drui|m|G 3'ia;P 3'iD|load, goods|freight, cargo, lading, weight, burden|L:3'iD, 3'ipc, 3'ian
+z|cpiojla'tE|vi:5'loutE|8H, 8fzE|to occur|arise, spring up|T:8m, 8ma, 8mj
+?|tut|m|G 2'ta;P 2'tD|mulberry fruit|mulberry tree|L:2'tD, 2'tpc, 2'tan
+z|qrfecarj'tfmEoDk|a|14aI, 14pf|preliminary||S:12fo, 14a, 14p, 15
+z|tp'ooa|f|G 5D;P 5D|ton||L:5D, 2oo, 6n
+z|stp|num||hundred
+z|crIe|d||unlikely
+z|mj'zojk|a|5II, 5ff|superfluous|unnecessary, spare|L:6f
+z|qa'eatE|vi:uqa'stE|5H, 5fzE|to fall|drop|T:5m, 5ma, 5mj
+z|spioa'ojf|n|G 8I;P 8I|consciousness|realization, perception, awareness|L:8I, 8k, 8In
+s|cpksla'|pl|N1|troops, force
+z|oauyj'tEsI|vp:uyj'tEsI|4u'sE, 3'yjzEsI|to learn||T:6msI, 6masE, 6mjsE
+z|I'cop|d||evidently|obviously, manifestly, patently
+z|qrpjicpej'tfmE|m|G 13I;P 13j|producer, sire|stud-horse, bull|L:13j, 13fk, 13In
+z|qrjoI'tjf|n|G 8I;P 8I|adoption|acceptance, approval, passage, enactment|L:8I, 8k, 8In
+?|uwp'e|m|G 5a;P 5D|leaving|departure, resignation, retiring|L:5D, 5pc, 5an
+?|mj'yop|w||personally
+z|lpe|m|G 2'ea;P 2'eD|code||L:2'eD, 2'epc, 2'ean
+z|mp'ela|f|G 5j;P 5j|boat||L:5j, 4pl, 6n
+z|qrfstu'qojl|m|G 11a;P 11j|criminal|offender, felon|L:11j, 11pc, 11an
+z|dpcprj'tEsI|vi|5H'sE, 7zEsI|to be said|says|T:7msI, 7masE, 7mjsE
+z|xf'ooDk|a|5aI, 5pf|valuable||S:4fo, 5a, 5p, 6

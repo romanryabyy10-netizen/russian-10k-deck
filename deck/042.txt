@@ -1,0 +1,100 @@
+z|qpeyfrlou'tE|vp:4grljcatE|10, 8gzE|to underline|underscore, emphasize, accentuate|T:10m, 10ma, 10mj
+z|tI'hfstE|f|G 7j;P 7j|weight|heaviness, gravity, load, difficulty|L:7j, 7fk, 7In
+z|cpicra't|m|G 8a;P 8D|return|repayment, restitution, reimbursement|L:8D, 8pc, 8an
+z|qpmftf'tE|vp:mftf'tE|4yu', 5j'zE|to start to fly|fall, go headlong|T:7m, 7ma, 7mj
+z|prjdjoa'm|m|G 9a;P 9D|original|an eccentric|L:9D, 9pc, 9an
+z|qjra't|m|G 6a;P 6D|pirate||L:6D, 6pc, 6an
+z|ifmgoDk|a|5aI, 5pf;C 3fof'f|green||S:2'mfo, 3foa', 2'mfop, 2'mfoD
+?|drp'nlp|w||loud, aloud
+z|pbBIsoI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to explain|be explained, be accounted for|T:8msI, 8masE, 8mjsE
+z|qatrjptj'yfsljk|a|13aI, 13pf|patriotic||L:14f
+z|lrjcp'k|a|4a'I, 6f|crooked, curved|wry, wrong, false, unfair|S:4, 4a', 3'cp, 3'cD
+z|qrjcmfla'tfmEoDk|a|14aI, 14pf|attractive|winning, alluring, inviting, handsome|S:12fo, 14a, 14p, 15
+z|opcj'ola|f|G 7j;P 7j|novelty||L:7j, 6pl, 8n
+z|pejop'yoDk|a|8aI, 8pf|one-man, single|individual|S:7fo, 8a, 8p, 9
+z|qrjprjtf't|m|G 10a;P 10D|priority||L:10D, 10pc, 10an
+z|na'trjxa|f|G 7D;P 7D|matrix, die|mould|L:7D, 7, 8n
+z|la'ssa|f|G 5D;P 5D|cash-desk, till|booking-office, ticket-office, cash|L:5D, 2ss, 6n
+z|eja'dopi|m|G 8a;P 8D|diagnosis||L:8D, 8pc, 8an
+z|spcfrzf'ostcpcaojf|n|G 17I;P 17I|perfection||L:17I, 17k, 17In
+z|cf'eEna|f|G 6D;P 6D|witch, vixen|hag, harridan|L:6D, 2eEn, 7n
+z|slrDtE|vp:4ca'tE|3p'H, 3p'fzE|to hide|conceal, dissemble, keep back|T:4m, 4'ma, 4'mj
+z|sfdnf'ot|m|G 8a;P 8D|segment||L:8D, 8pc, 8an
+z|j'slrfoojk|a|8II, 8ff|sincere, frank|candid|S:7fo, 8a, 8f, 9
+z|oaeip'r|m|G 7a;P 7D|supervision|surveillance|L:7D, 7pc, 7an
+z|ofspnof'oop|w||undoubtedly|doubtless, beyond all question
+z|uya'stojxa|f|G 9D;P 9D|Member||L:9D, 9, 10n
+z|ptef'mEop|d||separately
+z|bmadpqrjI'toDk|a|12aI, 12pf|favourable|propitious, auspicious|S:11fo, 12a, 12p, 13
+z|mp'iuod|m|G 7a;P 7j|slogan|catchword, watchword|L:7j, 7pc, 7an
+z|qpebp'r|m|G 7a;P 7D|selection||L:7D, 7pc, 7an
+z|iarI'|f|G 3j';P ip'rj|daybreak, dawn|afterglow, evening glow, sunset|L:ip'rj, iprE, ip'rIn
+?|la'erpcDk|a|7aI, 7pf|regular||S:7, 7a, 7p, 8
+z|npoa'w|m|G 6a;P 6j|monk||L:6j, 6pc, 6an
+z|qartjia'o|m|G 9a;P 9D|partisan|guerilla|L:9D, 9, 9an
+?|ejoanp-nazj'oa|f|G 13D;P 13D|dynamo||L:13D, 13, 14n
+z|qarj'hsljk|a|8aI, 8pf|Parisian||L:9f
+z|uejcmI'tEsI|vi:4j'tEsI|7HsE, 7fzEsI|to wonder||T:7msI, 7masE, 7mjsE
+z|Hstj'xjI|f|G 7j;P 7j|justice||L:7j, 7k, 8n
+z|pbfiEI'oa|f|G 8D;P 8D|monkey, ape||L:8D, 8, 9n
+z|ca'hopstE|f|G 8j;N1|importance|significance, self-importance|U:8j, 8j, 9H
+z|su'AopstE|f|G 8j;P 8j|essence|main point|L:8j, 8fk, 8In
+z|qrjmftf'tE|vp:6a'tE|5yu', 6j'zE|to come flying|arrive by air|T:8m, 8ma, 8mj
+z|vuoeanfota'mEoDk|a|14aI, 14pf|fundamental|solid, substantial|S:12fo, 14a, 14p, 15
+z|ha'mljk|a|5aI, 5pf|pitiful|pitiable, poor, wretched|S:4pl, 2mla', 5p, 6
+z|cD'fie|m|G 6a;P 6D|departure, exit|egress, turn-out, equipage|L:6D, 6pc, 6an
+z|tprt|m|G 2'rta;P 2'rtD|cake||L:2'rtD, 2'rtpc, 2'rtan
+z|qpwjAf'ojf|n|G 9I;P 9I|theft|kidnapping, abduction, hijacking|L:9I, 9k, 9In
+z|tcarE|f|G 3'rj;P 3'rj|creature|creatures, all creation|L:3'rj, 3'rfk, 3'rIn
+z|earj'tE|vi:qpearj'tE|3H', 2'rjzE|to give|make a present, grant, present, favour|T:5m, 5ma, 5mj
+z|nu'erpstE|f|G 8j;P 8j|wisdom||L:8j, 8fk, 8In
+z|csfspH'ioDk|a|9aI, 9pf|All-union||S:8fo, 9a, 9p, 10
+z|swcatj'tE|vp:wcata'tE|4yu', 4'tjzE|to grab||T:7m, 7ma, 7mj
+z|qra'ieopcatE|vi:ptqra'ieopcatE|7uH, 7ufzE|to celebrate||T:10m, 10ma, 10mj
+z|ljsmprp'e|m|G 9a;P 9D|oxygen||L:9D, 9pc, 9an
+z|qItEefsI't|num||fifty
+z|j'ip|prep||from, out of
+z|nDzmf'ojf|n|G 8I;P 8I|thinking|thought|L:8I, 8k, 8In
+z|slrDca'tEsI|vi:4'tEsI|7HsE, 7fzEsI|to hide||T:7msI, 7masE, 7mjsE
+z|hfmfia'|f|G 5D';P 2'mfiD|gland||L:2'mfiD, 3gi, 7n
+z|tDm|m|G 2'ma;P 3D'|back, rear|home front, rear services|L:3D', 3p'c, 3a'n
+z|ljmpdra'nn|m|G 10a;P 10D|kilogramme|kilogram|L:10D, 10pc, 10an
+z|iarI'e|m|G 6a;P 6D|charge, fund|supply|L:6D, 6pc, 6an
+z|uep'bop|d||it is convenient|it suits, it is proper, comfortably
+z|efmf'ojf|n|G 7I;P 7I|division, point||L:7I, 7k, 7In
+z|qrpscfAf'ojf|n|G 11I;P 11I|enlightenment||L:11I, 11k, 11In
+z|cumla'o|m|G 7a;P 7D|Vulcan, volcano||L:7D, 7pc, 7an
+z|cepca'|f|G 4D';P 3'cD|widow||L:3'cD, 4, 3'can
+z|tprdp'cfx|m|G 7xa;P 7xD|merchant, dealer|trader, tradesman|L:7xD, 7xfc, 7xan
+z|mHbp'coDk|a|7aI, 7pf|love, amorous|loving|L:8f
+z|qrfeqrjoI'tE|vp:8jna'tE|7nu', 7'nfzE|to undertake||T:7'oIm, 9ma', 7'oImj
+z|bfrf'nfooDk|a|9aI, 9pf|pregnant||S:8fo, 9a, 9p, 10
+z|cDopsj'tE|vi:2'ofstj|4zu', 4'sjzE|to bear|mature, nurture, take sth away|T:7m, 7ma, 7mj
+z|dara'h|m|G 4ha';P 4hj'|garage||L:4hj', 4hf'k, 4ha'n
+z|nftrpqpmjtf'o|m|G 13a;P 13D|the underground|subway, metro, tube|L:13D, 13pc, 13an
+z|ialmHyj'tfmEoDk|a|13aI, 13pf|final, closing|conclusive|S:11fo, 13a, 13p, 14
+z|bmjiof'x|m|G 6xa';P 6xD'|twin||L:6xD', 6xp'c, 6xa'n
+?|larEf'r|m|G 7a;P 7D|full gallop|open-cast mine, open pit, quarry|L:7D, 7pc, 7an
+z|alxf'ot|m|G 7a;P 7D|accent||L:7D, 7pc, 7an
+z|jsma'n|m|G 6a;P 6D|Islam||L:6D, 6pc, 6an
+z|qrpjicpej'tfmEopstE|f|G 18j;P 18j|performance||L:18j, 18fk, 18In
+z|oanf'rfo|w||intending
+z|cjtanj'o|m|G 8a;P 8D|vitamin||L:8D, 8pc, 8an
+?|nat|m|G 2'ta;P 2'tD|checkmate, mate|mat, floor-mat|L:2'tD, 2'tpc, 2'tan
+s|bpfqrjqa'sD|pl|N2;G 10a;P 11|ammunition||L:11, 10pc, 10an
+z|lprp'oa|f|G 6D;P 6D|crown, corona||L:6D, 6, 7n
+z|ca'ia|f|G 4D;P 4D|vase, bowl||L:4D, 2i, 5n
+z|qj'xxa|f|G 5D;P 5D|Pizza||L:5D, 2xx, 6n
+z|mula'|f|G 3j';P 2'lj|pommel, bend||L:2'lj, 3, 2'lan
+z|qrfeusna'trjcatE|vi:7ptrf'tE|14H, 14fzE|to foresee|envisage, envision, provide, stipulate|T:14m, 14ma, 14mj
+?|zmfn|m|G 3'na;P 3'nD|helmet|head-piece, slam|L:3'nD, 3'npc, 3'nan
+z|aeflca'toDk|a|9aI, 9pf|adequate||S:8fo, 9a, 9p, 10
+z|usou'tE|vp|5, 3gzE|to fall asleep||T:5m, 5ma, 5mj
+z|njofra'mEoDk|a|10aI, 10pf|mineral||S:8fo, 10a, 10p, 11
+z|spdmaza'tEsI|vi:5sj'tEsI|8HsE, 8fzEsI|to consent|agree, assent, concur, concede|T:8msI, 8masE, 8mjsE
+?|cpfoop-Flpopnj'yfsljk|a|19aI, 19pf|strategic||L:20f
+z|sqracmI'tEsI|vi:4'cjtEsI|8HsE, 8fzEsI|to cope|manage, get the better|T:8msI, 8masE, 8mjsE
+z|lposumEta'ot|m|G 12a;P 12D|consultant|tutor, consulting physician|L:12D, 12pc, 12an
+z|su'za|f|G 4j;P 4j|land||L:4j, 2z, 5n
+z|qpecf'rdoutEsI|vp:5rda'tEsI|10sE, 9fzEsI|to undergo|to be subjected to|T:8sI, 8masE, 8mjsE
+z|Ie|m|G I'ea;P I'eD|poison, toxin|toxic substance, venom|L:I'eD, I'epc, I'ean

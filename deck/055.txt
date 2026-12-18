@@ -1,0 +1,100 @@
+z|cD'lmHyjtE|vp:2lmHya'tE|7u, 8zE|to turn off|switch off, cut off, exclude|T:8m, 8ma, 8mj
+z|slca'hjoa|f|G 8D;P 8D|chink, slit|hole, well|L:8D, 8, 9n
+z|snftE|vi:qpsnf'tE|3'H, 3'fzE|to dare||T:3m, 3'ma, 3'mj
+?|uea'yop|w||successfully|well
+z|ustraoj'tE|vp:6I'tE|6H', 8zE|to eliminate||T:8m, 8ma, 8mj
+!|oaqaea'tE|vp:4'stE|7H, 7fzE|to attack|assault, come, fall|T:7m, 7ma, 7mj||Zaliznyak: напа́дать
+z|qrfqpeaca'ojf|n|G 12I;P 12I|teaching||L:12I, 12k, 12In
+z|lpna'r|m|G 4ra';P 4rD'|gnat, mosquito||L:4rD', 4rp'c, 4ra'n
+z|lrfn|m|G 3'na;P 3'nD|cream||L:3'nD, 3'npc, 3'nan
+z|sqjrt|m|G 3'rta;P 5D'|alcohol, spirit||L:5D', 5p'c, 5a'n
+z|zfef'cr|m|G 7a;P 7D|masterpiece||L:7D, 7pc, 7an
+z|lpmI'sla|f|G 7j;P 7j|carriage|barouche, perambulator, pram, side-car|L:7j, 6pl, 8n
+z|pbj'eop|d||it is a pity|offensively
+z|cD'rastjtE|vp:2ra'AjcatE|5Au, 8zE|to rear|bring up, raise, breed, grow, cultivate|T:8m, 8ma, 8mj
+z|qpcsta'ofx|m|G 8xa;P 8xD|rebel, insurgent|insurrectionist|L:8xD, 8xfc, 8xan
+z|imj'tEsI|vi:pbpimj'tEsI|2HsE, 4zEsI|to be irritated|be in a bad temper, be angry|T:4msI, 4masE, 4mjsE
+z|spca'|f|G 3D';P 2'cD|owl||L:2'cD, 3, 2'can
+z|vaota'stjla|f|G 10j;P 10j|fantasy|fabulousness, fiction|L:10j, 10, 11n
+z|lmp'uo|m|G 6a;P 6D|clown||L:6D, 6pc, 6an
+?|allura'top|w||neatly|carefully, regularly
+z|utra'tjtE|vp:5yjcatE|5yu, 7zE|to lose||T:7m, 7ma, 7mj
+z|eculra'toDk|a|9aI, 9pf|twofold, double|reiterated|S:8fo, 9a, 9p, 10
+z|rassuhea'tE|vi|9H, 9fzE|to reason|discuss, argue|T:9m, 9ma, 9mj
+z|uygba|f|G 4D;P 4D|studies|training|L:4D, 4, 5n
+?|lpstgr|m|G 4ra';P 4rD'|bonfire, fire||L:4rD', 4rp'c, 4ra'n
+z|Fqjef'njI|f|G 8j;P 8j|epidemic||L:8j, 8k, 9n
+z|tfprf'na|f|G 7D;P 7D|theorem||L:7D, 7, 8n
+z|qacjmEp'o|m|G 9a;P 9D|pavilion|film studio|L:9D, 9pc, 9an
+z|sta'ep|n|G 5a;P 3ea'|herd, flock|flock of sheep|L:3ea', 3e, 3ea'n
+?|qprD'c|m|G 6a;P 6D|impulse, gust|rush, fit, burst|L:6D, 6pc, 6an
+z|brp'sjtEsI|vp:3sa'tEsI|4zusE, 6zEsI|to throw oneself|rush, throw at each other, disdain|T:6msI, 6masE, 6mjsE
+z|ljopvfstjca'mE|m|G 13I;P 13j|film festival||L:13j, 13fk, 13In
+z|bmaol|m|G 3'ola;P 3'olj|form||L:3'olj, 3'olpc, 3'olan
+z|pwp'tojyjk|a|8EI, 8Ef|hunting|shooting, sporting|L:8Ej
+z|wj'trDk|a|5aI, 5pf|sly, cunning|artful, intricate, involved, skilful|S:2tgr, 2tra', 5p, 6 2trD'
+z|qfrfsnp'tr|m|G 10a;P 10D|revision, review|retrial, reconsideration|L:10D, 10pc, 10an
+z|lru'hla|f|G 6j;P 6j|mug, tankard|poor-box, charity-box|L:6j, 5fl, 7n
+z|rfnf'oE|m|G 3oI';P 3oj'|strap, belt|seat belt, thong|L:3oj', 3of'k, 3oI'n
+z|eub|m|G 2'ba;P 3D'|oak, blockhead|numskull|L:3D', 3p'c, 3a'n
+z|laioj'tE|vi|4H', 6zE|to execute|put to death, punish, castifate|T:6m, 6ma, 6mj
+z|j'slra|f|G 5D;P 5D|spark||L:5D, jslr, 6n
+z|nfyf'tE|f|G 6j;P 6j|mosque||L:6j, 6fk, 6In
+z|ptrf'iatE|vp:9|4ia'H, 4ia'fzE|to cut off|snip off, snap out, cut short|T:4ia'm, 4ia'ma, 4ia'mj
+z|pbpsopca'ojf|n|G 11I;P 11I|justification|rationalization|L:11I, 11k, 11In
+z|jnf'ojf|n|G 6I;P 6I|estate|country property, manor, property|L:6I, 6k, 6In
+z|qfrjpej'yfsljk|a|12aI, 12pf|periodic||L:13f
+z|sBf'iejtE|vp:f'iejtE|5hu, 7zE|to go||T:7m, 7ma, 7mj
+?|rfke|m|G 2'kea;P 2'keD|road, roadstead|roads, raid, spot-check, swoop|L:2'keD, 2'kepc, 2'kean
+z|nu'ia|f|G 4D;P 4D|muse||L:4D, 2i, 5n
+z|qa'roDk|a|5aI, 5pf|pair|forming a pair, twin, conjugate|S:4fo, 5a, 5p, 6
+z|raiprca'tE|vp:3rDca'tE|6u', 6gzE|to tear|tear asunder, break, dig up|T:8m, 7ma', 8mj
+s|jief'rhlj|pl|N2;G 7fl|expenses||L:9, 7fl, 8an
+z|uojcfrsjtf'tsljk|a|14aI, 14pf|university||L:15f
+z|oaoI'tE|vp:3jna'tE|2knu', 2kngzE|to hire|recruit, employ|T:2'oIm, 4ma', 2'oImj
+z|cD'uyjtE|vp:2u'yjcatE|5u, 6zE|to learn|teach, train|T:6m, 6ma, 6mj
+z|ta'ItE|vi:ptta'ItE|3H, 3fzE|to melt|thaw, melt away, wane, dwindle|T:4m, 4ma, 4mj
+z|cferp'|n|G 4a';P cgera|bucket, pail|twenty-one pints, fine weather|L:cgera, cgefr, cgeran
+?|qas|m|G 2'sa;P 2'sD|pass||L:2'sD, 2'spc, 2'san
+z|qpcrfej'tE|vp:crfej'tE|5hu', 8zE|to damage|injure, hurt|T:8m, 8ma, 8mj
+z|quiD'rE|m|G 4rI';P 4rj'|bubble, blister|air-bladder, bladder, kid, kiddy|L:4rj', 4rf'k, 4rI'n
+z|squsl|m|G 3'sla;P 3'slj|lowering|hauling down, descent, launch, slope|L:3'slj, 3'slpc, 3'slan
+z|cj'slj|m|N3|whisky||N4
+z|jotrj'da|f|G 7j;P 7j|intrigue, plot|love affair|L:7j, 7, 8n
+z|eflpratj'coDk|a|11aI, 11pf|decorative|ornamental|L:12f
+z|pqasf'ojf|n|G 8I;P 8I|fear, misgiving|apprehension|L:8I, 8k, 8In
+z|cD'qmatjtE|vp:2qma'yjcatE|6yu, 8zE|to pay|pay off, pay in full|T:8m, 8ma, 8mj
+?|nj'mp|w||nice, nicely|pretty, prettily
+z|qrfqI'tstcpcatE|vi:cpsqrfqI'tstcpcatE|10uH, 10ufzE|to prevent|hinder, put obstacles in the way, impede|T:13m, 13ma, 13mj
+z|lcamjvjxj'rpcaooDk|a|16aI, 16pf|skilled, trained|qualified|S:13fo, 15D
+z|qrjeu'rpl|m|G 7la;P 7lj|Fool, Douche|Jerk, Wanker|L:7lj, 7lpc, 7lan
+z|impef'k|m|G 6I;P 6j|villain|miscreant, malefactor|L:6j, 6fc, 6In
+?|ptwpej'tE|vi:2pktj'|4hu', 4'ejzE|to leave|pull out, depart, put out, sail|T:7m, 7ma, 7mj
+z|aqqaratu'ra|f|G 10D;P 10D|apparatus|equipment|L:10D, 10, 11n
+?|jsqpmoI'tEsI|vi:4'mojtEsI|8HsE, 8fzEsI|to be|to occur, to be fulfilled|T:8msI, 8masE, 8mjsE
+z|sracoj'tfmEop|d||comparatively
+z|cpswjAa'tEsI|vi:5tj'tEsI|8HsE, 8fzEsI|to admire|marvel at|T:8msI, 8masE, 8mjsE
+z|qa|n|N3|pas, step||N4
+z|pboaru'hjcatE|vi:9tE|11H, 11fzE|to display|discover, find out, detect, reveal, spot|T:11m, 11ma, 11mj
+z|na'ksljk|a|6aI, 6pf|May-Day||L:7f
+z|qrptjcpef'kstcjf|n|G 15I;P 15I|opposition|counteraction|L:15I, 15k, 15In
+z|qfrfnf'ooaI|f|G 9pk;P 9Df|variable||L:9Df, 9Dw, 9Dn
+z|epda'eDcatEsI|vi:4ea'tEsI|9HsE, 9fzEsI|to guess|suspect, surmise, conjecture|T:9msI, 9masE, 9mjsE
+z|jotfrqrfta'xjI|f|G 13j;P 13j|interpretation||L:13j, 13k, 14n
+z|ptcfstj'|vp:3pej'tE|4eu', 4egzE|to lead|take, parry, ward off, remove, reject|T:3gm, 4ma', 4mj'
+z|iaef'tE|vp:4ca'tE|5ou, 5ofzE|to touch|brush, be caught, hit, strike, affect|T:5m, 5ma, 5mj
+z|yfrtgh|m|G 4fha';P 4fhj'|draft, sketch||L:4fhj', 4fhf'k, 4fha'n
+z|qrjbrf'hoDk|a|9aI, 9pf|coastal|littoral, riverside|S:8fo, 9a, 9p, 10
+z|efbH't|m|G 6a;P 6D|debut, opening||L:6D, 6pc, 6an
+z|lpnnfotj'rpcatE|vi:qrplpnnfotj'rpcatE|10uH, 10ufzE|to comment||T:13m, 13ma, 13mj
+z|snf'rtopstE|f|G 10j;P 10j|mortality|death-rate|L:10j, 10fk, 10In
+z|jicjoI'tEsI|vi:5j'tEsI|7HsE, 7fzEsI|to apologise||T:7msI, 7masE, 7mjsE
+z|naea'n|f|N3|madam, governess||N4
+z|cD'brps|m|G 7a;P 7D|emission|troop landing|L:7D, 7pc, 7an
+z|rfiHnf'|n|N3|summary, resume|CV|N4
+?|csg-talj|w||for all that|still, nevertheless, all the same
+!|eabD|c||in order|in order that he, may|||Zaliznyak: да́бы́
+z|bf'dstcp|n|G 7a;P 7a|flight, escape||L:7a, 2dstc, 7an
+z|mHbp'cojxa|f|G 9D;P 9D|mistress||L:9D, 9, 10n
+z|tAa'tfmEoDk|a|9aI, 9pf|careful|thorough, painstaking|S:7fo, 9a, 9p, 10
+z|bars|m|G 2'rsa;P 2'rsD|ounce|snow leopard, porpoising|L:2'rsD, 2'rspc, 2'rsan

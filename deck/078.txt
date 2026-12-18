@@ -1,0 +1,100 @@
+z|lpmH'yjk|a|6aI, 6ff|prickly, thorny|spiny, biting|S:6, 6a, 6f, 7
+z|lpoH'zoI|f|G 7j;P 7j|stable||L:7j, 6fo, 8n
+z|ptrjxa'ojf|n|G 9I;P 9I|denial, negation||L:9I, 9k, 9In
+z|lrfcf'tla|f|G 8j;P 8j|shrimp||L:8j, 7pl, 9n
+z|nftpepmp'djI|f|G 11j;P 11j|methodology||L:11j, 11k, 12n
+z|pbraixp'cDk|a|9aI, 9pf|model, exemplary||L:10f
+z|tprnpiop'k|a|7a'I, 9f|brake||L:7D'f
+z|qrpdumI'tEsI|vp:5'mjcatEsI|8HsE, 8fzEsI|to promenade|stroll, saunter, ramble|T:8msI, 8masE, 8mjsE
+z|qfrfjdra'tE|vp:5'drDcatE|9H, 9fzE|to play|perform, act|T:9m, 9ma, 9mj
+z|qDta'tE|vi|5H, 5fzE|to torture|torment, try|T:5m, 5ma, 5mj
+z|ptca'da|f|G 6j;P 6j|courage, bravery|valour|L:6j, 6, 7n
+z|iadoa'tE|vp:3poI'tE|3poH', 3p'ojzE|to corner|trap|T:6m, 5ma', 6mj
+z|raimphf'ojf|n|G 10I;P 10I|decomposition|expansion, resolution, decay|L:10I, 10k, 10In
+z|qmp'tojl|m|G 8a;P 8j|carpenter||L:8j, 8pc, 8an
+z|qrfcipktj'|vp:4pswpej'tE|7eu', 7egzE|to excel|surpass, exceed|T:6zgm, 6zma', 6zmj'
+z|sf'ItE|vi:qpsf'ItE|3H, 3fzE|to sow|drill, lose|T:4m, 4ma, 4mj
+?|qrf'rcaooDk|a|9aI, 9pf|interrupted||S:8, 8a, 8p, 8D
+z|lpocf'kfr|m|G 9a;P 9D|conveyor|production line|L:9D, 9pc, 9an
+z|proa'nfot|m|G 9a;P 9D|ornament||L:9D, 9pc, 9an
+z|mj'mjI|f|G 5j;P 5j|lili||L:5j, 5k, 6n
+z|nu'yjtE|vi:ianu'yjtE|4u, 5zE|to torment|torture|T:5m, 5ma, 5mj
+z|baolpna't|m|G 9a;P 9D|ATM|cash machine|L:9D, 9pc, 9an
+z|qpeoI'tjf|n|G 8I;P 8I|raising, rise|rising|L:8I, 8k, 8In
+z|Flcjcamf'otoDk|a|12aI, 12pf|equivalent||S:11fo, 12a, 12p, 13
+z|psoaAf'ojf|n|G 9I;P 9I|rigging|fitting out, equipment|L:9I, 9k, 9In
+z|sfkv|m|G 2'kva;P 2'kvD|safe||L:2'kvD, 2'kvpc, 2'kvan
+?|qrpfiha'tE|vi:4'watE|8H, 8fzE|to pass|ride, pass by, drive by, ride by, do|T:8m, 8ma, 8mj
+z|qrpmfta'rsljk|a|11aI, 11pf|proletarian||S:11, 11a, 11p, 12
+z|nu'hfstcfooDk|a|11aI, 11pf|courageous|manly, steadfast|S:10fo, 11a, 11p, 12
+z|ecp'kla|f|G 7;P 6j|two, deuce|pair-oar boat, pair, double sculls|L:6j, 6pc, 7n
+z|qrpAa'mEoDk|a|9aI, 9pf|parting|farewell, valedictory|S:7fo, 9a, 9p, 10
+z|svptpdravj'rpcatE|vp:vptpdravj'rpcatE|10ruH, 10rufzE|to photograph|take a photograph|T:10rpcam, 10rpcama, 10rpcamj
+z|nfta'vpra|f|G 8D;P 8D|metaphor||L:8D, 8, 9n
+?|lata'r|m|G 6a;P 6D|catarrh||L:6D, 6pc, 6an
+z|qpraij'tfmEoDk|a|12aI, 12pf|striking|startling, staggering|S:10fo, 12a, 12p, 13
+z|njojatH'ra|f|G 9D;P 9D|miniature||L:9D, 9, 10n
+z|yjta'tEsI|vi:qrpyjta'tEsI|5HsE, 5fzEsI|to read||T:5msI, 5masE, 5mjsE
+z|snf'rtoDk|m|G 7pdp;P 8f|mortal|mortal being|L:8f, 8w, 8n
+z|qrprp'yfstcp|n|G 11a;P 11a|prophecy, oracle||L:11a, 11, 11an
+z|dru'za|f|G 5D;P 5j|pear, pear-tree|pear-shaped object|L:5j, 3z, 6n
+z|raslrDca'tEsI|vi:6'tEsI|9HsE, 9fzEsI|to open|dehisce, uncover oneself, come out|T:9msI, 9masE, 9mjsE
+z|qpebprp'epl|m|G 9la;P 9lj|chin||L:9lj, 9lpc, 9lan
+z|nral|m|G 3'la;P 3'lj|gloom, darkness||L:3'lj, 3'lpc, 3'lan
+?|qrjtcprI'tEsI|vi:7j'tEsI|9HsE, 9fzEsI|to pretend|feign, dissemble, simulate, sham|T:9msI, 9masE, 9mjsE
+z|spsmp'cjf|n|G 8I;P 8I|estate||L:8I, 8k, 8In
+z|cpmzfbstcp'|n|G 9a';N1|magic, sorcery|enchantment|U:9a', 9u', 11n
+z|ifnmIop'k|a|6a'I, 8f|earthen||L:6D'f
+z|slprbE|f|G 3'rbj;P 3'rbj|sorrow, grief||L:3'rbj, 5f'k, 5I'n
+z|qpnD'tE|vp:nDtE|3p'H, 3p'fzE|to wash||T:5m, 5ma, 5mj
+z|qfwp'toDk|a|7aI, 7pf|infantry||S:6fo, 7a, 7p, 8
+z|epqp'mojtE|vp:4moI'tE|7H, 8zE|to supplement|amplify|T:8m, 8ma, 8mj
+z|scftpvp'r|m|G 9a;P 9D|light signal|traffic lights|L:9D, 9pc, 9an
+z|mhj'cDk|a|5aI, 5pf;C 5ff|lying|mendacious, false, deceitful|S:3c, 5a, 5p, 6
+z|cfrbmH'e|m|G 8a;P 8D|camel||L:8D, 8pc, 8an
+?|qpdp'eoDk|a|7aI, 7pf|yearly, annual|weather|S:6fo, 7a, 7p, 8
+z|Flraojia'xjI|f|G 11j;P 11j|filming|screening, screen version|L:11j, 11k, 12n
+z|tflstj'mEoDk|a|10aI, 10pf|textile||S:8fo, 10a, 10p, 11
+z|oaqpnjoa'ojf|n|G 11I;P 11I|mention|reminder|L:11I, 11k, 11In
+z|oasmf'estcfooDk|a|13aI, 13pf|hereditary|inherited|S:12fo, 13a, 13p, 14
+z|qfrfcfitj'|vp:5pij'tE|7u', 7gzE|to transport|convey, remove, put|T:5gi, 7ma', 7mj'
+z|sanpef'mEoDk|a|10aI, 10pf|home-made||S:8fo, 10a, 10p, 11
+z|cDmfta'tE|vi:2'mftftE|7H, 7fzE|to fly out|take off, dash out, dart out, rush out|T:7m, 7ma, 7mj
+z|lasla'e|m|G 5ea;P 5eD|cascade||L:5eD, 5epc, 5ean
+z|oaeghoDk|a|6aI, 6pf|reliable|dependable, trustworthy, trusty|S:5fo, 6a, 6p, 7
+z|zut|m|G 3a';P 3D'|fool, jester|man of motley|L:3D', 3p'c, 3a'n
+z|yu'ItE|vi:qpyu'ItE|3H, 3fzE|to smell|scent, feel, sense|T:4m, 4ma, 4mj
+z|jioaya'mEoDk|a|10aI, 10pf|primordial||S:8fo, 10a, 10p, 11
+z|iarI'ela|f|G 7j;P 7j|charging|loading|L:7j, 6pl, 8n
+z|udmfcpeprp'e|m|G 12a;P 12D|hydrocarbon||L:12D, 12pc, 12an
+z|pwaraltfrjipca'tE|vp:waraltfrjipca'tE|11u'H, 11u'fzE|to describe|characterize|T:15m, 15ma, 15mj
+z|pqra'ceaooDk|a|10aI, 10pf|justified||S:9, 10a, 10p, 11
+z|tfrra'sa|f|G 7D;P 7D|terrace||L:7D, 7, 8n
+z|cD'tIoutDk|a|8aI, 8pf|elongated||S:8, 8a, 8p, 9
+z|ma'slpcDk|a|7aI, 7pf|affectionate|tender, sweet, caressing|L:8f
+z|qrjya'm|m|G 7a;P 7D|mooring|fastening, mooring line, pier|L:7D, 7pc, 7an
+z|oasmaej'tEsI|vp:5hea'tEsI|5hu'sE, 8zEsI|to enjoy||T:8msI, 8masE, 8mjsE
+z|ndopcf'ooDk|a|9aI, 9pf|instantaneous|momentary|S:8fo, 9a, 9p, 10
+z|aia'rtoDk|a|7aI, 7pf|reckless|excitable, hot-tempered, venturesome|S:6fo, 7a, 7p, 8
+z|nfwaojij'rpcaooDk|a|15aI, 15pf|mechanized||S:14, 15a, 15p, 16
+z|qjta'tE|vi:oaqjta'tE|5H, 5fzE|to feed|nourish, feel, supply|T:5m, 5ma, 5mj
+z|epbjra'tEsI|vi:3ra'tEsI|7HsE, 7fzEsI|to reach||T:7msI, 7masE, 7mjsE
+z|pbrfygooDk|a|8aI, 8pf|doomed||S:7, 5foa', 5fop', 5foD'
+z|zassj'|n|N3|chassis|undercarriage|N4
+z|pttpdp'|d||that is why
+z|of'def|pr||there is nowhere|there is no place
+s|qI'tEH|d||five times
+z|plru'hopstE|f|G 10j;P 10j|circumference|circle|L:10j, 10fk, 10In
+z|opcpccfef'ojf|n|G 12I;P 12I|innovation||L:12I, 12k, 12In
+z|jicfrhf'ojf|n|G 10I;P 10I|eruption||L:10I, 10k, 10In
+z|sp'yoDk|a|5aI, 5pf|juicy, sappy|succulent, rich|S:4fo, 2yoa', 5p, 6
+z|sdp'cpr|m|G 7a;P 7D|collusion|collusiveness, betrothal|L:7D, 7pc, 7an
+z|ofqrjcD'yoDk|a|10aI, 10pf;C 10ff|unused|unaccustomed, unwonted, unusual|S:9fo, 10a, 10p, 11
+z|straoj'yla|f|G 9j;P 9j|page||L:9j, 8fl, 10n
+z|bpI'rsljk|a|7aI, 7pf|boyar||S:7, 7a, 7p, 8
+s|drI'ij|pl||mud|therapeutic mud-baths
+z|bfiusmp'coDk|a|10aI, 10pf|absolute|undoubted, indisputable, unconditional|S:9fo, 10a, 10p, 11
+z|tflstpcp'k|a|7a'I, 9f|text, textual||L:7D'f
+z|raiDdra'tE|vp:4'drDcatE|8H, 8fzE|to play|perform, raffle, draw, play a trick|T:8m, 8ma, 8mj
+z|qmH'outE|vp:2fca'tE|6, 5fzE|to spit|expectorate, shrug off|T:6m, 6ma, 6mj
+?|oastpI'tE|vp:4a'jcatE|5H', 5j'zE|to insist||T:7m, 7ma, 7mj

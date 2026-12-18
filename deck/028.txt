@@ -1,0 +1,100 @@
+z|F'lsqprt|m|G 8a;P 8D|export||L:8D, 8pc, 8an
+?|ea'ya|f|G 4j;P 4j|giving, portion|allowance, cottage, country-cottage|L:4j, 2y, 5n
+z|mp'djla|f|G 6j;P 6j|logic||L:6j, 6, 7n
+z|mfta'tE|vi:qpmfta'tE|5H, 5fzE|to fly|flutter - multi way|T:5m, 5ma, 5mj
+z|su'la|f|G 4j;P 4j|bitch||L:4j, 2l, 5n
+z|qmpe|m|G 4a';P 4D'|fruit, foetus||L:4D', 4p'c, 4a'n
+?|spxja'mEop|w||socially
+z|strpf'ojf|n|G 8I;P 8I|structure|texture, grit, building, construction|L:8I, 8k, 8In
+z|qrjlaia'tE|vp:5'iDcatE|5hu', 5'hfzE|to command||T:8m, 8ma, 8mj
+z|lrj'tjl|m|G 7a;P 7j|critic||L:7j, 7pc, 7an
+z|qrpvspH'i|m|G 9a;P 9D|trade union||L:9D, 9pc, 9an
+z|rasqpmphf'ojf|n|G 12I;P 12I|disposition|arrangement, situation, location|L:12I, 12k, 12In
+z|ofeamflp'|d||it is not far|not far
+z|cqmptE|d||up to|right up to, down to
+z|ccjeu'|w||in view|owing to
+!|F'npxjpoamEoDk|a|Fnpxjpoa'mEoaI, Fnpxjpoa'mEopf|emotional||S:Fnpxjpoa'mfo, Fnpxjpoa'mEoa, Fnpxjpoa'mEop, Fnpxjpoa'mEoD||Zaliznyak: эмоциона́льный
+z|lpostjtuxjp'ooDk|a|14aI, 14pf|constitutional||S:13fo, 14a, 14p, 15
+z|qrflraAf'ojf|n|G 11I;P 11I|stopping|cessation, ceasing, discontinuance|L:11I, 11k, 11In
+?|ytp'-ojbueE|pron||anything|something
+z|bHehf'toDk|a|8aI, 8pf|budgetary||L:9f
+z|qfrcpoaya'mEoDk|a|13aI, 13pf|primary|original, initial, elementary|S:11fo, 13a, 13p, 14
+z|jiea'tfmEstcp|n|G 12a;P 12a|publishing house||L:12a, 12, 12an
+z|qpqra'cla|f|G 8j;P 8j|recovery|repairing, mending, correction|L:8j, 7pl, 9n
+?|bma'dp|n|G 5a;P 5a|blessing, boon|good, since|L:5a, 3d, 5an
+z|Ierp'|n|G 3a';P I'era|core, nucleus|main body, shot, ball|L:I'era, I'efr, I'eran
+z|jocfstj'xjI|f|G 10j;P 10j|Investment||L:10j, 10k, 11n
+?|dprpep'l|m|G 5la';P 5lj'|town, small city||L:5lj', 5lp'c, 5la'n
+?|drav|m|G 3'va;P 3'vD|count, earl||L:3'vD, 3'vpc, 3'van
+z|cpfca'tE|vi:qpcpfca'tE|2H'H, 2H'fzE|to be at war|fight, wage war, make war, quarrel, war|T:6m, 6ma, 6mj
+?|pwp'tojl|m|G 8a;P 8j|hunter|sportsman, gun, trapper, lover|L:8j, 8pc, 8an
+z|rulpcpej'tE|vi|6hu', 9zE|to lead|guide, direct, be in charge|T:9m, 9ma, 9mj
+z|nu'spr|m|G 6a;N1|garbage, trash|debris, rubbish, sweepings, dust, refuse|U:6a, 6u, 6pn
+?|vuot|m|G 2'ota;P 2'otD|pound||L:2'otD, 2'otpc, 2'otan
+z|plruhf'ojf|n|G 9I;P 9I|environment||L:9I, 9k, 9In
+z|cD'ofstj|vp:2opsj'tE|6u, 6fzE|to carry out|endure, bear|T:6, 6ma, 6mj
+z|qrpjszf'stcjf|n|G 12I;P 12I|incident, event|accident|L:12I, 12k, 12In
+z|usjmf'ojf|n|G 8I;P 8I|reinforcement|strengthing, aggravation|L:8I, 8k, 8In
+z|psopca'tfmE|m|G 10I;P 10j|founder||L:10j, 10fk, 10In
+z|cfyf'rojk|a|7II, 7ff|evening||S:7I, 7f, 8
+z|cofstj'|vp:2psj'tE|4u', 4gzE|to bring in|carry in, pay in, deposit, introduce|T:2gs, 4ma', 4mj'
+z|spyfta'ojf|n|G 9I;P 9I|combination|lock combination|L:9I, 9k, 9In
+z|cyfra'zojk|a|8II, 8ff|yesterday's||S:7fo, 8I, 8f, 9
+z|qrjdmaza'tE|vi:6sj'tE|9H, 9fzE|to invite|ask, call, engage|T:9m, 9ma, 9mj
+z|qrfeqpyjta'tE|vi:7f'stE|11H, 11fzE|to prefer||T:11m, 11ma, 11mj
+z|qrjiDca'tE|vi:4ca'tE|8H, 8fzE|to call|summon, urge|T:8m, 8ma, 8mj
+?|nf'emfoop|w||slowly
+z|ciI'tEsI|vp:bra'tEsI|cpiEnu'sE, cpiEngzEsI|to undertake|begin, start, take up, touch, seize|T:4msI, 3ma'sE, 4mjsE
+z|qra'ieojyoDk|a|10aI, 10pf|holiday, festal|festive|S:9fo, 10a, 10p, 11
+z|rp'ipcDk|a|6aI, 6pf|pink|rose-coloured, rosy|S:6, 6a, 6p, 7
+z|traosmI'xjI|f|G 10j;P 10j|transmission|broadcast, relay|L:10j, 10k, 11n
+?|pbraipca'tEsI|vp:6'cDcatEsI|5u'HsE, 5u'fzEsI|to form|generate, produce, come into being|T:9msI, 9masE, 9mjsE
+z|u'iljk|a|4aI, 4pf;C 2hf|narrow, tight||S:3pl, uila', 4p, 5'
+z|bmj'hojk|a|6II, 6ff|near|neighbouring|S:5fo, 6I, 6f, 7
+z|fej'ostcp|n|G 8a;P 8a|unity||L:8a, 8, 8an
+z|qrpepmhf'ojf|n||continuation|sequel, prolongation, extension
+z|bjpmpdj'yfsljk|a|12aI, 12pf|biological||L:13f
+z|qpstrp'kla|f|G 9j;P 9j|building|erection, construction|L:9j, 7fl, 10n
+z|jotfrfspca'tE|vi:iajotfrfspca'tE|7u'H, 7u'fzE|to interest||T:11m, 11ma, 11mj
+z|stjwptcprf'ojf|n|G 13I;P 13I|poem, rhyme||L:13I, 13k, 13In
+z|pqrp's|m|G 6a;P 6D|survey, poll|questioning|L:6D, 6pc, 6an
+?|la'l-ojbueE|w||somehow, anyhow|some time
+z|of'rcoDk|a|6aI, 6pf|nervous, neural||S:5fo, 2rcoa', 2rcop', 2rcoD'
+z|qu'mI|f|G 4j;P 4j|bullet|projectile|L:4j, 2mE, 5n
+z|urpha'k|m|G 6I;P 6j|harvest, yield|crop, abundance, a bumper crop|L:6j, 6fc, 6In
+z|yftcf'rd|m|G 5rda';P 5rdj'|Thursday||L:5rdj', 5rdp'c, 5rda'n
+z|uea'tEsI|vp:3ca'tEsI|4nsI, 4zEsI|to turn out well|work well, succeed|T:4msI, 3ma'sE, 4mjsE//3mj'sE
+z|efrEnp'|n|G 5a';N1|Shit||U:5a', 5u', 7n
+z|oaqaea'HAjk|m|G 9fdp;P 10f|forward||L:10f, 10w, 10n
+z|qpsfmf'ojf|n|G 9I;P 9I|settling|settlement|L:9I, 9k, 9In
+z|cahof'kzjk|a|8aI, 8ff|major, paramount||S:8, 8a, 8f, 9
+z|of'oacjstE|f|G 9j;P 9j|hatred|detestation, abhorrence|L:9j, 9fk, 9In
+z|ianf'toDk|a|7aI, 7pf|noticeable|visible, evident, appreciable|S:6fo, 7a, 7p, 8
+z|qrfij'ejun|m|G 10a;P 10D|presidium||L:10D, 10pc, 10an
+z|uAf'rb|m|G 6a;P 6D|damage, loss|detriment, prejudice|L:6D, 6pc, 6an
+z|cDqusla'tE|vi:2'qustjtE|8H, 8fzE|to let out|release, set free, to graduate|T:8m, 8ma, 8mj
+z|ara'bsljk|a|7aI, 7pf|Arab, Arabian|Arabic|L:8f
+?|qpljea'tE|vi:ljea'tE|7H, 7fzE|to leave|abandon, desert, forsake|T:7m, 7ma, 7mj
+z|sjdarf'ta|f|G 8D;P 8D|cigarette||L:8D, 8, 9n
+z|mplpnptj'c|m|G 10a;P 10D|locomotive|engine|L:10D, 10pc, 10an
+z|qpha'mpcatE|vp:ha'mpcatE|6uH, 6ufzE|to grant|to bestow, to confer, to reward|T:9m, 9ma, 9mj
+?|qp'mla|f|G 5j;P 5j|shelf, berth|weeding|L:5j, 4pl, 6n
+z|snfw|m|G 3'wa;P 3'wj|laughter, laugh||L:3'wj, 3'wpc, 3'wan
+z|lmj'nat|m|G 7a;P 7D|climate||L:7D, 7pc, 7an
+z|sqp'rjtE|vi:qpsqp'rjtE|5H, 6zE|to argue|dispute, have an argument, debate|T:6m, 6ma, 6mj
+z|I'bmplp|n|G 6a;P 6j|apple||L:6j, 6, 6an
+z|raslrD'tE|vp:6ca'tE|5p'H, 5p'fzE|to open|expose, reveal, disclose, lay bare|T:7m, 7ma, 7mj
+z|wpiI'kstcfooDk|a|12aI, 12pf|economic|household, thrifty, economical|S:11fo, 12a, 12p, 13
+z|ptnf'oa|f|G 6D;P 6D|abolition|abrogation, repeal, revocation|L:6D, 6, 7n
+z|actpnatj'yfsljk|a|13aI, 13pf|automatic|self-acting, mechanical|L:14f
+z|pbstrf'm|m|G 8a;P 8D|firing, fire||L:8D, 8pc, 8an
+z|epsta'tpyoDk|a|10aI, 10pf;C 10ff|sufficient|enough, well-to-do, prosperous|S:9fo, 10a, 10p, 11
+z|qpluqa'tfmE|m|G 10I;P 10j|buyer, purchaser|customer, client|L:10j, 10fk, 10In
+z|ofuea'yoDk|a|8aI, 8pf|unsuccessful|poor, unfortunate, lame, unhappy|S:7fo, 8a, 8p, 9
+z|ustuqj'tE|vp:5a'tE|5mH', 4'qjzE|to let have|cede, yield, give in, give way, concede|T:7m, 7ma, 7mj
+z|smpca'rE|m|G 5rI';P 5rj'|dictionary|glossary, vocabulary|L:5rj', 5rf'k, 5rI'n
+z|qpbDca'tE|vp:bDca'tE|7H, 7fzE|to be somewhere|make an official visit as an official|T:7m, 7ma, 7mj
+z|rjs|m|G 2'sa;P 2'sD|rice, paddy||L:2'sD, 2'spc, 2'san
+z|p'bmalp|n|G 6a;P pbmala'|cloud||L:pbmala', pbmalp'c, pbmala'n
+z|ba'oea|f|G 5D;P 5D|band, gang||L:5D, 2oe, 6n
+z|oasmf'ejf|n|G 8I;P 8I|legacy, heritage||L:8I, 8k, 8In

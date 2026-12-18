@@ -1,0 +1,100 @@
+z|dae|m|G 2'ea;P 2'eD|reptile, skunk||L:2'eD, 2'epc, 2'ean
+z|ojytp'hoDk|a|8aI, 8pf|insignificant|trifling, contemptible, worthless|S:7fo, 8a, 8p, 9
+z|ya'zfyla|f|G 7j;P 7j|small cup, calyx||L:7j, 6fl, 8n
+z|unjra'HAjk|a|8aI, 8ff|dying, moribund|dying man|S:8, 8a, 8f, 9
+z|cj'ooDk|a|5aI, 5pf|winy, vinous||S:4fo, 5a, 5p, 6
+z|sflrftarja't|m|G 12a;P 12D|secretariate||L:12D, 12pc, 12an
+z|tfrI'tEsI|vi:qptfrI'tEsI|5HsE, 5fzEsI|to be lost|get lost|T:5msI, 5masE, 5mjsE
+z|cDieprpcmf'ojf|n|G 13I;P 13I|recovery|convalescence|L:13I, 13k, 13In
+?|jlra'|f|G 3D';N1|roe, spawn|caviar, paste|U:3D', 3f', 3p'k
+z|cjtrj'oa|f|G 7D;P 7D|window|show-case, glass case|L:7D, 7, 8n
+z|jfra'rwjI|f|G 8j;P 8j|hierarchy||L:8j, 8k, 9n
+z|brpzH'ra|f|G 7D;P 7D|booklet|pamphlet, brochure|L:7D, 7, 8n
+z|wa'ta|f|G 4D;P 4D|hut||L:4D, 2t, 5n
+z|cf'osljk|a|6aI, 6pf|Viennese||S:2osl, 6a, 6p, 7
+z|lpoejxjpof'r|m|G 12a;P 12D|air-conditioner||L:12D, 12pc, 12an
+z|sqpota'ooDk|a|9aI, 9pf|spontaneous||S:8fo, 9a, 9p, 10
+z|iatnf'ojf|n|G 8I;P 8I|eclipse||L:8I, 8k, 8In
+z|ofsqracfemj'cpstE|f|G 16j;P 16j|injustice|unfairness|L:16j, 16fk, 16In
+z|epnjoj'rpcatE|vi|8uH, 8ufzE|to prevail|predominate, command, dominate|T:11m, 11ma, 11mj
+z|ofjotfrf'soDk|a|11aI, 11pf|uninteresting||S:10fo, 11a, 11p, 12
+?|pej'o-fej'ostcfooDk|a||one single|one and only
+z|iajotfrfsp'caoopstE|f|G 18j;P 18j|interest||L:18j, 18fk, 18In
+z|rpeoI'|f|G 4j';P 4j'|relatives|relations, kinsfolk, kin, relative|L:4j', 4f'k, 6n
+z|qrpbfha'tE|vp:5'datE|5du', 6j'zE|to pass|run by, run through, run along, run|T:8m, 8ma, 8mj
+z|pbjta'ojf|n|G 8I;P 8I|Residence||L:8I, 8k, 8In
+z|tfmf'soDk|a|7aI, 7pf|corporal|of the body, corporeal|S:6fo, 7a, 7p, 8
+?|stjra'tE|vi:2frf'tE|6H, 6fzE|to wipe|erase, delete, wash, clean, do laundry|T:6m, 6ma, 6mj
+?|tFx|f|N3|power station||N4
+?|wfroI'|f|N1|crap, bullshit|shit
+z|trj'sta|num||three hundred
+z|ojslp'mElp|d||not at all|not in the least, none at all
+?|qpnf'oEzf|w||a little less|less
+?|tpst|m|G 2'sta;P 2'stD|toast||L:2'stD, 2'stpc, 2'stan
+z|lmjop'l|m|G 4la';P 4lj'|blade||L:4lj', 4lp'c, 4la'n
+z|lp'oyjl|m|G 7a;P 7j|tip||L:7j, 7pc, 7an
+z|actpnpbjmj'st|m|G 13a;P 13D|motorist||L:13D, 13pc, 13an
+z|qp'ejun|m|G 7a;P 7D|catwalk||L:7D, 7pc, 7an
+z|iaqrpsj'tE|vp:4a'zjcatE|5zu', 5'sjzE|to inquire|overcharge|T:8m, 8ma, 8mj
+z|lratlpsrp'yoDk|a|12aI, 12pf|short-term||S:11fo, 12a, 12p, 13
+z|lj'smDk|a|5aI, 5pf|sour, acid||S:4fm, 2sma', 5p, 6
+z|qama'y|m|G 4ya';P 4yj'|executioner|hangman, butcher|L:4yj', 4yf'k, 4ya'n
+z|rfealxjp'ooDk|a|11aI, 11pf|editorial||S:10fo, 11a, 11p, 12
+z|umfta'tE|vi:4f'tE|6H, 6fzE|to fly|vanish, pass|T:6m, 6ma, 6mj
+z|ofqrjf'nmfnDk|a|11aI, 11pf|unacceptable|inadmissible|S:11, 11a, 11p, 12
+z|qpwjtj'tfmE|m|G 10I;P 10j|thief, kidnapper|abductor, hijacker|L:10j, 10fk, 10In
+z|jotfrcf'oxjI|f|G 11j;P 11j|intervention||L:11j, 11k, 12n
+z|nfdavp'o|m|G 8a;P 8D|megaphone||L:8D, 8pc, 8an
+z|rf'ItE|vi|3H, 3fzE|to soar|hover, sail, stream, fly|T:4m, 4ma, 4mj
+z|oj'ca|f|G 4D;P 4D|cornfield, field||L:4D, 2c, 5n
+z|iatIou'tEsI|vp:4'djcatEsI|7sE, 4'ofzEsI|to be tightened|jam, cover, grow overcast|T:7msI, 7masE, 7mjsE
+z|stf'rhfoE|m|G 6oI;P 6oj|bar, rod|pivot|L:6oj, 3rhof'k, 3rhoI'n
+z|la'mjk|m|G 5I;P 5j|potassium||L:5j, 5fc, 5In
+z|uepcmftcprI'tE|vi:10j'tE|12H, 12fzE|to satisfy|content, comply, supply, victual, stock|T:12m, 12ma, 12mj
+z|smf'hla|f|G 6j;P 6j|shadowing||L:6j, 5fl, 7n
+z|ptca'hoDk|a|7aI, 7pf|courageous|brave, gallant|S:6fo, 7a, 7p, 8
+z|ofhfma'ojf|n|G 9I;P 9I|unwillingness|reluctance, disinclination|L:9I, 9k, 9In
+z|pbstpI'tE|vi|5H', 5j'zE|to be|stand|T:7m, 7ma, 7mj
+z|rairfza'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to be allowed|be solved, be settled|T:8msI, 8masE, 8mjsE
+z|wj'trpstE|f|G 8j;P 8j|cunning, slyness|guile, craft, ruse, intricacy|L:8j, 8fk, 8In
+z|spyu'cstcjf|n|G 10I;P 10I|sympathy||L:10I, 10k, 10In
+z|qpmuza'rjf|n|G 9I;P 9I|hemisphere||L:9I, 9k, 9In
+?|za'zla|f|G 5j;P 5j|sabre|cavalry sword, draught, draughtsman|L:5j, 4fl, 6n
+z|qpea'cmfooDk|a|10aI, 10pf|depressed|dispirited|S:9, 9a, 9p, 9D
+z|pbnfoI'tE|vp:4'ojcatE|7H, 7fzE|to exchange|barter, swap, swop|T:7m, 7ma, 7mj
+z|sanppbprp'oa|f|G 11D;P 11D|self-defence||L:11D, 11, 12n
+z|nadjstra'mEoDk|a|12aI, 12pf|main, arterial||S:10fo, 12a, 12p, 13
+z|tjra'o|m|G 6a;P 6D|tyrant||L:6D, 6pc, 6an
+z|mfoE|f|G 2'oj;N1|laziness|idleness, indolence|U:2'oj, 2'oj, 2'oEH
+z|eru'hfstcfooDk|a|12aI, 12pf|friendly|amicable|S:11fo, 12a, 12p, 13
+z|ptnf'ooDk|a|7aI, 7pf|cancelled||S:6fo, 7a, 7p, 8
+?|dfofram-dubfroa'tpr|m|G 19a;P 19D|governor-general||L:19D, 19pc, 19an
+z|suoeu'l|m|G 5la';P 5lj'|trunk, box|chest|L:5lj', 5lp'c, 5la'n
+z|xarj'tE|vi|3H', 5zE|to reign||T:5m, 5ma, 5mj
+z|eradpxf'oopstE|f|G 13j;P 13j|jewel, gem|precious stone, treasure, jewelry|L:13j, 13fk, 13In
+z|raidp'o|m|G 7a;P 7D|dispersal|acceleration, distance|L:7D, 7pc, 7an
+z|lmacjatu'ra|f|G 10D;P 10D|keyboard||L:10D, 10, 11n
+z|traosvprna'xjI|f|G 13j;P 13j|transformation||L:13j, 13k, 14n
+z|qrpecjda'tEsI|vi:6'outEsI|9HsE, 9fzEsI|to advance|move, push, forge ahead|T:9msI, 9masE, 9mjsE
+z|smu'zatEsI|vi:qpsmu'zatEsI|6HsE, 6fzEsI|to obey|listen|T:6msI, 6masE, 6mjsE
+z|Fliptj'yfsljk|a|11aI, 11pf|exotic||L:12f
+z|daea'tE|vi:qpdaea'tE|5H, 5fzE|to tell fortunes|guess, surmise, conjecture|T:5m, 5ma, 5mj
+z|qrpjicp'estcfooDk|a|15II, 15ff|industrial||S:14fo, 15a, 15p, 16
+z|lpmmflxjpof'r|m|G 13a;P 13D|collector||L:13D, 13pc, 13an
+z|rDea'tE|vi|5H, 5fzE|to sob||T:5m, 5ma, 5mj
+?|ta'mjI|f|G 5j;P 5j|waist|two packs of playing cards|L:5j, 5k, 6n
+?|du'bla|f|G 5j;P 5j|sponge||L:5j, 4pl, 6n
+z|ofpbDya'koDk|a|10aI, 10pf|extraordinary|exceptional|S:8fo, 10a, 10p, 11
+z|oara'Ajcaojf|n|G 11I;P 11I|grafting, joint|-ing|L:11I, 11k, 11In
+z|qubmjxj'st|m|G 10a;P 10D|publicist|pamphleteer|L:10D, 10pc, 10an
+z|ljoha'm|m|G 7a;P 7D|dagger, poniard||L:7D, 7pc, 7an
+z|raiBIsof'ojf|n|G 11I;P 11I|explanation|elucidation, interpretation|L:11I, 11k, 11In
+z|qrpdoa'tE|vp:4poI'tE|4poH', 4p'ojzE|to drive away|send away, dismiss, fire, sack|T:7m, 6ma', 7mj
+z|qpmopnp'yoDk|a|10aI, 10pf|plenipotentiary||S:9fo, 10a, 10p, 11
+z|qrjyjoI'tE|vi:6j'tE|8H, 8fzE|to cause|occasion|T:8m, 8ma, 8mj
+z|qmf'oojl|m|G 8a;P 8j|prisoner|captive|L:8j, 8pc, 8an
+z|ciepw|m|G 4'wa;P 4'wj|deep breath|sigh|L:4'wj, 4'wpc, 4'wan
+?|qp'mjs|m|G 6a;P 6D|policy|insurance policy|L:6D, 6pc, 6an
+z|oanfla'tE|vi:5ou'tE|7H, 7fzE|to hint|imply|T:7m, 7ma, 7mj
+z|uf'ieoDk|a|6aI, 6pf|uyezd, district||S:5fo, 6a, 6p, 7
+z|ptsta'mDk|a|7aI, 7pf|outdated|retrograde, backward, retarded|S:7, 7a, 7p, 8

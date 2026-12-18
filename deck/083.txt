@@ -1,0 +1,100 @@
+z|qu'dpcjxa|f|G 8D;P 8D|button||L:8D, 8, 9n
+z|turlnf'osljk|a|10aI, 10pf|Turkmen||L:11f
+z|larf'ta|f|G 6D;P 6D|carriage, coach||L:6D, 6, 7n
+z|iaqrfAa'tEsI|vi|8HsE, 8fzEsI|to be prohibited|not be allowed|T:8msI, 8masE, 8mjsE
+z|cD'qulmDk|a|7aI, 7pf|salient|protuberant, prominent, bulging|S:7, 7a, 7p, 8
+z|lmfcfta'|f|G 6D';P 6D'|slander, calumny|aspersion, libel|L:6D', 5't, 8n
+z|sptru'eojxa|f|G 10D;P 10D|collaborator|employee, official|L:10D, 10, 11n
+z|ptsrp'yla|f|G 8j;P 8j|postponement|delay, deferment, respite, adjournment|L:8j, 7fl, 9n
+z|lprE|f|G 2'rj;P 2'rj|measles||L:2'rj, 2'rfk, 2'rIn
+z|epda'ela|f|G 7j;P 7j|conjecture|surmise, guess-work|L:7j, 6pl, 8n
+z|qjma'|f|G 3D';P 2'mD|saw, nagger||L:2'mD, 3, 2'man
+z|lppqfra'xjI|f|G 10j;N1|co-operation|co-operative societies|U:10j, 10j, 10fk
+z|qpcf'rw|d||over
+z|cepba'cpl|d||in addition|to boot, moreover, into the bargain
+z|qpsfrfej'of|d||in the middle|half way along
+z|yastf'oElp|d||quite frequently|fairly often
+z|qrjtp'n|c||besides
+z|wmf'boDk|a|6aI, 6pf|abundant|grain-producing, lucrative|L:7f
+z|sfosa'xjI|f|G 8j;P 8j|sensation||L:8j, 8k, 9n
+z|su'npyla|f|G 7j;P 7j|purse, small bag|handbag, fancy-bag|L:7j, 6fl, 8n
+z|pbnf'ojcatEsI|vi:4oI'tEsI|9HsE, 9fzEsI|to exchange|swap, swop|T:9msI, 9masE, 9mjsE
+z|lprna'|f|G 4D';P 4D'|stern, poop||L:4D', 4, 6n
+z|bra'tfx|m|G 5xa;P 5xD|brother, my boy||L:5xD, 5xfc, 5xan
+z|jstf'x|m|G 3xa';P 3xD'|plaintiff|petitioner|L:3xD', 3xp'c, 3xa'n
+z|ljopvj'mEn|m|G 10a;P 10D|film, movie||L:10D, 10pc, 10an
+z|nstj'tfmE|m|G 8I;P 8j|avenger||L:8j, 8fk, 8In
+z|wrpnp'k|a|4a'I, 6f|lame, limping|lame man, lame boy, lame woman|S:4, 4a', 3'np, 3'nD
+z|qrpqpcf'eojl|m|G 12a;P 12j|preacher|advocate|L:12j, 12pc, 12an
+z|epnpwpiI'kla|f|G 11j;P 11j|houseowner|householder, housewife|L:11j, 9fl, 12n
+z|spqu'tstcuHAjk|a|12aI, 12ff|accompanying|attendant, concomitant|S:12, 12a, 12f, 13
+z|cpepqrpcp'e|m|G 11a;P 11D|water-pipe|water-main, water-supply|L:11D, 11pc, 11an
+z|uqrI'nDk|a|6aI, 6pf|obstinate|stubborn, refractory, opinionated|S:6, 6a, 6p, 7
+z|brpeI'da|m|G 7j;P 7j|tramp, vagrant|hobo|L:7j, 7, 8n
+z|pmj'clpcDk|a|8aI, 8pf|olive-coloured|olive-green|S:8, 8a, 8p, 9
+?|nD'smfoop|w||mentally
+z|cprpbf'k|m|G 5EI';P 5Ej'|sparrow||L:5Ej', 5Egc, 5EI'n
+z|bfmlp'cDk|a|7aI, 7pf|albuminous||S:7, 7a, 7p, 8
+z|laou'o|m|G 6a;P 6D|eve||L:6D, 6pc, 6an
+z|hfoj'tEba|f|G 8D;P 8D|marriage||L:8D, 8, 9n
+?|laot|m|G 2'ota;P 2'otD|edging, piping||L:2'otD, 2'otpc, 2'otan
+z|rfdjstraxjp'ooDk|a|14aI, 14pf|registration||S:13fo, 14a, 14p, 15
+z|qra'qprAjl|m|G 10a;P 10j|warrant officer|ensign|L:10j, 10pc, 10an
+z|larla's|m|G 7a;P 7D|framework||L:7D, 7pc, 7an
+z|urp'o|m|G 5a;N1|losses||U:5a, 5u, 5pn
+z|xf'mEoDk|a|6aI, 6pf|whole, unbroken|integral, undiluted, whole-hearted|S:4fo, 2mEoa', 6p, 7
+z|qpscIAf'ojf|n|G 10I;P 10I|dedication|initiation, ordaining, consecrating|L:10I, 10k, 10In
+z|pztravpca'tE|vp:ztravpca'tE|6u'H, 6u'fzE|to fine||T:10m, 10ma, 10mj
+z|raimu'la|f|G 7j;P 7j|separation|parting|L:7j, 7, 8n
+z|tf'oefr|m|G 7a;P 7D|tender, cutter||L:7D, 7pc, 7an
+z|iarf'iatE|vp:rf'iatE|5hu, 5hfzE|to cut|slice, operate, kill, slaughter, knife|T:7m, 7ma, 7mj
+z|opsj'tEsI|vi|2zu'sE, 2'sjzEsI|to run around|run about|T:5msI, 5masE, 5mjsE
+z|alsfssua'r|m|G 10a;P 10D|accesory|property|L:10D, 10pc, 10an
+z|rfioI'|f|G 4j';P 4j'|slaughter|butchery, carnage|L:4j', 4f'k, 6n
+z|snfza'tE|vp:nfza'tE|6H, 6fzE|to mix|to mingle, to blend|T:6m, 6ma, 6mj
+z|qplp'koDk|m|G 7pdp;P 8f|late||L:8f, 8w, 8n
+z|dpmpep'cla|f|G 9j;P 9j|hunger|starvation, hunger-strike|L:9j, 8pl, 10n
+z|nfh|w||betwixt, between
+z|oayj'ola|f|G 7j;P 7j|filling|stuffing|L:7j, 6pl, 8n
+z|sqfltra'mEoDk|a|11aI, 11pf|spectral||S:9fo, 11a, 11p, 12
+z|mfeojlp'cDk|a|9aI, 9pf|glacial||S:9, 9a, 9p, 10
+z|cj'zoI|f|G 5j;P 5j|cherries, cherry||L:5j, 4fo, 6n
+z|bammjstj'yfsljk|a|13aI, 13pf|ballistic||S:13, 13a, 13p, 14
+?|laef't|m|G 6a;P 6D|cadet|Constitutional Democrat|L:6D, 6pc, 6an
+?|ofcf'rop|w||it is not true|incorrectly
+z|qaswa'mEoDk|a|9aI, 9pf|paschal, Easter||S:7fo, 9a, 9p, 10
+z|jocfota'rE|m|G 7rI';P 7rj'|stock, inventory||L:7rj', 7rf'k, 7rI'n
+z|matD'oE|f|G 6j;N1|Latin||U:6j, 6j, 7H
+z|iabmuej'tEsI|vp|5hu'sE, 5'ejzEsI|to get lost|go astray|T:8msI, 8masE, 8mjsE
+z|impcf'Ajk|a|7aI, 7ff|ominous|sinister, boding ill|S:7, 7a, 7f, 8
+z|spfejoI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to unite|join, combine|T:8msI, 8masE, 8mjsE
+z|qautj'oa|f|G 7D;P 7D|cobweb, web|gossamer|L:7D, 7, 8n
+z|qpla'iDcatEsI|vi:4ia'tEsI|9HsE, 9fzEsI|to show oneself|come in sight, appear, show up|T:9msI, 9masE, 9mjsE
+?|aodmp-anfrjla'osljk|a|17aI, 17pf|Anglo-American||L:18f
+z|ofstaoea'rtoDk|a|12aI, 12pf|non-standard|non-typical|S:11fo, 12a, 12p, 13
+z|raiefmj'tEsI|vp:6I'tEsI|6H'sE, 5'mjzEsI|to divide|share, tell, communicate, impart|T:8msI, 8masE, 8mjsE
+z|qpeeaca'tEsI|vi:5'tEsI|5H'sE, 5gzEsI|to yield|give way, give in, fall|T:8msI, 8masE, 8mjsE
+z|ptcmf'yE|vp:5la'tE|5lu', 5ygzE|to divert|distract, draw away, abstract, segregate|T:4gl, 5lma', 5lmj'
+z|plp'q|m|G 5a;P 5D|trench|entrenchment|L:5D, 5pc, 5an
+z|drpboj'xa|f|G 8D;P 8D|tomb, sepulchre||L:8D, 8, 9n
+z|rfaojna'xjI|f|G 10j;P 10j|reanimation||L:10j, 10k, 11n
+z|bfsqpAa'eoDk|a|10aI, 10pf|merciless|ruthless, relentless|S:9fo, 10a, 10p, 11
+z|qak|m|G 2I;P 2j|share||L:2j, 2fc, 2In
+z|jiba'|f|G 3D';P j'ibD|cottage, hut||L:j'ibD, 3, j'iban
+z|prbjta'mEoDk|a|10aI, 10pf|orbital||S:8fo, 10a, 10p, 11
+z|iacfrza'HAjk|a|10aI, 10ff|concluding|final, closing|S:10, 10a, 10f, 11
+z|qpmjca'tE|vi:4'tE|7H, 7fzE|to water|to soak|T:7m, 7ma, 7mj
+z|ptcmf'yEsI|vp:5la'tEsI|5lu'sE, 5ygzEsI|to be distracted|take a break|T:4glsI, 5lma'sE, 5lmj'sE
+z|drustj'tE|vi:iadrustj'tE|3Au', 7zE|to be sad|be melancholy, long, yearn, pine, mourn|T:7m, 7ma, 7mj
+z|ptlmj'loutEsI|vp:5la'tEsI|9sE, 8fzEsI|to respond|comment|T:9msI, 9masE, 9mjsE
+z|pdpogl|m|G 4Ela';P 4Elj'|light, zest|vim|L:4Elj', 4Elp'c, 4Ela'n
+z|usnptrf'ojf|n|G 10I;P 10I|discretion|judgment|L:10I, 10k, 10In
+z|oahjna'tE|vi:3a'tE|7H, 7fzE|to press|put pressure, press on, press ahead|T:7m, 7ma, 7mj
+?|spioa'tfmEop|w||consciously|conscientiously, deliberately
+z|yasp'coI|f|G 7j;P 7j|chapel||L:7j, 6fo, 8n
+z|cDcpij'tE|vi:2'cfitj|4hu', 4'ijzE|to take out|remove, export, bring back, save, rescue|T:7m, 7ma, 7mj
+z|burhua'ioDk|a|9aI, 9pf|bourgeois||S:8fo, 9a, 9p, 10
+z|srfeofdpepcp'k|a|11a'I, 13f|average annual||L:11D'f
+z|tfrnjopmp'djI|f|G 12j;P 12j|terminology||L:12j, 12k, 13n
+z|lpotra'st|m|G 9a;P 9D|contrast||L:9D, 9pc, 9an
+z|naojqumI'xjI|f|G 11j;P 11j|manipulation||L:11j, 11k, 12n

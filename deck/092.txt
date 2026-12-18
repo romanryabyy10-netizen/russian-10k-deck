@@ -1,0 +1,100 @@
+z|qpdru'ila|f|G 8j;P 8j|loading|shipment, lading, embarkation|L:8j, 7pl, 9n
+z|snpma'|f|G 4D';P 3'mD|resin, pitch|tar, rosin|L:3'mD, 4, 3'man
+z|drDiu'o|m|G 5oa';P 5oD'|rodent, rongeur||L:5oD', 5op'c, 5oa'n
+z|ofeu'd|m|G 6a;P 6j|ailment, illness||L:6j, 6pc, 6an
+z|dmj'oIoDk|a|7aI, 7pf|clay, earthen||S:7, 7a, 7p, 8
+z|wpeI'yjk|a|6aI, 6ff|walking, current||S:6, 6a, 6f, 7
+z|cf'yf|n|G 4a;P 4a|veche||L:4a, 2y, 4an
+z|takoj'l|m|G 7a;P 7j|hiding-place|cache|L:7j, 7pc, 7an
+z|vfefratj'coDk|a|11aI, 11pf|federative|federal|S:10fo, 11a, 11p, 12
+z|qmIsa'tE|vi:sqmIsa'tE|3zu', 3'zfzE|to dance|do folk dancing|T:6m, 6ma, 6mj
+z|pqpioa'tE|vp:6ca'tE|7H, 7fzE|to identify||T:7m, 7ma, 7mj
+z|nfejta'xjI|f|G 9j;P 9j|meditation||L:9j, 9k, 10n
+z|uwueza'tEsI|vi:3'ezjtEsI|7HsE, 7fzEsI|to become worse|deteriorate, take a turn for the worse|T:7msI, 7masE, 7mjsE
+z|aoa'mEoDk|a|7aI, 7pf|anal||S:5fo, 7a, 7p, 8
+z|adrf'sspr|m|G 9a;P 9D|aggressor||L:9D, 9pc, 9an
+?|mp'hf|n|G 4a;P 4a|couch, bed|channel|L:4a, 2h, 4an
+z|cpinf'iejf|n|G 5iejI;P 5iejI|retribution|requital, punishment|L:5iejI, 5iejk, 5iejIn
+z|phjrf'ojf|n|G 8I;P 8I|obesity|steatosis|L:8I, 8k, 8In
+?|ialuqa'tE|vi:5j'tE|7H, 7fzE|to buy in bulk|stock up on|T:7m, 7ma, 7mj
+z|qrjbamtj'ksljk|a|12aI, 12pf|Baltic||S:12, 12a, 12p, 13
+z|efdraea'xjI|f|G 10j;P 10j|degradation||L:10j, 10k, 11n
+z|qp'qa|f|G 4D;P 4D|butt||L:4D, 2q, 5n
+z|njlrpprdaoj'in|m|G 14a;P 14D|microorganism||L:14D, 14pc, 14an
+z|cmfyf'ojf|n|G 8I;P 8I|bent|inclination, attraction|L:8I, 8k, 8In
+z|qmpt|m|G 4a';P 4D'|raft||L:4D', 4p'c, 4a'n
+z|sBfea'tE|vi:3stE|6H, 6fzE|to eat|eat up|T:6m, 6ma, 6mj
+z|qpmpsa'tDk|a|8aI, 8pf|striped, stripy||S:8, 8a, 8p, 9
+s|bfsqprI'elj|w||disturbance
+?|mpw|m|G 2'wa;P 2'wj|Oleaster||L:2'wj, 2'wpc, 2'wan
+z|snIdyj'tE|vp:5a'tE|5u', 7zE|to soften|mollify, allay, alleviate, assuage|T:7m, 7ma, 7mj
+z|eha'ipcDk|a|7aI, 7pf|jazz||S:7, 7a, 7p, 8
+z|lout|m|G 4a';P 4D'|whip, knout|the lash|L:4D', 4p'c, 4a'n
+z|wuep'hfstcp|n|G 10a;P 10a|art, trick||L:10a, 10, 10an
+z|utpyoI'tE|vi:5j'tE|7H, 7fzE|to specify|to make more exact, precise, to inquire|T:7m, 7ma, 7mj
+z|cjsp'l|m|G 3la';P 3lj'|temple||L:3lj', 3lp'c, 3la'n
+z|ofustp'kyjcDk|a|11aI, 11pf|unstable|unsteady, fluctuating, changeable|S:11, 11a, 11p, 12
+z|epqra'zjcatE|vi:4psj'tE|10H, 10fzE|to interrogate|question, examine|T:10m, 10ma, 10mj
+z|cjtE|vi:scjtE|cEH, cEgzE|to twist|weave|T:2m, 2ma', 2'mj
+z|ofieprp'cDk|a|9aI, 9pf|unhealthy|sickly, unwholesome, morbid|S:9, 9a, 9p, 10
+z|xfqmI'tEsI|vi|6HsE, 6fzEsI|to catch|clutch, cling, pick|T:6msI, 6masE, 6mjsE
+z|bu'mma|f|G 5D;P 5D|bull||L:5D, 2mm, 6n
+z|bpdpsmp'csljk|a|11aI, 11pf|theological||S:11, 11a, 11p, 12
+z|lrudmpsu'tpyoDk|a|13aI, 13pf|twenty-four-hour|round-the-clock|L:14f
+z|usta'cjtEsI|vp:4cmI'tEsI|6mHsE, 7zEsI|to stare||T:7msI, 7masE, 7mjsE
+?|qa'qpyla|m|G 7j;P 7j|daddy||L:7j, 6fl, 8n
+z|stra'oopstE|f|G 10j;P 10j|strangeness|singularity, oddity|L:10j, 10fk, 10In
+z|cpicD'zfooDk|a|10aI, 10pf;C 10ff|high, elevated|lofty, exalted, sublime|S:9, 10a, 10p, 11
+z|iaqaeopfcrpqf'ksljk|a|17aI, 17pf|West European||S:2`qaeopfcrpqf'ksl, 2`qaeopfcrpqf'ksla, 2`qaeopfcrpqf'kslp, 2`qaeopfcrpqf'kslj
+z|ztp'ra|f|G 5D;P 5D|curtain, blind||L:5D, 3r, 6n
+z|umj'tla|f|G 6j;P 6j|snail, helix|cochlea|L:6j, 5pl, 7n
+z|eprabp'tla|f|G 9j;P 9j|revision||L:9j, 8pl, 10n
+z|qa'rta|f|G 5D;P 5D|school desk||L:5D, 2rt, 6n
+z|cqj'sDcatEsI|vi:3sa'tEsI|8HsE, 8fzEsI|to join|blend|T:8msI, 8masE, 8mjsE
+z|tjr|m|G 2'ra;P 2'rD|shooting-range|shooting-gallery|L:2'rD, 2'rpc, 2'ran
+z|snptrj'tfmE|m|G 10I;P 10j|supervisor|inspector, keeper, custodian|L:10j, 10fk, 10In
+?|snf'zjcatE|vi:3za'tE|8H, 8fzE|to mix|mix up, to mess up, to confuse|T:8m, 8ma, 8mj
+z|lpqj'rpcatE|vi:slpqj'rpcatE|6uH, 6ufzE|to copy|imitate, mimic|T:9m, 9ma, 9mj
+z|oacfAa'tE|vi:4stj'tE|7H, 7fzE|to visit|call on, come to see|T:7m, 7ma, 7mj
+z|uIicj'npstE|f|G 10j;P 10j|vulnerability|security flaw|L:10j, 10fk, 10In
+z|cDcfef'ojf|n|G 9I;P 9I|Launch||L:9I, 9k, 9In
+z|braij'mfx|m|G 7Exa;P 7ExD|Brazilian||L:7ExD, 7Exfc, 7Exan
+z|dp'eoDk|a|5aI, 5pf|fit, valid||S:4fo, 2eoa', 5p, 2eoD
+z|mfpqa're|m|G 8a;P 8D|leopard|she-leopard, leopardess|L:8D, 8pc, 8an
+z|qpcprp'toDk|a|9aI, 9pf|rotary, turning||S:8fo, 9a, 9p, 10
+z|qaef'h|m|G 4ha';P 4hj'|case|grammatical case|L:4hj', 4hf'k, 4ha'n
+z|brpoj'rpcaojf|n|G 12I;P 12I|reservation||L:12I, 12k, 12In
+z|batarf'kla|f|G 9j;P 9j|battery|not for phone|L:9j, 7fl, 10n
+z|cD'eunatE|vp:2eu'nDcatE|7H, 7fzE|to invent|make up, concoct, fabricate|T:7m, 7ma, 7mj
+z|slmaeslp'k|a|7a'I, 9f|warehouse||L:7j'f
+z|bfsstra'zoDk|a|10aI, 10pf|fearless|intrepid|S:9fo, 10a, 10p, 11
+z|la'sla|f|G 5j;P 5j|helmet||L:5j, 4pl, 6n
+z|ofianfoj'nDk|a|10aI, 10pf;C 10ff|irreplaceable|indispensable|S:10, 10a, 10p, 11
+z|cpoH'yjk|a|6aI, 6ff|smelly||S:6, 6a, 6f, 7
+z|qfrfdru'ila|f|G 10j;P 10j|overload|surcharge, overwork, reloading, shifting|L:10j, 9pl, 11n
+z|vjmpsp'vsljk|a||philosophical
+z|tfqmpcp'k|a||thermal, heat
+z|oaqpep'bjf|prep||like, not unlike
+z|oasj'mEop|d||by force|under compulsion
+?|cDtE|vi:cicDtE|cp'H, cp'fzE|to howl|wail|T:2m, 2'ma, 2'mj
+z|tra'woutE|vp:5atE|7, 6fzE|to crash|bang|T:7m, 7ma, 7mj
+z|qra'cfeoDk|a|8aI, 8pf|pious, religious|just, righteous|S:7fo, 8a, 8p, 9
+?|pqma'yfooDk|a|9aI, 9pf|prepaid||S:8, 8a, 8p, 8D
+z|lpmplp'mEoI|f|G 10j;P 10j|belfry|bell tower|L:10j, 8fo, 11n
+z|artfrja'mEoDk|a|11aI, 11pf|arterial||S:9fo, 11a, 11p, 12
+z|oabf'd|m|G 6a;P 6j|raid, inroad|foray|L:6j, 6pc, 6an
+z|ptracj'tE|vp:tracj'tE|5mH', 4'cjzE|to poison|envenom|T:7m, 7ma, 7mj
+z|lptf'mEoaI|f|G 8pk;P 8Df|boiler-room|boiler-house|L:8Df, 8Dw, 8Dn
+z|nj'mfoEljk|a|8aI, 8pf|pretty, nice|sweet, darling|S:6fl, 8a, 8p, 9
+z|spsrfeptp'yfooDk|a|14aI, 14pf|concentrated||S:13, 14a, 14p, 15
+z|jslu'soDk|a|7aI, 7pf|skilful, clever||S:6fo, 7a, 7p, 8
+z|raccj'o|m|G 7a;P 7D|rabbi||L:7D, 7pc, 7an
+z|eftsa'e|m|G 7a;P 5eD'|kindergarten|nursery school|L:5eD', 5ep'c, 5ea'n
+z|yump'l|m|G 3la';P 3lj'|stocking||L:3lj', 6, 3la'n
+z|snf'ta|f|G 5D;P 5D|estimate||L:5D, 3t, 6n
+z|rfdjstrj'rpcatEsI|vi:iarfdjstrj'rpcatEsI|10uHsE, 10ufzEsI|to register|register marriage|T:13msI, 13masE, 13mjsE
+z|stu'loutE|vp:3ya'tE|7, 6fzE|to turn|pound, punch|T:7m, 7ma, 7mj
+z|sjrp'q|m|G 6a;P 6D|syrup, sirup||L:6D, 6pc, 6an
+z|latamjia'tpr|m|G 12a;P 12D|catalyst||L:12D, 12pc, 12an
+z|turj'stsljk|a|9aI, 9pf|travelling||S:9, 9a, 9p, 10
+z|hf'nyud|m|G 7a;P 2nyuda'|pearl||L:2nyuda', 2nyudp'c, 2nyuda'n

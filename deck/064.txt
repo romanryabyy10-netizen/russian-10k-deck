@@ -1,0 +1,100 @@
+z|efsa'otojl|m|G 10a;P 10j|paratrooper|man of airborne troops|L:10j, 10pc, 10an
+z|scpej'tEsI|vi:2fstj'sE|3hu'sE, 3'ejzEsI|to come|come off|T:6msI, 6masE, 6mjsE
+z|qrjnjtj'coDk|a|10aI, 10pf|primitive||S:9fo, 10a, 10p, 11
+z|rj'nmIojo|m|G 9a;P 7f|Roman||L:7f, 7, 7an
+z|F'lsqprtoDk|a|9aI, 9pf|export||S:8fo, 9a, 9p, 10
+z|cpepsoabhf'ojf|n|G 13I;P 13I|water-supply||L:13I, 13k, 13In
+z|oanfrfca'tEsI|vi|9HsE, 9fzEsI|to intend|be about, mean|T:9msI, 9masE, 9mjsE
+z|pbojna'tE|vi:3I'tE|7H, 7fzE|to embrace||T:7m, 7ma, 7mj
+!|qfrf'eacatEsI|vi:4ea'tEsI|4eaH'sE, 4eagzEsI|to be inherited|go over|T:4eaca'msI, 4eaca'masE, 4eaca'mjsE||Zaliznyak: передава́ться
+z|spmj'eoDk|a|7aI, 7pf|solid, strong|reliable, sedate, considerable|S:6fo, 7a, 7p, 8
+z|mj'oia|f|G 5D;P 5D|lens||L:5D, 2oi, 6n
+z|lraw|m|G 3'wa;P 3'wj|crash|bankruptcy, failure, break-up|L:3'wj, 3'wpc, 3'wan
+z|qrpojla'tE|vi:5'loutE|8H, 8fzE|to penetrate|go, pass, percolate|T:8m, 8ma, 8mj
+z|latp'l|m|G 3la';P 3lj'|skating-rink|mangle, rolling-press|L:3lj', 3lp'c, 3la'n
+z|npef'mEoDk|a|8aI, 8pf|fashionable||S:6fo, 8a, 8p, 9
+z|Flpop'njtE|vi:sFlpop'njtE|7mH, 8zE|to economize|use sparingly, save, cut down expenses|T:8m, 8ma, 8mj
+z|bpnbarejrp'cAjl|m|G 15a;P 15j|bomber|bomber pilot|L:15j, 15pc, 15an
+z|nfrtcf'x|m|G 6xa';P 6xD'|corpse, dead man||L:6xD', 6xp'c, 6xa'n
+z|pqtp'cDk|a|6aI, 6pf|wholesale||S:6, 6a, 6p, 7
+z|epbDca'tE|vi:4'tE|7H, 7fzE|to manage to get|obtain, procure, extract, mine|T:7m, 7ma, 7mj
+z|rueoj'l|m|G 5la';P 5lj'|mine, pit|quarry|L:5lj', 5lp'c, 5la'n
+z|strfnj'tfmEoDk|a|12aI, 12pf|swift, headlong|impetuous|S:10fo, 12a, 12p, 13
+z|rfaltj'coDk|a|9aI, 9pf|reactive|reaction, rocket|S:8fo, 9a, 9p, 10
+z|usj'mjcatE|vi:6tE|8H, 8fzE|to strengthen|reinforce, intensify, amplify|T:8m, 8ma, 8mj
+z|icuya'ojf|n|G 8I;P 8I|sound, phonation||L:8I, 8k, 8In
+z|sara'k|m|G 5I;P 5j|shed, barn||L:5j, 5fc, 5In
+z|nf'mEojxa|f|G 8D;P 8D|mill||L:8D, 8, 9n
+z|ra'lpcjoa|f|G 8D;P 8D|shell, blister|bleb, sink, wash-bowl, bandstand|L:8D, 8, 9n
+z|qftu'w|m|G 4wa';P 4wj'|cock, rooster||L:4wj', 4wp'c, 4wa'n
+z|qrfbDca'tE|vi:3'bDtE|8H, 8fzE|to be|abide, reside|T:8m, 8ma, 8mj
+z|qphfoj'tEsI|vp:hfoj'tEsI|5H'sE, 4'ojzEsI|to marry|get married|T:7msI, 7masE, 7mjsE
+z|pbuya'tE|vi:4j'tE|6H, 6fzE|to teach|train|T:6m, 6ma, 6mj
+z|pslprbmI'tE|vi:6j'tE|9H, 9fzE|to insult|offend, outrage|T:9m, 9ma, 9mj
+z|laoxfmI'rjI|f|G 10j;P 10j|office||L:10j, 10k, 11n
+z|eamE|f|G 2'mj;P 2'mj|distance||L:2'mj, 2'mfk, 2'mIn
+z|bada'h|m|G 4ha';N1|luggage, baggage||U:4ha', 4hu', 4hp'n
+z|ptef'mla|f|G 7j;P 7j|finishing|trimming, finish, decoration, trimmings|L:7j, 6pl, 8n
+z|qrp'qpcfeE|f|G 9j;P 9j|sermon, homily|propagation, advocacy|L:9j, 9fk, 9In
+z|icgieoDk|a|6aI, 6pf|star, sidereal|starry, starlit, converging|L:7f
+z|ptsf'l|m|G 6a;P 6j|compartment|module|L:6j, 6pc, 6an
+z|stjwj'koDk|a|8aI, 8pf|elemental|spontaneous|S:6fo, 8a, 8p, 9
+z|raina'w|m|G 7a;P 7j|swing, sweep|wing-spread, wing-span, scope, range|L:7j, 7pc, 7an
+?|yaspcp'k|a||clock, watch|hour-long, sentry, sentinel
+z|oaqra'cp|d||to the right
+?|unof'f|w||wiser
+z|cojyEH'|d||draw
+z|trp'outE|vp:4datE|6, 5fzE|to touch||T:6m, 6ma, 6mj
+z|mD'sDk|a|4aI, 4pf|bald|bald-headed|S:2s, 2sa', 4p, 5
+z|dmptp'l|m|G 4la';P 4lj'|drink, mouthful|sip, gulp|L:4lj', 4lp'c, 4la'n
+z|yfl|m|G 2'la;P 2'lj|cheque, check|receipt, bill|L:2'lj, 2'lpc, 2'lan
+z|qtj'yla|f|G 6j;P 6j|tick||L:6j, 5fl, 7n
+z|stf'bfmE|m|G 5mI;P 5mj|stem, stalk||L:5mj, 3bmf'k, 3bmI'n
+z|bra'yoDk|a|6aI, 6pf|marriage|conjugal|S:5fo, 6a, 6p, 7
+z|spfejoj'tE|vp:6I'tE|6H', 8zE|to join|unite, connect, put through, combine|T:8m, 8ma, 8mj
+z|impuqptrfbmf'ojf|n|G 15I;P 15I|abuse, misuse||L:15I, 15k, 15In
+z|prea'|f|G 3D';P p'reD|horde||L:p'reD, 3, p'rean
+z|sufta'|f|G 4D';P 4D'|fuss, bustle|vanity|L:4D', 3't, 6n
+z|qrpzf'ojf|n|G 8I;P 8I|application|petition|L:8I, 8k, 8In
+z|rfcopca'tE|vi|4u'H, 4u'fzE|to be jealous||T:8m, 8ma, 8mj
+z|qrpAa'tEsI|vi:qpqrpAa'tEsI|6HsE, 6fzEsI|to say goodbye|take leave, bid adieu, bid farewell|T:6msI, 6masE, 6mjsE
+z|eHknp'cDk|a|7aI, 7pf|one inch|one inch thick, one inch long|S:7, 7a, 7p, 8
+z|rf'copstE|f|G 8j;P 8j|jealousy, zeal|fervency|L:8j, 8fk, 8In
+z|trp'jxa|f|G 6D;P 6D|Trinity, Whitsun|Whitsunday, trio|L:6D, 6, 7n
+z|daipqrpcp'e|m|G 11a;P 11D|gas main|gas pipeline|L:11D, 11pc, 11an
+z|qptIou'tE|vp:tIou'tE|7, 4'ofzE|to pull|draw, haul, drag, lay, drawl, drag out|T:7m, 7ma, 7mj
+z|qu'tatE|vi:squ'tatE|5H, 5fzE|to confuse|mix up, to tangel|T:5m, 5ma, 5mj
+z|cpeprp'e|m|G 8a;P 8D|hydrogen||L:8D, 8pc, 8an
+z|bftp'ooDk|a|7aI, 7pf|concrete||L:8f
+z|pbjha'tEsI|vi:3'eftEsI|6HsE, 6fzEsI|to take offense|be offended, be hurt, resent|T:6msI, 6masE, 6mjsE
+z|csta'cjtE|vp:4cmI'tE|6mH, 7zE|to insert|put in, to paste|T:7m, 7ma, 7mj
+z|wu'tpr|m|G 6a;P 2tpra'|khutor, farm||L:2tpra', 2tprp'c, 2tpra'n
+z|iaqjsa'tEsI|vp:4'sDcatEsI|ЗaqjzusE, ЗaqjzfzEsI|to To enroll in||T:ЗaqjsamsI, ЗaqjsamasE, 6mjsE
+z|cDstacmI'tE|vi:2'stacjtE|9H, 9fzE|to advance|put in front, put out, exhibit, display|T:9m, 9ma, 9mj
+z|ljofnatp'drav|m|G 13a;P 13D|cinema|cinematograph|L:13D, 13pc, 13an
+z|u'stoDk|a|5aI, 5pf|oral, verbal||L:6f
+z|pbf'eatE|vi:qppbf'eatE|6H, 6fzE|to dine|to eat lunch|T:6m, 6ma, 6mj
+z|ialmjoa'ojf|n|G 10I;P 10I|spell|incantation, exorcism|L:10I, 10k, 10In
+z|ulrfqmI'tE|vi:5j'tE|8H, 8fzE|to strengthen|consolidate, fortify, fix|T:8m, 8ma, 8mj
+z|jinfoI'tEsI|vi:5j'tEsI|7HsE, 7fzEsI|to change||T:7msI, 7masE, 7mjsE
+z|ofoprna'mEoDk|a|11aI, 11pf|abnormal|not in right mind|S:9fo, 11a, 11p, 12
+z|qpcfstcpca'ojf|n|G 13I;P 13I|narration|narrative|L:13I, 13k, 13In
+z|uejcmgooDk|a|8aI, 8pf|surprised|amazed, astonished|S:7, 5foa', 5fop', 5foD'
+z|spstIia'ojf|n|G 10I;P 10I|contest|competition, match, controversy|L:10I, 10k, 10In
+z|yuna'|f|G 3D';N1|plague|black death|U:3D', 3f', 3p'k
+z|qa'swa|f|G 5j;P 5j|Easter|the Passover, paskha|L:5j, 2sw, 6n
+z|eutE|vi:2'outE|2'H, 2'fzE|to blow|swill, souse, go at it, rush it|T:2m, 2'ma, 2'mj
+z|cpi|m|G 2'ia;P 3D'|cart, cart-load|cartful, a heap, heaps|L:3D', 3p'c, 3a'n
+z|qrjeaca'tE|vi:5'tE|5H', 5gzE|to attribute|attach, assign, give, endow, confer|T:8m, 8ma, 8mj
+z|snuAa'tE|vi:3tj'tE|6H, 6fzE|to confuse|put out of countenance, embarrass|T:6m, 6ma, 6mj
+z|qpojhf'ojf|n|G 9I;P 9I|fall, lowering|drop, reduction|L:9I, 9k, 9In
+z|spefrhj'npf|n|G 10dp;N1|contents||U:10dp, 10nu, 9Dn
+z|crahef'boDk|a|9aI, 9pf|hostile|inimical|S:8fo, 9a, 9p, 10
+z|ian|m|G 2'na;P 2'nD|Deputy||L:2'nD, 2'npc, 2'nan
+z|psopca'tE|vp:4'cDcatE|3uH', 3ugzE|to found|base|T:7m, 7ma, 7mj
+?|oala'iDcatE|vi:4ia'tE|9H, 9fzE|to punish|bid, order|T:9m, 9ma, 9mj
+z|qrpstra'ostcfooDk|a|15aI, 15pf|spatial||S:14fo, 15a, 15p, 16
+z|qpqaea'tEsI|vi:4'stEsI|7HsE, 7fzEsI|to be caught|get|T:7msI, 7masE, 7mjsE
+z|ptpica'tE|vp:2iDca'tE|2ipcu', 2ipcgzE|to recall||T:7m, 6ma', 7mj
+z|uefmj'tE|vp:4I'tE|4H', 6zE|to spare|give|T:6m, 6ma, 6mj
+z|qumEt|m|G 2'mEta;P 2'mEtD|desk, stand|remote control|L:2'mEtD, 2'mEtpc, 2'mEtan

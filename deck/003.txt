@@ -1,0 +1,100 @@
+z|snfrtE|f|G 3'rtj;P 3'rtj|death, decease||L:3'rtj, 5f'k, 5I'n
+z|ef'ItfmEopstE|f|G 12j;P 12j|activity, work|occupation, operation|L:12j, 12fk, 12In
+?|dmaca'|f|G 4D';P 3'cD|head, chief|cupola, chapter|L:3'cD, 4, 3'can
+z|sfip'o|m|G 6a;P 6D|season||L:6D, 6pc, 6an
+z|slp'mElp|d||how much|how many
+z|mj'bp|c||or
+z|qf'soI|f|G 5j;P 5j|song||L:5j, 4fo, 6n
+z|qjsa'tE|vi:oaqjsa'tE|2zu', 2'zfzE|to write|paint|T:5m, 5ma, 5mj
+z|qpbf'ea|f|G 6D;P 6D|victory, triumph||L:6D, 6, 7n
+z|ecjhf'ojf|n|G 8I;P 8I|movement||L:8I, 8k, 8In
+z|srf'estcp|n|G 8a;P 8a|way, means|resource|L:8a, 3estc, 8an
+z|tD'sIya|f|G 6j;P 6j|a thousand||L:6j, 6, 7n
+z|sfotI'brE|m|G 5brI';P 5brj'|September||L:5brj', 5brf'k, 5brI'n
+z|qrpjicp'estcp|n|G 12a;P 12a|production|manufacture, execution, factory, works|L:12a, 12, 12an
+z|ojltp'|pron||nobody, no one
+?|fk|w||dative of 'she'
+z|qpIcj'tEsI|vp:4mI'tEsI|4mH'sE, 3'cjzEsI|to appear|show up, emerge|T:6msI, 6masE, 6mjsE
+z|oarp'e|m|G 6a;P 6D|people, nation||L:6D, 6pc, 6an
+z|ra'ioDk|a|5aI, 5pf|different|diverse, various|S:4fo, 5a, 5p, 6
+z|oaia'e|d||ago, back|backwards
+z|sta'rDk|a|5aI, 5pf;C 5zf|old, ancient|the old, the past|S:3r, 3ra', 5p, 6
+z|a'ctpr|m|G 6a;P 6D|author|authoress, writer, composer, begetter|L:6D, 6pc, 6an
+z|srf'eojk|a|6II, 6ff|middle, average|mean, middling|L:7f
+z|qrpktj'|vp:3wpej'tE|4eu', 4egzE|to pass|get to, go to, reach, make one's way|T:3zgm, 3zma', 3zmj'
+?|rpmE|f|G 2'mj;P 2'mj|role, part|lines|L:2'mj, 3f'k, 3I'n
+z|pvjxja'mEoDk|a|10aI, 10pf|official||S:8fo, 10a, 10p, 11
+z|na'na|f|G 4D;P 4D|mom, mama|mommy, mummy|L:4D, 2n, 5n
+z|usmp'cjf|n|G 7I;P 7I|condition, term|clause, conditions, contract, agreement|L:7I, 7k, 7In
+z|u'mjxa|f|G 5D;P 5D|street||L:5D, 5, 6n
+z|trf'tjk|a|5EI, 5Ef|third||L:5Ej
+z|xfoa'|f|G 3D';P 2'oD|price, worth|value, cost|L:2'oD, 3, 2'oan
+z|heatE|vi:qpephea'tE|2u, 2gzE|to wait|expect, await|T:3m, 3ma', 3'mj
+z|oaqrjnf'r|w||for example|for instance
+z|eaca'tE|vi:2tE|2H', 2gzE|to give||T:5m, 5ma, 5mj
+z|nart|m|G 2'rta;P 2'rtD|March||L:2'rtD, 2'rtpc, 2'rtan
+z|rubmE|m|G 4I';P 4j'|rouble, ruble||L:4j', 4f'k, 4I'n
+z|nak|m|G 2'I;P 2'j|May||L:2'j, 2'fc, 2'In
+z|cfrou'tEsI|vp:cpicraAa'tEsI|6sE, 4gzEsI|to return||T:6msI, 6masE, 6mjsE
+z|p'bAfstcp|n|G 8a;P 8a|society, company|life|L:8a, 8, 8an
+?|pbraipca'ojf|n|G 11I;P 11I|education||L:11I, 11k, 11In
+z|rfsqu'bmjla|f|G 10j;P 10j|republic||L:10j, 10, 11n
+z|yfnqjpoa't|m|G 10a;P 10D|championship||L:10D, 10pc, 10an
+z|cfmj'ljk|a|6aI, 6pf;C bp'mEzf|great, the Great|Grand|S:6, 4la', 4lp', 4lj'
+z|sra'iu|d||immediately
+z|qrp|prep||about, for
+z|pop'|pron||it, he|she
+z|iatf'n|d||then, after that|thereupon, upon which, subsequently
+z|vp'rna|f|G 5D;P 5D|form, shape|mound, uniform, regimentals|L:5D, 2rn, 6n
+z|Flpopnj'yfsljk|a|12aI, 12pf|economic||L:13f
+z|ucj'eftE|vp:cj'eftE|4hu, 5jzE|to see||T:6m, 6ma, 6mj
+z|sp'bstcfooDk|a|10aI, 10pf|own||S:9, 10p, 10a, 11
+z|xf'mDk|a|4aI, 4pf|whole, entire||S:2m, 2ma', 4p, 5
+z|ioa'yjtE|vi|5u, 6zE|to mean|signify|T:6m, 6ma, 6mj
+z|spcsf'n|d||completely|at all
+z|sop'ca|d||again
+z|ofmEiI'|pr||can't
+z|lmass|m|G 3'ssa;P 3'ssD|class, form|class-room|L:3'ssD, 3'sspc, 3'ssan
+z|cojna'ojf|n|G 8I;P 8I|attention|notice, note, kindness, consideration|L:8I, 8k, 8In
+?|tut|d||here, now
+z|mHbp'cE|f|G 3cj';P 3cj'|love||L:3cj', 3cf'k, 3cI'n
+z|qrjktj'|vp:3wpej'tE|3eu', 3egzE|to come|arrive|T:3zgm, 3zma', 3zmj'
+z|uioa'tE|vp:ioatE|5H, 5fzE|to know|recognize, discover, learn, find out|T:5m, 5ma, 5mj
+z|jovprna'xjI|f|G 10j;P 10j|information||L:10j, 10k, 11n
+z|oasfmf'ojf|n|G 9I;P 9I|population|inhabitants, peopling, setting|L:9I, 9k, 9In
+z|spstpI'ojf|n|G 9I;P 9I|condition, state|fortune|L:9I, 9k, 9In
+z|qpsnptrf'tE|vp:snptrf'tE|7H', 5'trjzE|to look|watch|T:9m, 9ma, 9mj
+z|ojlalp'k|a|5a'I, 7f|no...at all|no...whatsoever, none|L:5j'f
+z|spiea'ojf|n|G 8I;P 8I|creation, making|work, creature|L:8I, 8k, 8In
+z|ca'hoDk|a|5aI, 5pf;C 2hof'f|important|significant, grand, pompous|S:4fo, 2hoa', 5p, 6
+z|oarp'eoDk|a|7aI, 7pf|popular, folk|national|L:8f
+z|qprI'epl|m|G 6la;P 6lj|In order|sequence, procedure, array, usages|L:6lj, 6lpc, 6lan
+z|strpj'tfmEstcp|n|G 13a;P 13a|building|construction, project|L:13a, 13, 13an
+z|bpd|m|G 2'da;P 2'dj|God, god||L:2'dj, 3p'c, 3a'n
+z|brat|m|G 3'ta;P 3'tEI|brother||L:3'tEI, 3'tEfc, 3'tEIn
+?|la'l-tp|w||somehow, one day|that is, how
+z|qa'rfoE|m|G 4oI;P 4oj|boy, guy|fellow, lad, chap, bloke|L:4oj, 2rof'k, 2roI'n
+z|luea'|d||wherever
+z|tf'mp|n|G 4a;P 2ma'|body||L:2ma', 2m, 2ma'n
+z|ep'brDk|a|5aI, 5pf;C 2brf'f|good, kind||S:2br, 2bra', 5p, 6
+z|hfoa'|f|G 3D';P hgoD|wife, woman||L:hgoD, hgo, hgoan
+z|stamE|f|G 3'mj;P 3'mj|steel||L:3'mj, 3'mfk, 3'mIn
+z|hj'tfmE|m|G 6I;P 6j|inhabitant|resident, dweller|L:6j, 6fk, 6In
+z|cD'bpr|m|G 6a;P 6D|choice|selection, option, alternative|L:6D, 6pc, 6an
+?|ji-ia|prep||because of|due to, from, from behind
+z|eprp'da|f|G 6j;P 6j|road, way|journey|L:6j, 6, 7n
+h|ма'ленький|a|ма'ленькая · comp. ме'ньше|small, little||Э'то ма'ленький го'род.|It's a small town.
+z|qrpxf'ss|m|G 8a;P 8D|process, trial|legal proceedings, legal action, cause|L:8D, 8pc, 8an
+z|npmpep'k|a|5a'I, 7f;C 4'hf|young, youthful|new, bridegroom|S:2'mpe, 5a', 2'mpep, 2'mpeD
+h|мать|f|gen. ма'тери · pl. ма'тери, матере'й|mother||Моя' мать врач.|My mother is a doctor.|Adds -ер- in other forms. Everyday word: ма́ма.
+z|nf'stoDk|a|6aI, 6pf|local||S:5fo, 6a, 6p, 7
+z|oau'la|f|G 5j;P 5j|science, study|knowledge|L:5j, 5, 6n
+z|qplaia'tE|vp:4'iDcatE|4hu', 4'hfzE|to show|display, point|T:7m, 7ma, 7mj
+z|anfrjla'osljk|a|11aI, 11pf|American||L:12f
+z|qItE|f|G 3j;P 3j|five, 5||L:3j, 2
+z|tfyf'ojf|n|G 7I;P 7I|current, flow|stream, tendency, trend|L:7I, 7k, 7In
+z|rasslaia'tE|vp:6'iDcatE|6hu', 6'hfzE|to say|tell|T:9m, 9ma, 9mj
+z|ulraj'osljk|a|4'joslaI, 4'joslpf|Ukrainian||L:4'josljf
+z|nf'ra|f|G 4D;P 4D|measure, step||L:4D, 2r, 5n
+z|ru'ssljk|m|G 6pdp;P 7f|Russian man||L:7f, 7w, 7n
+z|pbAf'stcfooDk|a|11aI, 11pf|public, social|sociable|S:10fo, 11a, 11p, 12

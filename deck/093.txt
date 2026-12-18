@@ -1,0 +1,100 @@
+z|qfrfrasqrfefmf'ojf|n|G 17I;P 17I|redistribution||L:17I, 17k, 17In
+z|dproI'l|m|G 5la';P 5lj'|miner|mining engineer, mining student|L:5lj', 5lp'c, 5la'n
+z|smjca'tEsI|vi:3'tEsI|6HsE, 6fzEsI|to flow together|interflow, join, merge, amalgamate|T:6msI, 6masE, 6mjsE
+z|prf'zfl|m|G 5la;P 5lj|nut||L:5lj, 5lpc, 5lan
+z|que|m|G 2'ea;P 3D'|pood||L:3D', 3p'c, 3a'n
+z|suej'tEsI|vi|2hu'sE, 2'ejzEsI|to go to law|be at law, have legal proceedings|T:5msI, 5masE, 5mjsE
+z|bpmt|m|G 4a';P 4D'|bolt||L:4D', 4p'c, 4a'n
+z|jsxfmf'ojf|n|G 9I;P 9I|healing, cure|recovery|L:9I, 9k, 9In
+z|trfudp'mEoDk|a|10aI, 10pf|triangular|three-cornered|S:8fo, 10a, 10p, 11
+z|dmHlp'ia|f|G 7D;P 7D|glucose|dextrose, grape-sugar|L:7D, 7, 8n
+z|qu'stDoE|f|G 7j;P 7j|hermitage||L:7j, 7fk, 7In
+z|lruj'i|m|G 6a;P 6D|cruise||L:6D, 6pc, 6an
+z|psqa'rjcatE|vi:3p'rjtE|9H, 9fzE|to contest|dispute, call in question, contend|T:9m, 9ma, 9mj
+z|jinfrj'tfmEoDk|a|12aI, 12pf|measuring||S:10fo, 12a, 12p, 13
+z|uepcmftcprj'tfmEoDk|a|17aI, 17pf|satisfactory||S:15fo, 17a, 17p, 18
+z|lcjta'oxjI|f|G 9j;P 9j|receipt||L:9j, 9k, 10n
+z|stuqf'oyatDk|a|10aI, 10pf|stepped||S:10, 10a, 10p, 11
+z|rflcjij't|m|G 9a;P 9D|properties|props|L:9D, 9pc, 9an
+z|lrastE|vi:ulra'stE|3eu', 3egzE|to steal|pilfer|T:3m, 3'ma, 3'mj
+z|nuyj'tfmEoDk|a|10aI, 10pf;C 10ff|poignant|agonizing|S:8fo, 10a, 10p, 11
+z|qfrfjnfopca'tE|vp:9'cDcatE|8u'H, 8u'fzE|to rename|give a new name|T:12m, 12ma, 12mj
+z|ulmpof'ojf|n|G 9I;P 9I|deviation|evasion, digression|L:9I, 9k, 9In
+z|spstraea'ojf|n|G 11I;P 11I|compassion||L:11I, 11k, 11In
+z|wmp'qEI|pl|G 6fc|flakes, flocks||L:7, 6fc, 7n
+z|lrD'tDk|a|5aI, 5pf|with a roof|with an awning, sheltered|S:3t, 5a, 5p, 6
+z|jibjra'tE|vi:3ra'tE|7H, 7fzE|to choose|elect|T:7m, 7ma, 7mj
+z|lpospmjea'xjI|f|G 12j;P 12j|consolidation||L:12j, 12k, 13n
+z|qracpqprI'epl|m|G 11la;P 11lj|law and order||L:11lj, 11lpc, 11lan
+z|usmphoI'tE|vi:6j'tE|8H, 8fzE|to complicate||T:8m, 8ma, 8mj
+z|ofep'mdjk|a|7aI, 7pf|brief, short||S:6pd, 4mda', 7p, 8
+z|dfrxpdj'oI|f|G 9j;P 9j|duchess||L:9j, 9E, 10n
+z|cfotjmI'tpr|m|G 11a;P 11D|ventilator, fan||L:11D, 11pc, 11an
+z|aeBHta'ot|m|G 9a;P 9D|aide-de-camp|adjutant, aide|L:9D, 9pc, 9an
+z|smuhj'tfmE|m|G 9I;P 9j|servant|attendant, votary|L:9j, 9fk, 9In
+z|oj'Ajk|m|G 4fdp;P 5f|beggar|mendicant, pauper|L:5f, 5w, 5n
+?|drahea'ola|f|G 9j;P 9j|citizen||L:9j, 8pl, 10n
+z|jinfrI'tE|vi:4'rjtE|7H, 7fzE|to measure||T:7m, 7ma, 7mj
+z|ljqf'tE|vi:ialjqf'tE|3mH', 3j'zE|to boil|seethe|T:5m, 5ma, 5mj
+z|iaca'm|m|G 6a;P 6D|obstruction|blockage|L:6D, 6pc, 6an
+z|carf'oEf|n|G 7I;P 7I|preserve, jam||L:7I, 6jk, 7In
+z|qrpstDoI'|f|G 7j';P 3'stDoj|sheet, bed-sheet||L:3'stDoj, 7f'k, 9n
+z|iaxfqj'tE|vp:5mI'tE|5mH', 4'qjzE|to get hold|hook, engage, gear, catch, sting|T:7m, 7ma, 7mj
+z|p'cpA|m|G 5a;P 5j|vegetable||L:5j, pcpAf'k, pcpAa'n
+z|takvu'o|m|G 7a;P 7D|typhoon||L:7D, 7pc, 7an
+?|iatI'djcatE|vi:4ou'tE|9H, 9fzE|to tighten|cover, close, delay, drag out, drag in|T:9m, 9ma, 9mj
+z|cDraba'tDcatE|vi:2'rabptatE|11H, 11fzE|to work out|formulate, elaborate, develop|T:11m, 11ma, 11mj
+z|natra's|m|G 7a;P 7D|mattress||L:7D, 7pc, 7an
+z|ofspcnfstj'nDk|a|12aI, 12pf|incompatible||S:12, 12a, 12p, 13
+z|oamphf'ojf|n|G 9I;P 9I|superposition||L:9I, 9k, 9In
+z|qplp'jtEsI|vi|5HsE, 6zEsI|to rest|repose, lie|T:6msI, 6masE, 6mjsE
+z|raiD'drDcatE|vi:4dra'tE|10H, 10fzE|to play|perform, raffle, draw, play a trick|T:10m, 10ma, 10mj
+z|zjipvrfoj'I|f|G 10j;P 10j|schizophrenia||L:10j, 10k, 11n
+z|op'czfstcp|n|G 9a;P 9a|innovation|novelty|L:9a, 9, 9an
+z|qpespioa'ojf|n|G 11I;P 11I|subconsciousness||L:11I, 11k, 11In
+z|p'strp|d||sharp, keenly
+z|qpnp'kla|f|G 7j;P 7j|dustbin|garbage can|L:7j, 5fl, 8n
+z|laia'yfstcp|n|G 10a;P 10a|the Cossacks||L:10a, 10, 10an
+z|wphef'ojf|n|G 8I;P 8I|walking, pacing|circulation|L:8I, 8k, 8In
+z|jnfopca'tE|vi:oajnfopca'tE|4u'H, 4u'fzE|to name||T:8m, 8ma, 8mj
+z|ofstabj'mEopstE|f|G 14j;P 14j|instability||L:14j, 14fk, 14In
+z|mjturdj'I|f|G 8j;P 8j|liturgy, mass||L:8j, 8k, 9n
+z|matjopanfrjla'osljk|a|17aI, 17pf|Latin-American||L:18f
+z|qfrfrastj'|vp:8a'tE|8u', 8gzE|to top|outgrow, outstrip, develop, grow|T:5p's, 5psma', 5psmj'
+z|qpeacmI'tE|vi:5j'tE|8H, 8fzE|to suppress|repress, quell, put down, restrain|T:8m, 8ma, 8mj
+z|ianu'hfstcp|n|G 10a;P 10a|married life|marriage|L:10a, 10, 10an
+z|trIstj'|vi:3wou'tE|4u', 4gzE|to shake|jolt|T:4, 4ma', 4mj'
+z|pbrfta'tE|vi:4stj'|7H, 7fzE|to find||T:7m, 7ma, 7mj
+z|oanflou'tE|vp:5a'tE|8, 6gzE|to hint|imply|T:8m, 8ma, 8mj
+z|pdmIou'tEsI|vp:4'eDcatEsI|7sE, 4'ofzEsI|to glance back|look round, have a look round|T:7msI, 7masE, 7mjsE
+z|spqrpcphea'HAjk|m|G 13fdp;P 14f|accompanying|escort|L:14f, 14w, 14n
+z|sjdoa'mEoDk|a|9aI, 9pf|signal||S:7fo, 9a, 9p, 10
+z|ephj'tE|vp:4ca'tE|4cu', 4cgzE|to live so long|live, stay|T:5m//2'hjm, 4ma', 5mj//2'hjmj
+z|iaeDwa'tEsI|vi:3pwou'tEsI|7HsE, 7fzEsI|to choke|suffocate, pant, be strangled, gasp|T:7msI, 7masE, 7mjsE
+z|cDraij'tfmEoDk|a|12aI, 12pf|expressive|significant|S:10fo, 12a, 12p, 13
+z|qraltjlpca'tEsI|vi|7u'HsE, 7u'fzEsI|to practise||T:11msI, 11masE, 11mjsE
+z|ca'ta|f|G 4D;P 4D|wadding|cotton wool|L:4D, 2t, 5n
+s|oaru'yojlj|pl|N2;G 9pc|handcuffs|manacles|L:10, 9pc, 9a
+?|lat|m|G 2'ta;P 2'tD|cat||L:2'tD, 2'tpc, 2'tan
+z|iaqpnjoa'tE|vi:4'nojtE|9H, 9fzE|to memorize|remember, keep in mind|T:9m, 9ma, 9mj
+z|dra'vstcp|n|G 8a;P 8a|earldom, county|shire|L:8a, 3vstc, 8an
+z|tcgreDk|a|5aI, 5pf;C 4hf|hard, solid|firm, strong, steadfast, stable|S:5, 2frea', 5p, 2freD'
+z|epcf'rfooDk|a|9aI, 9pf|proxy, agent||S:8, 9a, 9p, 10
+z|ejla'rE|m|G 4rI';P 4rj'|savage|shy unsociable person|L:4rj', 4rf'k, 4rI'n
+z|qp'drfb|m|G 7a;P 2drfba'|cellar, vault||L:2drfba', 2drfbp'c, 2drfba'n
+z|yftD'roaexatE|num||fourteen
+z|cqustu'H|d||for nothing|to no purpose, in vain
+s|zf'stEH|d||six times
+z|bp'lpn|d||sideways
+z|lpotrp'mmfr|m|G 11a;P 11D|controller||L:11D, 11pc, 11an
+z|lure|m|G 2'rea;P 2'reD|Kurd||L:2'reD, 2'repc, 2'rean
+z|tra'watE|vi:5outE|6H, 6fzE|to To fuck||T:6m, 6ma, 6mj
+z|tra'uroDk|a|7aI, 7pf|mourning|funeral, mournful, sorrowful|S:6fo, 7a, 7p, 8
+z|iastrp'kAjl|m|G 11a;P 11j|developer|real estate developer, person building|L:11j, 11pc, 11an
+z|ofianf'toDk|a|9aI, 9pf|imperceptible|insignificant, inconspicuous|S:8fo, 9a, 9p, 10
+z|cppruhgooDk|a|9aI, 9pf|armed, possessed|in possession|S:8, 9a, 9p, 10
+!|psnfmj'tEsI|vp:4'mjcatEsI|4'mHsE, 4'mjzEsI|to dare||T:4'mjmsI, 4'mjmasE, 4'mjmjsE||Zaliznyak: осме́литься
+z|ztu'yla|f|G 6j;P 6j|a thing, doodad|thingamajig, widget, a babe, a female|L:6j, 5fl, 7n
+z|suna'|f|G 3D';P 3D'|bag, pouch||L:3D', 3, 5n
+z|ustaca'tE|vi:4'tE|4H', 4gzE|to get tired|be tired|T:7m, 7ma, 7mj
+z|qrjnDla'tE|vi:4lou'tE|8H, 8fzE|to join|side, fix, adjoin, border, abut|T:8m, 8ma, 8mj

@@ -1,0 +1,100 @@
+z|umuyza'tE|vi:3'yzjtE|7H, 7fzE|to improve|make better, ameliorate, amend, grade up|T:7m, 7ma, 7mj
+z|bfiep'noDk|a|8aI, 8pf|homeless, stray||L:9f
+z|j'nqprtoDk|a|8aI, 8pf|imported, import||S:7fo, 8a, 8p, 9
+z|spsoa'|f|G 4D';P 2'soD|pine||L:2'soD, 2'sfo, 2'soan
+z|cD'smatE|vp:2sDma'tE|3zmH, 3zmfzE|to send|dispatch, banish, exile, deport, expel|T:6m, 6ma, 6mj
+z|spxjp'mpd|m|G 9a;P 9j|sociologist||L:9j, 9pc, 9an
+z|peopstprp'oojk|a|12II, 12ff|one-sided|unilateral, one-way|L:13f
+z|baij'rpcatEsI|vi|6uHsE, 6ufzEsI|to rest|be based|T:9msI, 9masE, 9mjsE
+z|raibjra'tfmEstcp|n|G 15a;P 15a|trial||L:15a, 15, 15an
+z|cDef'rhjcatE|vi:2'efrhatE|10H, 10fzE|to bear|sustain, stand, endure, contain oneself|T:10m, 10ma, 10mj
+z|trfojrpca'tE|vi:oatrfojrpca'tE|6u'H, 6u'fzE|to train|coach|T:10m, 10ma, 10mj
+z|vp'rcare|m|G 8a;P 8D|forward||L:8D, 8pc, 8an
+z|qrjdp'eoDk|a|8aI, 8pf|fit, suitable|good|S:7fo, 8a, 8p, 9
+z|sj'iDk|a|4aI, 4pf|dove-coloured|warm grey, bluish|S:2i, 2ia', 4p, 5
+z|ptcfitj'|vp:3pij'tE|5u', 5gzE|to take away|drive|T:3gi, 5ma', 5mj'
+z|qpnf'Ajl|m|G 8a;P 8j|landowner|landlord, landed gentleman|L:8j, 8pc, 8an
+z|spbpmf'iopcaojf|n|G 14I;P 14I|condolence||L:14I, 14k, 14In
+z|oasj'mEstcfooDk|a|13aI, 13pf|forcible|violent|S:12fo, 13a, 13p, 14
+z|mf'bfeE|m|G 6I;P 6j|swan, cob|cob-swan, cygnet|L:6j, 2bfef'k, 2bfeI'n
+z|ofrfa'mEoDk|a|9aI, 9pf|unreal||S:7fo, 9a, 9p, 10
+z|ptya'IooDk|a|8aI, 8pf|desperate|foolhardy, reckless, rotten|S:7, 7a, 7p, 7D
+z|qplp'koDk|a|7aI, 7pf|quiet, calm|late, deceased|S:7, 7a, 7p, 8
+z|samH't|m|G 6a;P 6D|fireworks|salute|L:6D, 6pc, 6an
+z|ctprhf'ojf|n||invasion|incursion, encroachment, intrusion
+z|ef'rbj|n|N3|Derby||N4
+z|suhefop'|pr||destined, bound|meant to
+?|raieaca'tE|vi:5'tE|5H', 5gzE|to distribute|give out, serve out, dispense|T:8m, 8ma, 8mj
+z|qrjnf'ta|f|G 7D;P 7D|sign, token|mark, omen|L:7D, 7, 8n
+z|dj'boutE|vi:qpdj'boutE|6, 5fzE|to get killed|die|T:2b, 4ma, 4mj
+z|ofqra'cea|f|G 8D;P 8D|untruth|falsehood, lie|L:8D, 8, 9n
+z|sracoj'tfmEoDk|a|12aI, 12pf|comparative||S:10fo, 12a, 12p, 13
+z|jqptf'la|f|G 7j;P 7j|mortgage||L:7j, 7, 8n
+?|uef'mEoDk|a|7aI, 7pf|specific||S:5fo, 7a, 7p, 8
+?|rpepcp'k|a|5a'I, 7f|ancestral|patrimonial, tribal, generic, gender|L:5D'f
+z|qrfstarf'mDk|a|10aI, 10pf|aged|advanced in years|S:10, 10a, 10p, 11
+z|qrjecp'roDk|a|9aI, 9pf|court, courtier||S:8fo, 9a, 9p, 10
+z|njmpsf'rejf|n|G 10I;P 10I|mercy, charity|clemency|L:10I, 10k, 10In
+?|tfyE|vi:cD'tfyE|2lu', 3gzE|to flow|stream, leak|T:tgl, 2lma', 2lmj'
+z|ptsta'tE|vp:5ca'tE|6ou, 6ofzE|to lag behind|be backward, be behind, be behindhand|T:6m, 6ma, 6mj
+z|lpovjdura'xjI|f|G 12j;P 12j|configuration|conformation|L:12j, 12k, 13n
+z|qrjsu'tstcuHAjk|a|13aI, 13ff|present||L:14f
+z|lp'oyjtE|vp:2oya'tE|5u, 6zE|to finish|end, ejaculate, cum, have an orgasm|T:6m, 6ma, 6mj
+z|vacprj't|m|G 8a;P 8D|favourite|minion|L:8D, 8pc, 8an
+z|eruhj'oa|f|G 7D;P 7D|armed force|squad, group|L:7D, 7, 8n
+z|ra'euda|f|G 6j;P 6j|rainbow||L:6j, 6, 7n
+z|lrDma'tDk|a|7aI, 7pf|winged||S:7, 7a, 7p, 8
+z|ejabf't|m|G 7a;N1|diabetes||U:7a, 7u, 7pn
+z|qpeef'mla|f|G 8j;P 8j|fake||L:8j, 7pl, 9n
+z|rasqprIej'tEsI|vp:7ha'tEsI|7hu'sE, 10zEsI|to order|see, make arrangements, give order|T:10msI, 10masE, 10mjsE
+z|bDca'mp|w||would
+z|pbj'eftEsI|vp:3ha'tEsI|4husE, 5jzEsI|to take offense|be offended, be hurt, resent|T:6msI, 6masE, 6mjsE
+z|peopcrfnf'ooDk|a|12aI, 12pf|simultaneous|synchronous|S:11fo, 12a, 12p, 13
+z|aolf'ta|f|G 6D;P 6D|form|questionnaire, survey|L:6D, 6, 7n
+z|cDIsoI'tE|vi:2'IsojtE|7H, 7fzE|to elucidate|clear up, ascertain, find out|T:7m, 7ma, 7mj
+z|tfmfslp'q|m|G 9a;P 9D|telescope|telescope-fish|L:9D, 9pc, 9an
+z|iawca'tyjl|m|G 10a;P 10j|aggressor|invader, usurper|L:10j, 10pc, 10an
+z|qpdjba'tE|vi:4'boutE|7H, 7fzE|to get killed|die|T:7m, 7ma, 7mj
+z|rpha'tE|vi:2ej'tE|5H, 5fzE|to give birth|bear|T:5m, 5ma, 5mj
+z|epqpmoj'tfmEop|d||in addition
+z|sf'op|n|G 4a;N1|hay||U:4a, 4u, 5n
+z|qrjifnmj'tEsI|vp:7I'tEsI|7H'sE, 9zEsI|to will land||T:9msI, 9masE, 9mjsE
+z|rasxcf't|m|G 8a;P 8D|bloom|blossoming, flourishing, flowering|L:8D, 8pc, 8an
+z|qpbD'tE|vp|3u'eu, 3u'efzE|to stay||T:5m//2'bDm, 4ma', 5mj//2'bDmj
+z|psop'cDcatEsI|vi:4ca'tEsI|9HsE, 9fzEsI|to settle|be based, be founded|T:9msI, 9masE, 9mjsE
+z|baoa'o|m|G 6a;P 6D|banana||L:6D, 6pc, 6an
+z|qrjxf'm|m|G 7a;P 7D|sight, backsight|rear sight, gun-sight|L:7D, 7pc, 7an
+z|nadoj't|m|G 7a;P 7D|magnet||L:7D, 7pc, 7an
+z|qsfcepoj'n|m|G 10a;P 10D|pseudonym, alias|pen-name, stage-name|L:10D, 10pc, 10an
+z|rastj'tfmEopstE|f|G 14j;N1|vegetation|verdure, hair|U:14j, 14j, 15H
+z|sprca'tEsI|vp:srDca'tEsI|4u'sE, 4gzEsI|to break loose|break away, get away, come unhinged|T:6msI, 5ma'sE, 6mjsE//5mj'sE
+?|tprd|m|G 2'rda;P 4j'|haggle, haggling|bargaining, wrangle, market|L:4j', 4p'c, 4a'n
+z|lp'olursoDk|a|9aI, 9pf|competitive||S:8fo, 9a, 9p, 10
+?|lal-ojla'l|w||after all
+z|qpiabp'tjtEsI|vp:iabp'tjtEsI|7yusE, 9zEsI|to look after|take care, trouble|T:9msI, 9masE, 9mjsE
+z|swp'eoDk|a|6aI, 6pf|similar|reasonable, fair|S:5fo, 6a, 6p, 7
+z|epxf'ot|m|G 7a;P 7D|senior lecturer|reader, assistant professor|L:7D, 7pc, 7an
+z|pbpirf'ojf|n|G 9I;P 9I|surveying|viewing, looking round, review|L:9I, 9k, 9In
+z|ialu'sla|f|G 7j;P 7j|appetizer, snack|horderve|L:7j, 6pl, 8n
+z|ef'riljk|a|6aI, 6pf|impertinent|insolent, cheeky, saucy, daring, bold|S:5pl, 2rila', 6p, 7
+z|qrjyjoj'tE|vp:6I'tE|6H', 8zE|to cause|occasion|T:8m, 8ma, 8mj
+?|ofjibf'hop|w||it is inevitable|inevitably, of necessity
+z|ecprI'ostcp|n|G 10a;P 10a|nobility, nobles|gentry|L:10a, 10, 10an
+z|lpmpssa'mEoDk|a|11aI, 11pf|colossal, huge|tremendous, enormous|S:9fo, 11a, 11p, 12
+z|eD'rla|f|G 5j;P 5j|hole||L:5j, 4pl, 6n
+z|php'd|m|G 5a;P 5j|burn||L:5j, 5pc, 5an
+z|zrjvt|m|G 3'vta;P 3'vtD|print, type||L:3'vtD, 3'vtpc, 3'vtan
+z|daip'o|m|G 6a;P 6D|lawn, grass-plot||L:6D, 6pc, 6an
+z|vjijpmp'djI|f|G 10j;P 10j|physiology||L:10j, 10k, 11n
+z|ecprI'osljk|a|9aI, 9pf|nobility, gentry|of noble family, of the nobility|S:9, 9a, 9p, 10
+z|lrp'zla|f|G 6j;P 6j|crumb|little one|L:6j, 5fl, 7n
+z|oaqj'tEsI|vp:4ca'tEsI|3EH'sE, 3EgzEsI|to get drunk|get tight|T:5msI, 4ma'sE, 5mjsE
+z|qrjsu'Ajk|a|7aI, 7ff|inherent||S:7, 7a, 7f, 8
+z|raejpaltj'coDk|a|12aI, 12pf|radioactive||S:2`ejpaltj'cfo, 2`ejpaltj'coa, 2`ejpaltj'cop, 2`ejpaltj'coD
+z|npdu'AfstcfooDk|a|13aI, 13pf|powerful, mighty||S:12fo, 13a, 13p, 14
+z|qpjsla'tE|vp:jsla'tE|3Au', 3'AfzE|to look for|search, seek|T:7m, 7ma, 7mj
+z|pbuya'tEsI|vi:4j'tEsI|6HsE, 6fzEsI|to learn||T:6msI, 6masE, 6mjsE
+?|latfdprj'yfslj|w||categorically|flatly
+z|spsf'estcp|n|G 9a;P 9a|neighbourhood|vicinity|L:9a, 9, 9an
+z|qpioa'tE|vp:5ca'tE|6H, 6fzE|to get to know|cognize, become acquainted, experience|T:6m, 6ma, 6mj
+z|artf'rjI|f|G 7j;P 7j|artery||L:7j, 7k, 8n

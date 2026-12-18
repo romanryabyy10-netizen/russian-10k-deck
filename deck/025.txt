@@ -1,0 +1,100 @@
+z|iatra'ta|f|G 7D;P 7D|expenditure||L:7D, 7, 8n
+z|lcamjvjla'xjI|f|G 12j;P 12j|qualification|level of proficiency, professional skill|L:12j, 12k, 13n
+z|ustaopcmf'ojf|n|G 12I;P 12I|establishment|ascertainment|L:12I, 12k, 12In
+z|ep'yla|f|G 5j;P 5j|daughter||L:5j, 4fl, 6n
+?|cofia'qop|w||suddenly|all of a sudden
+z|qpqumI'ropstE|f|G 12j;N1|popularity||U:12j, 12j, 13H
+z|pqqpij'xjI|f|G 9j;P 9j|opposition||L:9j, 9k, 10n
+z|smpk|m|G 3'I;P 3j'|layer, stratum|coat|L:3j', 3gc, 3I'n
+z|spbp'r|m|G 6a;P 6D|cathedral|council, synod|L:6D, 6pc, 6an
+?|cD'efmfooDk|a|9aI, 9pf|allotted|emphasized, detailed, highlighted|S:8, 8a, 8p, 8D
+z|start|m|G 3'rta;P 3'rtD|start, take-off|starting line|L:3'rtD, 3'rtpc, 3'rtan
+z|sanpstpI'tfmEoDk|a|14aI, 14pf|independent|self-dependent|S:12fo, 14a, 14p, 15
+z|dpmpcop'k|a|6a'I, 8f|head, encephalic|cerebral, leading|L:6D'f
+z|Fofrdftj'yfsljk|a|13aI, 13pf|power, energy||S:13, 13a, 13p, 14
+z|u'dpmE|m|G 3mI;P 3mj|coal||L:3mj, 3mfk, 3mIn
+z|qpoa'epbjtEsI|vp|8mHsE, 9zEsI|to be needed||T:9msI, 9masE, 9mjsE
+z|njmj'xjI|f|G 7j;P 7j|militia||L:7j, 7k, 8n
+?|vra'lxjI|f|G 7j;P 7j|faction, group|fraction|L:7j, 7k, 8n
+z|lprrfsqpoef'ot|m|G 14a;P 14D|correspondent|reporter|L:14D, 14pc, 14an
+z|ejamp'd|m|G 7a;P 7j|dialogue||L:7j, 7pc, 7an
+z|tfatra'mEoDk|a|10aI, 10pf|theatre|theatrical, stagy, melodramatic|L:11f
+z|qpsmu'zatE|vp:smu'zatE|8H, 8fzE|to listen||T:8m, 8ma, 8mj
+z|qu'bmjla|f|G 7j;P 7j|public|the audience|L:7j, 7, 8n
+z|qptrf'bpcatEsI|vp:trf'bpcatEsI|7uHsE, 7ufzEsI|to need|require, take|T:10msI, 10masE, 10mjsE
+z|sa'war|m|G 6a;P 2wara'|sugar||L:2wara', 2warp'c, 2wara'n
+z|yuef'soDk|a|7aI, 7pf|wonderful|miraculous, lovely, beautiful|S:6fo, 7a, 7p, 8
+?|sqfxja'mEop|w||intentionally|on purpose, specially, especially
+z|ear|m|G 2'ra;P 3D'|gift, donation|grant|L:3D', 3p'c, 3a'n
+z|dpstj'ojxa|f|G 9D;P 9D|hotel, inn||L:9D, 9, 10n
+z|taoxfca'tE|vi:qptaoxfca'tE|4u'H, 4u'fzE|to dance||T:8m, 8ma, 8mj
+z|qrfeqrjojna'tfmE|m|G 15I;P 15j|entrepreneur|businessman|L:15j, 15fk, 15In
+z|tuqp'k|a|3a'I, 5f|blunt, obtuse|vacant, stupid, meaningless, dull|S:3, 3a', 2'qp, 2'qD
+z|soj'npl|m|G 5la;P 5lj|photo||L:5lj, 5lpc, 5lan
+z|tfrqf'tE|vi:qptfrqf'tE|4mH', 2'rqjzE|to tolerate||T:6m, 6ma, 6mj
+?|yfdp'-tp|w||something
+z|Flpmpdj'yfsljk|a|12aI, 12pf|ecological||L:13f
+z|cf'efojf|n|G 7I;P 7I|authority|conducting|L:7I, 7k, 7In
+z|qprp'ea|f|G 6D;P 6D|race, breed|species, kind, sort, type, rock|L:6D, 6, 7n
+z|qubmj'yoDk|a|8aI, 8pf|public||S:5yfo, 8a, 8p, 9
+z|cfmjlpmf'qoDk|a|11aI, 11pf|splendid|magnificent, gorgeous, excellent, fine|S:10fo, 11a, 11p, 12
+z|qrfjnu'Afstcfoop|d||mainly, chiefly
+z|jibfha'tE|vp:4da'tE|4du', 5j'zE|to escape||T:7m, 7ma, 7mj
+z|muy|m|G 3a';P 3j'|ray, beam||L:3j', 3f'k, 3a'n
+z|spH'iojl|m|G 8a;P 8j|ally||L:8j, 8pc, 8an
+z|qpcrfhef'ojf|n|G 11I;P 11I|damage, injury||L:11I, 11k, 11In
+z|mjxf'oijI|f|G 8j;P 8j|licence||L:8j, 8k, 9n
+z|qpsa'ela|f|G 7j;P 7j|boarding|embarkation, landing, planting|L:7j, 6pl, 8n
+z|usmp'coDk|a|7aI, 7pf|conditional|conventional, relative|S:6fo, 7a, 7p, 8
+?|strastE|f|G 4'stj;P 4'stj|passion|obsession, strong love between people|L:4'stj, 6f'k, 6I'n
+z|pbBIcmf'ojf|n|G 10I;P 10I|declaration|announcement, notice, advertisement, ad|L:10I, 10k, 10In
+z|pefrha'tE|vp:3'rhjcatE|5u', 3'rhjzE|to gain||T:7m, 7ma, 7mj
+z|wraof'ojf|n|G 8I;N1|keeping, custody|storing, storage|U:8I, 8H, 9n
+z|pqrfefmI'tE|vi:7j'tE|9H, 9fzE|to define|determine|T:9m, 9ma, 9mj
+z|snfzop'|d||funny|it is ridiculous, it makes one laugh
+z|rainfAf'ojf|n|G 10I;P 10I|placing|accommodation, investment|L:10I, 10k, 10In
+z|amlpdp'mE|m|G 8I;N1|alcohol, spirit||U:8I, 8H, 8fn
+z|rp'bpt|m|G 6a;P 6D|robot||L:6D, 6pc, 6an
+z|ofqpoI'toDk|a|9aI, 9pf|incomprehensible|unintelligible, obscure|S:8fo, 9a, 9p, 10
+?|lrf'qpstE|f|G 8j;P 8j|stronghold|fortress, strength, solidity|L:8j, 8fk, 8In
+z|ulaia'ojf|n|G 8I;P 8I|indication|instructions, directions|L:8I, 8k, 8In
+z|fstf'stcfoop|d||naturally|of course
+z|npof'ta|f|G 6D;P 6D|coin||L:6D, 6, 7n
+?|u'ifm|m|G uima';P uimD'|knot, node|hub, junction, unit, assembly|L:uimD', uimp'c, uima'n
+z|qrpsou'tEsI|vp:4Dqa'tEsI|7sE, 5gzEsI|to wake up|awake|T:7msI, 7masE, 7mjsE
+z|efmpcp'k|a|5a'I, 7f|business|business-like, practical|L:5D'f
+?|lra'sla|f|G 6j;P 6j|paint, dye|colour, blush, flush|L:6j, 5pl, 7n
+z|smuya'koDk|a|8aI, 8pf|random||S:6fo, 8a, 8p, 9
+?|lpf-lalp'k|a|7a'I, 9f|some||L:7j'f
+z|pbcjoj'tE|vp:5I'tE|5H', 7zE|to accuse|charge, blame, prosecute, indict|T:7m, 7ma, 7mj
+z|altua'mEoDk|a|9aI, 9pf|relevant|pertinent, topical|S:7fo, 9a, 9p, 10
+z|qpcD'zfooDk|a|9aI, 9pf|heightened|higher|S:8, 9a, 9p, 10
+z|camH'ta|f|G 6D;P 6D|currency||L:6D, 6, 7n
+z|j'stjoa|f|G 6D;P 6D|truth||L:6D, 6, 7n
+?|cppbAf'-tp|w||actually
+z|valumEtf't|m|G 10a;P 10D|faculty|department|L:10D, 10pc, 10an
+z|rj'nsljk|a|6aI, 6pf|Roman||L:7f
+?|jioaya'mEop|w||originally
+?|fhfdp'eop|w||yearly|every year, annually
+z|iaI'cla|f|G 6j;P 6j|claim, demand|application|L:6j, 5pl, 7n
+z|lpoE|m|G 3I';P 2'oj|horse, steed|vaulting horse, knight|L:2'oj, 3f'k, 3I'n
+z|umDba'tEsI|vi:4ou'tEsI|6HsE, 6fzEsI|to smile||T:6msI, 6masE, 6mjsE
+?|bar|m|G 2'ra;P 2'rD|bar, snack-bar|sand-bar|L:2'rD, 2'rpc, 2'ran
+z|qara'nftr|m|G 9a;P 9D|parameter||L:9D, 9pc, 9an
+z|rfif'rc|m|G 7a;P 7D|reserve||L:7D, 7pc, 7an
+z|qrjdptp'cjtE|vp:dptp'cjtE|9mH, 10zE|to prepare|make ready, train, cook, make, lay in|T:10m, 10ma, 10mj
+z|oanf'rfojf|n|G 9I;P 9I|intention|purpose|L:9I, 9k, 9In
+z|zun|m|G 2'na;P 2'nD|noise, sound|murmur, hubbub, uproar|L:2'nD, 2'npc, 2'nan
+?|qpnfza'tE|vp:nfza'tE|7H, 7fzE|to stir|prevent, disturb|T:7m, 7ma, 7mj
+z|dpepcp'k|a|5a'I, 7f|annual, yearly||L:5D'f
+z|dfrna'osljk|a|9aI, 9pf|Germanic, German||L:10f
+z|ofsya'stoDk|a|9aI, 9pf;C 9ff|unhappy|unfortunate, miserable, unlucky|S:8fo, 9a, 9p, 10
+z|cj'rus|m|G 6a;P 6D|virus||L:6D, 6pc, 6an
+z|p'lrud|m|G 6a;P plruda'|okrug, region|circuit|L:plruda', plrudp'c, plruda'n
+z|larna'o|m|G 7a;P 7D|pocket||L:7D, 7pc, 7an
+z|sflrf'toDk|a|8aI, 8pf|secret|confidential|S:7fo, 8a, 8p, 9
+z|qrpcfrI'tE|vi:5'rjtE|8H, 8fzE|to check|test, examine, audit|T:8m, 8ma, 8mj
+z|cD'dpeoDk|a|7aI, 7pf|advantageous|profitable, remunerative|S:6fo, 7a, 7p, 8
+z|uep'boDk|a|6aI, 6pf;C 6ff|comfortable|handy, cosy, convenient, opportune|S:5fo, 6a, 6p, 7
+?|lrjtj'yfsljk|a|10aI, 10pf|critical||S:10, 10a, 10p, 11
+z|naszta'b|m|G 8a;P 8D|scale||L:8D, 8pc, 8an

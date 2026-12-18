@@ -1,0 +1,100 @@
+z|xj'vra|f|G 5D;P 5D|figure, cipher||L:5D, 2vr, 6n
+z|hjmp'k|a|3a'I, 5f|dwelling|inhabited, residential, habitable|L:3D'f
+z|spfejof'ojf|n|G 10I;P 10I|joining|junction, combination, joint, compound|L:10I, 10k, 10In
+z|cstrfya'tE|vi:5'tjtE|8H, 8fzE|to meet||T:8m, 8ma, 8mj
+z|butD'mla|f|G 7j;P 7j|bottle||L:7j, 6pl, 8n
+z|xjlm|m|G 2'lma;P 2'lmD|cycle||L:2'lmD, 2'lmpc, 2'lman
+z|tflu'Ajk|a|6aI, 6ff|current|present-day, everyday, routine|L:7f
+z|u'has|m|G 5a;P 5D|terror, horror|it is terrific, terribly, horribly|L:5D, 5pc, 5an
+z|qrjdmasj'tE|vp:6za'tE|6zu', 9zE|to invite|ask, call, engage|T:9m, 9ma, 9mj
+?|cpml|m|G 2'mla;P 2'mlj|wolf||L:2'mlj, 4p'c, 4a'n
+z|cppruhf'ojf|n|G 10I;P 10I|arming, armament|arms, equipment, requisites|L:10I, 10k, 10In
+z|ia'oItDk|a|6aI, 6pf|busy||S:6, 2oIta', 6p, 7
+z|oamp'dpcDk|a|4dpcaI, 4dpcpf|tax, taxation||L:4dpcDf
+z|arwj'c|m|G 6a;P 6D|archives||L:6D, 6pc, 6an
+z|ubj'kxa|m|G 6D;P 6D|killer, murderer|murderess|L:6D, 6, 7n
+?|talp'k-tp|w||so-and-so|such person, such-and-such
+z|jsqpmoj'tfmEoDk|a|13aI, 13pf;C 13ff|executive|industrious, painstaking, careful|S:11fo, 13a, 13p, 14
+z|tru'eoDk|a|6aI, 6pf;C 3eof'f|difficult, hard|arduous|S:5fo, 3eoa', 6p, 7
+z|iaqmatj'tE|vp:qmatj'tE|5yu', 5'tjzE|to pay|give, repay|T:8m, 8ma, 8mj
+z|qpml|m|G 4a';P 4j'|regiment||L:4j', 4p'c, 4a'n
+z|tra'cna|f|G 6D;P 6D|trauma, injury||L:6D, 3cn, 7n
+?|qrj'oItp|w||it is accepted|it is usual
+z|qj'cp|n|G 4a;P 4a|beer||L:4a, 2c, 4an
+z|nf'oEzjk|a|6aI, 6ff|lesser, younger||L:7f
+z|ra'ofoDk|a|6aI, 6pf|injured, wounded||S:6, 6a, 6p, 7
+z|sluya'tE|vi|6H, 6fzE|to be bored|have a tedious time, miss|T:6m, 6ma, 6mj
+z|epstp'koDk|a|8aI, 8pf|worthy||S:6fo, 8a, 8p, 9
+?|rf'ilp|w||sharply|drastically, abruptly, suddenly, quickly
+z|ztu'la|f|G 5j;P 5j|thing||L:5j, 3l, 6n
+z|stu'ejI|f|G 6j;P 6j|studio, workshop|school|L:6j, 6k, 7n
+z|lpoxf'qxjI|f|G 9j;P 9j|conception, idea||L:9j, 9k, 10n
+z|psuAfstcmI'tEsI|vi:8j'tEsI|11HsE, 11fzEsI|to come true|come to be, be put into effect|T:11msI, 11masE, 11mjsE
+?|qperI'e|m|G 7a;P 7D|in a row|without stopping, straight|L:7D, 7pc, 7an
+z|actpnpbj'mEoDk|a|12aI, 12pf|automobile, car|motor-car|S:10fo, 12a, 12p, 13
+z|laer|m|G 2'era;P 2'erD|sequence, still|shot|L:2'erD, 2'erpc, 2'eran
+z|oaqp'nojtE|vp:4njoa'tE|7H, 8zE|to remind|resemble|T:8m, 8ma, 8mj
+z|pqma'ta|f|G 6D;P 6D|payment, pay|remuneration|L:6D, 6, 7n
+z|rasqprIhf'ojf|n|G 12I;P 12I|order|instruction, direction, decree|L:12I, 12k, 12In
+z|lcarta'm|m|G 8a;P 8D|quarter, block||L:8D, 8pc, 8an
+z|j'stjooDk|a|7aI, 7pf|true||S:6fo, 7a, 7p, 8
+z|pqfratj'coDk|a|10aI, 10pf;C 10ff|efficient|active, operative, surgical, strategical|S:9fo, 10a, 10p, 11
+z|lrfnmE|m|G 5I';P 5j'|citadel|the Kremlin|L:5j', 5f'k, 5I'n
+z|pqubmjlpca'tE|vp:8'cDcatE|7u'H, 7u'fzE|to publish|make public, promulgate|T:11m, 11ma, 11mj
+z|ef'ItfmE|m|G 7I;P 7j|public figure||L:7j, 7fk, 7In
+z|npmpef'x|m|G 5xa';P 5xD'|Well done|good job, fine fellow, fine girl|L:5xD', 5xp'c, 5xa'n
+z|ecpkop'k|a|5a'I, 7f|double, twofold||L:5D'f
+z|iaefrha'tE|vp:4'rhjcatE|6u', 4'rhjzE|to detain|delay, keep, arrest, be behindhand|T:8m, 8ma, 8mj
+z|qalf't|m|G 6a;P 6D|bag, package|parcel, packet, paper-bag|L:6D, 6pc, 6an
+z|qpmjxf'ksljk|m|G 10pdp;P 11f|policeman||L:11f, 11w, 11n
+z|nuiDla'ot|m|G 9a;P 9D|musician||L:9D, 9pc, 9an
+z|lrfst|m|G 5a';P 5D'|cross||L:5D', 5p'c, 5a'n
+z|Icmf'ojf|n|G 7I;P 7I|phenomenon||L:7I, 7k, 7In
+z|straea'tE|vi:qpstraea'tE|7H, 7fzE|to suffer|be poor|T:7m, 7ma, 7mj
+z|tp'oljk|a|5aI, 5pf;C 4Ezf|thin, fine|delicate, slender, slim, subtle, dainty|S:4pl, 2ola', 5p, 2olj'
+z|waraltf'roDk|a|4'ltfroaI, 4'ltfropf|typical|characteristic, distinctive, character|S:4'ltfrfo, 4'ltfroa, 4'ltfrop, 4'ltfroD
+z|lra'kof|d||extremely
+z|tfrrprj'st|m|G 10a;P 10D|terrorist||L:10D, 10pc, 10an
+z|raief'm|m|G 7a;P 7D|division|partition, allotment, section, part|L:7D, 7pc, 7an
+z|qassahj'r|m|G 9a;P 9D|passenger||L:9D, 9pc, 9an
+z|ica'ojf|n|G 6I;P 6I|rank, title|status|L:6I, 6k, 6In
+?|cD'IsojtE|vp:2IsoI'tE|6H, 7zE|to find out|find, determine|T:7m, 7ma, 7mj
+z|tpmqa'|f|G 4D';P 2'mqD|crowd, throng|multitude|L:2'mqD, 4, 2'mqan
+z|qrpqa'stE|vp:5ea'tE|5eu', 5egzE|to get lost|disappear, vanish|T:6m, 6ma, 6mj
+z|raiunf'tEsI|vi|7HsE, 7fzEsI|to make sense|be understood|T:7msI, 7masE, 7mjsE
+z|cp'eoDk|a|5aI, 5pf|aqueous||S:4fo, 5p, 5a, 6
+?|oayjoa'I|w||from ...|starting from ...
+z|statj'stjla|f|G 10j;P 10j|statistics||L:10j, 10, 11n
+z|qfsp'l|m|G 3la';P 3lj'|sand, sands|gravel|L:3lj', 3lp'c, 3la'n
+z|pbIia'tfmEoDk|a|11aI, 11pf|obligatory|compulsory, obliging|S:9fo, 11a, 11p, 12
+z|qpieof'f|w||later
+z|bfea'|f|G 3D';P 2'eD|misfortune|trouble|L:2'eD, 3, 2'ean
+z|trfojrp'cla|f|G 10j;P 10j|training|coaching|L:10j, 9pl, 11n
+z|namD'z|m|G 4za';P 4zj'|small child|youngster, kiddy, little one, little man|L:4zj', 4zf'k, 4za'n
+z|cftfra'o|m|G 8a;P 8D|veteran|old stager|L:8D, 8pc, 8an
+z|pbsuhef'ojf|n|G 10I;P 10I|discussion||L:10I, 10k, 10In
+?|duba'|f|G 3D';P 2'bD|lip, inlet|bay, firth, tree-fungus|L:2'bD, 3, 5n
+?|qfrfwpej'tE|vi:4ktj'|6hu', 6'ejzE|to get across|get over, cross, get, pass on, pass|T:9m, 9ma, 9mj
+z|ulraj'ofx|m|G 7xa;P 7xD|Ukrainian||L:7xD, 7xfc, 7xan
+z|ta'koa|f|G 5D;P 5D|mystery, secret|secrecy|L:5D, 2ko, 6n
+z|j'oefls|m|G 7a;P 7D|index||L:7D, 7pc, 7an
+z|vra'ia|f|G 5D;P 5D|phrase, sentence||L:5D, 3i, 6n
+z|rairfzj'tE|vp:6a'tE|6u', 8zE|to allow|permit, authorize, resolve, settle|T:8m, 8ma, 8mj
+z|pbra'toDk|a|7aI, 7pf|opposite||S:6fo, 7a, 7a, 8
+z|turj'st|m|G 7a;P 7D|tourist, hiker||L:7D, 7pc, 7an
+z|jibjra'tfmEoDk|a|12aI, 12pf|electoral|election, selective|S:10fo, 12a, 12p, 13
+z|qpepktj'|vp:3wpej'tE|5eu', 5egzE|to approach||T:4zgm, 4zma', 4zmj'
+z|pbfsqf'yjcatE|vi:9tE|11H, 11fzE|to provide|furnish|T:11m, 11ma, 11mj
+z|spsf'eojk|a|7II, 7ff|neighbouring|neighbour, next, adjacent, near by|S:7I, 7f, 8
+z|wpllf'k|m|G 6I;P 6j|hockey||L:6j, 6fc, 6In
+z|Fvvfltj'copstE|f|G 13j;P 13j|effectiveness|efficiency, efficacy, efficaciousness|L:13j, 13fk, 13In
+z|tfnq|m|G 2'nqa;P 2'nqD|rate, speed|pace, time, tempo|L:2'nqD, 2'nqpc, 2'nqan
+z|p'tqusl|m|G 7a;P ptqusla'|holiday|vacation, furlough, issue, delivery|L:ptqusla', ptquslp'c, ptqusla'n
+z|fcrf'k|m|G 5I;P 5j|Jew, Hebrew||L:5j, 5fc, 5In
+z|zlp'mEojl|m|G 9a;P 9j|schoolboy||L:9j, 9pc, 9an
+z|sflsua'mEoDk|a|10aI, 10pf|sexual||S:8fo, 10a, 10p, 11
+z|pla'iDcatE|vi:3ia'tE|8H, 8fzE|to render|show|T:8m, 8ma, 8mj
+z|clmHyj'tE|vp:5a'tE|5u', 7zE|to turn on||T:7m, 7ma, 7mj
+?|usqf'zop|w||successfully|well
+z|qrjopsj'tE|vi:4fstj'|5zu', 5'sjzE|to bring|fetch, yield, bring in|T:8m, 8ma, 8mj
+z|qprtrf't|m|G 8a;P 8D|portrait|likeness|L:8D, 8pc, 8an

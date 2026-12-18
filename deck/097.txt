@@ -1,0 +1,100 @@
+z|qa'qjo|a|6a, 6p|dad's||L:6D
+z|ygmo|m|G yfmoa';P yfmoD'|dug-out, canoe|bark|L:yfmoD', yfmop'c, yfmoa'n
+z|acstrj'fx|m|G 7kxa;P 7kxD|Austrian||L:7kxD, 7kxfc, 7kxan
+z|spsmuhj'cfx|m|G 9xa;P 9xD|colleague|fellow-teacher, fellow-employee|L:9xD, 9xfc, 9xan
+?|lpf-luea'|w||somewhere
+?|qp'nojtsI|w||I remember
+z|qu'zfyoDk|a|7aI, 7pf|gun, cannon||S:6fo, 7a, 7p, 8
+z|cpij'tEsI|vi|2hu'sE, 2'ijzEsI|to mess around|play around|T:5msI, 5masE, 5mjsE
+?|cf'hmjcp|w||politely|courteously
+z|lp'mj|w||if
+z|cf'hmjcpstE|f|G 10j;N1|politeness|courtesy, civility|U:10j, 10j, 11H
+z|bmadpqpmu'yoDk|a|12aI, 12pf|happy|successful, safe|S:11fo, 12a, 12p, 13
+z|fdjqtI'ojo|m|G 10a;P 8f|Egyptian||L:8f, 8, 8an
+z|umpcj'tE|vp:2a'cmjcatE|4mH', 3'cjzE|to catch|pick up, locate|T:6m, 6ma, 6mj
+z|tptamjta'roDk|a|11aI, 11pf|totalitarian||L:12f
+z|psE|f|N1|axis, axle|spindle, pin
+z|psopcpqpmp'hojl|m|G 15a;P 15j|founder|initiator|L:15j, 15pc, 15an
+z|slprbf'tE|vi|5mH', 5j'zE|to grieve|mourn|T:7m, 7ma, 7mj
+z|qrjmfta'tE|vi:6f'tE|8H, 8fzE|to come flying|arrive by air|T:8m, 8ma, 8mj
+?|jssmf'epcaooDk|a|12aI, 12pf|examined|researched|S:11, 11a, 11p, 11D
+z|baolop't|m|G 8a;P 8D|bank-note||L:8D, 8pc, 8an
+z|I'Afrjxa|f|G 7D;P 7D|lizard||L:7D, 7, 8n
+z|sjbjrI'l|m|G 6la';P 6lj'|Siberian||L:6lj', 6lp'c, 6la'n
+z|eH'hjoa|f|G 6D;P 6D|dozen||L:6D, 6, 7n
+z|nya'tEsI|vi:qpnya'tEsI|2usE, 2j'zEsI|to rush|hurry|T:4msI, 4masE, 4mjsE
+z|qrpstpI'tE|vp:5a'jcatE|6H', 6j'zE|to stay|stand, spend standing, stand idle|T:8m, 8ma, 8mj
+z|mjtf'koDk|a|7aI, 7pf|founding|casting|S:5fo, 7a, 7p, 8
+z|quiDrgl|m|G 5Ela';P 5Elj'|phial, vial||L:5Elj', 5Elp'c, 5Ela'n
+z|qofcnatj'yfsljk|a|13aI, 13pf|pneumatic|air-operated, compressed-air|L:14f
+?|Fnj'ssjI|f|G 7j;P 7j|issue, emission||L:7j, 7k, 8n
+z|tHmEqa'o|m|G 8a;P 8D|tulip||L:8D, 8pc, 8an
+z|qrpqadaoej'st|m|G 13a;P 13D|propagandist||L:13D, 13pc, 13an
+z|arjstplra't|m|G 11a;P 11D|aristocrat||L:11D, 11pc, 11an
+z|qrpea'hoDk|a|8aI, 8pf;C 8ff|sale, selling|to be sold, for sale, corrupt, mercenary|S:7fo, 8a, 8p, 9
+z|lmHc|m|G 3'ca;P 3'cD|beak, bill||L:3'cD, 3'cpc, 3'can
+z|qrpica'tE|vp:4Dca'tE|4pcu', 4pcgzE|to nickname|name|T:7m, 6ma', 7mj
+z|qrpcpla'tpr|m|G 11a;P 11D|provocateur|stool-pigeon, instigator, provoker|L:11D, 11pc, 11an
+z|tpna't|m|G 6a;P 6D|tomato|tomato paste|L:6D, 6pc, 6an
+z|qrfeqpsmf'eojk|a|12II, 12ff|last but one|next to last, penultimate|L:13f
+z|attfsta't|m|G 9a;P 9D|certificate|testimonial, reference, recommendation|L:9D, 9pc, 9an
+z|stjra'mEoDk|a|9aI, 9pf|washing||S:7fo, 9a, 9p, 10
+z|csfcD'zojk|a|8II, 8ff|the Most High||S:7fo, 8I, 8f, 9
+z|cpsspiea'tE|vp:8ca'tE|9n, 9zE|to re-create|reconstitute, reconstruct, renew|T:9m, 8ma', 9mj
+z|acjamj'ojI|f|G 9j;P 9j|airline|air-route, airway|L:9j, 9k, 10n
+s|cpicD'zfoopstE|f|G 13j;P 13j|height, eminence|loftiness, sublimity|L:13j, 13fk, 13In
+z|qrptjcpqpha'roDk|a|14aI, 14pf|fire-prevention||S:13fo, 14a, 14p, 15
+?|mjwp'k|a|3a'I, 5f|evil, hard|valiant, intrepid, dashing|S:3, 3a', 2'wp, 2'wj
+z|jicraAf'ofx|m|G 9xa;P 9xD|pervert||L:9xD, 9xfc, 9xan
+?|j'idoaooDk|a|8aI, 8pf|exiled||S:7, 7a, 7p, 7D
+z|dp'stEI|f|G 6j;P 6j|visitor, guest||L:6j, 5jk, 7n
+z|vasp'mE|f|G 6j;P 6j|haricot||L:6j, 6fk, 6In
+z|srfia'tE|vi:8|6H, 6fzE|to cut off||T:6m, 6ma, 6mj
+z|na'otjI|f|G 6j;P 6j|cloak, mantle|gown, robe|L:6j, 6k, 7n
+z|I'rpstoDk|a|7aI, 7pf|furious, violent|vehement, fierce|S:6fo, 7p, 7a, 8
+z|cpqmE|m|G 2'qmI;P 2'qmj|yell, howl|scream, cry|L:2'qmj, 2'qmfk, 2'qmIn
+z|qprp'yoDk|a|7aI, 7pf|vicious|depraved, wanton, faulty, fallacious|S:6fo, 7a, 7p, 8
+z|zlatu'mla|f|G 8j;P 8j|box, case|casket|L:8j, 7pl, 9n
+z|dj'blpstE|f|G 8j;P 8j|flexibility|suppleness, pliability, pliancy|L:8j, 8fk, 8In
+z|laqjtumI'xjI|f|G 11j;P 11j|capitulation|surrender|L:11j, 11k, 12n
+?|qrflrasopf|w||the beautiful
+z|acjaba'ia|f|G 8D;P 8D|air-base||L:8D, 8, 9n
+z|df'tnao|m|G 7a;P 7D|hetman||L:7D, 7pc, 7an
+z|qofcnpoj'I|f|G 9j;P 9j|pneumonia||L:9j, 9k, 10n
+z|qpcf'sjtEsI|vp:cf'zatEsI|5zusE, 7zEsI|to hang oneself|weigh oneself|T:7msI, 7masE, 7mjsE
+z|ofqrjdp'eoDk|a|10aI, 10pf|unfit, useless|unserviceable, ineligible|S:9fo, 10a, 10p, 11
+z|efsItj'oa|f|G 8D;P 8D|dessiatina|tithe|L:8D, 8, 9n
+z|qtfof'x|m|G 4xa';P 4xD'|nestling|fledgeling, chick, pupil|L:4xD', 4xp'c, 4xa'n
+z|lubj'yfsljk|a|9aI, 9pf|cubic||S:9, 9a, 9p, 10
+z|pbaI'ojf|n|G 7I;P 7I|charm|fascination|L:7I, 7k, 7In
+z|lp'iDrE|m|G 6I;P 6j|trump|trump card|L:6j, 2iDrf'k, 2iDrI'n
+z|qpescf'tla|f|G 9j;P 9j|backlight||L:9j, 8pl, 10n
+z|cpcmfyf'ojf|n|G 10I;P 10I|drawing in|involving|L:10I, 10k, 10In
+z|jojxjatj'coDk|a|11aI, 11pf|initiative|full of initiative|S:10fo, 11a, 11p, 12
+z|ofecj'hjnDk|a|9aI, 9pf|immovable||S:9, 9a, 9p, 10
+z|cstacmI'tE|vi:4'cjtE|8H, 8fzE|to put|fix, put in, insert, introduce|T:8m, 8ma, 8mj
+?|pdmI'eDcatEsI|vi:4ou'tEsI|9HsE, 9fzEsI|to glance back|look round, have a look round|T:9msI, 9masE, 9mjsE
+z|qa'stbjAf|n|G 8a;P 8a|pasture||L:8a, 8, 8an
+z|npmj'tE|vi|3H', 2'mjzE|to pray|entreat, supplicate, implore|T:5m, 5ma, 5mj
+z|lruqopnaszta'boDk|a|15aI, 15pf|large-scale||S:3`qopnaszta'bfo, 3`qopnaszta'boa, 3`qopnaszta'bop, 3`qopnaszta'boD
+z|oastacmf'ojf|n|G 11I;P 11I|directions|instructions, admonition, precept|L:11I, 11k, 11In
+z|raibfha'tEsI|vp:5'datEsI|5du'sE, 6j'zEsI|to take a run|run up|T:8msI, 8masE, 8mjsE
+z|jopqmaof'toDk|a|11aI, 11pf|alien|from another planet|S:10fo, 11a, 11p, 12
+z|rasstrp'jtE|vp:6a'jcatE|8H, 9zE|to disorder|disturb, throw into confusion, unsettle|T:9m, 9ma, 9mj
+z|cp'myjk|a|5EI, 5Ef|wolf, lupine||L:5Ej
+?|qrptp'l|m|G 7a;P 7j|channel, canal|duct|L:7j, 7pc, 7an
+z|qpeqj'sDcatEsI|vi:5sa'tEsI|10HsE, 10fzEsI|to sign|subscribe|T:10msI, 10masE, 10mjsE
+z|na'rtpcsljk|a|9aI, 9pf|March||L:10f
+?|qpbpmta'tE|vp:bpmta'tE|8H, 8fzE|to have a chat|chat|T:8m, 8ma, 8mj
+z|pwca't|m|G 6a;P 6D|scope, inclusion|outflanking, envelopment|L:6D, 6pc, 6an
+z|drf'zojl|m|G 8a;P 8j|sinner||L:8j, 8pc, 8an
+z|bfsqrfqI'tstcfooDk|a|16aI, 16pf|free, unimpeded||S:15fo, 16a, 16p, 17
+z|jnqrpcjia'xjI|f|G 12j;P 12j|improvisation||L:12j, 12k, 13n
+z|bej'tfmEopstE|f|G 12j;P 12j|vigilance|watchfulness|L:12j, 12fk, 12In
+z|na'mpstE|f|G 7j;P 7j|trifle, somewhat|a bit|L:7j, 7fk, 7In
+z|traosvprna'tpr|m|G 14a;P 14D|transformer|quick-change actor, conjurer|L:14D, 14pc, 14an
+z|eflp'r|m|G 6a;P 6D|decor||L:6D, 6pc, 6an
+z|qplprnj'tE|vp:lprnj'tE|6mH', 4'rnjzE|to feed|suckle, nurse, breast-feed, keep|T:8m, 8ma, 8mj
+z|ej'coDk|a|5aI, 5pf|marvellous|wonderful, glorious, delightful|S:4fo, 5a, 5p, 6
+?|oauyop-jssmf'epcatfmEsljk|a|23aI, 23pf|research||S:3`yop-jssmf'epcatfmEsl, 3`yop-jssmf'epcatfmEsla, 3`yop-jssmf'epcatfmEslp, 3`yop-jssmf'epcatfmEslj
+z|ptlrD'tpstE|f|G 10j;N1|openness||U:10j, 10j, 11H

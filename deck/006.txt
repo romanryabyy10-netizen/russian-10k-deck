@@ -1,0 +1,100 @@
+z|hjcp'k|a|3a'I, 5f|alive||S:3, 3a', 2'cp, 2'cD
+z|sqatE|vi|2mH, 2jzE|to sleep||T:3m, 3ma', 3'mj
+z|qrpeu'lt|m|G 8a;P 8D|product, produce|provisions, victuals, foodstuffs|L:8D, 8pc, 8an
+z|pqI'tE|d||again
+z|yutE|d||nearly, a little
+z|rpe|m|G 2'ea;P 3D'|generation|birth, origin, stock, family, race|L:3D', 3p'c, 3a'n
+s|rpej'tfmj|pl|N2;G 8fk|parents||L:9, 8fk, 8In
+?|ta'l-tp|w||so
+z|sqprt|m|G 3'rta;P 3'rtD|sport||L:3'rtD, 3'rtpc, 3'rtan
+?|qrfemphf'ojf|n|G 11I;P 11I|sentence, offer||L:11I, 11k, 11In
+z|slp'rp|d||quickly, fast|soon
+z|yjta'tE|vi:qrpyjta'tE|5H, 5fzE|to read||T:5m, 5ma, 5mj
+z|spstpI'tEsI|vp|5H'sE, 5j'zEsI|to take place||T:7msI, 7masE, 7mjsE
+z|spbjra'tEsI|vi:3ra'tEsI|7HsE, 7fzEsI|to be going to|intend to|T:7msI, 7masE, 7mjsE
+z|lp'noata|f|G 7D;P 7D|room||L:7D, 7, 8n
+z|rfdjp'o|m|G 7a;P 7D|region||L:7D, 7pc, 7an
+z|qpij'xjI|f|G 7j;P 7j|position||L:7j, 7k, 8n
+z|ba'ia|f|G 4D;P 4D|base, basis||L:4D, 2i, 5n
+z|bu'etp|c||as if, as though
+z|qpslp'mElu|c||since|inasmuch as, as
+z|jstprj'yfsljk|a|11aI, 11pf|historical|historic, epoch-making|L:12f
+z|qrfesfea'tfmE|m|G 12I;P 12j|chairman|president, the Speaker|L:12j, 12fk, 12In
+z|cDwpej'tE|vi:2'ktj|4hu', 4'ejzE|to go out|come out, leave, use up, run out of|T:7m, 7ma, 7mj
+z|rabp'yjk|a|6aI, 6ff|working|working-class, work|L:7f
+z|bj'iofs|m|G 7a;N1|business||U:7a, 7u, 7pn
+z|oaica'ojf|n|G 8I;P 8I|name|appellation, title|L:8I, 8k, 8In
+?|oaiDca'tE|vi:3ca'tE|7H, 7fzE|to name|call|T:7m, 7ma, 7mj
+z|spiea'tE|vp:5ca'tE|6n, 6zE|to create|to found, to originate, to set up|T:2'ieam, 5ma', 2'ieamj
+z|xfotra'mEoDk|a|10aI, 10pf|central|metropolitan|S:8fo, 10a, 10p, 11
+z|scpbp'eoDk|a|8aI, 8pf|free, natural|easy, vacant, loose, loose-fitting|S:7fo, 8a, 8p, 9
+z|f'watE|vi:qpf'watE|2eu, 2efzE|to drive||T:4m, 4ma, 4mj
+z|rfhj'n|m|G 6a;P 6D|regime, routine|regimen, conditions, rate|L:6D, 6pc, 6an
+z|qpdj'boutE|vp:4ba'tE|8, 7fzE|to get killed|die|T:6, 6ma, 6mj
+z|sppbAf'ojf|n|G 9I;P 9I|message||L:9I, 9k, 9In
+z|cpstp'yoDk|a|8aI, 8pf;C 8ff|east, eastern|oriental, easterly|S:7fo, 8a, 8p, 9
+z|iaAj'ta|f|G 6D;P 6D|defence|protection, safeguard, cover|L:6D, 6, 7n
+z|cp'irast|m|G 8a;P 8D|age||L:8D, 8pc, 8an
+?|qpst|m|G 4a';P 4D'|post, fast||L:4D', 4p'c, 4a'n
+z|yftD'rf|num||four, 4
+z|qp'mopstEH|d||completely|utterly, in full
+z|ea'mEzf|w||farther, further|then, any longer
+z|tfa'tr|m|G 6a;P 6D|theatre|play-house, dramatic works, plays|L:6D, 6pc, 6an
+?|qrpstp'k|a|5a'I, 7f;C 3'Af|simple, easy|common, plain, mere|S:5, 5a', 3'stp, 3'stD
+z|scpbp'ea|f|G 7D;P 7D|freedom, liberty||L:7D, 7, 8n
+z|qrpcfstj'|vp:4pej'tE|5eu', 5egzE|to spend|conduct, carry out, implement, lead|T:4gm, 5ma', 5mj'
+z|ofnp'k|a|3a'I, 5f|dumb, mute||S:3, 3a', 5, 3D'
+z|rfyE|f|G 2'yj;P 2'yj|speech|enunciation, style of speaking, language|L:2'yj, 3f'k, 3a'n
+z|srpl|m|G 3'la;P 3'lj|deadline, term|period|L:3'lj, 3'lpc, 3'lan
+z|pxf'ola|f|G 6j;P 6j|grade||L:6j, 5pl, 7n
+?|xcft|m|G 3'ta;P 4a'|color, colour||L:4a', 4p'c, 4a'n
+z|qpeef'rhla|f|G 9j;P 9j|backing|seconding, encouragement, support|L:9j, 8fl, 10n
+z|qrflra'soDk|a|9aI, 9pf;C 9ff|beautiful, fine|excellent|S:8fo, 9a, 9p, 10
+z|H'hoDk|a|4aI, 4pf;C Hhof'f|south, southern||S:3fo, Hhoa', 4p, 5
+z|nf'oEzf|d||less
+z|ptef'mEoDk|a|8aI, 8pf|separated|detached, independent|S:6fo, 8a, 8p, 9
+z|bfipqa'sopstE|f|G 12j;N1|safety, security||U:12j, 12j, 13H
+z|carja'ot|m|G 8a;P 8D|option||L:8D, 8pc, 8an
+z|rD'opl|m|G 4la;P 4lj|market||L:4lj, 4lpc, 4lan
+z|qpedptp'cla|f|G 10j;P 10j|preparation|training, grounding, schooling|L:10j, 9pl, 11n
+z|qpmpcj'oa|f|G 8D;P 8D|half||L:8D, 8, 9n
+z|actpnpbj'mE|m|G 10I;P 10j|car, motor car|automobile|L:10j, 10fk, 10In
+z|cD'jdratE|vp:2j'drDcatE|7H, 7fzE|to win|gain|T:7m, 7ma, 7mj
+?|ljtak|m|G КjtaI|China
+z|ucf'rfooDk|a|8aI, 8pf;C 8ff|assured, sure|confident, positive, certain|S:7, 7a, 7p, 7D
+z|psp'bfoop|d||especially|particularly, unusually, more than usual
+h|дверь|f|в двери' · pl. две'ри, двере'й|door||Закро'й дверь.|Close the door.|Feminine, though it ends in -ь.
+z|cD'szjk|a|5aI, 5ff|higher, superior|the highest, supreme|S:2sz, 5a, 5f, 6
+z|ptcf'tjtE|vp:4ya'tE|5yu, 7zE|to answer|reply, respond|T:7m, 7ma, 7mj
+z|smu'hba|f|G 6D;P 6D|service, work||L:6D, 3hb, 7n
+z|usqf'w|m|G 6a;P 6j|success, luck|progress|L:6j, 6pc, 6an
+z|xf'rlpcE|f|G 5cj;P 5cj|church||L:5cj, 2rlcf'k, 2rlca'n
+z|ofsnptrI'|d||despite|in spite of
+z|slprf'f|w||rather, sooner
+z|lp'nqmfls|m|G 9a;P 9D|complex||L:9D, 9pc, 9an
+?|mj'da|f|G 4j;P 4j|league||L:4j, 2d, 5n
+z|qmpwp'k|a|4a'I, 6f;C wu'hf|bad||S:4, 4a', 3'wp, 3'wj
+z|wptf'tEsI|vi:iawptf'tEsI||to like
+z|psta'cjtE|vp:4cmI'tE|6mH, 7zE|to leave||T:7m, 7ma, 7mj
+?|cD'dmIeftE|vi:2dmI'eDcatE|6hu, 7jzE|to look like|look, find, discover, spy out|T:8m, 8ma, 8mj
+z|nadaij'o|m|G 8a;P 8D|shop, store|magazine|L:8D, 8pc, 8an
+z|uktj'|vp:uwpej'tE|2eu', 2egzE|to leave|depart|T:uzgm, uzma', uzmj'
+z|smD'zatE|vi:usmD'zatE|5u, 5jzE|to hear||T:6m, 6ma, 6mj
+z|oajbp'mff|d||most
+z|rfbI'ta|pl|G 6|lads, boys|children, kids|L:7, 6, 7n
+z|ptlrD'tE|vp:5ca'tE|4p'H, 4p'fzE|to open|clear, uncover, bare, inaugurate|T:6m, 6ma, 6mj
+?|stpm|m|G 4a';P 4D'|table, desk|board, diet, cooking, cuisine|L:4D', 4p'c, 4a'n
+z|bu'euAff|n|G 7dp;N1|the future||U:7dp, 7nu, 6jn
+z|Fta'q|m|G 5a;P 5D|stage, lap|halting place|L:5D, 5pc, 5an
+z|cray|m|G 4a';P 4j'|physician|doctor|L:4j', 4f'k, 4a'n
+z|oastpI'Aff|n|G 9dp;N1|the present||U:9dp, 9nu, 8jn
+z|p'yfrfeE|f|G 7j;P 7j|queue, line|turn|L:7j, pyfrfef'k, pyfrfeI'n
+z|uojcfrsjtf't|m|G 12a;P 12D|university||L:12D, 12pc, 12an
+z|lartj'oa|f|G 7D;P 7D|picture|painting, canvas, scene|L:7D, 7, 8n
+z|oaya'mEojl|m|G 10a;P 10j|boss, chief|head, superior|L:10j, 10pc, 10an
+?|bpk|m|G 2'I;P 2j'|beating|breakage, battle, combat, engagement|L:2j', 2gc, 2I'n
+z|bDca'tE|vi:qpbDca'tE|5H, 5fzE|to be at|to have, to visit, to happen/occur|T:5m, 5ma, 5mj
+?|qpm|m|G 2'ma;P 3D'|floor, sex||L:3D', 3p'c, 3a'n
+z|icfiea'|f|G 5D';P 2gieD|star|famous person|L:2gieD, 2gie, 2giean
+z|jiea'ojf|n|G 7I;P 7I|publication|promulgation, edition|L:7I, 7k, 7In
+z|pbD'yoDk|a|6aI, 6pf|usual, customary|ordinary|S:5fo, 6a, 6p, 7

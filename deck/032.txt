@@ -1,0 +1,100 @@
+z|ialrDca'tE|vi:5'tE|8H, 8fzE|to close||T:8m, 8ma, 8mj
+z|pyfcj'eoDk|a|8aI, 8pf|obvious, evident|manifest|S:7fo, 8a, 8p, 9
+z|oaofstj'|vp:3psj'tE|5u', 5gzE|to inflict|deal, apply, put-on, lay on, pay|T:3gs, 5ma', 5mj'
+z|tIou'tE|vi:qptIou'tE|5, 2'ofzE|to pull|draw, haul, drag, to lay a cable|T:5m, 5ma, 5mj
+z|pqjsa'tE|vp:3'sDcatE|3zu', 3'zfzE|to describe|depict, portray, inventory, distrain|T:6m, 6ma, 6mj
+z|lpmmf'djI|f|G 8j;P 8j|board||L:8j, 8k, 9n
+z|bfslpof'yoDk|a|10aI, 10pf|endless|infinite, interminable|S:9fo, 10a, 10p, 11
+z|drp'ioDk|a|6aI, 6pf|terrible|formidable, redoubtable, menacing|S:5fo, 6a, 6p, 7
+z|bmadpearj'tE|vi:qpbmadpearj'tE|8H', 10zE|to thank||T:10m, 10ma, 10mj
+z|aenjra'm|m|G 8a;P 8D|admiral||L:8D, 8pc, 8an
+z|qrpIcmI'tE|vi:5j'tE|8H, 8fzE|to show|display, manifest, reveal|T:8m, 8ma, 8mj
+z|qpsftj'tfmE|m|G 10I;P 10j|visitor, caller|guest|L:10j, 10fk, 10In
+z|dp'sqjtamE|m|G 9I;P 9j|hospital||L:9j, 9fk, 9In
+z|brp'oipcDk|a|8aI, 8pf|bronzed, tanned||S:8, 8a, 8p, 9
+z|emj'tEsI|vi:qrpemj'tEsI|2HsE, 4zEsI|to last||T:4msI, 4masE, 4mjsE
+z|epqrp's|m|G 7a;P 7D|interrogation|examination, questioning|L:7D, 7pc, 7an
+z|rflma'noDk|a|8aI, 8pf|publicity||L:9f
+z|ofqrjI'toDk|a|9aI, 9pf;C 9ff|unpleasant|disagreeable, annoying, objectionable|S:8fo, 9a, 9p, 10
+z|snf'zaooDk|a|8aI, 8pf|mixed, compound|hybrid, crossbred|S:7, 8a, 8p, 9
+z|qrfijef'otsljk|a|12aI, 12pf|presidential||S:12, 12a, 12p, 13
+z|FlifnqmI'r|m|G 10a;P 10D|copy, specimen||L:10D, 10pc, 10an
+?|qmaoj'rpcaojf|n|G 12I;P 12I|planning, glide|gliding|L:12I, 12k, 12In
+z|uojcfrsa'mEoDk|a|12aI, 12pf|universal|multi-purpose|S:10fo, 12a, 12p, 13
+z|qrf'epl|m|G 5la;P 5lj|ancestor|forefather|L:5lj, 5lpc, 5lan
+z|qpepirfca'tE|vi:iaqpep'irjtE|10H, 10fzE|to suspect||T:10m, 10ma, 10mj
+z|smf'epcatfmE|m|G 11I;P 11j|investigator||L:11j, 11fk, 11In
+z|raof'ojf|n|G 7I;P 7I|wounding, wound|injury|L:7I, 7k, 7In
+z|spktj'|vp:swpej'tE|3eu', 3egzE|to descend|get off, alight, come off, pass|T:2zgm, 2zma', 2zmj'
+z|cstuqa'tE|vi:5j'tE|7H, 7fzE|to join||T:7m, 7ma, 7mj
+z|smpna'tE|vp:mpna'tE|6H, 6fzE|to break|fracture, quarry|T:6m, 6ma, 6mj
+z|jotfrfspca'tEsI|vi:iajotfrfspca'tEsI|7u'HsE, 7u'fzEsI|to be interested|take an interest, care|T:11msI, 11masE, 11mjsE
+z|strfnmf'ojf|n|G 10I;P 10I|aspiration|striving, yearning, urge|L:10I, 10k, 10In
+z|ofqra'cjmEoDk|a|11aI, 11pf|irregular|anomalous, erroneous, wrong, incorrect|S:9fo, 11a, 11p, 12
+z|stabj'mEoDk|a|9aI, 9pf|stable||S:7fo, 9a, 9p, 10
+z|qrpIcj'tE|vp:5mI'tE|5mH', 4'cjzE|to show|display, manifest, reveal|T:7m, 7ma, 7mj
+z|raioppbra'ioDk|a|12aI, 12pf|various, diverse||S:11fo, 12a, 12p, 13
+z|njv|m|G 2'va;P 2'vD|myth||L:2'vD, 2'vpc, 2'van
+?|rfa'mEop|w||really, truly
+z|ejslu'ssjI|f|G 9j;P 9j|discussion|debate|L:9j, 9k, 10n
+z|ustaoa'cmjcatE|vi:5pcjtE|12H, 12fzE|to place|mount, install, rig up, set, establish|T:12m, 12ma, 12mj
+z|jsqra'cjtE|vp:5cmI'tE|7mH, 8zE|to correct|repair, mend, reform, redress, atone|T:8m, 8ma, 8mj
+z|uqrahof'ojf|n|G 10I;P 10I|exercise||L:10I, 10k, 10In
+z|ljoptfa'tr|m|G 10a;P 10D|cinema|movie-house|L:10D, 10pc, 10an
+z|qrDhp'l|m|G 4la';P 4lj'|jump, spring|leap, caper|L:4lj', 4lp'c, 4la'n
+z|qprp'd|m|G 6a;P 6j|threshold|rapids, doorstep|L:6j, 6pc, 6an
+z|sqracfemj'cDk|a|11aI, 11pf;C 11ff|fair||S:11, 11a, 11p, 12
+z|slrp'noDk|a|7aI, 7pf|modest, frugal|unassuming, unpretentious|S:6fo, 4noa', 7p, 8
+z|jovrastrultu'ra|f|G 14D;P 14D|infrastructure|framework, support network|L:14D, 14, 15n
+z|nDzE|f|G 2'zj;P 2'zj|mouse||L:2'zj, 3f'k, 3a'n
+z|na'djI|f|G 5j;P 5j|magic||L:5j, 5k, 6n
+z|sqasa'tE|vi:4tj'|6H, 6fzE|to save|rescue, salvage|T:6m, 6ma, 6mj
+z|qmp'topstE|f|G 9j;P 9j|density||L:9j, 9fk, 9In
+?|oarI'e|m|G 6a;P 6D|outfit, costume|attire, apparel, finery, order, warrant|L:6D, 6pc, 6an
+?|pstprp'hop|w||carefully|cautiously, guardedly, warily, gingerly
+z|iasmu'hfooDk|a|10aI, 10pf|deserved|well-earned, celebrated, distinguished|S:9fo, 10a, 10p, 11
+z|qItop'|n|G 4a';P 2'toa|spot, patch|blot, stain, blemish, stigma|L:2'toa, 2'tfo, 2'toan
+z|tp'yopstE|f|G 8j;P 8j|exactness|precision, accuracy, punctuality|L:8j, 8fk, 8In
+z|ianf'top|d||it is noticeable|one can see, noticeably, appreciably
+z|pejop'yfstcp|n|G 11a;P 11a|solitude|loneliness|L:11a, 11, 11an
+z|efkstcj'tfmEopstE|f|G 16j;P 16j|reality|validity, actuality|L:16j, 16fk, 16In
+z|H'opza|m|G 5j;P 5j|young man, youth||L:5j, 5fk, 6n
+z|qpewpeI'Ajk|a|9aI, 9ff|suitable, proper|appropriate|L:10f
+z|dfo|m|G 2'oa;P 2'oD|gene||L:2'oD, 2'opc, 2'oan
+z|lusp'yfl|m|G 6la;P 6lj|a piece||L:6lj, 6lpc, 6lan
+?|qfrfeaca'tE|vi:6'tE|6H', 6gzE|to transmit|pass, reproduce, communicate|T:9m, 9ma, 9mj
+z|dara'otjI|f|G 8j;P 8j|guarantee||L:8j, 8k, 9n
+z|djda'otsljk|a|9aI, 9pf|gigantic|titanic|L:10f
+z|tfnopta'|f|G 6D';N1|dark, darkness|ignorance, obscurity|U:6D', 6f', 6p'k
+z|ifnmftrIsf'ojf|n|G 13I;P 13I|earthquake||L:13I, 13k, 13In
+z|ptqracmI'tEsI|vi:5'cjtEsI|9HsE, 9fzEsI|to start|leave, depart, go, make, betake oneself|T:9msI, 9masE, 9mjsE
+z|Flsqfrjnfota'mEoDk|a|16aI, 16pf|experimental||S:14fo, 16a, 16p, 17
+?|ejca'o|m|G 6a;P 6D|sofa, couch|settee|L:6D, 6pc, 6an
+z|qpmtpra'|num||one and a half
+z|bp'hjk|a|4EI, 4Ef|god's, divine|holy|L:4Ej
+z|of'hoDk|a|5aI, 5pf|tender, delicate|loving, affectionate, fond|S:4fo, 2hoa', 5p, 6
+z|straea'ojf|n|G 9I;P 9I|suffering||L:9I, 9k, 9In
+z|mpre|m|G 2'rea;P 2'reD|lord||L:2'reD, 2'repc, 2'rean
+z|prlf'str|m|G 8a;P 8D|orchestra|brass band, orchestra-pit|L:8D, 8pc, 8an
+z|ulraj'osljk|m||ukrainian
+z|qjAfcp'k|a|5a'I, 7f|food||L:5D'f
+z|Ajt|m|G 3a';P 3D'|shield, buckler|screen, snow-screen, snow-fence|L:3D', 3p'c, 3a'n
+z|qpsDma'tE|vi:3ma'tE|7H, 7fzE|to send|dispatch|T:7m, 7ma, 7mj
+z|lrasa'cjxa|f|G 9D;P 9D|beauty|beautiful woman|L:9D, 9, 10n
+z|srahf'ojf|n|G 8I;P 8I|battle||L:8I, 8k, 8In
+z|lalpcp'k|a|5a'I, 7f|which||S:4'c, 5a', 7, 5D'
+z|qpetcfrhea'tE|vi:7ej'tE|11H, 11fzE|to confirm|corroborate|T:11m, 11ma, 11mj
+z|qfeadp'd|m|G 8a;P 8j|teacher|pedagogue, educational specialist|L:8j, 8pc, 8an
+z|druqqpcp'k|a|7a'I, 9f|group||L:7D'f
+z|spcf'tpcatE|vi:qpspcf'tpcatE|6uH, 6ufzE|to advise|counsel|T:9m, 9ma, 9mj
+z|qrpdra'nnoDk|a|10aI, 10pf|program||L:11f
+?|rairI'e|m|G 7a;P 7D|category, rank|sort, grade, class, rating|L:7D, 7pc, 7an
+z|ustp'kyjcDk|a|9aI, 9pf|sustained|steady, firm, stable, steadfast, settled|S:9, 9a, 9p, 9
+z|qplmp'oojl|m|G 10a;P 10j|admirer|worshipper, fan|L:10j, 10pc, 10an
+?|cp'rpt|m|G 6a;P 6D|collar||L:6D, 6pc, 6an
+z|pbpktj'sE|vp:2wpej'tEsI|4eu'sE, 4egzEsI|to do without|cost, treat|T:3zgmsI, 3zma'sE, 3zmj'sE
+z|cfyfrj'ola|f|G 9j;P 9j|party||L:9j, 8pl, 10n
+z|qpruyf'ojf|n|G 9I;P 9I|commission|errand, assignment, mission|L:9I, 9k, 9In
+z|qfrfcprp't|m|G 10a;P 10D|coup|coup d'état|L:10D, 10pc, 10an
+z|sma'bpstE|f|G 8j;P 8j|weakness|feebleness, debility, asthenia, foible|L:8j, 8fk, 8In
+z|pbmaea'tfmE|m|G 10I;P 10j|possessor, owner|holder|L:10j, 10fk, 10In

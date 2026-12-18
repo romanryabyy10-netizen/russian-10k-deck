@@ -1,0 +1,100 @@
+z|prdaojip'caooDk|a|13aI, 13pf|organized|orderly, disciplined|S:12, 13a, 13p, 14
+z|qrjspfejoj'tEsI|vp:9I'tEsI|9H'sE, 11zEsI|to join||T:11msI, 11masE, 11mjsE
+z|raipbra'tEsI|vp:3bjra'tEsI|3bfru'sE, 3bfrgzEsI|to figure it out||T:8msI, 7ma'sE, 8mjsE
+z|oaqra'cjtE|vp:5cmI'tE|7mH, 8zE|to direct|turn, aim, level, send, refer, sharpen|T:8m, 8ma, 8mj
+z|cfrzj'oa|f|G 7D;P 7D|top, summit|crest, peak, acme, height, apex, vertex|L:7D, 7, 8n
+z|smp'hopstE|f|G 9j;P 9j|complication|complicacy, complexity|L:9j, 9fk, 9In
+z|jstp'rjl|m|G 8a;P 8j|historian||L:8j, 8pc, 8an
+z|rf'elp|d||rarely
+z|qfrfcp'ila|f|G 9j;P 9j|conveyance|transportation|L:9j, 8pl, 10n
+z|ucfmj'yjtEsI|vp:8catEsI|7usE, 8zEsI|to increase|go up|T:8msI, 8masE, 8mjsE
+z|dp'mDk|a|4aI, 4pf;C 2mf'f|naked, bare|bald, unmixed, sheer, neat, pure|S:2m, 2ma', 4p, 5
+z|qrfcratj'tEsI|vp:6Aa'tEsI|6Au'sE, 9zEsI|to turn into|become|T:9msI, 9masE, 9mjsE
+z|qartj'koDk|a|8aI, 8pf|party||S:6fo, 8a, 8p, 9
+z|cj'eoDk|a|5aI, 5pf|visible|conspicuous, eminent, distinguished|S:4fo, 5a, 5p, 6
+z|wao|m|G 2'oa;P 2'oD|khan||L:2'oD, 2'opc, 2'oan
+z|sBfstE|vp:fstE|3n, 3zE|to eat|eat up|T:3m, 3'ma, 3'mj
+z|pdraoj'yfooDk|a|11aI, 11pf|limited, scanty|narrow, hidebound|S:10, 11a, 11p, 12
+z|rassyj'tDcatE|vi:6ta'tE|11H, 11fzE|to count on|rely on, expect, calculate, estimate|T:11m, 11ma, 11mj
+z|mphE|f|G mhj;P mhj|lie, falsehood||L:mhj, mhfk, mhan
+z|haor|m|G 2'ora;P 2'orD|genre|genre-painting, style, manner|L:2'orD, 2'orpc, 2'oran
+z|lavf'|n|N3|café|coffee-house|N4
+z|trp'f|num||three of ...
+z|oaqrp'tjc|d||opposite|on the contrary
+z|oacfroIla'|d||for sure
+z|cqpsmf'estcjj|d||afterwards|later, later on, subsequently
+z|nj|w||E, mi
+z|cjij't|m|G 6a;P 6D|visit, call||L:6D, 6pc, 6an
+z|lpotrpmj'rpcatE|vi|10uH, 10ufzE|to control|check|T:13m, 13ma, 13mj
+z|epsla'|f|G 4j';P 2'slj|board, plank|slab|L:2'slj, 2'spl, 2'slan
+z|ofialp'ooDk|a|9aI, 9pf|illegal, illicit|illegitimate|S:8fo, 9a, 9p, 10
+z|acja'xjI|f|G 7j;P 7j|aviation|aircraft|L:7j, 7k, 8n
+?|oastuqj'tE|vp:6a'tE|6mH', 5'qjzE|to step on|arrive, come, set in, begin, attack|T:8m, 8ma, 8mj
+z|oasj'mjf|n|G 7I;P 7I|violence|coercion, constraint|L:7I, 7k, 7In
+z|pstaop'cla|f|G 9j;P 9j|stop, stoppage|station|L:9j, 8pl, 10n
+z|tfoef'oxjI|f|G 9j;P 9j|tendency, bias||L:9j, 9k, 10n
+z|cfrpI'topstE|f|G 11j;P 11j|probability|likelihood|L:11j, 11fk, 11In
+?|slmae|m|G 4'ea;P 4'eD|storehouse|depot, store, a lot of, constitution|L:4'eD, 4'epc, 4'ean
+z|cpsqjta'ojf|n|G 10I;P 10I|education|upbringing, training, breeding|L:10I, 10k, 10In
+z|eura'l|m|G 4la';P 4lj'|fool, idiot||L:4lj', 4lp'c, 4la'n
+?|lru'tp|w||super cool
+?|ipcu't|w||to be called
+z|qp'ieojk|a|6II, 6ff;C 2ieof'f|late, tardy||L:7f
+z|la'nfooDk|a|7aI, 7pf|lifeless, hard|immovable, stony|S:6fo, 7a, 7p, 8
+?|ofpeoplra'top|w||repeatedly|time and again, more than once
+z|lpnnf'ryfsljk|a|11aI, 11pf|commercial||L:12f
+z|abspmH'toDk|a|9aI, 9pf;C 9ff|absolute|perfect, utter|S:8fo, 9a, 9p, 10
+z|pvprnmf'ojf|n|G 10I;N1|mounting|appearance, design|U:10I, 10H, 11n
+z|nprp'i|m|G 6a;P 6D|frost|freezing weather|L:6D, 6pc, 6an
+z|sqasf'ojf|n|G 8I;P 8I|rescue, escape|salvation, reprieve|L:8I, 8k, 8In
+z|oadru'ila|f|G 8j;P 8j|loading, load||L:8j, 7pl, 9n
+z|qpmopnp'yjf|n|G 10I;P 10I|authority, power|plenary powers, proxy|L:10I, 10k, 10In
+z|cD'raijtE|vp:2raha'tE|5hu, 7zE|to express|convey, voice, give voice|T:7m, 7ma, 7mj
+?|qrji|m|G 3'ia;P 3'iD|prize||L:3'iD, 3'ipc, 3'ian
+z|qjstpmf't|m|G 9a;P 9D|pistol||L:9D, 9pc, 9an
+z|tru'eopstE|f|G 9j;P 9j|difficulty|problem|L:9j, 9fk, 9In
+z|crfe|m|G 4a';P 4D'|harm, hurt|injury, damage|L:4D', 4p'c, 4a'n
+z|pttu'ea|d||from there
+z|ojluea'|d||nowhere
+z|suAf'stcfoop|d||significantly|remarkably
+z|na'sla|f|G 5j;P 5j|mask, deathmask||L:5j, 4pl, 6n
+?|imp|n|G 2a;P 2a|evil, harm|maliciously|L:2a, ipm, 2an
+z|lru'dmDk|a|6aI, 6pf;C 3dmf'f|round, perfect|whole|S:3dm, 3dma', 6p, 7
+z|brpsa'tE|vi:3'sjtE|6H, 6fzE|to throw|hurl, fling, chuck, throw about, cast|T:6m, 6ma, 6mj
+z|qrpcj'oxjI|f|G 9j;P 9j|province|the provinces|L:9j, 9k, 10n
+z|lurj'tE|vi:qplurj'tE|3H', 2'rjzE|to smoke|burn, distil|T:5m, 5ma, 5mj
+z|spl|m|G 2'la;P 2'lj|juice, sap||L:2'lj, 2'lpc, 2'lan
+z|dprf'tE|vi:sdprf'tE|3H', 3j'zE|to burn|be on fire, shine, sparkle|T:5m, 5ma, 5mj
+z|tradf'ejI|f|G 8j;P 8j|tragedy||L:8j, 8k, 9n
+z|ejia'ko|m|G 7a;P 7D|design||L:7D, 7pc, 7an
+z|lrf'smp|n|G 6a;P 6a|armchair|easy chair, stall|L:6a, 5fm, 6an
+z|lpmp'ooa|f|G 7D;P 7D|column, pillar||L:7D, 7, 8n
+z|qpkna'tE|vp:mpcj'tE|6H, 6fzE|to catch|pick up|T:6m, 6ma, 6mj
+z|cD'strfm|m|G 8a;P 8D|shot, report||L:8D, 8pc, 8an
+z|lp'zla|f|G 5j;P 5j|cat, grapnel|drag, climbing-irons|L:5j, 4fl, 6n
+z|qrjbp'r|m|G 7a;P 7D|device|apparatus, instrument, set, fittings|L:7D, 7pc, 7an
+z|ialpopea'tfmEoDk|a|14aI, 14pf|legislative||S:12fo, 14a, 14p, 15
+z|qp'yca|f|G 5D;P 5D|soil, ground||L:5D, 2yc, 6n
+z|p'sfoEH|d||in autumn, fall
+z|qpstu'qpl|m|G 7la;P 7lj|action, act|deed|L:7lj, 7lpc, 7lan
+z|I'Ajl|m|G 5a;P 5j|box, case|chest, drawer|L:5j, 5pc, 5an
+z|natfna'tjla|f|G 10j;P 10j|mathematics||L:10j, 10, 11n
+z|qptfoxja'm|m|G 10a;P 10D|potential||L:10D, 10pc, 10an
+?|yastj'yop|w||in part|partially
+z|vaoa't|m|G 6a;P 6D|Fan, fanatic||L:6D, 6pc, 6an
+z|nj'tjod|m|G 7a;P 7j|meeting|mass-meeting, rally|L:7j, 7pc, 7an
+z|cfsop'k|d||in spring
+z|su'nla|f|G 5j;P 5j|bag, pouch||L:5j, 4pl, 6n
+z|jicf'stjf|n|G 8I;P 8I|news, tidings|information, proceedings, transactions|L:8I, 8k, 8In
+z|iawca't|m|G 7a;P 7D|seizure, capture|usurpation, claw|L:7D, 7pc, 7an
+s|mfta'|pl|N2;G 3|Lethe, years|age|L:5, 3, 5n
+z|ojytp'|pron||nothing, nought
+z|qrp'yff|n|G 6dp;N1|other||U:6dp, 6nu, 5jn
+z|drfw|m|G 4a';P 4j'|sin||L:4j', 4p'c, 4a'n
+z|qp'eqjsE|f|G 7j;P 7j|signature||L:7j, 7fk, 7In
+z|qp'Is|m|G 5a;P 2Isa'|belt, girdle|sash, waistband, waist, zone|L:2Isa', 2Isp'c, 2Isa'n
+z|rfcpmHxjp'ooDk|a|12aI, 12pf|revolutionary||S:11fo, 12a, 12p, 13
+z|qfrf'eojk|a|7II, 7ff|front, first||L:8f
+z|cmaef'tE|vi:iacmaef'tE|6H, 6fzE|to own|have, possess|T:6m, 6ma, 6mj
+z|spcfrza'tE|vi:6j'tE|8H, 8fzE|to accomplish|perform, commit, perpetrate|T:8m, 8ma, 8mj
+z|ra'iun|m|G 6a;P 6D|mind||L:6D, 6pc, 6an

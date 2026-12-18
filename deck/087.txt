@@ -1,0 +1,100 @@
+?|lpmp'tE|vi:cD'lpmptE|3H', 2'mfzE|to inject|prick, prickle, chop|T:5m, 5ma, 5mj
+z|F'qps|m|G 5a;P 5D|epos|epic literature|L:5D, 5pc, 5an
+z|of'ofxljk|a|7aI, 7pf|Nenets||L:8f
+z|sanpstpI'tfmEopstE|f|G 17j;P 17j|independence|self-dependence, self-dependency|L:17j, 17fk, 17In
+z|mpsp'sE|m|G 6I;P 6j|salmon||L:6j, 6fk, 6In
+z|scftj'mEojl|m|G 11a;P 11j|lamp||L:11j, 11pc, 11an
+z|oastpI'tfmE|m|G 10I;P 10j|abbot, prior|dean|L:10j, 10fk, 10In
+z|ialrfqmf'ojf|n|G 11I;P 11I|fastening|attaching, appointing, securing|L:11I, 11k, 11In
+z|raiBIsoj'tE|vp:7I'tE|7H', 9zE|to explain|interpret|T:9m, 9ma, 9mj
+z|qatpmpdj'yfsljk|a|13aI, 13pf|pathologic||S:13, 13a, 13p, 14
+z|satjrj'yfsljk|a|11aI, 11pf|satiric||S:11, 11a, 11p, 12
+z|qpstaop'cAjl|m|G 12a;P 12j|producer|stage-manager, director|L:12j, 12pc, 12an
+z|cp'sfnEefsIt|num||eighty
+z|bplpcp'k|w||lateral
+z|scfrw|prep||over, besides|above, beyond
+?|iap'yop|w||without seeing|by default, by correspondence
+z|clmHyj'tfmEop|d||inclusive
+z|lasa'tfmEop|prep||concerning
+z|qa'mEyjl|m|G 8a;P 8j|Finger||L:8j, 8pc, 8an
+z|rasqprIha'tEsI|vi:7ej'tEsI|10HsE, 10fzEsI|to order|see, make arrangements, give order|T:10msI, 10masE, 10mjsE
+z|ba'tHzla|m|G 7j;P 7j|father|my dear fellow, parson|L:7j, 6fl, 8n
+z|strj'hla|f|G 7j;P 7j|hair-cutting|shearing, clipping, haircut|L:7j, 6fl, 8n
+z|cprptoj'l|m|G 7la';P 7lj'|collar||L:7lj', 7lp'c, 7la'n
+z|cDIcmI'tE|vi:2'IcjtE|7H, 7fzE|to expose|unmask, show up, reveal, bring to light|T:7m, 7ma, 7mj
+z|rDbpmp'cstcp|n|G 11a;P 11a|fishing, fishery||L:11a, 11, 11an
+z|la'qfmEla|f|G 8j;P 8j|small drop|droplet, a bit, a grain, a little|L:8j, 6fl, 9n
+z|ofepraiunf'ojf|n|G 13I;P 13I|misunderstanding||L:13I, 13k, 13In
+z|stprp'oojk|a|8II, 8ff|strange, foreign||S:7fo, 8I, 8f, 9
+z|qfrfecjhop'k|a|9a'I, 11f|movable, mobile|itinerant|L:9D'f
+z|wuep'hojxa|f|G 9D;P 9D|artist, painter||L:9D, 9, 10n
+z|pbnfoI'tEsI|vp:4'ojcatEsI|7HsE, 7fzEsI|to exchange|swap, swop|T:7msI, 7masE, 7mjsE
+z|macj'oa|f|G 6D;P 6D|avalanche|snow-slip|L:6D, 6, 7n
+z|opnfolmatu'ra|f|G 12D;P 12D|nomenclature||L:12D, 12, 13n
+?|nmflpqjta'HAjk|a|12aI, 12ff|mammal||L:13f
+z|wu'ota|f|G 5D;P 5D|junta||L:5D, 2ot, 6n
+?|mj'qa|f|G 4D;P 4D|lime, linden|fake, forgery|L:4D, 2q, 5n
+z|ljopstu'ejI|f|G 10j;P 10j|film studio||L:10j, 10k, 11n
+s|raica'mjoD|pl|N2;G 10;P 10|ruins||L:10, 9, 9an
+z|sqf'rna|f|G 6D;P 6D|sperm||L:6D, 3rn, 7n
+z|cppbraha'fnDk|a|11aI, 11pf|imaginary||S:11, 11a, 11p, 12
+z|qplmp'o|m|G 7a;P 7D|bow||L:7D, 7pc, 7an
+z|ralf'tla|f|G 7j;P 7j|racket||L:7j, 6pl, 8n
+z|eubp'cDk|a|6aI, 6pf|oak, coarse|thick, hard|S:6, 6a, 6p, 7
+z|iabra'tEsI|vp:3jra'tEsI|3fru'sE, 3frgzEsI|to perch|climb, get, reach, penetrate|T:6msI, 5ma'sE, 6mjsE//5mj'sE
+z|spstacj'tfmE|m|G 11j;P 11j|compiler, writer|author, authoress|L:11j, 11fk, 11In
+z|ciepwou'tE|vp:3Dwa'tE|8, 6gzE|to sigh|to take breath|T:8m, 8ma, 8mj
+z|psp'ioaooDk|a|9aI, 9pf;C 9ff|deliberate||S:8, 9a, 9p, 10
+z|cjopdra'eojl|m|G 7eojla;P 7eojlj|vineyard||L:7eojlj, 7eojlpc, 7eojlan
+z|spn|m|G 3a';P 3D'|sheat-fish||L:3D', 3p'c, 3a'n
+z|nfnpra'oeun|m|G 11a;P 11D|memorandum||L:11D, 11pc, 11an
+z|dprp'w|m|G 6a;N1|pea, peas|spots|U:6a, 6u, 6pn
+s|pyj'stlj|w||peelings
+z|sma'cjtEsI|vi:qrpsma'cjtEsI|5mHsE, 6zEsI|to be famous|be famed, be renowned, have a reputation|T:6msI, 6masE, 6mjsE
+z|scj'tpl|m|G 5la;P 5lj|roll, scroll||L:5lj, 5lpc, 5lan
+z|qpyj'stjtE|vp:yj'stjtE|5Au, 8zE|to clean|to brush, to scour, to peel|T:8m, 8ma, 8mj
+z|statuF'tla|f|G 9j;P 9j|statuette|figurine|L:9j, 8pl, 10n
+?|qp-erudp'nu|w||differently
+z|slaia'ojf|n|G 8I;P 8I|story, legend||L:8I, 8k, 8In
+z|ia'suwa|f|G 6j;P 6j|drought||L:6j, 6, 7n
+z|qpepqf'yoDk|a|9aI, 9pf|under wardship|ward|S:8fo, 9a, 9p, 10
+z|qpeifnf'mEf|n|G 10I;P 10I|cave, dungeon||L:10I, 9jk, 10In
+z|lpsnftj'yfsljk|a|12aI, 12pf|cosmetic||S:12, 12a, 12p, 13
+z|spqf'rojyfstcp|n|G 13a;P 13a|rivalry||L:13a, 13, 13an
+z|uef'm|m|G 5a;P 5D|lot, destiny|apanage, independent principality|L:5D, 5pc, 5an
+z|slmpoI'tEsI|vi:5j'tEsI|7HsE, 7fzEsI|to incline|bend, be inclined, yield, decline|T:7msI, 7masE, 7mjsE
+z|buwdamtf'rjI|f|G 11j;P 11j|book-keeping|accounts department, counting-house|L:11j, 11k, 12n
+z|absu're|m|G 7a;P 7D|absurdity|nonsense|L:7D, 7pc, 7an
+z|ofnD'smjnDk|a|9aI, 9pf|unthinkable|inconceivable, impossible|S:9, 9a, 9p, 10
+z|pieprpcj'tfmEoDk|a|14aI, 14pf|sanitary||S:12fo, 14a, 14p, 15
+z|Flslaca'tpr|m|G 11a;P 11D|excavator|power shovel|L:11D, 11pc, 11an
+z|qplrpcj'tfmEstcp|n|G 15a;N1|patronage|protection|U:15a, 15u, 16n
+z|qf'zjk|a|4aI, 4ff|pedestrian, foot|unmounted|S:2z, 4a, 4f, 5
+z|tuzf'ojf|n|G 7I;P 7I|extinguishing|putting out, stewing, braising|L:7I, 7k, 7In
+z|jibacmI'tEsI|vi:4'cjtEsI|8HsE, 8fzEsI|to get rid|rid oneself|T:8msI, 8masE, 8mjsE
+z|stj'mEoDk|a|7aI, 7pf|stylish||S:5fo, 7a, 7p, 8
+z|qrjsf'stE|vp:4a'hjcatEsI|4I'eu, 4I'efzE|to sit down||T:6m, 6ma, 6mj
+z|naljI'h|m|G 7a;P 7j|make-up||L:7j, 7fk, 7an
+z|Fmf'ltrjl|m|G 9a;P 9j|electrician|electric blue|L:9j, 9pc, 9an
+z|qrpjiopzf'ojf|n|G 12I;P 12I|pronunciation|articulation|L:12I, 12k, 12In
+?|ou'-la|w||now, come on|well let's see
+z|scf'rstojl|m|G 10a;P 10j|peer|person with the same age|L:10j, 10pc, 10an
+z|lpmplp'mEyjl|m|G 12a;P 12j|handbell, bell|bluebell, campanula|L:12j, 12pc, 12an
+z|qpetpmlou'tE|vp:4a'mljcatE|10, 8gzE|to push slightly|urge on|T:10m, 10ma, 10mj
+z|rp'tpr|m|G 6a;P 6D|rotor||L:6D, 6pc, 6an
+z|j'epm|m|G 5a;P 5D|idol|callous obtuse person|L:5D, 5pc, 5an
+z|rca'tEsI|vi:qprca'tEsI|2usE, 2gzEsI|to break|burst, tear, long, be dying, strain|T:4msI, 3ma'sE, 4mjsE//3mj'sE
+z|oacrfej'tE|vp:crfej'tE|5hu', 8zE|to hurt|harm, damage|T:8m, 8ma, 8mj
+z|rfca'oz|m|G 7a;N1|revenge|return match|U:7a, 7u, 7fn
+z|ianfemf'ojf|n|G 10I;P 10I|slowing down|deceleration, ritardando, retarding|L:10I, 10k, 10In
+z|qrjlpsou'tEsI|vp:4asa'tEsI|9sE, 7gzEsI|to touch lightly||T:9msI, 9masE, 9mjsE
+z|iatf'I|f|G 5j;P 5j|undertaking|enterprise, venture, piece of fun, fancy|L:5j, 5k, 6n
+z|xjmjoerj'yfsljk|a|13aI, 13pf|cylindrical||S:13, 13a, 13p, 14
+s|erp'hhj|pl|N2;G 3hhf'k|yeast||L:7, 3hhf'k, 3hha'n
+z|bp'erDk|a|5aI, 5pf|cheerful, brisk|fresh|S:2er, 2era', 5p, 6
+z|qpnjrj'tEsI|vp:njrj'tEsI|5H'sE, 7zEsI|to be reconciled|make it up, reconcile oneself|T:7msI, 7masE, 7mjsE
+z|jiunj'tfmEoDk|a|11aI, 11pf|amazing|astounding, wonderful|S:9fo, 11a, 11p, 12
+z|rj'vna|f|G 5D;P 5D|rhyme||L:5D, 2vn, 6n
+?|na'rlfr|m|G 7a;P 7D|marker|billiard-scorer|L:7D, 7pc, 7an
+z|oasj'mpcatE|vi:jioasj'mpcatE|6uH, 6ufzE|to force|coerce, constrain, rape, violate|T:9m, 9ma, 9mj
+z|taolj'st|m|G 8a;P 8D|tankman|member of tank crew, tanker|L:8D, 8pc, 8an

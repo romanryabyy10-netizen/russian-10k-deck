@@ -1,0 +1,100 @@
+z|uqa'czjk|a|6aI, 6ff|cheerless|disappointed|S:6, 6a, 6f, 7
+z|bjbmf'ksljk|a|9aI, 9pf|biblical|scriptural|L:10f
+z|aopna'mEoDk|a|9aI, 9pf|anomalous|abnormal|S:7fo, 9a, 9p, 10
+z|cpsqamf'ojf|n|G 10I;P 10I|inflammation||L:10I, 10k, 10In
+z|dpsqp'estcp|n|G 10a;P 10a|supremacy, rule|sway, prevalence, predominance|L:10a, 10, 10an
+z|jefotj'yopstE|f|G 12j;P 12j|identity||L:12j, 12fk, 12In
+z|utpyof'ojf|n|G 9I;P 9I|specification||L:9I, 9k, 9In
+z|qrjlp'mEoDk|a|9aI, 9pf;C 9ff|cool||S:7fo, 9a, 9p, 10
+z|ehjq|m|G 3'qa;P 3'qD|jeep||L:3'qD, 3'qpc, 3'qan
+?|eplma'eDcatE|vi:2mphj'tE|10H, 10fzE|to report||T:10m, 10ma, 10mj
+z|cpsqj'taooDk|a|10aI, 10pf|well brought up|courteous, well-mannered|S:9, 9a, 9p, 9D
+z|stara'ojf|n|G 8I;P 8I|endeavour|effort, diligence|L:8I, 8k, 8In
+z|trpmmE|m|G 3'mmI;P 3'mmj|Troll||L:3'mmj, 3'mmfk, 3'mmIn
+z|taehj'lsljk|a|9aI, 9pf|Tajik||S:9, 9a, 9p, 10
+z|ipc|m|G 2'ca;P 2'cD|call, summons||L:2'cD, 2'cpc, 2'can
+z|unf'stoDk|a|7aI, 7pf|appropriate|pertinent, in its place, opportune|S:6fo, 7a, 7p, 8
+z|aqfmmI'xjI|f|G 9j;P 9j|appeal||L:9j, 9k, 10n
+z|eftf'ltpr|m|G 9a;P 9D|detector|spark indicator|L:9D, 9pc, 9an
+z|pbra'epcatEsI|vp:ra'epcatEsI|6uHsE, 6ufzEsI|to become happy|be glad|T:9msI, 9masE, 9mjsE
+z|cpibuhea'tE|vi:5ej'tE|9H, 9fzE|to excite|rouse, arouse, stir, stir up, instigate|T:9m, 9ma, 9mj
+z|rjtua'mEoDk|a|9aI, 9pf|ritual||S:7fo, 9a, 9p, 10
+z|yj'smfooDk|a|8aI, 8pf|numeral|numerical|S:7, 8a, 8p, 9
+z|vfkfrcf'rl|m|G 10a;P 10j|firework||L:10j, 10pc, 10an
+z|qppArf'ojf|n|G 9I;P 9I|encouragement||L:9I, 9k, 9In
+?|qp-np'fnu|w||in my opinon
+z|cpla'mEoDk|a|8aI, 8pf|vocal||S:6fo, 8a, 8p, 9
+z|qjtEfcp'k|a|6a'I, 8f|drinkable||L:6D'f
+z|laba'o|m|G 4oa';P 4oD'|wild boar, hog|boar, block|L:4oD', 4op'c, 4oa'n
+z|laoa't|m|G 6a;P 6D|rope, cable||L:6D, 6pc, 6an
+z|cqaea'tE|vi:3stE|6H, 6fzE|to fall|flow, lapse, sink, sink in, verge on|T:6m, 6ma, 6mj
+z|oj'lfmE|m|G 6I;P 6j|nickel||L:6j, 6fk, 6In
+z|epstpI'ojf|n|G 9I;P 9I|possessions|property, asset|L:9I, 9k, 9In
+z|starf'ojf|n|G 8I;P 8I|aging||L:8I, 8k, 8In
+z|ueamgooDk|a|7aI, 7pf|remote, removed|deleted|S:6, 4foa', 4fop', 4foD'
+z|Fvj'roDk|a|6aI, 6pf|ether, etheric|ethereal|S:5fo, 6a, 6p, 7
+z|crfej'tE|vi:oacrfej'tE|3hu', 6zE|to injure|harm, hurt, be injurious, damage|T:6m, 6ma, 6mj
+z|latj'tEsI|vi:qplatj'tEsI|2yu'sE, 2'tjzEsI|to roll||T:5msI, 5masE, 5mjsE
+z|astrpop'njI|f|G 10j;N1|astronomy||U:10j, 10j, 10fk
+z|lpqa'tE|vi:3ou'tE|5H, 5fzE|to dig|dig out|T:5m, 5ma, 5mj
+z|strfmf'x|m|G 5Exa';P 5ExD'|strelets||L:5ExD', 5Exp'c, 5Exa'n
+z|qjrphp'l|m|G 5la';P 5lj'|patty, pasty||L:5lj', 5lp'c, 5la'n
+z|hf'rtcpcatE|vi:qphf'rtcpcatE|6uH, 6ufzE|to endow|make a donation, give, sacrifice, offer|T:9m, 9ma, 9mj
+z|ief'zojk|a|6II, 6ff|of this place|local, here|S:6I, 6f, 7
+z|lra'toDk|a|6aI, 6pf|divisible||S:5fo, 6a, 6p, 7
+z|cj'rusoDk|a|7aI, 7pf|viral||L:8f
+z|rassyjta'tE|vp:6'tDcatE|9H, 9fzE|to calculate||T:9m, 9ma, 9mj
+z|rfij'oa|f|G 6D;P 6D|rubber||L:6D, 6, 7n
+z|qpewcatj'tE|vp:6'tDcatE|6yu', 6'tjzE|to catch|pick up, catch up|T:9m, 9ma, 9mj
+z|qpdrfbf'ojf|n|G 10I;P 10I|burial|interment|L:10I, 10k, 10In
+z|zarv|m|G 2'rva;P 2'rvD|scarf||L:2'rvD, 2'rvpc, 2'rvan
+z|iaqu'tatEsI|vp:6DcatEsI|7HsE, 7fzEsI|to be confused||T:7msI, 7masE, 7mjsE
+z|ha'eoDk|a|5aI, 5pf|greedy, avid|covetous, eager, mean, stingy|S:4fo, 2eoa', 5p, 6 / 2eoD'
+z|a'rjI|f|G 4j;P 4j|aria, air||L:4j, 4k, 5n
+z|rasstra'jcatEsI|vi:6p'jtEsI|11HsE, 11fzEsI|to be upset|fall apart|T:11msI, 11masE, 11mjsE
+z|Fstra'ea|f|G 7D;P 7D|stage, platform|variety|L:7D, 7, 8n
+z|lumjoa'roDk|a|9aI, 9pf|culinary||S:8fo, 9a, 9p, 10
+z|Frptj'yfsljk|a|10aI, 10pf|erotic, sensual||S:-, -, -, -
+?|duep'l|m|G 3la';P 3lj'|hooter, horn|hooting, toot, honk|L:3lj', 3lp'c, 3la'n
+z|sqrjot|m|G 4'ota;P 4'otD|sprint||L:4'otD, 4'otpc, 4'otan
+z|rpda'tDk|a|6aI, 6pf|horned|cuckolded|S:6, 6a, 6p, 7
+z|jipmj'rpcaooDk|a|12aI, 12pf|isolated|insulated, separate, solitary|S:11, 12a, 12p, 13
+?|epstp'kop|w||suitably|fittingly, with dignity
+?|ma'sla|f|G 5j;P 5j|caress|endearment, kindness, weasel|L:5j, 2sl, 6n
+z|xfmfsppbra'iopstE|f|G 16j;N1|expediency|advisability|U:16j, 16j, 17H
+z|qpehp'd|m|G 7a;P 7j|arson||L:7j, 7pc, 7an
+z|Ftj'yfsljk|a|8aI, 8pf|ethic||L:9f
+z|tarala'o|m|G 8a;P 8D|cockroach|black-beetle|L:8D, 8pc, 8an
+z|qmast|m|G 5a';P 5D'|layer, stratum|bed, seam|L:5D', 5p'c, 5a'n
+z|ptbrp'sjtE|vp:4a'sDcatE|6zu, 8zE|to throw off|cast away, hurl back, throw back|T:8m, 8ma, 8mj
+z|zunf'tE|vi:qrpzunf'tE|3mH', 3j'zE|to make a noise|be noisy, kick up a row, make a fuss|T:5m, 5ma, 5mj
+z|cfotjmI'xjI|f|G 10j;P 10j|ventilation||L:10j, 10k, 11n
+z|subBfltj'coDk|a|11aI, 11pf|subjective||S:10fo, 11a, 11p, 12
+z|mp'qoutE|vp:4atEsI|6, 5fzE|to break|burst, split, go bankrupt, be exhausted|T:6m, 6ma, 6mj
+z|of'hopstE|f|G 8j;P 8j|tenderness|delicacy|L:8j, 8fk, 8In
+z|peopqp'mDk|a|8aI, 8pf|unisexual||L:9f
+z|tasla'tE|vi:qptasla'tE|6H, 6fzE|to carry|drag, pull, lug, wear, pinch, swipe|T:6m, 6ma, 6mj
+z|raipbmayf'ojf|n|G 12I;P 12I|disclosure|exposure, unmasking, denunciation|L:12I, 12k, 12In
+z|ptea'ya|f|G 6j;P 6j|return, recoil|kick, efficiency, output|L:6j, 6, 7n
+z|jidptp'cjtE|vp:5a'cmjcatE|8mH, 9zE|to make|manufacture|T:9m, 9ma, 9mj
+z|pbpdoa'tE|vp:2dpoI'tE|2dpoH', 2dp'ojzE|to outrun|outstrip, outdistance, leave behind|T:7m, 6ma', 7mj
+z|imp'ba|f|G 5D;P 5D|spite, anger||L:5D, 3b, 6n
+z|lpls|m|G 2'lsa;P 2'lsD|coke||L:2'lsD, 2'lspc, 2'lsan
+z|uqracmf'oyfsljk|a|13aI, 13pf|administrative|management|S:13, 13a, 13p, 14
+?|nopdplra'top|w||repeatedly|many times, over and over again
+z|cepwopcmI'tE|vi:7j'tE|10H, 10fzE|to inspire||T:10m, 10ma, 10mj
+z|j'irfela|d||now and then|from time to time, occasionally
+z|qpqpma'n|d||in two|half-and-half
+z|rfiumEtatj'coDk|a|13aI, 13pf|effective|efficacious|S:12fo, 13a, 13p, 14
+z|anfrjla'ola|f|G 10j;P 10j|American woman||L:10j, 9pl, 11n
+z|lma'cjza|f|G 7j;P 7j|Keyboard key||L:7j, 7, 8n
+z|rasqmatj'tEsI|vp:6'yjcatEsI|6yu'sE, 9zEsI|to pay off|be quits, get even, reckon, pay|T:9msI, 9masE, 9mjsE
+z|usjmj'tfmE|m|G 9I;P 9j|intensifier|amplifier, booster|L:9j, 9fk, 9In
+z|raicfef'ojf|n|G 10I;P 10I|breeding|rearing, cultivation, swinging open|L:10I, 10k, 10In
+z|cipr|m|G 3'ra;P 3'rD|look, gaze||L:3'rD, 3'rpc, 3'ran
+z|qrjcfef'ojf|n|G 10I;P 10I|ghost||L:10I, 10k, 10In
+z|qpmopta'|f|G 6D';N1|plenitude|completeness, stoutness, corpulence|U:6D', 6f', 6p'k
+z|qjta'tfmEoDk|a|10aI, 10pf|nourishing|nutritious, feeding, feed|S:8fo, 10a, 10p, 11
+z|wrusta'mEoDk|a|10aI, 10pf|crystal|cut-glass, crystal-clear|S:8fo, 10a, 10p, 11
+z|ofqpctprj'nDk|a|11aI, 11pf|unique|unrepeatable|S:11, 11a, 11p, 12
+z|rumfcp'k|a|5aI, 6f|rudder, steering|helmsman, man at the wheel|L:5Df

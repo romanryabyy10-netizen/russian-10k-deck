@@ -1,0 +1,100 @@
+z|raiefmI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to divide|separate, part|T:8msI, 8masE, 8mjsE
+z|oarasta'tE|vi|8H, 8fzE|to grow|be formed, be building up, increase|T:8m, 8ma, 8mj
+z|qfrfef'mla|f|G 9j;P 9j|alteration||L:9j, 8pl, 10n
+z|mgdlpf|n|G 5dp;P 4jf|lung, lights||L:4jf, 4jw, 4jn
+z|cf'Ajk|a|4aI, 4ff|prophetic||S:2A, 4a, 4f, 5
+z|zmHi|m|G 3'ia;P 3'iD|sluice, lock||L:3'iD, 3'ipc, 3'ian
+z|sqf'xjI|f|G 6j;P 6j|spice||L:6j, 6k, 7n
+z|IrmD'l|m|G 4la';P 4lj'|shortcut, label|tag|L:4lj', 4lp'c, 4la'n
+z|yuea'l|m|G 4la';P 4lj'|crank, eccentric|oddity, queer fish|L:4lj', 4lp'c, 4la'n
+z|ta'jostcp|n|G 8a;P 8a|sacrament||L:8a, 8, 8an
+z|psftj'osljk|a|9aI, 9pf|Ossetic||L:10f
+z|rasstra'jcatE|vi:6p'jtE|11H, 11fzE|to upset|disorder, disturb|T:11m, 11ma, 11mj
+z|ofpbratj'nDk|a|10aI, 10pf|irreversible||S:10, 10a, 10p, 11
+z|rfofssa'os|m|G 10a;P 10D|the Renaissance|Renascence|L:10D, 10pc, 10an
+z|trusmj'cDk|a|8aI, 8pf|cowardly|faint-hearted, timid, apprehensive|S:8, 8a, 8p, 9
+z|tu'oera|f|G 6D;P 6D|tundra||L:6D, 2oer, 7n
+z|rairfia'tE|vi:10|8H, 8fzE|to cut|slit, cut into sections, carve|T:8m, 8ma, 8mj
+z|qpep'zca|f|G 7D;P 7D|sole, foot||L:7D, 7, 8n
+z|u'lsus|m|G 6a;P 6D|vinegar||L:6D, 6pc, 6an
+z|sp'I|f|G 3j;P 3j|soy-bean||L:3j, 2k, 4n
+z|plrf'stoDk|a|8aI, 8pf|environing|neighbouring|S:7fo, 8a, 8p, 9
+z|oaqpsmf'epl|d||in the end|in conclusion, after all
+z|oacf'yop|d||for ever|for good, in perpetuity
+?|dprpha'of|f|N1|townspeople|townsfolk
+z|da'eljk|a|5aI, 5pf;C 3hf|nasty, foul|bad, naughty, vile|S:4pl, 2ela', 5p, 6
+z|spefrha'tfmEoDk|a|13aI, 13pf|rich in content|substantial, meaty, interesting|S:11fo, 13a, 13p, 14
+z|fstfstcpioa'ojf|n|G 14I;P 14I|science|natural history|L:14I, 14k, 14In
+z|Fdpj'in|m|G 7a;P 7D|selfishness|egoism|L:7D, 7pc, 7an
+z|sqf'zla|f|G 6j;N1|hurry, haste||U:6j, 6f, 6pk
+z|oayjsmf'ojf|n|G 10I;P 10I|extra charge|-ing|L:10I, 10k, 10In
+z|wj'AoDk|a|5aI, 5pf|predatory|raptorial, rapacious, grasping|S:4fo, 5a, 5p, 6
+z|buvf't|m|G 6a;P 6D|sideboard|refreshment room, buffet, canteen, bar|L:6D, 6pc, 6an
+z|spsma'tEsI|vp:ssDma'tEsI|2zmH'sE, 2zmgzEsI|to refer|allude, cite, quote, call to witness|T:6msI, 6masE, 6mjsE
+z|vrf'sla|f|G 6j;P 6j|fresco||L:6j, 5pl, 7n
+z|lakma'|f|G 4D';P 2'kmD|hack||L:2'kmD, 4, 2'kman
+?|dp'rpe-dfrp'k|m||hero-town|hero-city
+z|qpsrf'eojyfstcp|n|G 14a;P 14a|mediation||L:14a, 14, 14an
+z|nge|m|G 3a;P nfeD'|honey, mead||L:nfeD', nfep'c, nfea'n
+z|cD'nDtE|vp:nDtE|4pH, 4pfzE|to wash|hollow out, wash away|T:5m, 5ma, 5mj
+z|naiE|f|G 2'ij;P 2'ij|ointment|liniment|L:2'ij, 2'ifk, 2'iIn
+z|iahjda'ojf|n|G 9I;P 9I|lighting|ignition|L:9I, 9k, 9In
+z|pnf'da|f|G 5j;P 5j|Omega||L:5j, 5, 6n
+z|nu'yjtEsI|vi:jinu'yjtEsI|4usE, 5zEsI|to suffer|torment oneself|T:5msI, 5masE, 5mjsE
+z|raipruhf'ojf|n|G 11I;P 11I|disarmament||L:11I, 11k, 11In
+z|muyfcp'k|a|5a'I, 7f|radial||L:5D'f
+z|pqrpcfrhf'ojf|n|G 12I;P 12I|refutation|disproof, denial|L:12I, 12k, 12In
+z|pbp'j|pl|G 4fc|wallpaper||L:5, 4fc, 4In
+z|djqs|m|G 2'qsa;P 2'qsD|gyps, plaster|plaster cats|L:2'qsD, 2'qspc, 2'qsan
+?|baolf't|m|G 7a;P 7D|banquet||L:7D, 7pc, 7an
+?|drp'wpt|m|G 7a;P 7D|crash, din|thunder, roar, rumble, roll, rattle|L:7D, 7pc, 7an
+?|cirDca'tE|vi:2prca'tE|7H, 7fzE|to blow up|blast, plough up, turn up|T:7m, 7ma, 7mj
+z|qrfeaca'tE|vi:5'tE|5H', 5gzE|to betray|hand over|T:8m, 8ma, 8mj
+?|qpma'daftsI|w||one is supposed
+z|sjowrpojia'xjI|f|G 13j;P 13j|synchronization||L:13j, 13k, 14n
+z|pqmp't|m|G 6a;P 6D|stronghold|bulwark|L:6D, 6pc, 6an
+z|lrfqj'tEsI|vi|4mH'sE, 6zEsI|to attach|secure|T:6msI, 6masE, 6mjsE
+z|iaqfyatmf'tE|vp:9ca'tE|10H, 10fzE|to imprint|impress, engrave|T:10m, 10ma, 10mj
+z|rha'cDk|a|5aI, 5pf|rusty||L:6f
+z|uqrfla'tE|vi:5ou'tE|7H, 7fzE|to reproach|upbraid, blame|T:7m, 7ma, 7mj
+z|cf'ofx|m|G 4xa;P 4xD|Viennese, crown|wreath, corona, row of logs|L:4xD, 4xfc, 4xan
+z|saepcp'estcp|n|G 11a;P 11a|gardening|horticulture|L:11a, 11, 11an
+z|lamj'oa|f|G 6D;P 6D|guelder rose|snowball-tree|L:6D, 6, 7n
+z|naojqumj'rpcatE|vi|10uH, 10ufzE|to manipulate||T:13m, 13ma, 13mj
+z|jslpqa'fnDk|a|9aI, 9pf|fossilized||S:9, 9a, 9p, 10
+z|oaha'tjf|n|G 7I;P 7I|pressure||L:7I, 7k, 7In
+z|sfmf'lxjI|f|G 8j;P 8j|selection||L:8j, 8k, 9n
+z|ejsqf'tyfrsljk|a|12aI, 12pf|dispatching|control|S:12, 12a, 12p, 13
+z|bfsqplp'koDk|a|10aI, 10pf|uneasy, restive|anxious, disturbing, restless|S:8fo, 10a, 10p, 9D
+z|rasqfya'tatE|vp:9DcatE|10H, 10fzE|to print|unseal, break the seal, take seal, open|T:10m, 10ma, 10mj
+z|oacf's|m|G 6a;P 6D|shed, lean-to|awning|L:6D, 6pc, 6an
+z|iacI'iDcatE|vi:4ia'tE|9H, 9fzE|to tie up|knot, start, strike up|T:9m, 9ma, 9mj
+z|arbjtra'h|m|G 9a;P 9j|arbitration||L:9j, 9fk, 9an
+z|jotfdra'mEoDk|a|11aI, 11pf|integral||S:9fo, 11a, 11p, 12
+z|uscp'jtE|vp:3a'jcatE|5H, 6zE|to master|learn, adopt, acquire, assimilate|T:6m, 6ma, 6mj
+z|arnatu'ra|f|G 8D;P 8D|accessories|fitting, fixtures, reinforcement|L:8D, 8, 9n
+z|artf'mE|f|G 6j;P 6j|artel||L:6j, 6fk, 6In
+z|wprca't|m|G 7a;P 7D|Croat||L:7D, 7pc, 7an
+?|iastrawp'caooDk|a|13aI, 13pf|insured, immune||S:12, 12a, 12p, 12D
+z|qrftfrqf'tE|vp:8ca'tE|7mH', 5'rqjzE|to suffer|undergo|T:9m, 9ma, 9mj
+z|qsjwjatrj'I|f|G 10j;P 10j|psychiatry||L:10j, 10k, 11n
+z|npyj'tE|vi:oanpyj'tE|3u', 2'yjzE|to wet|soak, ret|T:5m, 5ma, 5mj
+z|lpnqaoEp'o|m|G 10a;P 10D|companion|partner|L:10D, 10pc, 10an
+z|qrj'ina|f|G 6D;P 6D|prism||L:6D, 3in, 7n
+z|natfrj'ostcp|n|G 11a;P 11a|maternity|motherhood|L:11a, 11, 11an
+z|ehfn|m|G 3'na;P 3'nD|jam||L:3'nD, 3'npc, 3'nan
+z|rastprhf'ojf|n|G 11I;P 11I|dissolution|termination, breaking off|L:11I, 11k, 11In
+z|Fmfltrp'e|m|G 9a;P 9D|electrode||L:9D, 9pc, 9an
+z|qrpI'sojtE|vp:4soI'tE|7H, 8zE|to clarify||T:8m, 8ma, 8mj
+z|cDlmHya'tfmE|m|G 11I;P 11j|switch||L:11j, 11fk, 11In
+?|ofsuAfstcu'HAjk|a|13aI, 13ff|non-existent||L:14f
+z|pbuyj'tE|vp:4a'tE|4u', 3'yjzE|to teach|train|T:6m, 6ma, 6mj
+z|cDop'smjcpstE|f|G 12j;P 12j|endurance|stamina, hardiness, staying power|L:12j, 12fk, 12In
+z|epmdpcrf'nfooDk|a|13aI, 13pf|long-term|of long duration, lasting, permanent|S:12fo, 13a, 13p, 14
+z|qrjstaca'tE|vi:6'tE|6H', 6gzE|to stick|adhere, join, bother, pester, badger|T:9m, 9ma, 9mj
+z|bmadprp'estcp|n|G 12a;N1|nobility|nobleness, generosity|U:12a, 12u, 13n
+z|Fnj'r|m|G 5a;P 5D|emir||L:5D, 5pc, 5an
+?|raiea'tEsI|vp:5ca'tEsI|6nsI, 6zEsI|to ring|to sound|T:6msI, 5ma'sE, 5mj'sE
+z|cirD'cyatDk|a|9aI, 9pf|explosive||S:9, 9a, 9p, 10
+z|vmptj'mjI|f|G 8j;P 8j|flotilla|small fleet|L:8j, 8k, 9n
+z|fhfofef'mEojl|m|G 13a;P 13j|weekly|weekly magazine, newspaper|L:13j, 13pc, 13an

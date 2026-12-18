@@ -1,0 +1,100 @@
+z|sef'matEsI|vp:ef'matEsI|6HsE, 6fzEsI|to become|turn into, happen|T:6msI, 6masE, 6mjsE
+z|lp'mps|m|G 6a;P 2mp'sEI|ear||L:2mp'sEI, 2mp'sEfc, 2mp'sEIn
+z|qra'cjmEopstE|f|G 12j;N1|rightness|correctness, regularity|U:12j, 12j, 13H
+z|jotpoa'xjI|f|G 9j;P 9j|intonation||L:9j, 9k, 10n
+z|slrp'nopstE|f|G 10j;P 10j|modesty||L:10j, 10fk, 10In
+z|Fstra'eoDk|a|8aI, 8pf|variety|vaudeville|S:7fo, 8a, 8p, 9
+z|rfnf'smfoojl|m|G 12a;P 12j|artisan|craftsman, hack|L:12j, 12pc, 12an
+z|sj'rDk|a|4aI, 4pf|orphaned, lonely|deserted|S:2r, 4a, 4p, 5
+z|slfqtj'yfsljk|a|11aI, 11pf|sceptic||S:11, 11a, 11p, 12
+z|p'bAopstE|f|G 8j;P 8j|community|the common character|L:8j, 8fk, 8In
+z|qrpstj'tEsI|vp:3Aa'tEsI|3Au'sE, 7zEsI|to say goodbye|take leave, bid adieu, bid farewell|T:7msI, 7masE, 7mjsE
+z|su'nfrlj|pl||dusk, twilight
+z|of'ltp|pron||someone
+z|cpj'stjou|d||truly, in truth|indeed, verily
+z|cpimada'tE|vi:4phj'tE|8H, 8fzE|to lay|place, entrust|T:8m, 8ma, 8mj
+z|oalmaeoa'I|f|G 7p'k;P 7D'f|delivery slip||L:7D'f, 7D'w, 7D'n
+z|cpiraij'tE|vp:5ha'tE|5hu', 8zE|to object|raise an objection, take exception|T:8m, 8ma, 8mj
+z|sqasa'tEsI|vi:4tj'sE|6HsE, 6fzEsI|to save oneself|escape|T:6msI, 6masE, 6mjsE
+z|lassj'r|m|G 7a;P 7D|cashier||L:7D, 7pc, 7an
+z|ofcjop'copstE|f|G 12j;N1|innocence|guiltlessness|U:12j, 12j, 13H
+z|f'rfsE|f|G 5j;P 5j|heresy, nonsense|rot|L:5j, 5fk, 5In
+?|qpsnf'rtop|w||posthumously
+z|cplamj'st|m|G 9a;P 9D|vocalist||L:9D, 9pc, 9an
+z|cftyjoa'|f|G 6D';P 5'oD|ham||L:5'oD, 5'o, 5'oan
+z|mH'tDk|a|4aI, 4pf|fierce||S:2t, 2ta', 4p, 5
+z|oacp'i|m|G 6a;P 6D|manure, dung|muck|L:6D, 6pc, 6an
+z|iatf'ItE|vp:4ca'tE|5H, 5fzE|to venture|undertake|T:6m, 6ma, 6mj
+z|zta'oda|f|G 6j;P 6j|bar, rod|beam, weight, post|L:6j, 3od, 7n
+z|noj'nDk|a|5aI, 5pf|imaginary, sham||S:3n, 5a, 5p, 6
+z|jirajmEtI'ojo|m|G 9oj'oa;P 11f|Israeli||L:11f, 11, 11an
+z|pbBgn|m|G 5a;P 5D|volume, capacity|size, extend, scope|L:5D, 5pc, 5an
+z|actpna'tjla|f|G 10j;P 10j|automation|automated mechanisms|L:10j, 10, 11n
+z|qplurj'tE|vp:lurj'tE|5H', 4'rjzE|to have a smoke||T:7m, 7ma, 7mj
+z|lpopqmI'|f|G 6j';P 6j'|hemp||L:6j', 6f'k, 8n
+z|bfssp'oojxa|f|G 10D;P 10D|insomnia|sleeplessness|L:10D, 10, 11n
+z|hu'mjl|m|G 6a;P 6j|pilferer|filcher, swindler, cheat, card-sharp|L:6j, 6pc, 6an
+z|rfdjstrj'rpcatE|vi:iarfdjstrj'rpcatE|10uH, 10ufzE|to register|record|T:13m, 13ma, 13mj
+z|cfrtf'tEsI|vi:qpcfrtf'tEsI|3yu'sE, 2'rtjzEsI|to turn|revolve, spin, fidget, dodge|T:6msI, 6masE, 6mjsE
+z|cD'bprla|f|G 7j;P 7j|selection|excerption, extract, excerpt|L:7j, 6pl, 8n
+z|rDbpmp'coDk|a|9aI, 9pf|fishing|piscatory, piscatorial|S:8fo, 9a, 9p, 10
+?|qftru'zla|f|G 8j;P 8j|Parsley|Punch-and-Judy show|L:8j, 7fl, 9n
+z|qptrfbmI'tE|vi:6j'tE|9H, 9fzE|to consume|use|T:9m, 9ma, 9mj
+z|sfosaxjp'ooDk|a|11aI, 11pf|sensational||S:10fo, 11a, 11p, 12
+z|scftI'AjksI|a|7aIsI, 7ffsI|luminous|luminescent, fluorescent, phosphorescent|L:8fsI
+z|bprpea'tDk|a|8aI, 8pf|bearded||S:8, 8a, 8p, 9
+z|p'oDk|a|3aI, 3pf|that|the above-mentioned|L:4f
+z|ptlma'eDcatEsI|vi|10HsE, 10fzEsI|to delay|put off until later|T:10msI, 10masE, 10mjsE
+z|rDcp'l|m|G 3la';P 3lj'|jerk, spurt|dash, burst|L:3lj', 3lp'c, 3la'n
+z|qrfeusnptrf'tE|vp:7a'trjcatE|10H', 8'trjzE|to foresee|envisage, envision, provide, stipulate|T:12m, 12ma, 12mj
+?|rjv|m|G 2'va;P 2'vD|reef||L:2'vD, 2'vpc, 2'van
+z|irayp'l|m|G 4la';P 4lj'|pupil||L:4lj', 4lp'c, 4la'n
+z|lratya'kzjk|a|9aI, 9ff|shortest||S:9, 9a, 9f, 10
+z|qp'kna|f|G 5D;P 5D|flood-lands|water-meadow|L:5D, 2kn, 6n
+z|njlrpslp'q|m|G 10a;P 10D|microscope||L:10D, 10pc, 10an
+z|uibf'l|m|G 6a;P 6j|Uzbek||L:6j, 6pc, 6an
+z|la'sta|f|G 5D;P 5D|caste||L:5D, 2st, 6n
+?|sqflumI'xjI|f|G 10j;P 10j|speculation|profiteering, jobbery|L:10j, 10k, 11n
+z|jicfstoI'l|m|G 8la';P 8lj'|limestone||L:8lj', 8lp'c, 8la'n
+z|sfnf'str|m|G 8a;P 8D|term, semester||L:8D, 8pc, 8an
+z|sma'oxfcDk|a|8aI, 8pf|shale, slate|schist|S:8, 8a, 8p, 9
+z|njlrp'b|m|G 7a;P 7D|microbe||L:7D, 7pc, 7an
+z|ofyj'stDk|a|7aI, 7pf|unclean, dirty|impure, adulterated, dishonourable|S:7, 4sta', 7p, 8//4stD'
+z|nfecfhp'opl|m|G 9la;P 6a'ta|bear-cub||L:6a'ta, 6a't, 6a'tan
+z|vjmp'mpd|m|G 8a;P 8j|philologist|linguist|L:8j, 8pc, 8an
+z|mjodcj'stjla|f|G 11j;N1|linguistics||U:11j, 11f, 11pk
+z|ofra'coDk|a|7aI, 7pf|unequal||S:6fo, 4coa', 4cop', 4coD'
+z|sdpra'ojf|n|G 8I;P 8I|combustion||L:8I, 8k, 8In
+z|lpqj'rpcaojf|n|G 11I;P 11I|copying|imitation, imitating|L:11I, 11k, 11In
+z|cpidpra'ojf|n|G 10I;P 10I|fire, ignition||L:10I, 10k, 10In
+z|qp'mp|n|N3|polo||N4
+z|wrpopmpdj'yfsljk|a|14aI, 14pf|chronological||S:14, 14a, 14p, 15
+z|sflrfta'rza|f|G 10j;P 10j|secretary||L:10j, 10, 11n
+z|qrff'nstcfoopstE|f|G 15j;N1|succession|continuity|U:15j, 15j, 16H
+z|rasqrfefmj'tfmEoDk|a|16aI, 16pf|distributive||S:14fo, 16a, 16p, 17
+z|trIstj'sE|vi|4u'sE, 4gzEsI|to shake|tremble, shiver, be jolted, jog|T:3'ssI, 4ma'sE, 4mj'sE
+?|efta'mEop|w||in detail|minutely
+z|lp'rla|f|G 5j;P 5j|crust, scab|rind, peel|L:5j, 4pl, 6n
+z|jiptp'q|m|G 7a;P 7D|isotope||L:7D, 7pc, 7an
+z|ejslptf'la|f|G 9j;P 9j|discotheque|disco|L:9j, 9, 10n
+?|qrpstjra'tEsI|vi:5frf'tEsI|9HsE, 9fzEsI|to stretch|reach, range|T:9msI, 9masE, 9mjsE
+z|efsItjmf'tojk|a|11II, 11ff|of ten years|ten-year, decennial, of ten|S:10fo, 11I, 11f, 12
+z|a'erfsoDk|a|7aI, 7pf|address||S:6fo, 7a, 7p, 8
+z|nj'sla|f|G 5j;P 5j|bowl, basin|tureen|L:5j, 4pl, 6n
+z|qplmI'stEsI|vp:lmI'stEsI|5ou'sE, 5ogzEsI|to swear|vow|T:6msI, 5ma'sE, 6mjsE
+z|brpeI'yjk|a|7aI, 7ff|vagrant||S:7, 7a, 7f, 8
+z|lcartj'roDk|a|9aI, 9pf|billeting||S:8fo, 9a, 9p, 10
+z|naof'h|m|G 6a;P 6j|riding-school|manege, riding-house, riding-hall, arena|L:6j, 6fk, 6an
+z|bmahf'ostcp|n|G 10a;P 10a|bliss, beatitude|felicity|L:10a, 10, 10an
+z|qp'yfstE|f|G 7j;P 7j|honour||L:7j, 7fk, 7In
+z|bmj'oyjl|m|G 8a;P 8j|pancake, fritter||L:8j, 8pc, 8an
+z|crf'eop|d||harmful, hurtful|unhealthy
+z|oftrf'icDk|a|8aI, 8pf|not sober, drunk||S:8, 5ica', 8p, 9//5icD'
+z|qrut|m|G 4a';P 3'tEI|twig, switch|rod|L:3'tEI, 3'tEfc, 3'tEIn
+z|nprvpmp'djI|f|G 10j;P 10j|morphology||L:10j, 10k, 11n
+z|bfdu'o|m|G 4oa';P 4oD'|runner, runners||L:4oD', 4op'c, 4oa'n
+z|qrpeu'naooDk|a|10aI, 10pf|thought-out|considered|S:9fo, 10a, 10p, 11
+z|tfrqfmj'cDk|a|9aI, 9pf;C 9ff|patient||S:9, 9a, 9p, 10
+z|lpnnfrsa'ot|m|G 11a;P 11D|merchant|business man|L:11D, 11pc, 11an
+?|stfkl|m|G 3'kla;P 3'klj|steak||L:3'klj, 3'klpc, 3'klan
+z|sanpcp'mEoDk|a|10aI, 10pf|self-willed|wilful, unauthorized, without permission|S:8fo, 10a, 10p, 11

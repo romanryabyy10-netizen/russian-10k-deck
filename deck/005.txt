@@ -1,0 +1,100 @@
+z|huroa'm|m|G 7a;P 7D|periodical|magazine, journal, diary, register|L:7D, 7pc, 7an
+z|jinfof'ojf|n|G 9I;P 9I|change|alteration|L:9I, 9k, 9In
+z|ofbpmEzp'k|a|7a'I, 9f|small, not great|short|L:7j'f
+z|uya'stpl|m|G 6la;P 6lj|lot, plot|strip, parcel, part, section, length|L:6lj, 6lpc, 6lan
+z|smp'hoDk|a|6aI, 6pf|complicated|complex, intricate, compound, difficult|S:5fo, 3hoa', 6p, 7
+z|jH'mE|m|G 4I;P 4j|July||L:4j, 4fk, 4In
+z|jstp'yojl|m|G 9a;P 9j|spring, source||L:9j, 9pc, 9an
+z|qpep'boDk|a|7aI, 7pf|similar, like|such as|S:6fo, 7a, 7p, 8
+z|oaqjsa'tE|vp:qjsa'tE|4zu', 4'zfzE|to write|paint|T:7m, 7ma, 7mj
+z|dprpeslp'k|a|7a'I, 9f|town, city|urban, municipal|L:7j'f
+z|oayjoa'tE|vi:3a'tE|7H, 7fzE|to begin|start, commence|T:7m, 7ma, 7mj
+?|cfl|m|G 2'la;P 3a'|century, age|lifetime, for ages, always|L:3a', 3p'c, 3a'n
+z|epsta'tpyop|d||it is enough|sufficiently, enough
+z|qpmj'xjI|f|G 7j;P 7j|police||L:7j, 7k, 8n
+z|suAfstcpca'tE|vi:qrpsuAfstcpca'tE|7u'H, 7u'fzE|to exist|be|T:11m, 11ma, 11mj
+z|mj'ojI|f|G 5j;P 5j|line||L:5j, 5k, 6n
+z|cfstj'|vi:qpcfstj'|2eu', 2egzE|to lead|conduct, direct, drive a car, to behave|T:cgm, 2ma', 2mj'
+z|cou'trfoojk|a|9II, 9ff|inner, interior|domestic|S:9I, 9f, 10
+z|qustE|vp||to Let be
+z|lp|prep||to, towards|by, for
+h|за'втра|d||tomorrow||До за'втра!|See you tomorrow!
+h|вчера'|d||yesterday||Вчера' шёл снег.|It snowed yesterday.
+z|bpmEzjostcp'|n|G 10a';N1|most of the||U:10a', 10u', 12n
+z|cpstp'l|m|G 7a;N1|east, the East|the Orient|U:7a, 7u, 7pn
+?|iacp'e|m|G 6a;P 6D|factory, plant|winding mechanism, winding up|L:6D, 6pc, 6an
+z|qrpsj'tE|vi:qpqrpsj'tE|3zu', 3'sjzE|to request|ask for|T:6m, 6ma, 6mj
+z|qpmphf'ojf|n|G 9I;P 9I|position|whereabouts, location, posture, attitude|L:9I, 9k, 9In
+z|nu'iDla|f|G 6j;P 6j|music||L:6j, 6, 7n
+z|valt|m|G 2'lta;P 2'ltD|fact, case||L:2'ltD, 2'ltpc, 2'ltan
+z|Flpop'njla|f|G 9j;P 9j|economy|economics|L:9j, 9, 10n
+z|npef'mE|f|G 6j;P 6j|model, pattern||L:6j, 6fk, 6In
+z|sqfxja'mEoDk|a|10aI, 10pf|special|especial|S:8fo, 10a, 10p, 11
+z|jslu'sstcp|n|G 9a;P 9a|art, skill|proficiency, craftsmanship|L:9a, 9, 9an
+z|daif'ta|f|G 6D;P 6D|newspaper, paper|daily paper, daily|L:6D, 6, 7n
+z|dfrna'ojk|m|G 8I;P 8j|germanium||L:8j, 8fc, 8In
+z|racop'|d||is indifferent|alike, in like manner, nor, equally
+h|стать|vp:станови'ться|ста'ну, ста'нешь · стал, ста'ла|to become|to start; to stand|Он стал врачо'м.|He became a doctor.|Takes the instrumental: стать врачо́м.
+z|wptE|w||though, even|you may, might as well
+z|ofnop'dp|d||a little, some|somewhat, slightly
+z|sjef'tE|vi:qpsjef'tE|2hu', 3j'zE|to sit|be perched, be, fit|T:5m, 5ma, 5mj
+z|qmp'AaeE|f|G 7j;P 7j|area, square|space, living space|L:7j, 3Aaef'k, 3AaeI'n
+z|sfk|a|sjI', sjf'|This||L:sjj'
+?|bD'strp|d||fast, quickly|rapidly, with speed
+z|lpn|m|G 2'na;P 2'nEI|lump, ball|clod|L:2'nEI, 2'nEfc, 2'nEIn
+z|yu'cstcp|n|G 7a;P 7a|feeling||L:7a, 2cstc, 7an
+z|spdma'sop|d||according to
+z|rulpcp'estcp|n|G 11a;P 11a|guidance|leadership, leaders, governing body|L:11a, 11, 11an
+z|lpnjtf't|m|G 8a;P 8D|committee||L:8D, 8pc, 8an
+z|jsqp'mEipcaojf|n|G 13I;P 13I|utilization, use|-ing|L:13I, 13k, 13In
+z|tfwoj'yfsljk|a|10aI, 10pf|technical||L:11f
+z|yu'cstcpcatE|vi:qpyu'cstcpcatE|7uH, 7ufzE|to feel|have a sensation, sense|T:10m, 10ma, 10mj
+z|ioayf'ojf|n|G 8I;P 8I|meaning||L:8I, 8k, 8In
+z|qrjojna'tE|vi:4I'tE|8H, 8fzE|to take|to admit, to accept, to receive, to make|T:8m, 8ma, 8mj
+z|ip'oa|f|G 4D;P 4D|zone||L:4D, 2o, 5n
+z|eplunf'ot|m|G 9a;P 9D|document, deed|instrument|L:9D, 9pc, 9an
+?|oaica'tE|vp:3Dca'tE|3pcu', 3pcgzE|to name|call|T:6m, 5ma', 6mj
+z|tfmfvp'o|m|G 8a;P 8D|telephone, phone||L:8D, 8pc, 8an
+z|qrpjipktj'|vp:4swpej'tE|7eu', 7egzE|to happen|occur, take place, be going on, go on|T:6zgm, 6zma', 6zmj'
+z|oaqracmf'ojf|n|G 11I;P 11I|direction|orientation|L:11I, 11k, 11In
+z|jdrp'l|m|G 4la';P 4lj'|player, gambler||L:4lj', 4lp'c, 4la'n
+z|np'rf|n|G 4I;P 2rI'|sea, ocean||L:2rI', 2rf'k, 2rI'n
+z|lcartj'ra|f|G 8D;P 8D|flat, apartment|one-room flat, bed-sitter, billets|L:8D, 8, 9n
+z|sqp'spb|m|G 7a;P 7D|method||L:7D, 7pc, 7an
+z|jtp'd|m|G 5a;P 5j|sum, total|result|L:5j, 5pc, 5an
+?|jotfrof't|m|G 9a;P 9D|internet|world wide web, interwebs|L:9D, 9pc, 9an
+z|rainf'r|m|G 7a;P 7D|dimensions, size|rate, degree, extent, scale, metre|L:7D, 7pc, 7an
+z|qa'ra|f|G 4D;P 4D|couple||L:4D, 2r, 5n
+z|epyE|f|G 2'yfrj;P 2'yfrj|daughter||L:2'yfrj, 3frf'k, 3frI'n
+z|op'nfr|m|G 6a;P 2nfra'|number, size|room, issue, item on the programme, turn|L:2nfra', 2nfrp'c, 2nfra'n
+z|qrpepmha'tE|vi:5'mhjtE|9H, 9fzE|to continue|go on, proceed, keep on, extend, prolong|T:9m, 9ma, 9mj
+z|nDsmE|f|G 2'smj;P 2'smj|thought, idea||L:2'smj, 2'smfk, 2'smIn
+z|cf'rjtE|vi:qpcf'rjtE|4H, 5zE|to believe|trust|T:5m, 5ma, 5mj
+z|oalpof'x|d||finally
+z|ef'tsljk|a|6aI, 6pf|childish|infantile, puerile, childlike|L:7f
+z|bpI'tEsI|vi:qpbpI'tEsI|2H'sE, 2j'zEsI|to be afraid|dread, fear|T:4msI, 4masE, 4mjsE
+z|ejrf'ltpr|m|G 9a;P 4ltpra'|director|manager, head, principal, head master|L:4ltpra', 4ltprp'c, 4ltpra'n
+z|ubj'kstcp|n|G 8a;P 8a|murder|assassination|L:8a, 8, 8an
+z|stp'jtE|vi|4H, 5zE|to cost|be worth, should be|T:5m, 5ma, 5mj
+z|oaya'tEsI|vp:3joa'tEsI|3ou'sE, 3ogzEsI|to begin||T:2'yamsI, 4ma'sE, 4mj'sE
+z|la'rta|f|G 5D;P 5D|map, card||L:5D, 2rt, 6n
+z|qa'nItE|f|G 6j;P 6j|memory|recollection, remembrance, store|L:6j, 6fk, 6In
+z|pdrp'noDk|a|7aI, 7pf|enormous, huge|vast|S:6fo, 7a, 7p, 8
+z|ia'qaeoDk|a|7aI, 7pf|west, western|westerly, occidental|L:8f
+z|jotfrf's|m|G 8a;P 8D|interest||L:8D, 8pc, 8an
+z|luqj'tE|vp:qpluqa'tE|3mH', 2'qjzE|to buy|purchase|T:5m, 5ma, 5mj
+z|iabD'tE|vp:4ca'tE|3u'eu, 3u'efzE|to forget||T:5m, 5ma, 5mj
+z|h|q||then
+z|ef'cpyla|f|G 7j;P 7j|girl|little girl, girlie|L:7j, 6fl, 8n
+z|nuh|m|G 2'ha;P 3EI'|husband, man||L:3EI', 3f'k, 3EI'n
+z|wpej'tE|vi:swpej'tE|2hu', 2'ejzE|to go|walk, move, pass|T:5m, 5ma, 5mj
+z|stf'qfoE|f|G 7j;P 7j|degree, extent|power|L:7j, 3qfof'k, 3qfoI'n
+z|qjsEnp'|n|G 5a';P 2'sEna|letter, writing|script|L:2'sEna, 2'sfn, 2'sEnan
+z|psp'bDk|a|5aI, 5pf|special|particular, peculiar|S:5, 5a, 5p, 6
+z|qpmuya'tE|vi:5j'tE|7H, 7fzE|to receive|get, obtain|T:7m, 7ma, 7mj
+z|njmmjp'o|m|G 8a;P 8D|million||L:8D, 8pc, 8an
+z|ep'mmar|m|G 7a;P 7D|dollar||L:7D, 7pc, 7an
+z|bf'mDk|a|4aI, 4pf|white||S:2m, 2ma', 4p, 5
+z|cD'wpe|m|G 6a;P 6D|exit, way out|emergence, withdrawal, solution|L:6D, 6pc, 6an
+z|qrjf'watE|vp:4iha'tE|5eu, 5efzE|to arrive|come|T:7m, 7ma, 7mj
+z|quolt|m|G 2'olta;P 2'oltD|point, station|paragraph, item, plank|L:2'oltD, 2'oltpc, 2'oltan

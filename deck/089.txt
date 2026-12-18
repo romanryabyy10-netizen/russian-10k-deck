@@ -1,0 +1,100 @@
+z|lra'tfr|m|G 7a;P 7D|crater||L:7D, 7pc, 7an
+z|ucpmEoI'tE|vi:3'mjtE|8H, 8fzE|to discharge|dismiss, fire, firing, was firing|T:8m, 8ma, 8mj
+z|cieDwa'tE|vi:3pwou'tE|7H, 7fzE|to sigh|to take a breath, to long, to yearn|T:7m, 7ma, 7mj
+z|njmmjp'ooDk|a|9aI, 9pf|millionth|worth millions, million strong|S:8fo, 9a, 9p, 10
+z|cof'zof|d||outwardly|in outward appearance
+z|psf'stE|vp:3ea'tE|2I'eu, 2I'efzE|to settle|sink, subside, accumulate|T:4m, 4ma, 4mj
+z|ha'eopstE|f|G 8j;N1|greed, avidity|covetousness, avarice, eagerness|U:8j, 8j, 9H
+z|nj'rp|n|G 4a;N1|chrism||U:4a, 4u, 5n
+z|nra'npr|m|G 7a;N1|marble||U:7a, 7u, 7pn
+z|ba'rnfo|m|G 7a;P 7D|barman||L:7D, 7pc, 7an
+z|qfrfsfla'tEsI|vi:6'yEsI|9HsE, 9fzEsI|to cross|intersect|T:9msI, 9masE, 9mjsE
+z|spcnfstj'nDk|a|10aI, 10pf|compatible|go together|S:10, 10a, 10p, 11
+z|yfyf'ofx|m|G 6xa;P 6xD|Chechen||L:6xD, 6xfc, 6xan
+?|jcao-ya'k|m|G 8I;P 8j|willow-herb|fireweed|L:8j, 8fc, 8In
+z|ep'ltprsljk|a|9aI, 9pf|Doctorate||S:9, 9a, 9p, 10
+z|rasqa'stEsI|vp:5ea'tEsI|5eu'sE, 5egzEsI|to disintegrate|fall to pieces, break down, break up|T:6msI, 6masE, 6mjsE
+z|rusa'mla|f|G 7j;P 7j|mermaid|water-nymph|L:7j, 6pl, 8n
+z|pstD'tE|vp:4ca'tE|5ou, 5ofzE|to get cold|cool|T:5m, 5ma, 5mj
+z|ofsqpsp'boDk|a|10aI, 10pf;C 10ff|incapable, unfit|dull, slow|S:9fo, 10a, 10p, 11
+z|ofcD'dpeoDk|a|9aI, 9pf|disadvantageous|unprofitable, non-lucrative|S:8fo, 9a, 9p, 10
+z|Flstrfnj'in|m|G 11a;P 11D|extremism||L:11D, 11pc, 11an
+?|lpsI'l|m|G 4la';P 4lj'|joint, jamb|cant, cheek, post, shoal, school, flock|L:4lj', 4lp'c, 4la'n
+z|udpstj'tE|vp:3Aa'tE|3Au', 7zE|to entertain|treat, stand a treat|T:7m, 7ma, 7mj
+z|qEI'ostcp|n|G 8a;P 8a|hard drinking||L:8a, 3ostc, 8an
+z|rasqma'yjcatEsI|vi:6tj'tEsI|11HsE, 11fzEsI|to pay off|be quits, get even, reckon, pay|T:11msI, 11masE, 11mjsE
+z|bpmEzfcj'stsljk|a|13aI, 13pf|Bolshevist|Bolshevik|S:13, 13a, 13p, 14
+z|ofpeoplra'toDk|a|12aI, 12pf|repeated|reiterated|S:11fo, 12a, 12p, 13
+z|ulmp'o|m|G 6a;P 6D|inclination|rake, slope, declivity, gradient, bias|L:6D, 6pc, 6an
+?|lrjca'I|f|G 4p'k;P 4D'f|curve||L:4D'f, 4D'w, 4D'n
+z|pbpbAf'ojf|n|G 9I;P 9I|generalization|general conclusion|L:9I, 9k, 9In
+z|qrpqjsa'tE|vp:5'sDcatE|5zu', 5'zfzE|to prescribe|register|T:8m, 8ma, 8mj
+z|cpicfstj'|vp:4pej'tE|5eu', 5egzE|to erect|raise, elevate, lift up, derive, trace|T:4gm, 5ma', 5mj'
+z|snfta'oa|f|G 7D;P 7D|sour cream||L:7D, 7, 8n
+z|sef'rhaooDk|a|9aI, 9pf|restrained|reserved, discreet|S:8, 8a, 8p, 8D
+z|lprrf'ltoDk|a|9aI, 9pf|correct, proper||S:8fo, 9a, 9p, 10
+z|slma'eDcatE|vi:smphj'tE|9H, 9fzE|to put|lay, pile, heap, stack, add, sum up|T:9m, 9ma, 9mj
+z|ea'nba|f|G 5D;P 5D|dam, dike|dyke|L:5D, 2nb, 6n
+z|lpnba'ko|m|G 8a;P 8D|combine||L:8D, 8pc, 8an
+z|oHa'os|m|G 6a;P 6D|nuance, shade||L:6D, 6pc, 6an
+z|jidoa'tE|vp:3poI'tE|3poH', 3p'ojzE|to banish|oust, expel, exile, expatriate, ban|T:6m, 5ma', 6mj
+z|jovralra'soDk|a|11aI, 11pf|infra-red||L:12f
+z|oarp'eopstE|f|G 10j;P 10j|nationality|people, national character|L:10j, 10fk, 10In
+z|ucahj'tfmEoDk|a|11aI, 11pf|respectful||S:9fo, 11a, 11p, 12
+z|tp'olpstE|f|G 8j;P 8j|thinness|fineness, delicacy, slenderness|L:8j, 8fk, 8In
+z|raicprp't|m|G 9a;P 9D|turn, U-turn|deployment, development|L:9D, 9pc, 9an
+z|qfrflmHyf'ojf|n|G 12I;P 12I|switching|switching over|L:12I, 12k, 12In
+z|pbprp'toDk|a|8aI, 8pf|circulating|working|S:7fo, 8a, 8p, 9
+z|ulraj'ola|f|G 8j;P 8j|Ukrainian||L:8j, 7pl, 9n
+z|pslprbj'tfmEoDk|a|13aI, 13pf|insulting|abusive|S:11fo, 13a, 13p, 14
+z|ofbp'sE|w||most likely
+z|zfstoa'exatE|num||sixteen
+z|sfnoa'exatE|num||seventeen
+z|qpofnop'du|d||little|a little at a time, little by little
+z|oacf'lj|d||for ever|for good, for ever and ever
+z|euwp'copstE|f|G 10j;P 10j|spirituality||L:10j, 10fk, 10In
+z|bjbmjptf'larE|m|G 12I;P 12j|librarian||L:12j, 12fk, 12In
+z|mfdjpof'r|m|G 9a;P 9D|legionary||L:9D, 9pc, 9an
+z|spyjoj'tE|vp:5I'tE|5H', 7zE|to write|compose, invent, make up, tell stories|T:7m, 7ma, 7mj
+?|mpn|m|G 2'na;P 2'nD|crow, crowbar|scrap, waste, fragments|L:2'nD, 3p'c, 3a'n
+z|sqj'ola|f|G 6j;P 6j|back||L:6j, 5pl, 7n
+z|njrptcp'rfx|m|G 9xa;P 9xD|peacemaker||L:9xD, 9xfc, 9xan
+?|ofstabj'mEoDk|a|11aI, 11pf;C 11ff|unstable||S:9fo, 11a, 11p, 12
+z|qrpsqa'tE|vp:4D'qatE|5mH', 5j'zE|to sleep|oversleep|T:7m, 6ma', 7mj
+z|au'm|m|G 4a;P 4D|aul||L:4D, 4pc, 4an
+?|lpf-lpdea'|w||now and then
+z|cpiefrha'tEsI|vp:5'rhjcatEsI|7u'sE, 5'rhjzEsI|to abstain|refrain, decline, forbear|T:9msI, 9masE, 9mjsE
+z|njmmjnf'tr|m|G 10a;P 10D|millimetre||L:10D, 10pc, 10an
+z|altua'mEopstE|f|G 12j;P 12j|actuality|urgency, topicality|L:12j, 12fk, 12In
+z|ofcp'mEop|d||involuntarily|automatically, unintentionally
+?|ialp'oop|w||it is right|it is in accordance with the law
+z|xa'rstcpcaojf|n|G 12I;P 12I|reign||L:12I, 12k, 12In
+z|oabrp'spl|m|G 7la;P 7lj|draft, outline|sketch|L:7lj, 7lpc, 7lan
+z|ofqpbfej'nDk|a|10aI, 10pf|invincible|unconquerable|S:10, 10a, 10p, 11
+z|ofef'mEoDk|a|8aI, 8pf|weekly||L:9f
+z|epwp'eoDk|a|7aI, 7pf|profitable|paying, lucrative, remunerative|S:6fo, 7a, 7p, 8
+?|oadrahegooDk|a||recipient||S:9, 7foa, 7fop, 7foD
+z|qpcmf'yE|vp:cmfyE|5lu', 5ygzE|to entail|bring about|T:4gl, 5lma', 5lmj'
+z|truepustrp'kstcp|n|G 15a;P 15a|placing in a job|placement|L:15a, 15, 15an
+?|qp-qrf'hofnu|w||as before|as usual
+z|pvprnmI'tE|vi:3'rnjtE|8H, 8fzE|to mount|put into shape, get up, design|T:8m, 8ma, 8mj
+s|qrjsmu'da|f|G 8j;P 8j|servant|maidservant, maid, domestics|L:8j, 8, 9n
+z|lrasa'|f|G 4D';P 4D'|beauty, charms||L:4D', 4, 6n
+z|pbcjoj'tfmEoDk|a|12aI, 12pf|accusatory||S:10fo, 12a, 12p, 13
+z|oalpqj'tE|vp:3a'qmjcatE|5mH', 4'qjzE|to accumulate|save up, amass, pile up, hoard, build up|T:7m, 7ma, 7mj
+z|cpirpej'tE|vp:5hea'tE|8zE|to revive|regenerate, breathe new life, revitalize|T:8m, 8ma, 8mj
+z|epcfstj'sE|vp:3pej'tEsI||to have occasion|chance, happen, be
+?|fejopdma'sop|w||unanimously
+z|cD'yft|m|G 6a;P 6D|deduction||L:6D, 6pc, 6an
+?|lpf-ltp'|w||somebody|some people
+z|spqrjlpsopcf'ojf|n|G 15I;P 15I|contiguity|contact|L:15I, 15k, 15In
+z|sptrIsf'ojf|n|G 10I;P 10I|shaking|concussion|L:10I, 10k, 10In
+z|fiea'|f|G 3j';N1|ride, riding|drive|U:3j', 3f', 3p'k
+z|jsluzf'ojf|n|G 9I;P 9I|temptation|seduction|L:9I, 9k, 9In
+z|oabra'tEsI|vp:3jra'tEsI|3fru'sE, 3frgzEsI|to accumulate|come up, collect, learn, acquire|T:6msI, 5ma'sE, 6mjsE//5mj'sE
+z|qrjcmfla'tfmEopstE|f|G 17j;P 17j|attractiveness||L:17j, 17fk, 17In
+s|iaqya'stj|pl|N2;G 5stf'k|spare parts|spares|L:9, 5stf'k, 5stI'n
+z|qpwp'ela|f|G 7j;P 7j|gait, walk|step|L:7j, 6pl, 8n
+z|erphE|f|G 3'hj;P 3'hj|tremble, shiver|quiver, tremor, quaver|L:3'hj, 3'hfk, 3'han
+z|ofqrjI'tfmE|m|G 10I;P 10j|the enemy, enemy||L:10j, 10fk, 10In
+z|tD'lca|f|G 5D;P 5D|pumpkin, gourd||L:5D, 2lc, 6n

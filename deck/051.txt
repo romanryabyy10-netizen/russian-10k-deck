@@ -1,0 +1,100 @@
+z|qpeyjof'ojf|n|G 10I;P 10I|submission|subjecting, subordination, subjection|L:10I, 10k, 10In
+z|infI'|f|G 3j';P 3'j|snake, serpent||L:3'j, 3k, 3'In
+z|euF't|m|G 5a;P 5D|duet||L:5D, 5pc, 5an
+z|brjta'ofx|m|G 7xa;P 7xD|Briton|Britisher|L:7xD, 7xfc, 7xan
+z|qrpepmhj'tfmEoDk|a|14aI, 14pf|long, prolonged||S:12fo, 14a, 14p, 15
+?|np'rea|f|G 5D;P 5D|muzzle, snout|face, mug|L:5D, 2re, 6n
+z|tftra'eE|f|G 7j;P 7j|notebook|writing-book, exercise-book, copy-book|L:7j, 7fk, 7In
+z|pn|m|G p'na;P p'nD|ohm||L:p'nD, p'npc, p'nan
+z|qrfeptcraAf'ojf|n|G 14I;P 14I|prevention|averting, staving, off|L:14I, 14k, 14In
+z|qf'oa|f|G 4D;P 4D|foam, spume|scum, froth, head, suds, lather|L:4D, 2o, 5n
+z|lprij'oa|f|G 7D;P 7D|basket||L:7D, 7, 8n
+z|qmptE|f|G 3'tj;P 3'tj|flesh||L:3'tj, 3'tfk, 3'tIn
+z|jojxja'tpr|m|G 10a;P 10D|initiator|sponsor|L:10D, 10pc, 10an
+z|huroamj'stjla|f|G 12j;P 12j|journalism|periodical press, periodicals|L:12j, 12, 13n
+z|ofktra'mEoDk|a|10aI, 10pf|neutral||S:8fo, 10a, 10p, 11
+z|lptgm|m|G 3ma';P 3mD'|caldron, boiler|pocket|L:3mD', 3mp'c, 3ma'n
+z|nf'eoDk|a|5aI, 5pf|copper, cupric|cupreous|S:4fo, 5a, 5p, 6
+z|lpmp'ola|f|G 7j;P 7j|column, geyser|water fountain, petrol pump, loudspeaker|L:7j, 6pl, 8n
+z|arwfpmpdj'yfsljk|a|14aI, 14pf|archaeological||L:15f
+z|cpioadrahef'ojf|n|G 14I;P 14I|reward|recompense, remuneration, fee|L:14I, 14k, 14In
+z|rasstrf'm|m|G 9a;P 9D|shooting|execution, shooting down, fusillade|L:9D, 9pc, 9an
+z|qpemfha'tE|vi|6u', 6j'zE|to be subject|be liable|T:8m, 8ma, 8mj
+z|oaefca'tE|vi:4'tE|7H, 7fzE|to put on||T:7m, 7ma, 7mj
+z|qpsmfcpf'ooDk|a|11aI, 11pf|post-war||S:10fo, 11a, 11p, 12
+?|cp-qf'rcDw|w||first|first of all, in the first place
+?|ptlrpcf'oop|w||frankly|candidly, openly
+z|qfwp'ta|f|G 6D;P 6D|infantry|the foot|L:6D, 6, 7n
+z|iaefrha'ojf|n|G 10I;P 10I|detention|arrest|L:10I, 10k, 10In
+z|bfssnD'smfooDk|a|12aI, 12pf|senseless|nonsensical, insensate, meaningless|S:11, 12a, 12p, 13
+z|bfiu'njf|n|G 7I;P 7I|folly, madness|insanity|L:7I, 7k, 7In
+z|djda'ot|m|G 7a;P 7D|giant||L:7D, 7pc, 7an
+?|cD'rcatE|vp:rcatE|5u, 5fzE|to tear out|pull out, vomit, puke, throw up|T:6m, 6ma, 6mj
+z|cma'hoDk|a|6aI, 6pf|humid, moist|damp, wet|S:5fo, 3hoa', 6p, 3ho
+z|crfia'tEsI|vi:10|3'hHsE, 3'hfzEsI|to cut|be telescoped, be engraved|T:3'iamsI, 3'iamasE, 3'iamjsE
+z|Fmj'toDk|a|6aI, 6pf|elite, luxury||S:5fo, 6a, 6p, 7
+z|uojytpha'tE|vi:6'hjtE|9H, 9fzE|to destroy|do away, annihilate, obliterate, crush|T:9m, 9ma, 9mj
+z|nadjstra'mE|f|G 10j;P 10j|main, highway|arterial road|L:10j, 10fk, 10In
+z|dpcprI'Ajk|a|8aI, 8ff|speaking||L:9f
+z|tf'sop|d||tightly|narrowly, closely
+z|nF'rjI|f|G 5j;P 5j|city hall||L:5j, 5k, 6n
+z|qrj'dprpe|m|G 9a;P 9D|suburb||L:9D, 9pc, 9an
+z|ptya'Iojf|n|G 8I;P 8I|despair||L:8I, 8k, 8In
+z|jefpmpdj'yfsljk|a|13aI, 13pf|ideological||S:13, 13a, 13p, 14
+z|jicjoj'tEsI|vp:5I'tEsI|5H'sE, 7zEsI|to apologise||T:7msI, 7masE, 7mjsE
+z|qu'zljosljk|a|9aI, 9pf|pushkin||S:9, 9a, 9p, 10
+z|spcfrzf'ostcp|n|G 12a;P 12a|perfection||L:12a, 12, 12an
+z|qfrya'tla|f|G 8j;P 8j|glove||L:8j, 7pl, 9n
+z|usta'mpstE|f|G 9j;P 9j|tiredness|weariness, fatigue|L:9j, 9fk, 9In
+z|racopcf'sjf|n|G 10I;P 10I|equilibrium|balance, equipoise|L:10I, 10k, 10In
+z|hfstp'lpstE|f|G 10j;P 10j|cruelty|brutality, severity, savageness|L:10j, 10fk, 10In
+?|scamj'tE|vp:3'mjcatE|4H', 3'mjzE|to get out|pile, heap, bring down, take down, fell|T:6m, 6ma, 6mj
+z|ucmfyf'ojf|n|G 9I;P 9I|flame|enthusiasm, animation, passion, love|L:9I, 9k, 9In
+z|hara'|f|G 3D';N1|heat||U:3D', 3f', 3p'k
+z|qp'ia|f|G 4D;P 4D|pose, attitude|posture|L:4D, 2i, 5n
+z|qfrfecjhf'ojf|n|G 12I;P 12I|movement, travel||L:12I, 12k, 12In
+z|oDtE|vi|op'H, op'fzE|to ache|whine, whimper, complain moan|T:2m, 2'ma, 2'mj
+?|lrfqpstop'k|a|8a'I, 10f|serf||L:8D'f
+z|ejf'ta|f|G 5D;P 5D|diet||L:5D, 5, 6n
+z|alu'ma|f|G 5D;P 5D|shark, dog-fish||L:5D, 5, 6n
+z|tu'vmI|f|G 5j;P 5j|shoe||L:5j, 4fmE, 6n
+z|rjtua'm|m|G 7a;P 7D|ritual||L:7D, 7pc, 7an
+z|laqu'sta|f|G 7D;P 7D|cabbage||L:7D, 7, 8n
+z|pbna'oDcatE|vi:4ou'tE|9H, 9fzE|to deceive|cheat, trick, swindle|T:9m, 9ma, 9mj
+z|swp'hjk|a|5aI, 5ff|similar, like||S:3h, 5a, 5f, 6
+z|ulrfqj'tE|vp:5mI'tE|5mH', 7zE|to strengthen|consolidate, fortify, fix|T:7m, 7ma, 7mj
+z|squstj'tEsI|vp:4la'tEsI|3Au'sE, 3'stjzEsI|to go down||T:7msI, 7masE, 7mjsE
+z|scfstj'|vp:2pej'tE|3eu', 3egzE|to take|reduce, reduce to zero, remove, trace|T:2gm, 3ma', 3mj'
+z|j'ca|f|G 3D;P 3D|willow||L:3D, jc, 4n
+z|rp'coDk|a|5aI, 5pf;C 2cof'f|flat, even|straight, regular, equal, equable|S:4fo, 2coa', 5p, 6
+z|I'rpstE|f|G 6j;P 6j|fury, rage||L:6j, 6fk, 6In
+z|speru'hfstcp|n|G 11a;P 11a|concord|commonwealth|L:11a, 11, 11an
+z|vamEzj'cDk|a|8aI, 8pf;C 8ff|false, spurious|forged, artificial, imitation, insincere|S:8, 8a, 8p, 9
+z|npmea'csljk|a|9aI, 9pf|Moldavian||S:9, 9a, 9p, 10
+z|jovmI'xjI|f|G 8j;P 8j|inflation||L:8j, 8k, 9n
+z|cnf'zjcatEsI|vi:3za'tEsI|8HsE, 8fzEsI|to interfere|intervene, meddle, step in|T:8msI, 8masE, 8mjsE
+z|trpvf'k|m|G 6I;P 6j|trophy|captured material, spoils of war|L:6j, 6fc, 6In
+z|staopcmf'ojf|n|G 11I;P 11I|formation||L:11I, 11k, 11In
+z|ialmHygooDk|a|9aI, 9pf|convicted||S:8, 6foa', 6fop', 6foD'
+?|vj'da|f|G 4j;P 4j|fig, fig-tree||L:4j, 2d, 5n
+?|qa'qla|f|G 5j;P 5j|father, folder|hard cover|L:5j, 4pl, 6n
+?|pra'tE|vi:iapra'tE|2u', 2gzE|to yell|bawl, shout|T:4m, 4ma, 4mj
+z|nusumEna'osljk|a|12aI, 12pf|Mohammedan|Moslem|L:13f
+z|oajmu'yzjk|a|8aI, 8ff|best||L:9f
+z|plra'sla|f|G 7j;P 7j|colouring|painting, dyeing, coloration, colour|L:7j, 6pl, 8n
+z|qrjcpej'tEsI|vi:4fstj'sE|5hu'sE, 5'ejzEsI|to happen|chance|T:8msI, 8masE, 8mjsE
+z|jiea'tfmE|m|G 8I;P 8j|publisher||L:8j, 8fk, 8In
+z|qrfcraAf'ojf|n|G 11I;P 11I|transformation|conversion, transmutation, metamorphosis|L:11I, 11k, 11In
+z|scftj'tE|vi:qpscftj'tE|3yu', 3'tjzE|to shines|give some light|T:6m, 6ma, 6mj
+z|lpnqa'ltoDk|a|9aI, 9pf|compact, solid||S:8fo, 9a, 9p, 10
+z|sqasa'tfmEoDk|a|11aI, 11pf|rescue|life-saving|S:9fo, 11a, 11p, 12
+z|bfssnf'rtoDk|a|10aI, 10pf|immortal|undying, unfading|S:9fo, 10a, 10p, 11
+z|ef'cla|f|G 5j;P 5j|girl, tart|strumpet|L:5j, 4pl, 6n
+z|iabmuhef'ojf|n|G 11I;P 11I|error, delusion||L:11I, 11k, 11In
+z|pqp'roDk|a|6aI, 6pf|supporting|bearing|S:5fo, 6a, 6p, 7
+z|ofqrfnf'oop|d||without fail|certainly
+z|ojyEI'|f|G 4f'k;P 4j'|draw, drawn game|tie|L:4j', 4j'w, 4j'n
+z|qrpjicp'mEoDk|a|11aI, 11pf|arbitrary||S:9fo, 11a, 11p, 12
+z|lpna'oepcatE|vi:slpna'oepcatE|7uH, 7ufzE|to give orders|command, be in command, order about|T:10m, 10ma, 10mj
+z|mjbfra'm|m|G 8a;P 8D|liberal||L:8D, 8pc, 8an
+z|bmfsl|m|G 3'sla;N1|lustre|brilliance, brilliancy, magnificence|U:3'sla, 3'slu, 3'slpn

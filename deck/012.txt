@@ -1,0 +1,100 @@
+z|cpicraAa'tEsI|vi:6tj'tEsI|9HsE, 9fzEsI|to return|go back, revert, recur, be restored|T:9msI, 9masE, 9mjsE
+z|aenjojstra'xjI|f|G 13j;P 13j|administration|management, the management|L:13j, 13k, 14n
+z|lruqof'kzjk|a|9aI, 9ff|largest, biggest||L:10f
+z|sma'ca|f|G 5D;P 5D|glory, fame|name, reputation|L:5D, 3c, 6n
+z|bu'euAjk|a|6aI, 6ff|future, to be|to come, next|L:7f
+z|lpovmj'lt|m|G 9a;P 9D|conflict|dispute|L:9D, 9pc, 9an
+z|rpej'tEsI|vp:2hea'tEsI|2hu'sE, 5zEsI|to be born|come into being, arise, thrive|T:5msI, 4ma'sE, 4mj'sE
+z|vprnjrpca'ojf|n|G 12I;P 12I|forming, unit|formation|L:12I, 12k, 12In
+z|jinfoj'tEsI|vp:5I'tEsI|5H'sE, 4'ojzEsI|to change||T:7msI, 7masE, 7mjsE
+z|sptru'eojyfstcp|n|G 14a;P 14a|cooperation||L:14a, 14, 14an
+z|spbra'tE|vp:3jra'tE|3fru', 3frgzE|to gather|collect, convoke, assemble, equip|T:6m, 5ma', 6mj
+z|rp'ejoa|f|G 6D;P 6D|native land|home, homeland, fatherland, birthplace|L:6D, 6, 7n
+z|ptcf'tstcfoopstE|f|G 15j;P 15j|responsibility|amenability|L:15j, 15fk, 15In
+?|iasta'cjtE|vp:5cmI'tE|7mH, 8zE|to force|cram, fill, block up, obstruct|T:8m, 8ma, 8mj
+z|brp'sjtE|vp:3sa'tE|4zu, 6zE|to throw|to send urgently, to give up, to quit|T:6m, 6ma, 6mj
+z|rfza'tE|vi:3j'tE|5H, 5fzE|to decide|determine, resolve, be determined, solve|T:5m, 5ma, 5mj
+z|sao|m|G 2'oa;N1|dignity, order|cloth|U:2'oa, 2'ou, 2'opn
+z|qrpxf'ot|m|G 8a;P 8D|percentage, rate|interest|L:8D, 8pc, 8an
+!|qpeefrhjca'tE|vi:7a'tE|5'rhjcaH, 5'rhjcafzE|to support|back, second, maintain, keep up, bear|T:5'rhjcam, 5'rhjcama, 5'rhjcamj||Zaliznyak: подде́рживать
+z|ptnfya'tE|vi:4'tjtE|7H, 7fzE|to celebrate|mark, note, mark off, mention, register|T:7m, 7ma, 7mj
+z|ubj'tDk|a|5aI, 5pf|depressed|crushed, dead man, the killed|S:5, 5a, 5p, 6
+z|ef'sItE|num||ten, 10
+z|ra'icf|q||perhaps, unless|indeed, really
+z|qpeqjsa'tE|vp:5'sDcatE|5zu', 5'zfzE|to sign|add, subscribe|T:8m, 8ma, 8mj
+z|jsqpmof'ojf|n|G 10I;P 10I|fulfilment|execution, discharge, performance|L:10I, 10k, 10In
+z|rastf'ojf|n|G 8I;P 8I|plant||L:8I, 8k, 8In
+z|ea'ta|f|G 4D;P 4D|date||L:4D, 2t, 5n
+z|stra'zoDk|a|7aI, 7pf|terrible|frightful, fearful, dreadful|S:6fo, 4zoa', 7p, 4zoD'
+z|lra'kojk|a|6II, 6ff|extreme|the last|S:6I, 6f, 7
+z|qjta'ojf|n|G 7I;P 7I|nourishment|nutrition, food, supply, diet, power|L:7I, 7k, 7In
+z|cstrf'tjtEsI|vp:5ya'tEsI|6yusE, 8zEsI|to meet|encounter, see, be found, be met with|T:8msI, 8masE, 8mjsE
+z|tcp'ryfstcp|n|G 10a;N1|creative work|work, works|U:10a, 10u, 11n
+z|sueEI'|m|G 4j';P 2'eEj|judge, referee|umpire|L:2'eEj, 3f'k, 2'eEIn
+z|cj'ejnp|d||apparently|evidently
+z|sqjoa'|f|G 4D';P 3'oD|back||L:3'oD, 4, 3'oan
+z|Iqp'osljk|a|7aI, 7pf|Japanese||L:8f
+?|rfa'lxjI|f|G 7j;P 7j|reaction||L:7j, 7k, 8n
+z|ptrI'e|m|G 6a;P 6D|Squad, troop|team, detachment|L:6D, 6pc, 6an
+z|pla'iDcatEsI|vi:3ia'tEsI|8HsE, 8fzEsI|to turn out|be found, prove to be, appear|T:8msI, 8masE, 8mjsE
+z|spcnf'stoDk|a|9aI, 9pf|joint, combined||S:8fo, 9a, 9p, 10
+z|peoa'heD|d||one day
+?|smfe|m|G 3'ea;P 4D'|track, footprint|footstep, trace, sign, vestige, sole|L:4D', 4p'c, 4a'n
+z|bpda'tDk|a|6aI, 6pf;C 5yf|rich, wealthy|rich man, the rich|S:6, 6a, 6p, 7
+z|qplj'outE|vp:4ea'tE|7, 6fzE|to leave|abandon, desert, forsake|T:7m, 7ma, 7mj
+z|pqa'soDk|a|6aI, 6pf|dangerous|perilous|S:5fo, 6a, 6p, 7
+z|udrp'ia|f|G 6D;P 6D|threat, menace||L:6D, 6, 7n
+z|epba'cjtE|vp:4cmI'tE|6mH, 7zE|to add||T:7m, 7ma, 7mj
+z|bfha'tE|vi:qpbfha'tE|2du', 3j'zE|to run||T:5m, 5ma, 5mj
+z|sta'tus|m|G 7a;P 7D|status||L:7D, 7pc, 7an
+z|qrpnD'zmfooDk|a|11aI, 11pf|industrial||S:10fo, 11a, 11p, 12
+?|rfnp'ot|m|G 7a;P 7D|repair|maintenance, remount service|L:7D, 7pc, 7an
+z|cirDc|m|G 4'ca;P 4'cD|explosion|outburst, burst|L:4'cD, 4'cpc, 4'can
+z|bjmf't|m|G 6a;P 6D|ticket, card||L:6D, 6pc, 6an
+z|qpF't|m|G 5a;P 5D|poet||L:5D, 5pc, 5an
+z|ptqra'cjtEsI|vp:5cmI'tEsI|7mHsE, 8zEsI|to start|leave, depart, go, make, betake oneself|T:8msI, 8masE, 8mjsE
+z|qtj'xa|f|G 5D;P 5D|bird||L:5D, 3x, 6n
+z|pbmastop'k|a|7a'I, 9f|provincial|regional|L:7D'f
+z|iacj'sjnpstE|f|G 11j;P 11j|addiction||L:11j, 11fk, 11In
+z|pbfAa'tE|vi:qppbfAa'tE|6H, 6fzE|to promise||T:6m, 6ma, 6mj
+z|strp'jtE|vi:qpstrp'jtE|5H, 6zE|to build|construct|T:6m, 6ma, 6mj
+z|sqplp'koDk|a|8aI, 8pf|quiet, calm|tranquil, placid, serene, easy-tempered|S:6fo, 8a, 8p, 9
+z|qpmf'ioDk|a|7aI, 7pf|useful, helpful|health-giving, good, wholesome|S:6fo, 7a, 7p, 8
+z|hfmf'ioDk|a|7aI, 7pf|iron, ferreous|ferrous|S:6fo, 7a, 7p, 8
+z|aenjojstratj'coDk|a|15aI, 15pf|administrative|managerial|S:14fo, 15a, 15p, 16
+?|wu'hf|a||worse|it is worse
+z|ecp'f|num||two
+z|cfsEna'|d||extremely / very|highly, greatly
+z|squstI'|prep||after, later
+z|clmHya'I|prep||including|included
+z|aecpla't|m|G 8a;P 8D|advocate|barrister, solicitor, lawyer|L:8D, 8pc, 8an
+z|ofjicf'stoDk|a|10aI, 10pf|unknown||S:9fo, 10a, 10p, 11
+z|qpbfej'tfmE|m|G 10I;P 10j|winner, victor||L:10j, 10fk, 10In
+z|vutbpmj'st|m|G 10a;P 10D|football-player|footballer|L:10D, 10pc, 10an
+z|rfvp'rna|f|G 7D;P 7D|reform||L:7D, 7, 8n
+?|qpsp'm|m|G 3ma';P 3mD'|ambassador|salting|L:3mD', 3mp'c, 3ma'n
+z|qrptj'cojl|m|G 10a;P 10j|enemy, opponent|antagonist, adversary|L:10j, 10pc, 10an
+z|yfk|pron|yEI, yEg|whose||L:yEj
+z|qpoI'tjf|n|G 7I;P 7I|idea, notion|conception, concept|L:7I, 7k, 7In
+z|pboaru'hjtE|vp:9catE|8u, 9zE|to discover|find out, find, detect, reveal, spot|T:9m, 9ma, 9mj
+z|iam|m|G 2'ma;P 2'mD|hall|audience chamber, reception-room|L:2'mD, 2'mpc, 2'man
+z|oaioayf'ojf|n|G 10I;P 10I|fixing, setting|appointment, assignment, prescription|L:10I, 10k, 10In
+z|ptmj'yjf|n|G 7I;P 7I|difference|distinction, merit|L:7I, 7k, 7In
+z|loIiE|m|G 3'iI;P 5I'|Nobleman, Prince||L:5I', 4f'k, 5I'n
+z|cfrpI'top|w||very likely
+z|rassla'i|m|G 8a;P 8D|story||L:8D, 8pc, 8an
+z|hfma'tE|vi:qphfma'tE|5H, 5fzE|to wish|desire, covet|T:5m, 5ma, 5mj
+z|np'AopstE|f|G 8j;P 8j|power, capacity|horse-power, output|L:8j, 8fk, 8In
+z|larEf'ra|f|G 7D;P 7D|career||L:7D, 7, 8n
+z|emj'ooDk|a|6aI, 6pf;C 3oof'f|long, lengthy||S:5fo, 3ooa', 3oop', 3ooD'
+z|vj'rna|f|G 5D;P 5D|firm||L:5D, 2rn, 6n
+z|euwp'coDk|a|7aI, 7pf|spiritual|ecclesiastical|S:6fo, 7a, 7p, 8
+z|jtamEI'osljk|a|10aI, 10pf|Italian||L:11f
+z|qpha'r|m|G 6a;P 6D|fire|conflagration|L:6D, 6pc, 6an
+z|ialmHyf'ojf|n|G 10I;P 10I|conclusion|inference, findings, end, confinement|L:10I, 10k, 10In
+z|rairfzf'ojf|n|G 10I;P 10I|permission|permit, authorization, licence, solution|L:10I, 10k, 10In
+z|fea'|f|G 2D';N1|food, meal||U:2D', 2f', 2p'k
+z|cpioj'loutE|vp:5la'tE|9, 8fzE|to arise|spring up, crop up, appear|T:7, 7ma, 7mj
+z|epheE|m|G 4I';P 4j'|rain||L:4j', 4f'k, 4I'n
+z|vp'tp|n|N3|photo||N4
+z|cslp'rf|d||soon|shortly after, before long

@@ -1,0 +1,100 @@
+z|ofuhf'mj|q||really, actually
+z|jta'l|c||thus, so
+z|pbp|prep||about
+z|pw|x||oh
+z|qrptf'st|m|G 8a;P 8D|protest|remonstrance|L:8D, 8pc, 8an
+z|ubra'tE|vp:2jra'tE|2fru', 2frgzE|to clean|tidy, clean up|T:5m, 4ma', 5mj
+z|jief'mjf|n|G 7I;P 7I|product||L:7I, 7k, 7In
+z|scf'tmDk|a|6aI, 6pf|light, bright||S:5fm, 3tma', 3tmp', 3tmD'
+z|prdaojia'tpr|m|G 12a;P 12D|organizer||L:12D, 12pc, 12an
+z|jsqa'osljk|a|8aI, 8pf|Spanish||L:9f
+z|sppruhf'ojf|n|G 10I;P 10I|building|erection, structure, construction|L:10I, 10k, 10In
+z|seatE|vp:3ca'tE|3n, 3zE|to rent out|let out, take an exam, pass an exam|T:3m, 3ma', 3'mj
+z|uojytp'hjtE|vp:6ha'tE|8u, 9zE|to annihilate|destroy, obliterate|T:9m, 9ma, 9mj
+z|ofpbD'yoDk|a|8aI, 8pf|unusual|uncommon|S:7fo, 8a, 8p, 9
+z|ptsu'tstcpcatE|vi|9uH, 9ufzE|to be absent|default|T:12m, 12ma, 12mj
+z|epdpcprj'tEsI|vp:5a'rjcatEsI|7H'sE, 9zEsI|to negotiate|agree, arrange matters|T:9msI, 9masE, 9mjsE
+?|rpl|m|G 2'la;P 2'lj|fate, rock||L:2'lj, 2'lpc, 2'lan
+z|smfia'|f|G 4D';P 2giD|tear||L:2giD, 2gi, 6n
+z|oarlp'tjl|m|G 9a;P 9j|narcotic, drug|dope|L:9j, 9pc, 9an
+z|spcnf'stop|d||in common|jointly, in conference
+z|of'ljk|a|4aI, 4pf|some, a certain||L:5f
+z|iawcatj'tE|vp:5'tDcatE|5yu', 5'tjzE|to capture|seize, to bring along, take along|T:8m, 8ma, 8mj
+z|qrj'ioaooDk|a|9aI, 9pf|acknowledged|recognized, avowed|S:8, 8D, 8p, 8D
+z|oa'eqjsE|f|G 7j;P 7j|inscription|address, legend|L:7j, 7fk, 7In
+z|pbratj'tE|vp:4Aa'tE|4Au', 7zE|to turn|direct, pay|T:7m, 7ma, 7mj
+z|epcp'mEoDk|a|8aI, 8pf|satisfied|content, pleased|S:6fo, 8a, 8p, 9
+z|qfrfhjca'tE|vi:6'tE|9H, 9fzE|to be upset|worry, suffer, experience, go through|T:9m, 9ma, 9mj
+z|xfrfnp'ojI|f|G 9j;P 9j|ceremony||L:9j, 9k, 10n
+z|staoea'rt|m|G 9a;P 9D|standard, cliche|stereotype, stock tricks|L:9D, 9pc, 9an
+z|lu'ya|f|G 4j;P 4j|a lot, heap||L:4j, 2y, 5n
+z|eca'exatE|num||twenty
+z|cfief'|d||everywhere
+z|oD'of|d||now, at present
+z|ptmj'yop|d||excellently
+z|nf'ofehfr|m|G 9a;P 9D|manager||L:9D, 9pc, 9an
+z|mf'larstcp|n|G 9a;P 9a|medicine, drug||L:9a, 9, 9an
+z|lpmp'ojI|f|G 7j;P 7j|colony|settlement|L:7j, 7k, 8n
+z|atnpsvf'ra|f|G 9D;P 9D|atmosphere||L:9D, 9, 10n
+z|psp'bfooDk|a|8aI, 8pf|special|particular, peculiar|S:7fo, 8a, 8p, 9
+?|ou-ou'|w||well-well|there-there
+z|jssmf'epcatfmEsljk|a|16aI, 16pf|research||S:16, 16a, 16p, 17
+z|tura'|f|G 3D';P 3D'|rook, castle||L:3D', 3, 5n
+z|qpearj'tE|vp:earj'tE|5H', 4'rjzE|to give|make a present, grant, present, favour|T:7m, 7ma, 7mj
+z|ptqustj'tE|vp:5la'tE|4Au', 4'stjzE|to let go|let off, set free, release, give leave|T:8m, 8ma, 8mj
+z|jnqf'rjI|f|G 7j;P 7j|empire||L:7j, 7k, 8n
+z|squ'tojl|m|G 8a;P 8j|companion|fellow-traveler, Guide, concomitant|L:8j, 8pc, 8an
+z|ulrfqmf'ojf|n|G 10I;P 10I|strengthening|consolidation, fortifying, fortification|L:10I, 10k, 10In
+z|icuya'tE|vi:qrpicuya'tE|4u', 4j'zE|to sound|ring, resound, be heard
+z|stratf'djI|f|G 9j;P 9j|strategy|strategics|L:9j, 9k, 10n
+z|ustra'jcatE|vi:4p'jtE|9H, 9fzE|to arrange|organize, establish, make, settle|T:9m, 9ma, 9mj
+z|j'ibraooDk|a|8aI, 8pf|select|the elite|S:7, 8a, 8p, 9
+z|stra'oop|d||it is strange|in a strange way, strangely
+z|iacpfca'tE|vp:4gcDcatE|4H'H, 4H'fzE|to conquer|win, earn|T:8m, 8ma, 8mj
+z|qrfqpeaca'tfmE|m|G 13I;P 13j|teacher|lecturer, instructor|L:13j, 13fk, 13In
+?|suAfstcu'HAjk|a|11aI, 11ff|existing||L:12f
+z|rassnptrf'ojf|n|G 12I;P 12I|examination|consideration, scrutiny, discussion|L:12I, 12k, 12In
+z|zf'I|f|G 3j;P 3j|neck||L:3j, 2k, 4n
+z|qrptplp'm|m|G 9a;P 9D|report|record of proceedings|L:9D, 9pc, 9an
+z|jsqpmoj'tfmE|m|G 11I;P 11j|executor|performer|L:11j, 11fk, 11In
+z|qraltj'yfsljk|a|11aI, 11pf|practical||L:12f
+z|strfmI'tE|vi:cD'strfmjtE|7H, 7fzE|to shoot|fire, fire a shot, cadge|T:7m, 7ma, 7mj
+z|njojna'mEoDk|a|10aI, 10pf|minimum||S:8fo, 10a, 10p, 11
+z|p'sfoE|f|G 5j;P 5j|autumn, fall||L:5j, 5fk, 5In
+z|qptrf'bpcatE|vp:trf'bpcatE|7uH, 7ufzE|to demand|need, require, call, expect, summons|T:10m, 10ma, 10mj
+z|truba'|f|G 4D';P 3'bD|pipe, chimney|funnel, smoke-stack, trumpet, horn, tube|L:3'bD, 4, 3'ban
+z|iaqrftj'tE|vp:5Aa'tE|5Au', 8zE|to forbid|prohibit, ban|T:8m, 8ma, 8mj
+?|rfks|m|G 2'ksa;P 2'ksD|trip, run|voyage, passage, flight|L:2'ksD, 2'kspc, 2'ksan
+z|ucahf'ojf|n|G 8I;P 8I|respect, esteem||L:8I, 8k, 8In
+z|qrfjnu'Afstcp|n|G 12a;P 12a|advantage||L:12a, 12, 12an
+z|oabra'tE|vp:3jra'tE|3fru', 3frgzE|to dial|gain, accumulate, put on|T:6m, 5ma', 6mj
+z|emj'tfmEoDk|a|9aI, 9pf|long, protracted|prolonged, lingering|S:7fo, 9a, 9p, 10
+?|a'vrjla|f|G А'vrjlj;P А'vrjlj|Africa||L:А'vrjlj, А'vrjl, А'vrjlan
+z|udp'eop|pr||wanted, needed|any
+z|crfnfoop'k|a|7a'I, 9f|temporal||L:7D'f
+z|bmjo|m|G 4a';P 4D'|pancake||L:4D', 4p'c, 4a'n
+z|tp'qmjcp|n|G 7a;P 7a|fuel||L:7a, 7, 7an
+z|qpieracmI'tE|vi:6'cjtE|10H, 10fzE|to congratulate||T:10m, 10ma, 10mj
+z|spcfAa'ojf|n|G 9I;P 9I|conference|meeting, deliberation, consultation|L:9I, 9k, 9In
+z|ialmHya'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to consist|be, be contained, end, conclude|T:8msI, 8masE, 8mjsE
+z|stra'zop|d||it is terrible|scary, terribly, awfully, frightfully
+z|phjea'ojf|n|G 8I;P 8I|expectation|waiting|L:8I, 8k, 8In
+z|lrf'qljk|a|6aI, 6pf|strong, firm||S:5pl, 3qla', 6p, 7
+z|nfstprphef'ojf|n|G 13I;P 13I|deposit||L:13I, 13k, 13In
+z|cD'ipc|m|G 6a;P 6D|challenge, call|summons, subpoena, defiance|L:6D, 6pc, 6an
+z|Flia'nfo|m|G 8a;P 8D|examination|exam, test|L:8D, 8pc, 8an
+z|epbra'tEsI|vp:3jra'tEsI|3fru'sE, 3frgzEsI|to reach||T:6msI, 5ma'sE, 6mjsE
+z|iacfrzf'ojf|n|G 10I;P 10I|completion, end||L:10I, 10k, 10In
+z|pbrabp'tla|f|G 9j;P 9j|treatment|processing, working, cultivation|L:9j, 8pl, 10n
+z|prjdjoa'mEoDk|a|11aI, 11pf|original||S:9fo, 11a, 11p, 12
+z|arf'oea|f|G 6D;P 6D|rent, lease||L:6D, 6, 7n
+z|snfI'tEsI|vi:iasnfI'tEsI|3H'sE, 3gzEsI|to laugh|to laugh at, to mock, to deride|T:5msI, 5masE, 5mjsE
+z|sjbj'rsljk|a|8aI, 8pf|Siberian||L:9f
+z|oaya'mEoDk|a|8aI, 8pf|elementary|initial, first|S:6fo, 8a, 8p, 9
+z|qplaia'ojf|n|G 9I;P 9I|testimony|evidence, statement, deposition|L:9I, 9k, 9In
+z|ccfstj'|vp:2pej'tE|3eu', 3egzE|to bring in|introduce|T:2gm, 3ma', 3mj'
+z|umuyzf'ojf|n|G 9I;P 9I|improvement|amelioration|L:9I, 9k, 9In
+z|qrjcD'loutE|vp:5la'tE|9, 8fzE|to get used to||T:7, 7ma, 7mj
+z|tfrrjtprja'mEoDk|a|14aI, 14pf|territorial||S:12fo, 14a, 14p, 15
+z|traca'|f|G 4D';P 3'cD|grass, weed|herb|L:3'cD, 4, 3'can
+z|qrpyjta'tE|vp:yjta'tE|8H, 8fzE|to read|spend reading|T:8m, 8ma, 8mj

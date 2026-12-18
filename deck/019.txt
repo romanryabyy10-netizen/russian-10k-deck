@@ -1,0 +1,100 @@
+?|raidpca'rjcatE|vi:6prj'tE|12H, 12fzE|to speak|talk, converse, be on speaking terms|T:12m, 12ma, 12mj
+z|qplaia'tEsI|vp:laia'tEsI|4hu'sE, 4'hfzEsI|to seem|show up|T:7msI, 7masE, 7mjsE
+z|wmfb|m|G 3'ba;P 3'bD|bread, loaf|corn, crops, cereals, grain, living|L:3'bD, 3'bpc, 3'ban
+z|rf'eljk|a|5aI, 5pf;C 3hf|rare||S:4pl, 2ela', 5p, 6
+z|qmfyp'|n|G 4a';P 3'yj|shoulder|upper arm, humerus, arm|L:3'yj, 4, 4a'n
+z|mf'ota|f|G 5D;P 5D|ribbon, fillet|band, tape, film|L:5D, 2ot, 6n
+z|sHhf't|m|G 6a;P 6D|subject, topic|plot|L:6D, 6pc, 6an
+z|pbsmu'hjcaojf|n|G 12I;P 12I|service|facilities, maintenance|L:12I, 12k, 12In
+z|cpslrfsf'oEf|n|G 11I;P 11I|Sunday||L:11I, 10jk, 11In
+z|artj'st|m|G 7a;P 7D|artist, actor||L:7D, 7pc, 7an
+z|ciajnpef'kstcjf|n|G 14I;P 14I|interaction|reciprocal action, reciprocity|L:14I, 14k, 14In
+z|epsta'tE|vp:5ca'tE|6ou, 6ofzE|to reach|take, fetch, get, annoy, bother, pester|T:6m, 6ma, 6mj
+z|aodmj'ksljk|m|G 9pdp;N1|English language||U:9pdp, 9pnu, 10n
+?|iarabp'tatE|vp:5a'tDcatE|9H, 9fzE|to earn||T:9m, 9ma, 9mj
+z|pbAa'tEsI|vi:qppbAa'tEsI|5HsE, 5fzEsI|to communicate||T:5msI, 5masE, 5mjsE
+z|nj'np|prep||past, by
+z|dp'sqpej|x||lord, oh my God
+z|ofstj'|vi:qpofstj'|3u', 3gzE|to carry|bear, bring, to lay eggs|T:ogs, 3ma', 3mj'
+z|rf'iljk|a|5aI, 5pf|sharp, harsh|strongly-worded, sudden, rapid|S:4pl, 2ila', 5p, 6
+z|icpop'l|m|G 4la';P 4lj'|call, bell||L:4lj', 4lp'c, 4la'n
+z|yj'smfoopstE|f|G 11j;P 11j|number, quantity|strength|L:11j, 11fk, 11In
+z|qrjsu'tstcjf|n|G 11I;P 11I|presence, office||L:11I, 11k, 11In
+z|ytf'ojf|n|G 6I;P 6I|reading||L:6I, 6k, 6In
+z|qrpjswphef'ojf|n|G 13I;P 13I|origin|provenance, birth, parentage, descent|L:13I, 13k, 13In
+z|qpeoI'tEsI|vp:4jna'tEsI|4jnu'sE, 4j'nfzEsI|to climb|come up|T:6msI, 5ma'sE, 6mjsE
+z|qI'tojxa|f|G 7D;P 7D|Friday||L:7D, 7, 8n
+z|qrjioa'tEsI|vp:6ca'tEsI|7HsE, 7fzEsI|to confess|admit|T:7msI, 7masE, 7mjsE
+z|cp'jo|m|G 5a;P 5D|fighting man|warrior|L:5D, 5pc, 5an
+z|npmplp'|n|G 5a';N1|milk||U:5a', 5u', 7n
+z|sqra'cjtEsI|vp:4cmI'tEsI|6mHsE, 7zEsI|to cope|do, get along, accomplish|T:7msI, 7masE, 7mjsE
+z|vj'ijla|f|G 6j;P 6j|physics||L:6j, 6, 7n
+z|subbp'ta|f|G 7D;P 7D|Saturday||L:7D, 7, 8n
+z|lrpca'tE|f|G 7j;P 7j|bed, bedstead||L:7j, 7fk, 7In
+z|qplu'qla|f|G 7j;P 7j|buying|purchasing, purchase|L:7j, 6pl, 8n
+z|qmatvp'rna|f|G 9D;P 9D|platform|goods truck, flatcar|L:9D, 9, 10n
+z|qpsftj'tE|vp:4Aa'tE|4Au', 7zE|to visit|attend|T:7m, 7ma, 7mj
+z|rp'estcfoojl|m|G 12a;P 12j|relation|relative, kinsman, kinswoman, kindred|L:12j, 12pc, 12an
+z|p'strDk|a|5aI, 5pf|sharp||S:pstr, pstra', 5p, 6
+z|scjef'tfmE|m|G 9I;P 9j|witness|eye-witness|L:9j, 9fk, 9In
+z|spyjof'ojf|n|G 9I;P 9I|composing|making, work, writing, composition|L:9I, 9k, 9In
+?|eaca'k|w||let us
+z|qpmada'tE|vi:3phj'tE|7H, 7fzE|to suppose|assume, think, believe|T:7m, 7ma, 7mj
+z|yf'stoDk|a|6aI, 6pf|honest|honest-minded, upright, fair|S:5fo, 2stoa', 6p, 7
+z|oph|m|G 3a';P 3j'|knife|table-knife, penknife, clasp-knife|L:3j', 3f'k, 3a'n
+?|fdj'qft|m|G Еdj'qta;N1|Egypt||U:Еdj'qta, Еdj'qtu, Еdj'qtpn
+?|qpstfqf'oop|w||gradually|little by little, by degrees
+z|johfof'r|m|G 8a;P 8D|engineer||L:8D, 8pc, 8an
+z|suwp'k|a|3a'I, 5f;C 2'zf|dry, arid||S:3, 3a', 2'wp, 2'wj
+z|qubmjla'xjI|f|G 10j;P 10j|publication|advertisement|L:10j, 10k, 11n
+z|jsyf'ioutE|vp:4ia'tE|8, 7fzE|to disappear|vanish, wear off|T:6, 6ma, 6mj
+z|tfoE|f|G 2'oj;P 2'oj|shadow, shade|ghost, phantom, atom, particle|L:2'oj, 3f'k, 3I'n
+z|Fqjip'e|m|G 7a;P 7D|episode||L:7D, 7pc, 7an
+z|jslmHyj'tfmEop|d||exceptionally|exclusively, solely
+z|cqfrfej'|d||in front, ahead|before, in front of
+z|ia'nuh|d||marry
+z|scD'zf|d||from above|from heaven, over, beyond
+z|Flsqfrjnf'ot|m|G 12a;P 12D|experiment||L:12D, 12pc, 12an
+z|spqrptjcmf'ojf|n|G 13I;P 13I|resistance|opposition|L:13I, 13k, 13In
+z|tfmfvp'ooDk|a|9aI, 9pf|telephone|telephonic|S:8fo, 9a, 9p, 10
+z|pbstaop'cla|f|G 10j;P 10j|furniture, set|situation|L:10j, 9pl, 11n
+?|altj'cop|w||actively
+z|cadp'o|m|G 6a;P 6D|carriage, coach|car, loads, lots, masses, heaps, bags|L:6D, 6pc, 6an
+z|lp'mmfeh|m|G 8a;P 8j|college||L:8j, 8fk, 8an
+z|ofepsta'tpl|m|G 9la;P 9lj|disadvantage||L:9lj, 9lpc, 9lan
+z|raicjca'tEsI|vi:5'tEsI|8HsE, 8fzEsI|to develop|untwist, come uncurled, lose its curls|T:8msI, 8masE, 8mjsE
+z|qracmf'ojf|n|G 9I;P 9I|governing|government, board of administration|L:9I, 9k, 9In
+z|iabDca'tE|vi:4'tE|7H, 7fzE|to forget||T:7m, 7ma, 7mj
+z|pbsuej'tE|vp:4hea'tE|4hu', 4'ejzE|to discuss|talk over|T:7m, 7ma, 7mj
+z|ia'qaw|m|G 6a;P 6j|smell, wrap over||L:6j, 6pc, 6an
+z|narzru't|m|G 8a;P 8D|route, itinerary||L:8D, 8pc, 8an
+z|pbBIsoI'tE|vi:6j'tE|8H, 8fzE|to explain|account|T:8m, 8ma, 8mj
+z|clmae|m|G 4'ea;P 4'eD|contribution||L:4'eD, 4'epc, 4'ean
+z|qpyu'cstcpcatE|vp:yu'cstcpcatE|9uH, 9ufzE|to feel|have a sensation, sense|T:12m, 12ma, 12mj
+z|qrfeqpmada'tE|vi:7phj'tE|11H, 11fzE|to assume||T:11m, 11ma, 11mj
+z|qf'osjI|f|G 6j;P 6j|pension||L:6j, 6k, 7n
+z|wj'njI|f|G 5j;P 5j|chemistry||L:5j, 5k, 6n
+?|a'da|f|G 3j;P 3j|cane toad||L:3j, ad, 4n
+z|nI'dljk|a|5aI, 5pf;C 4yf|soft, mild|gentle|S:4pl, 2dla', 5p, 6
+z|bassf'ko|m|G 8a;P 8D|pool|swimming pool|L:8D, 8pc, 8an
+z|vprna't|m|G 7a;P 7D|size, format||L:7D, 7pc, 7an
+z|cjopca'tDk|a|8aI, 8pf;C 8ff|guilty||S:8, 8a, 8p, 9
+z|aca'rjI|f|G 6j;P 6j|accident, crash|breakdown|L:6j, 6k, 7n
+z|rjsl|m|G 2'sla;P 2'slj|risk||L:2'slj, 2'slpc, 2'slan
+z|qpsta'cla|f|G 8j;P 8j|delivery||L:8j, 7pl, 9n
+z|qpea'tE|vp:4ca'tE|5n, 5zE|to file|submit, to hand|T:5m, 4ma', 5mj
+z|qperp'stpl|m|G 8la;P 8lj|juvenile|teenager, youth, young girl|L:8lj, 8lpc, 8lan
+z|cprp'ta|pl|G 6|gate, gates|goal, hoop|L:7, 6, 7n
+z|ianfoj'tE|vp:5I'tE|5H', 4'ojzE|to replace||T:7m, 7ma, 7mj
+z|a'odfm|m|G 6a;P 6D|angel||L:6D, 6pc, 6an
+z|qrjox|m|G 3'oxa;P 3'oxD|prince||L:3'oxD, 3'oxfc, 3'oxan
+z|cf'yoDk|a|5aI, 5pf|eternal|everlasting, perpetual|S:4fo, 5a, 5p, 6
+z|feca'|d||hardly|only just, scarcely, just, barely
+z|eca'heD|d||twice
+z|qrpdop'i|m|G 8a;P 8D|forecast||L:8D, 8pc, 8an
+z|splraAf'ojf|n|G 10I;P 10I|shortening|abridgement, cutting down, curtailment|L:10I, 10k, 10In
+?|ssD'mla|f|G 6j;P 6j|link, reference|exile|L:6j, 5pl, 7n
+z|mf'lxjI|f|G 6j;P 6j|lecture||L:6j, 6k, 7n
+z|qrpeaca'tE|vi:5'tE|5H', 5gzE|to sell|sell out|T:8m, 8ma, 8mj
+z|cDrahf'ojf|n|G 9I;P 9I|expression||L:9I, 9k, 9In
+z|iarubf'hoDk|a|9aI, 9pf|foreign, abroad||L:10f

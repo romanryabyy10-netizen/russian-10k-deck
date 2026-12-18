@@ -1,0 +1,100 @@
+z|njlrpactp'bus|m|G 13a;P 13D|minibus||L:13D, 13pc, 13an
+z|lrD'tEsI|vi:qplrD'tEsI|2p'HsE, 2p'fzEsI|to lie|be, be concealed|T:4msI, 4masE, 4mjsE
+?|rfnpotj'rpcatE|vi:ptrfnpotj'rpcatE|9uH, 9ufzE|to repair|refit, recondition, overhaul, remount|T:12m, 12ma, 12mj
+z|uearf'ojf|n|G 8I;P 8I|Accentuation|stress, emphasis|L:8I, 8k, 8In
+z|ofqpdp'ea|f|G 8D;P 8D|Bad weather||L:8D, 8, 9n
+z|jinf'rjtE|vp:4rI'tE|6H, 7zE|to measure||T:7m, 7ma, 7mj
+z|psopcpqpmada'HAjk|a|15aI, 15ff|basic|fundamental|S:15, 15a, 15f, 16
+z|cpmfcp'k|a|5a'I, 7f|volitional|strong-willed, resolute, determined|L:5D'f
+z|mpqa'tla|f|G 7j;P 7j|shovel, trowel|blade, shoulder-blade, shoulder|L:7j, 6pl, 8n
+z|njopca'tE|vi:2'outE|3u'H, 3u'fzE|to pass|be over|T:7m, 7ma, 7mj
+z|lrp'coDk|a|6aI, 6pf|blood|thorough-bred, pedigree, vital, deadly|S:5fo, 6a, 6p, 7
+z|qarjlna'wfr|m|G 11a;P 11D|hairdresser|barber|L:11D, 11pc, 11an
+z|rairuza'tEsI|vi:5'zjtEsI|8HsE, 8fzEsI|to go to ruin|collapse, fail fall to the ground|T:8msI, 8masE, 8mjsE
+z|bfipbj'eoDk|a|9aI, 9pf|inoffensive|harmless|S:8fo, 9a, 9p, 10
+z|dfqatj't|m|G 8a;P 8D|hepatitis||L:8D, 8pc, 8an
+z|qf'rsjl|m|G 7a;P 7j|peach||L:7j, 7pc, 7an
+z|qpdruha'tEsI|vi:5ij'tEsI|8HsE, 8fzEsI|to submerge|dive, sink, settle down, be plunged|T:8msI, 8masE, 8mjsE
+?|cfmjlpmf'qop|w||splendidly|magnificently, stunningly
+z|vprna'mEopstE|f|G 12j;P 12j|formality||L:12j, 12fk, 12In
+z|op'tD|w||music
+z|wca'statEsI|vi:qpwca'statEsI|7HsE, 7fzEsI|to boast|to show off|T:7msI, 7masE, 7mjsE
+z|smj'ijstDk|a|8aI, 8pf|mucous|mucilaginous, slimy|L:9f
+z|Ire|m|G I'rea;P I'reD|yard||L:I'reD, I'repc, I'rean
+z|qpbpI'tEsI|vp:bpI'tEsI|4H'sE, 4j'zEsI|to be afraid|not venture, not dare|T:6msI, 6masE, 6mjsE
+z|qEI'ojxa|m|G 7D;P 7D|drunkard, toper|tippler|L:7D, 7, 8n
+z|rfiEba'|f|G 2'iEbD;N1|carving|fretwork, thread|U:2'iEbD, 2'iEbf, 2'iEbpk
+z|bfiha'mpstoDk|a|11aI, 11pf|pitiless|merciless, ruthless|S:10fo, 11a, 11p, 12
+z|ep'mmarpcDk|a|9aI, 9pf|dollar||S:9, 9a, 9p, 10
+z|pbj'eoDk|a|6aI, 6pf|offensive|slighting, vexing, annoying|S:5fo, 6a, 6p, 7
+z|cfmpsjqfej'st|m|G 13a;P 13D|bicyclist|cyclist|L:13D, 13pc, 13an
+z|qaraeplsa'mEoDk|a|13aI, 13pf|paradoxical||S:11fo, 13a, 13p, 14
+z|oalma'eDcatE|vi:2mphj'tE|10H, 10fzE|to superimpose||T:10m, 10ma, 10mj
+z|ljqItp'l|m|G 5la';P 5lj'|boiling water|testy irritable person|L:5lj', 5lp'c, 5la'n
+z|stjmj'stjla|f|G 10j;P 10j|stylistics|style|L:10j, 10, 11n
+z|qfrfnfstj'tEsI|vp:6Aa'tEsI|6Au'sE, 10zEsI|to move||T:10msI, 10masE, 10mjsE
+z|tj'tumEoDk|a|8aI, 8pf|title||S:6fo, 8a, 8p, 9
+z|qmaxea'rn|m|G 9a;P 9D|place of arms|bridgehead, springboard|L:9D, 9pc, 9an
+z|mHe|m|G 2'ea;N1|people, folk||U:2'ea, 2'eu, 2'epn
+z|tjbf'tsljk|a|8aI, 8pf|Tibetan||L:9f
+z|cDmfia'tE|vi:2'mfitE|7H, 7fzE|to come out|climb out, scramble out, crawl out|T:7m, 7ma, 7mj
+z|u'mfk|m|G 3EI;P 3Ej|hive||L:3Ej, 3Efc, 3EIn
+z|utjmjia'xjI|f|G 10j;P 10j|utilization||L:10j, 10k, 11n
+z|qpmf'njla|f|G 8j;P 8j|controversy|polemic, dispute|L:8j, 8, 9n
+s|euwj'|pl|N2;G 3pc|perfume, scent||L:4, 3pc, 3an
+z|qfrfbj'tE|vp:6ca'tE|5EH', 5EgzE|to kill|slaughter, slay, break, To interrupt|T:7m, 7ma, 7mj
+z|ofdpepca'ojf|n|G 11I;P 11I|indignation||L:11I, 11k, 11In
+z|oacI'iDcatE|vi:4ia'tE|9H, 9fzE|to tie|fasten, press, thrust|T:9m, 9ma, 9mj
+z|csfoarp'eoDk|a|10aI, 10pf|national|nation-wide|S:9fo, 10a, 10p, 11
+z|oara'AjcatE|vi:4stj'tE|9H, 9fzE|to grow|develop, lengthen, augment, intensify|T:9m, 9ma, 9mj
+z|iasta'ca|f|G 7D;P 7D|gate, gates|picket, outpost|L:7D, 7, 8n
+z|zturnpca'tE|vi|5u'H, 5u'fzE|to storm|assault, rush, conquer|T:9m, 9ma, 9mj
+z|loIhoa'|f|G 5D';P 5D'|princess||L:5D', 4p'o, 7n
+z|rulpqj'soDk|a|9aI, 9pf|manuscript||S:8fo, 9a, 9p, 10
+z|qalt|m|G 2'lta;P 2'ltD|pact||L:2'ltD, 2'ltpc, 2'ltan
+z|trjoa'exatDk|a|10aI, 10pf|thirteenth||L:11f
+z|aotrpqpmp'djI|f|G 12j;N1|anthropology||U:12j, 12j, 12fk
+z|hca'yla|f|G 6j;P 6j|chewing|rumination, cud, chewing-gum|L:6j, 5fl, 7n
+z|pqEIof'ojf|n|G 9I;P 9I|intoxication||L:9I, 9k, 9In
+z|ptpqj'tfmEoDk|a|11aI, 11pf|heating||S:9fo, 11a, 11p, 12
+z|iads|m|G 2'dsa;P 2'dsD|registry office||L:2'dsD, 2'dspc, 2'dsan
+z|ofnopdpyj'smfooDk|a|15aI, 15pf|not numerous||S:14, 15a, 15p, 16
+z|qruhj'oa|f|G 7D;P 7D|spring||L:7D, 7, 8n
+z|tp'mAa|f|G 5j;P 5j|thickness|the thick|L:5j, 2mA, 6n
+z|scf'hfstE|f|G 8j;P 8j|freshness|coolness, crispness|L:8j, 8fk, 8In
+z|erpie|m|G 5a';P 5D'|thrush||L:5D', 5p'c, 5a'n
+z|epcpf'ooDk|a|8aI, 8pf|pre-war||S:8a, 8p, 9
+z|spca'tE|vi:su'outE|suH', sugzE|to poke|thrust, shove, slip|T:5m, 5ma, 5mj
+z|rasqustj'tE|vp|5Au', 5'stjzE|to dismiss|disband, loosen|T:9m, 9ma, 9mj
+z|uspnoj'tEsI|vp:spnofca'tEsI|5H'sE, 7zEsI|to doubt|feel a doubt|T:7msI, 7masE, 7mjsE
+!|pbruzf'ojf|n|G 9I;P 9I|fall, collapse|failure|L:9I, 9k, 9In||Zaliznyak: обру́шение
+z|rfsoj'xa|f|G 7D;P 7D|eyelash||L:7D, 7, 8n
+z|tpzopta'|f|G 6D';P 5'tD|sickness, nausea||L:5'tD, 5't, 5'tan
+z|nana'za|f|G 6j;P 6j|mother||L:6j, 6, 7n
+?|ha'ba|f|G 4D;P 4D|toad, quinsy||L:4D, 2b, 5n
+?|rairDca'tE|vi:3prca'tE|8H, 8fzE|to tear|tear asunder, break, dig up|T:8m, 8ma, 8mj
+z|ofucahf'ojf|n|G 10I;P 10I|disrespect|lack of respect|L:10I, 10k, 10In
+z|lposta'ota|f|G 9D;P 9D|constant||L:9D, 9, 10n
+z|pefrhj'nDk|a|8aI, 8pf|obsessed|one possessed|S:8, 8a, 8p, 9
+z|na'yta|f|G 5D;P 5D|mast, tower||L:5D, 2yt, 6n
+z|bmHi|m|G 3'ia;P 3'iD|blues||L:3'iD, 3'ipc, 3'ian
+z|pstrpta'|f|G 6D';P 5'tD|sharpness|acuity, keenness, acuteness, pungency|L:5'tD, 5't, 5'tan
+z|qpnj'mpcatE|vp:njmpca'tE|6uH, 6ufzE|to pardon|forgive, show mercy|T:9m, 9ma, 9mj
+z|iatcp'r|m|G 7a;P 7D|lock, bolt|breech-block, water-gate, flood-gate|L:7D, 7pc, 7an
+z|ofcDqpmof'ojf|n|G 12I;P 12I|non-fulfilment|failure to execute, to carry out|L:12I, 12k, 12In
+z|pboaru'hjcatEsI|vi:9tEsI|11HsE, 11fzEsI|to be revealed|come to light, be discovered, be found|T:11msI, 11masE, 11mjsE
+z|impunD'zmfoojl|m|G 14a;P 14j|malefactor|deliberate criminal|L:14j, 14pc, 14an
+z|qrfeBIcmf'ojf|n|G 12I;P 12I|producing|presentation|L:12I, 12k, 12In
+z|qfrcpbD'toDk|a|10aI, 10pf|primitive|primordial, primeval, pristine, savage|S:9fo, 10a, 10p, 11
+z|qrpjicpeI'Ajk|a|11aI, 11ff|productive||S:11, 11a, 11f, 12
+z|sprfcopca'tEsI|vi|10HsE, 10fzEsI|to compete|emulate, engage in competition|T:10msI, 10masE, 10mjsE
+?|qrptj'cop|w||II, against
+z|qp'estuq|m|G 8a;P 8D|approach|avenue of approach|L:8D, 8pc, 8an
+z|smpnj'tE|vp|4mH', 3'njzE|to break|crush|T:6m, 6ma, 6mj
+z|oprnamjia'xjI|f|G 12j;P 12j|normalization|standarization|L:12j, 12k, 13n
+z|pttp'l|m|G 6a;P 6j|outflow||L:6j, 6pc, 6an
+z|qfrjvfrj'I|f|G 9j;P 9j|periphery|the outlying districts, provinces|L:9j, 9k, 10n
+z|if'mEf|n|G 5I;P 5I|potion, poison|snake in the grass, pain, pest|L:5I, 4jk, 5In
+z|IiDlpioa'ojf|n|G 11I;N1|linguistics|science of language|U:11I, 11H, 12n
+z|zmI'qla|f|G 6j;P 6j|head, cap||L:6j, 5pl, 7n
+z|qpdmpAa'tE|vi:5tj'tE|8H, 8fzE|to take up|absorb, devour|T:8m, 8ma, 8mj

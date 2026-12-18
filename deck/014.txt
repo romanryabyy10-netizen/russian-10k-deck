@@ -1,0 +1,100 @@
+z|jotfrcEH'|n|N3|interview||N4
+h|ко'фе|m|indeclinable|coffee||Я пью ко'фе без са'хара.|I drink coffee without sugar.|Masculine, and never changes form.
+z|ljmpnf'tr|m|G 9a;P 9D|kilometre||L:9D, 9pc, 9an
+z|qptp'l|m|G 6a;P 6j|stream, torrent|flow, current, production line, group|L:6j, 6pc, 6an
+z|lpnqEH'tfr|m|G 10a;P 10D|computer||L:10D, 10pc, 10an
+?|jefa'mEoDk|a|8aI, 8pf|ideal, perfect||S:6fo, 8a, 8p, 9
+z|jiuyf'ojf|n|G 8I;P 8I|study||L:8I, 8k, 8In
+z|sphamf'ojf|n|G 9I;P 9I|regret, pity|unfortunately|L:9I, 9k, 9In
+z|efqarta'nfot|m|G 12a;P 12D|department||L:12D, 12pc, 12an
+z|uepcp'mEstcjf|n|G 12I;P 12I|pleasure|amusement|L:12I, 12k, 12In
+?|smfej'tE|vi:qrpsmfej'tE|3hu', 6zE|to watch|spy, shadow, follow|T:6m, 6ma, 6mj
+z|sutE|f|G 2'tj;P 2'tj|essence, gist|point|L:2'tj, 2'tfk, 2'tIn
+z|qrjofstj'|vp:4psj'tE|6u', 6gzE|to bring|to fetch, to yield, to bear, to offer|T:4gs, 6ma', 6mj'
+z|rfdjpoa'mEoDk|a|11aI, 11pf|regional||L:12f
+z|sf'cfr|m|G 6a;P 2cfra'|north||L:2cfra', 2cfrp'c, 2cfra'n
+z|cDqpmof'ojf|n|G 10I;P 10I|implementation|fulfilment, carrying-out, accomplishment|L:10I, 10k, 10In
+z|qpewpej'tE|vi:3pktj'|5hu', 5'ejzE|to fit|suit|T:8m, 8ma, 8mj
+z|I'rljk|a|4aI, 4pf;C 3yf|bright, blazing|gaudy, striking, brilliant, vivid|S:3pl, Irla', 4p, 5
+z|lpsnj'yfsljk|a|10aI, 10pf|cosmic, space||L:11f
+z|suef'boDk|a|7aI, 7pf|judicial, legal|forensic|L:8f
+z|ioanfoj'tDk|a|9aI, 9pf|famous|celebrated, illustrious|S:9, 9a, 9p, 10
+z|Fvvf'lt|m|G 7a;P 7D|effect, effects||L:7D, 7pc, 7an
+z|sma'bDk|a|5aI, 5pf;C 3bf'f|weak, faint|feeble, loose, slack, poor|S:3b, 3ba', 5p, 6
+z|ra'iojxa|f|G 7D;P 7D|difference|disparity|L:7D, 7, 8n
+z|Flsqf'rt|m|G 8a;P 8D|expert||L:8D, 8pc, 8an
+z|dpm|m|G 2'ma;P 3D'|goal||L:3D', 3p'c, 3a'n
+z|iarqma'ta|f|G 8D;P 8D|salary, pay||L:8D, 8, 9n
+z|Hrjej'yfsljk|a|10aI, 10pf|juridical, legal|juristic|L:11f
+z|udpmp'coDk|a|8aI, 8pf|criminal, penal||L:9f
+?|ppo|f|N3|United Nations||N4
+z|f'crp|n|G 5;P 5|Euro||L:5, 5, 5
+z|epof'xljk|a|7aI, 7pf|Donets||S:7, 7a, 7p, 8
+z|pyfcj'eop|d||obviously|apparently, manifestly, evidently
+z|spptcf'tstcfoop|d||accordingly|correspondingly, conformably
+z|qpeoI'tE|vp:4jna'tE|4jnu', 4j'nfzE|to lift|raise, lift up, heave, pick up|T:2'eoIm, 5ma', 2'eoImj
+z|ra'coDk|a|5aI, 5pf|equal||S:4fo, 2coa', 2cop', 2coD'
+z|sa'olxjI|f|G 7j;P 7j|approval|sanction, sanctions|L:7j, 7k, 8n
+z|asspxja'xjI|f|G 10j;P 10j|association||L:10j, 10k, 11n
+z|qrpcf'rla|f|G 8j;P 8j|check-up|control, examination|L:8j, 7pl, 9n
+z|lrj'ijs|m|G 7a;P 7D|crisis||L:7D, 7pc, 7an
+z|oamp'd|m|G 6a;P 6j|tax||L:6j, 6pc, 6an
+z|qpcf'rwopstE|f|G 11j;P 11j|surface||L:11j, 11fk, 11In
+?|ieprp'cDk|a|7aI, 7pf|healthy, strong|robust, sound, wholesome, huge|S:7, 5ca', 5cp', 5cD'
+z|erf'cojk|a|6II, 6ff|ancient, antique|very old, aged|S:5fo, 6I, 6f, 7
+z|cpsqpnjoa'ojf|n|G 12I;P 12I|recollection|memory, reminiscence, memoirs|L:12I, 12k, 12In
+z|iaAj'tojl|m|G 9a;P 9j|defender|protector, counsel for the defence|L:9j, 9pc, 9an
+z|nfwaoj'in|m|G 9a;P 9D|mechanism, gear|machinery|L:9D, 9pc, 9an
+z|lj'fcsljk|a|7aI, 7pf|Kyiv|related to Kyiv|L:8f
+z|cj'eop|pr||evidently|obviously, apparently, probably
+z|usqf'zoDk|a|7aI, 7pf;C 7ff|successful||S:6fo, 7a, 7p, 8
+z|pbcjof'ojf|n|G 9I;P 9I|charge|accusation, the prosecution|L:9I, 9k, 9In
+z|mj'yopstE|f|G 8j;P 8j|personality|person, identity|L:8j, 8fk, 8In
+z|jsqDta'ojf|n|G 9I;P 9I|test, trial|ordeal, examination, experience|L:9I, 9k, 9In
+z|jostrunf'ot|m|G 11a;P 11D|instrument, tool|tools, implement|L:11D, 11pc, 11an
+z|qrpep'mhjtE|vp:5mha'tE|8u, 9zE|to continue|go on, proceed, keep on, extend, prolong|T:9m, 9ma, 9mj
+z|qpstrp'jtE|vp:strp'jtE|7H, 8zE|to build|construct|T:8m, 8ma, 8mj
+z|tcp'ryfsljk|a|9aI, 9pf|creative|креативный|L:10f
+z|qperaiefmf'ojf|n|G 13I;P 13I|subdivision|sub-unit, element|L:13I, 13k, 13In
+z|abspmH'top|d||absolutely|perfectly, utterly
+z|eplaia'tfmEstcp|n|G 14a;P 14a|proof, evidence|argument|L:14a, 14, 14an
+z|cstatE|vp:4ca'tE|4'ou, 4'ofzE|to get up|stand up, rise|T:4m, 4'ma, 4'mj
+z|iatp'|c||but, but then|but on the other hand, for it, in return
+z|ra'op|d||it is early|it is too early, early
+z|ccfef'ojf|n|G 8I;P 8I|introduction|preface|L:8I, 8k, 8In
+z|qfrfktj'|vp:4wpej'tE|5eu', 5egzE|to get across|get over, cross, get, pass on, pass|T:4zgm, 4zma', 4zmj'
+z|sfrfej'oa|f|G 8D;P 8D|middle, midst||L:8D, 8, 9n
+z|lpmExp'|n|G 5a';P 2'mExa|ring, hoop||L:2'mExa, 3f'x, 2'mExan
+z|utcfrhea'tE|vi:5ej'tE|9H, 9fzE|to assert|to argue, to allege, to state, to claim|T:9m, 9ma, 9mj
+z|qrpstj'tE|vp:3Aa'tE|3Au', 7zE|to excuse|to forgive, to pardon|T:7m, 7ma, 7mj
+z|sojhf'ojf|n|G 8I;P 8I|lowering|deterioration, demotion|L:8I, 8k, 8In
+z|qustp'k|a|4a'I, 6f|empty, hollow|void|S:4, 4a', 2'stp, 4D'
+z|pbBfejof'ojf|n|G 11I;P 11I|unification|amalgamation, joining up, union, society|L:11I, 11k, 11In
+z|pbstpI'tfmEstcp|n|G 14a;P 14a|circumstance|adverb|L:14a, 14, 14an
+z|pbratj'tEsI|vp:4Aa'tEsI|4Au'sE, 7zEsI|to appeal to|address, turn to, convert, apply, treat|T:7msI, 7masE, 7mjsE
+z|xarE|m|G 3I';P 3j'|tsar, czar|tzar, king, ruler|L:3j', 3f'k, 3I'n
+z|sjdoa'm|m|G 7a;P 7D|signal, call|notification, warning|L:7D, 7pc, 7an
+z|sojna'tE|vi:2ItE|6H, 6fzE|to take off|rent, take a photograph, make a video|T:6m, 6ma, 6mj
+?|qma'ta|f|G 5D;P 5D|pay, fee|card, cardboard, deck|L:5D, 3t, 6n
+z|ianp'l|m|G 3la';P 3lj'|lock, keystone|clasp, fastener|L:3lj', 3lp'c, 3la'n
+z|lra'soDk|m|G 6pdp;P 7f|red, Communist||L:7f, 7w, 7n
+z|Fqp'wa|f|G 5j;P 5j|epoch, age|era|L:5j, 5, 6n
+z|qpmj'tjl|m|G 8a;P 8j|political figure|politician|L:8j, 8pc, 8an
+z|ofiacj'sjnDk|a|10aI, 10pf|independent||S:10, 6sjna', 10p, 11
+?|ubjca'tE|vi:3'tE|6H, 6fzE|to kill|murder, assassinate, slay|T:6m, 6ma, 6mj
+z|sfnf'koDk|a|7aI, 7pf|domestic, family||S:5fo, 7a, 7p, 8
+z|qrpepmha'tEsI|vi:5'mhjtEsI|9HsE, 9fzEsI|to continue|last, go on, be in progress|T:9msI, 9masE, 9mjsE
+z|ea'mEojk|a|6II, 6ff;C 4ff|distant, remote|long|S:4fo, 6I, 6f, 7
+z|cf'yfrpn|d||in the evening
+z|rasstpI'ojf|n|G 10I;P 10I|distance, space||L:10I, 10k, 10In
+z|sqplp'kop|d||quietly, calmly
+z|cp'csf|d||At all, quite
+z|bp'hf|x||my god, god
+z|spsf'e|m|G 6a;P 6j|neighbour||L:6j, 6fk, 6In
+z|cmaef'mfx|m|G 7Exa;P 7ExD|owner|proprietor holder|L:7ExD, 7Exfc, 7Exan
+z|ra'oojk|a|5II, 5ff;C 4Ezf|early||L:6f
+z|sj'ojk|a|4II, 4ff;C 2of'f|dark blue||S:2oE, 2oI', 4f, 5
+z|hamE|pr||it is a pity
+z|Hd|m|G H'da;P 2a'|south||L:2a', 2p'c, 2a'n
+z|lmf'tla|f|G 6j;P 6j|cage, coop|hutch, new, check, checkwork, square|L:6j, 5pl, 7n
+?|oawpej'tE|vi:2ktj'|4hu', 4'ejzE|to find|to come across, to happen to have|T:7m, 7ma, 7mj

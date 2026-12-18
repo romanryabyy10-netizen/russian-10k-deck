@@ -1,0 +1,100 @@
+z|sfnE|num||seven, 7
+z|stfo|m|G 3'oa;P 3'oD|sthene|obsolete unit of measure|L:3'oD, 3'opc, 3'oan
+z|bprp'tEsI|vi:qpbprp'tEsI|3H'sE, 2'rfzEsI|to fight|struggle, contend, strive, combat|T:5msI, 5masE, 5mjsE
+z|ma'eop|d||well, all right|okay
+z|uf'watE|vp:2iha'tE|3eu, 3efzE|to leave|depart|T:5m, 5ma, 5mj
+?|spdma'soDk|a|8aI, 8pf|agreeable|concordant, harmonious, consonantal|S:7fo, 8a, 8p, 9
+z|oadra'ea|f|G 7D;P 7D|reward|recompense, decoration, prize|L:7D, 7, 8n
+z|qI'tDk|a|4aI, 4pf|fifth||L:5f
+z|ecj'datfmE|m|G 9I;P 9j|motor, engine|mover|L:9j, 9fk, 9In
+z|sbpr|m|G 3'ra;P 3'rD|collection|takings, tax, duty, dues, assemblage|L:3'rD, 3'rpc, 3'ran
+z|pbraif'x|m|G 5xa';P 5xD'|sample, model|example, archetype, prototype, pattern|L:5xD', 5xp'c, 5xa'n
+?|straw|m|G 4'wa;P 4'wj|fear, fright|terrors, risk, responsibility, terribly|L:4'wj, 4'wpc, 4'wan
+z|qp'mEia|f|G 6D;P 6D|benefit||L:6D, 2mEi, 7n
+?|bral|m|G 3'la;P 3'lj|marriage|matrimony, wedlock, flaw, defect, waste|L:3'lj, 3'lpc, 3'lan
+z|qrjmphf'ojf|n|G 10I;P 10I|application||L:10I, 10k, 10In
+?|smu'hbD|pl|G 3hb|outbuildings||L:7, 3hb, 6an
+z|traejxjp'ooDk|a|11aI, 11pf|traditional||S:10fo, 11a, 11p, 12
+z|qrfeDeu'Ajk|a|9aI, 9ff|previous|preceding, the foregoing|L:10f
+z|ofoacj'eftE|vi:cpiofoacj'eftE|7hu, 8jzE|to hate|loathe, detest, abhor, execrate|T:9m, 9ma, 9mj
+z|qrfestacmf'ojf|n|G 13I;P 13I|presentation|handing-in, performance, idea, notion|L:13I, 13k, 13In
+z|nj'roDk|a|5aI, 5pf|peaceful|peaceable|S:4fo, 5a, 5p, 6
+z|mjst|m|G 4a';P 2'stEI|leaf||L:2'stEI, 2'stEfc, 2'stEIn
+z|qpnfAf'ojf|n|G 9I;P 9I|indoor location||L:9I, 9k, 9In
+?|qar|m|G 2'ra;P 3D'|steam|exhalation, fallow|L:3D', 3p'c, 3a'n
+?|yfstE|f|G 2'stj;N1|honor||U:2'stj, 2'stj, 2'stEH
+z|qrpea'tE|vp:5ca'tE|6n, 6zE|to sell|sell out|T:6m, 5ma', 6mj
+z|rassmf'epcaojf|n|G 13I;P 13I|investigation||L:13I, 13k, 13In
+z|qperu'da|f|G 7j;P 7j|friend|girlfriend|L:7j, 7, 8n
+z|lpmmfltj'c|m|G 10a;P 10D|collective|group|L:10D, 10pc, 10an
+z|emjoa'|f|G 4D';P 3'oD|length||L:3'oD, 4, 3'oan
+z|nf'mljk|a|5aI, 5pf;C 2mEyf|small, tiny|shallow, petty, small-minded|S:4pl, 2mla', 5p, 2mlj'
+z|ofvtE|f|G 2'vtj;P 2'vtj|oil, petroleum|mineral oil, naphtha, crude|L:2'vtj, 2'vtfk, 2'vtIn
+z|cD'ouhefooDk|a|10aI, 10pf|forced|necessary, compelled|S:9, 9a, 9p, 9D
+z|yuhp'k|a|3a'I, 5f|stranger||S:3j'
+z|cpieu'zoDk|a|8aI, 8pf|air, aerial|airy, light|S:7fo, 8a, 8p, 9
+z|rfamjia'xjI|f|G 10j;P 10j|realization|sale|L:10j, 10k, 11n
+z|ptmjya'tEsI|vi:5j'tEsI|7HsE, 7fzEsI|to differ|be notable, distinguish oneself, excel|T:7msI, 7masE, 7mjsE
+z|epstj'yE|vp:5da'tE|6dou, 6dofzE|to reach|attain, achieve, mount|T:6d, 6dma, 6dmj
+?|adf'ot|m|G 6a;P 6D|agent||L:6D, 6pc, 6an
+z|na'ssa|f|G 5D;P 5D|mass, paste|a lot, lots|L:5D, 2ss, 6n
+z|ata'la|f|G 5j;P 5j|attack, assault||L:5j, 5, 6n
+z|sqpsp'bopstE|f|G 11j;P 11j|ability|aptitude, faculty, capacity|L:11j, 11fk, 11In
+z|efsI'tpl|m|G 6la;P 6lj|dozen|set of ten, decade|L:6lj, 6lpc, 6lan
+z|iaoI'tjf|n|G 7I;P 7I|occupation|pursuit, employment, work, business|L:7I, 7k, 7In
+z|sfdp'eoIzojk|a|10II, 10ff|today, today's||S:10I, 10f, 11
+z|wpiI'jo|m|G 7a;P 5fca|master, boss|owner, proprietor, host, landlord, man|L:5fca, 5fc, 5fcan
+z|ra'epstE|f|G 7j;P 7j|gladness, joy||L:7j, 7fk, 7In
+z|spcfrzj'tE|vp:6a'tE|6u', 8zE|to accomplish|perform, commit, perpetrate|T:8m, 8ma, 8mj
+z|truepcp'k|a|6a'I, 8f|working, labour||L:6D'f
+z|qrpcf'rjtE|vp:5rI'tE|7H, 8zE|to verify|check, test, examine, audit|T:8m, 8ma, 8mj
+z|ptopsj'tfmEop|d||relatively|concerning, relative to, about
+z|ustrp'jtE|vp:4a'jcatE|6H, 7zE|to arrange|organize, establish, make, settle|T:7m, 7ma, 7mj
+z|nfyta'|f|G 4D';P 4D'|dream, day-dream|waking dream|L:4D', 6ojk, 6n
+z|alt|m|G a'lta;P a'ltD|act, deed|document, statement, speech-day|L:a'ltD, a'ltpc, a'ltan
+z|sygt|m|G 4a;P 2fta'|bill, check|account|L:2fta', 2ftp'c, 2fta'n
+z|qpstaopcmf'ojf|n|G 13I;P 13I|decision|resolution, decree, enactment|L:13I, 13k, 13In
+z|u'dpm|m|G udma';P udmD'|corner, angle|home|L:udmD', udmp'c, udma'n
+z|ma'dfrE|m|G 6I;P 2dfrI'|camp||L:2dfrI', 2dfrf'k, 2dfrI'n
+z|raswp'e|m|G 7a;P 7D|expense|expenditure, expenses, outlay, out come|L:7D, 7pc, 7an
+z|pbI'iaoopstE|f|G 11j;P 11j|responsibility||L:11j, 11fk, 11In
+z|mf'tpn|d||in summer
+z|cpej'tfmE|m|G 8I;P 8j|driver||L:8j, 8fk, 8In
+z|usmD'zatE|vp:smD'zatE|6u, 6jzE|to hear||T:7m, 7ma, 7mj
+z|qpIcmf'ojf|n|G 9I;P 9I|appearance|apparition|L:9I, 9k, 9In
+z|mf'cDk|a|4aI, 4pf|left, left-hand|port, left-wing|S:2c, 4a, 4p, 5
+z|bjbmjptf'la|f|G 10j;P 10j|library|lending library, reference library|L:10j, 10, 11n
+z|plpoya'ojf|n|G 9I;P 9I|termination|finishing, graduation, end, ending|L:9I, 9k, 9In
+z|iaea'ojf|n|G 7I;P 7I|task, job|homework|L:7I, 7k, 7In
+z|mjtfratu'roDk|a|11aI, 11pf|literary||S:10fo, 11a, 11p, 12
+z|ef'tstcp|n|G 7a;N1|childhood||U:7a, 7u, 8n
+z|lpk|a|2'I, 2'f|which, that||L:2'j
+z|j'bp|c||for
+z|ea'mff|w||further, later|then
+z|qpnj'np|prep||besides|apart from
+!|qmaoj'rpcatE|vi:sqmaoj'rpcatE|7uH, 7ufzE|to plan|lay out, glide|T:10m, 10ma, 10mj||Zaliznyak: планирова́ть
+z|suAfstcpca'ojf|n|G 13I;P 13I|existence, life||L:13I, 13k, 13In
+z|nalsjna'mEoDk|a|11aI, 11pf|maximum|highest possible|S:9fo, 11a, 11p, 12
+?|vpo|m|G 2'oa;P 3D'|background||L:3D', 3p'c, 3a'n
+z|dptp'cjtEsI|vi:qpedptp'cjtEsI|6mHsE, 7zEsI|to prepare|be ahead, be about to take place|T:7msI, 7masE, 7mjsE
+z|u'trpn|d||in the morning
+z|mjyop'k|a|4a'I, 6f|face, facial||L:4D'f
+z|oprna'mEop|d||normally
+z|qpcfef'ojf|n|G 9I;P 9I|behavior||L:9I, 9k, 9In
+z|bHehf't|m|G 7a;P 7D|budget||L:7D, 7pc, 7an
+z|Fvvfltj'coDk|a|10aI, 10pf|effective|efficacious|S:9fo, 10a, 10p, 11
+z|sp'toI|f|G 5j;P 5j|a hundred|a hundred roubles, sotnia|L:5j, 4fo, 6n
+z|spwraoj'tE|vp:wraoj'tE|6H', 8zE|to keep|preserve, retain, maintain|T:8m, 8ma, 8mj
+z|plru'da|f|G 6j;P 6j|neighbourhood||L:6j, 6, 7n
+z|pqjsa'ojf|n|G 8I;P 8I|description|account|L:8I, 8k, 8In
+z|pbraAf'ojf|n|G 9I;P 9I|address|form of address, appeal, conversion|L:9I, 9k, 9In
+z|lpnaoej'r|m|G 9a;P 9D|commander|commanding officer, captain|L:9D, 9pc, 9an
+z|ioa'ojf|n|G 6I;P 6I|knowledge|erudition, accomplishments|L:6I, 6k, 6In
+z|qrjI'top|d||it is pleasant|it is nice, pleasantly, agreeably
+z|nuhj'l|m|G 4la';P 4lj'|guy, peasant|uncouth person|L:4lj', 4lp'c, 4la'n
+s|yasD'|pl|N2;G 3p'c|watch|wrist-watch|L:5, 3p'c, 3a'n
+z|iasfea'ojf|n|G 9I;P 9I|session, meeting|conference|L:9I, 9k, 9In
+z|jslmHyf'ojf|n|G 10I;P 10I|exclusion|expulsion, elimination, exception|L:10I, 10k, 10In
+z|labjof't|m|G 8a;P 8D|office, suite|cabinet|L:8D, 8pc, 8an
+z|ialrD'tE|vp:5ca'tE|4p'H, 4p'fzE|to shut|close, shut off, turn off, cover|T:6m, 6ma, 6mj
+z|Flsqmuata'xjI|f|G 12j;P 12j|exploitation|exploiting, operation, running|L:12j, 12k, 13n

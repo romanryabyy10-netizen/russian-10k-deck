@@ -1,0 +1,100 @@
+z|fejoj'yoDk|a|8aI, 8pf|single, solitary|isolated, individual|S:7fo, 8a, 8p, 9
+z|jimphf'ojf|n|G 9I;P 9I|account|statement, exposition|L:9I, 9k, 9In
+z|nopdplra'toDk|a|11aI, 11pf|repeated|reiterated, reiterative, multiple|S:10fo, 11a, 11p, 12
+z|sha'tDk|a|5aI, 5pf|condensed|compressed, concise|S:3t, 5a, 5p, 6
+z|qpdmpAf'ojf|n|G 10I;P 10I|absorption||L:10I, 10k, 10In
+z|lrp'zfyoDk|a|8aI, 8pf;C 8ff|Tiny||S:7fo, 8a, 8p, 9
+z|oaemfha'Ajk|a|9aI, 9ff|fitting, proper|appropriate|S:9, 9a, 9f, 10
+z|narjwua'oa|f|G 9D;P 9D|marijuana, pot|grass|L:9D, 9, 10n
+z|labmu'l|m|G 5la';P 5lj'|heel||L:5lj', 5lp'c, 5la'n
+z|ptprca'tEsI|vp:2rDca'tEsI|5u'sE, 5gzEsI|to come off|tear off, take off, tear oneself away|T:7msI, 6ma'sE, 7mjsE//6mj'sE
+z|ptmjyj'tfmEoDk|a|12aI, 12pf|distinctive||S:10fo, 12a, 12p, 13
+z|rasstrp'jtEsI|vp:6a'jcatEsI|8HsE, 9zEsI|to be upset|fall apart|T:9msI, 9masE, 9mjsE
+z|raicfstj'sE|vp:4pej'tEsI|5eu'sE, 5egzEsI|to divorce||T:4gmsI, 5ma'sE, 5mj'sE
+z|zlp'mEojxa|f|G 9D;P 9D|schoolgirl||L:9D, 9, 10n
+z|rjspca'ojf|n|G 9I;P 9I|drawing||L:9I, 9k, 9In
+z|secjd|m|G 4'da;P 4'dj|displacement|change for the better, progress|L:4'dj, 4'dpc, 4'dan
+z|jibD'tpyoDk|a|9aI, 9pf|surplus|redundant|S:8fo, 9a, 9p, 10
+?|cjot|m|G 4a';P 4D'|screw|screw propeller, vint|L:4D', 4p'c, 4a'n
+z|uyfoj'xa|f|G 7D;P 7D|pupil|apprentice, learner, disciple, follower|L:7D, 7, 8n
+z|qsj'wjla|f|G 7j;P 7j|psychology|psyche, state of mind|L:7j, 7, 8n
+z|qpjotfrfspca'tEsI|vp:jotfrfspca'tEsI|9u'HsE, 9u'fzEsI|to ask|express interest in|T:13msI, 13masE, 13mjsE
+z|xjcjmjip'caooDk|a|13aI, 13pf|civilized||S:12, 13a, 13p, 14
+z|eamgljk|a|5aI, 5pf|far||S:5, 3fla', 3flp', 3flj'//6
+z|lrasa'cfx|m|G 7xa;P 7xD|handsome man|Adonis|L:7xD, 7xfc, 7xan
+z|pepbrI'tE|vi:3'brjtE|7H, 7fzE|to approve|endorse|T:7m, 7ma, 7mj
+z|qtj'yjk|a|5EI, 5Ef|bird, avian|poultry|L:5Ej
+z|pef'tEsI|vp:3ca'tEsI|4ousE, 4ofzEsI|to dress||T:4msI, 4masE, 4mjsE
+z|sqmf'toI|f|G 7j;P 7j|gossip|tittle-tattle, piece of scandal, scandal|L:7j, 6fo, 8n
+z|opnjoa'mEoDk|a|10aI, 10pf|nominal, rated||S:8fo, 10a, 10p, 11
+z|lmae|m|G 3'ea;P 3'eD|hoard, treasure||L:3'eD, 3'epc, 3'ean
+z|raeja'xjI|f|G 8j;P 8j|radiation||L:8j, 8k, 9n
+z|slmp'oopstE|f|G 10j;P 10j|inclination|disposition, bent, turn|L:10j, 10fk, 10In
+z|qpelmHyj'tE|vp:7a'tE|7u', 9zE|to link up|connect up, attach, Subscribe|T:9m, 9ma, 9mj
+z|epdpca'rjcatEsI|vi:5prj'tEsI|11HsE, 11fzEsI|to negotiate|agree, arrange matters|T:11msI, 11masE, 11mjsE
+?|bma'dpk|a|3da'I, 3dp'f|good||S:3d, 3da', 6, 5j
+z|qrjcpij'tE|vi:4fitj'|5hu', 5'ijzE|to bring||T:8m, 8ma, 8mj
+z|lrp'cmI|f|G 6j;P 6j|roof, roofing||L:6j, 5fmE, 7n
+z|lpoxf'qt|m|G 8a;P 8D|concept||L:8D, 8pc, 8an
+z|npounf'ot|m|G 9a;P 9D|monument||L:9D, 9pc, 9an
+?|trus|m|G 3'sa;P 3'sD|coward||L:3'sD, 3'spc, 3'san
+z|splraAa'tE|vi:5tj'tE|8H, 8fzE|to shorten|curtail, reduce, cut, abbreviate|T:8m, 8ma, 8mj
+z|bjbmjpdra'vjI|f|G 12j;N1|bibliography||U:12j, 12j, 12fk
+?|lpqEg|n|G 4I';P 2'qEI|spear, lance||L:2'qEI, 2'qjk, 2'qEIn
+z|aoda'r|m|G 6a;P 6D|hangar||L:6D, 6pc, 6an
+z|raicpra'yjcatEsI|vi:4frou'tEsI|12HsE, 12fzEsI|to turn|slew|T:12msI, 12masE, 12mjsE
+z|lpotjodf'ot|m|G 11a;P 11D|contingent|quota|L:11D, 11pc, 11an
+z|yfta'|f|G 3D';P 3D'|couple, pair||L:3D', 3, 5n
+z|lpnfoea'ot|m|G 10a;P 10D|commandant|superintendent in charge of a building|L:10D, 10pc, 10an
+z|arwfpmp'djI|f|G 10j;N1|archaeology||U:10j, 10j, 10fk
+z|alca'rjun|m|G 9a;P 9D|aquarium||L:9D, 9pc, 9an
+z|Fnjdra'ot|m|G 9a;P 9D|emigrant, emigre|exile|L:9D, 9pc, 9an
+z|pscfAa'tE|vi:4tj'tE|7H, 7fzE|to light up|illuminate, illumine, elucidate|T:7m, 7ma, 7mj
+z|raioppbra'ijf|n||variety|diversity
+z|oacfrwu'|a||above, upstairs
+s|oa'snfrtE|d||to die
+z|cofzofqpmjtj'yfsljk|a|17aI, 17pf|foreign-policy|of foreign policy|S:-, -, -, -
+z|plma'e|m|G 6a;P 6D|pay, salary|wages, tax, setting, framework|L:6D, 6pc, 6an
+z|amta'rE|m|G 4rI';P 4rj'|altar||L:4rj', 4rf'k, 4rI'n
+z|qatru'mEoDk|a|9aI, 9pf|patrol||S:7fo, 9a, 9p, 10
+z|ulra'sjtE|vp:4za'tE|5zu, 7zE|to decorate|adorn, beautify, ornament|T:7m, 7ma, 7mj
+z|iadraoj'yoDk|a|10aI, 10pf|foreign||S:9fo, 10a, 10p, 11
+?|cf'zatE|vi:qpcf'sjtE|5H, 5fzE|to hang|weigh, weigh out|T:5m, 5ma, 5mj
+z|larejoa'mEoDk|a|11aI, 11pf|cardinal||S:9fo, 11a, 11p, 12
+z|qftj'xjI|f|G 7j;P 7j|petition||L:7j, 7k, 8n
+z|raibp'rla|f|G 8j;P 8j|sorting out|stripping, disassembling, dismantling|L:8j, 7pl, 9n
+z|qrpecj'outEsI|vp:6da'tEsI|9sE, 8fzEsI|to advance|to move forward|T:9msI, 9masE, 9mjsE
+z|raibp'kojl|m|G 10a;P 10j|robber, brigand|rogue|L:10j, 10pc, 10an
+z|tj'oa|f|G 4D;P 4D|slime, mud|ooze, mire|L:4D, 2o, 5n
+z|qrpbuhef'ojf|n|G 11I;P 11I|awake||L:11I, 11k, 11In
+z|pbBfltj'c|m|G 9a;P 9D|object-glass|objective, lens|L:9D, 9pc, 9an
+z|xfotramjip'caooDk|a|15aI, 15pf|centralized||S:14, 15a, 15p, 16
+z|pstprp'hopstE|f|G 12j;N1|care, caution|prudence|U:12j, 12j, 13H
+z|brf'nI|n|G 5foj;N1|burden, load|weight|U:5foj, 5foj, 5fofn
+z|qfrfecjda'tEsI|vi:7'outEsI|10HsE, 10fzEsI|to move|shift, travel|T:10msI, 10masE, 10mjsE
+z|jefotj'yoDk|a|9aI, 9pf|identical||S:8fo, 9a, 9p, 10
+z|urpoj'tE|vp:rpoI'tE|4H', 3'ojzE|to drop|let fall, shed, moult|T:6m, 6ma, 6mj
+z|qpuya'stcpcatE|vp:uya'stcpcatE|9uH, 9ufzE|to participate||T:12m, 12ma, 12mj
+s|ia'nprpilj|pl|N2;G 9a;P 10|light frosts||L:10, 9pc, 9an
+z|iacfrza'tE|vi:6j'tE|8H, 8fzE|to complete|conclude, crown|T:8m, 8ma, 8mj
+z|rpsa'|f|G 3D';P 2'sD|dew||L:2'sD, 3, 2'san
+z|lp'stoDk|a|6aI, 6pf|bone, osseous||S:5fo, 6a, 6p, 7
+?|hatE|vi:shatE|hnu, hngzE|to press|squeeze, pinch, hurt, be tight|T:2m, 2'ma, 2'mj
+z|ljea'tE|vi:2'outE|5H, 5fzE|to throw|cast, fling|T:5m, 5ma, 5mj
+z|lmf'tpyoDk|a|8aI, 8pf|cellular|captive|S:7fo, 8a, 8p, 9
+z|oampdpqmatf'mEAjl|m|G 17a;P 17j|tax-payer||L:17j, 17pc, 17an
+z|qrjsqpspbmf'ojf|n|G 14I;P 14I|adaptation|device, contrivance, appliance, gadget|L:14I, 14k, 14In
+z|qplrD'tE|vp:lrDtE|4p'H, 4p'fzE|to cover|roof, thatch, tile, coat, trump, scold|T:6m, 6ma, 6mj
+z|jipbrfta'tfmE|m|G 12I;P 12j|inventor||L:12j, 12fk, 12In
+z|cpsqjta'tE|vp:5'tDcatE|8H, 8fzE|to raise|bring up, rear, educate, train, foster|T:8m, 8ma, 8mj
+z|qplrpcj'tfmE|m|G 11I;P 11j|patron|protector, sponsor|L:11j, 11fk, 11In
+z|vptpdravj'rpcatE|vi:svptpdravj'rpcatE|11uH, 11ufzE|to photograph|take a photograph|T:14m, 14ma, 14mj
+z|lpmmf'ltpr|m|G 10a;P 10D|commutator|collector|L:10D, 10pc, 10an
+z|spcqa'stE|vp:5ea'tE|5eu', 5egzE|to coincide|concur|T:6m, 6ma, 6mj
+z|nra'nproDk|a|8aI, 8pf|marmoreal|marble, marbled|S:7fo, 8a, 8p, 9
+z|cDIsoI'tEsI|vi:2'IsojtEsI|7HsE, 7fzEsI|to turn out||T:7msI, 7masE, 7mjsE
+z|ipoe|m|G 2'oea;P 2'oeD|probe||L:2'oeD, 2'oepc, 2'oean
+z|mfqfstp'l|m|G 6la';P 6lj'|petal||L:6lj', 6lp'c, 6la'n
+z|jiBI'tjf|n|G 7I;P 7I|withdrawal|removal, immobilization, exception|L:7I, 7k, 7In
+?|pruejI|w||ordnance
+z|abstra'ltoDk|a|10aI, 10pf;C 10ff|abstract, soyut||S:9fo, 10a, 10p, 6ltoD

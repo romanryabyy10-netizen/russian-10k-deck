@@ -1,0 +1,100 @@
+z|sea'tEsI|vp:3ca'tEsI|4nsI, 4zEsI|to give up|surrender, throw in the towel|T:4msI, 3ma'sE, 4mjsE
+z|iaAj'toDk|a|7aI, 7pf|protective||L:8f
+z|qrjef'rhjcatEsI|vi:5rha'tEsI|11HsE, 11fzEsI|to hold|keep, stick, confine oneself, adhere|T:11msI, 11masE, 11mjsE
+z|np'mojI|f|G 6j;P 6j|lightning|zipper, zip-fastener, express-telegram|L:6j, 6k, 7n
+z|dflta'r|m|G 7a;P 7D|hectare||L:7D, 7pc, 7an
+z|lrjsta'mm|m|G 9a;P 9D|crystal||L:9D, 9pc, 9an
+z|H'npr|m|G 5a;P 5D|humour||L:5D, 5pc, 5an
+z|lmjoj'yfsljk|a|10aI, 10pf|clinical||L:11f
+z|nastfrslp'k|a|8a'I, 10f|masterly||L:8j'f
+z|qrftf'oijI|f|G 9j;P 9j|claim|pretension|L:9j, 9k, 10n
+z|Fmj'ta|f|G 5D;P 5D|elite||L:5D, 5, 6n
+z|H'opstE|f|G 6j;N1|youth|young people|U:6j, 6j, 7H
+?|qarammf'mEop|w||parallel|simultaneously, at the same time
+z|scpfpbra'ioDk|a|11aI, 11pf|original|distinctive, peculiar|S:10fo, 11a, 11p, 12
+z|pscpf'ojf|n|G 8I;P 8I|mastering|coping, assimilation|L:8I, 8k, 8In
+z|Iqp'ofx|m|G 5xa;P 5xD|Japanese|the Japanese|L:5xD, 5xfc, 5xan
+z|pbmp'hla|f|G 7j;P 7j|cover, folder|dust-wrapper, dust-cover, case|L:7j, 6fl, 8n
+z|qpmp'tE|vi:qrpqpmp'tE|3H', 2'mfzE|to weed||T:5m, 5ma, 5mj
+z|qrfqI'tstcjf|n|G 11I;P 11I|obstacle|impediment, hindrance|L:11I, 11k, 11In
+z|iaqasop'k|a|6a'I, 8f|spare, reserve|reservist|L:6D'f
+z|avrjla'osljk|a|10aI, 10pf|African||L:11f
+z|cfmjya'kzjk|a|9aI, 9ff|the greatest|supreme|S:9, 9a, 9f, 10
+z|yrficDya'kop|d||extraordinarily|extremely, utterly
+z|lpnnuoa'mEoDk|a|11aI, 11pf|municipal|communal|S:9fo, 11a, 11p, 12
+z|rubj'o|m|G 6a;P 6D|ruby||L:6D, 6pc, 6an
+z|jsyfiopcf'ojf|n|G 12I;P 12I|disappearance||L:12I, 12k, 12In
+z|turjstj'yfsljk|a|12aI, 12pf|tourist-|touristic|S:12, 12a, 12p, 13
+?|qp'yla|f|G 5j;P 5j|bud, leaf-bud|burgeon, gemma, kidney, kidneys|L:5j, 4fl, 6n
+z|qrjbmjha'tEsI|vi:6'ijtEsI|9HsE, 9fzEsI|to approach|near, approximate|T:9msI, 9masE, 9mjsE
+?|qfrfcpej'tE|vi:5fstj'|6hu', 6'ejzE|to transfer|move, take, remit, send through the bank|T:9m, 9ma, 9mj
+z|lu'rtla|f|G 6j;P 6j|jacket||L:6j, 5pl, 7n
+z|spcqaef'ojf|n|G 10I;P 10I|coincidence||L:10I, 10k, 10In
+z|udaea'tE|vp:3'eDcatE|6H, 6fzE|to guess||T:6m, 6ma, 6mj
+z|ya'stDk|a|5aI, 5pf;C 3Af|frequent, close|thick, quick, rapid|S:2st, 2sta', 5p, 6
+z|cDefmI'tE|vi:2'efmjtE|7H, 7fzE|to mark out|distinguish, emphasize, to pick out|T:7m, 7ma, 7mj
+z|cjsf'tE|vi:qpcjsf'tE|2zu', 3j'zE|to be hanging||T:5m, 5ma, 5mj
+z|jibfda'tE|vi:4ha'tE|7H, 7fzE|to avoid||T:7m, 7ma, 7mj
+z|pbBfejoj'tE|vp:7I'tE|7H', 9zE|to unite|consolidate, amalgamate|T:9m, 9ma, 9mj
+z|slu'yoDk|a|6aI, 6pf;C 3yof'f|boring||S:5fo, 3yoa', 6p, 7
+z|pbnaou'tE|vp:4'oDcatE|7, 4'ofzE|to deceive|cheat, trick, swindle|T:7m, 7ma, 7mj
+z|tranca'k|m|G 7I;P 7j|tram, tramway|street railway, tram-car, street-car|L:7j, 7fc, 7In
+z|vazj'st|m|G 7a;P 7D|fascist||L:7D, 7pc, 7an
+z|oprnatj'coDk|a|10aI, 10pf|normative||S:9fo, 10a, 10p, 11
+z|lpm|m|G 3a';P 3D'|stake, picket|one|L:3D', 3p'c, 3a'n
+z|qpstrpf'ojf|n|G 10I;P 10I|construction|formation|L:10I, 10k, 10In
+z|qpecpeop'k|a|7a'I, 9f|connecting|supplying|L:7D'f
+z|pbna'o|m|G 6a;P 6D|deception|trickery, fraud, lies, delusion|L:6D, 6pc, 6an
+z|tfraqj'I|f|G 7j;P 7j|therapy|therapeutics|L:7j, 7k, 8n
+z|tgnoDk|a|4aI, 4pf;C tfnof'f|dark, obscure|shady, ignorant|S:3fo, tfnoa', tfnop', tfnoD'
+z|camH'toDk|a|7aI, 7pf|currency||S:6fo, 7a, 7p, 8
+z|tf'soDk|a|5aI, 5pf;C 2sof'f|tight, close||S:4fo, 2soa', 5p, 6
+z|ya'zla|f|G 5j;P 5j|cup, cupful|scale, pan|L:5j, 4fl, 6n
+z|qpiaej'|d||behind
+z|coutrE|d||inside, inwards|in
+z|Flsqpij'xjI|f|G 10j;P 10j|exposition|display, exposure|L:10j, 10k, 11n
+?|jsqp'mojtEsI|vp:4moI'tEsI|7HsE, 8zEsI|to be|to occur, to be fulfilled|T:8msI, 8masE, 8mjsE
+z|iada'ela|f|G 7j;P 7j|riddle, enigma|mystery|L:7j, 6pl, 8n
+z|np'lrDk|a|5aI, 5pf|wet, moist|soggy|S:2lr, 2lra', 5p, 6//2lrD'
+z|ba'oI|f|G 4j;P 4j|banya|Russian baths, bath-house|L:4j, 2oE, 5n
+?|j'slrfoof|w||sincerely
+z|jotfdra'xjI|f|G 10j;P 10j|integration||L:10j, 10k, 11n
+z|cD'mft|m|G 6a;P 6D|flight, take off|departure|L:6D, 6pc, 6an
+z|raiefmf'ojf|n|G 10I;P 10I|division||L:10I, 10k, 10In
+!|qrp'lmItDk|a|8aI, 8pf|cursed, damned|accursed, confounded|S:8, 3lmIta', 8p, 9||Zaliznyak: прокля́тый
+z|iera'cstcpcatE|vi|9uH, 9ufzE|to be well|prosper, thrive|T:12m, 12ma, 12mj
+z|aija'tsljk|a|8aI, 8pf|Asian, Asiatic||L:9f
+z|jswp'eoDk|a|7aI, 7pf|initial, source||S:6fo, 7a, 7p, 8
+z|nu'hfstcp|n|G 8a;P 8a|courage|fortitude|L:8a, 8, 8an
+z|plra'joa|f|G 7D;P 7D|outskirts|outlying districts|L:7D, 7, 8n
+z|qrjmj'yoDk|a|8aI, 8pf|decent|respectable, proper, becoming, seemly|S:7fo, 8a, 8p, 9
+z|mpla'mEoDk|a|8aI, 8pf|local||S:6fo, 8a, 8p, 9
+z|spsu'e|m|G 6a;P 6D|vessel||L:6D, 6pc, 6an
+z|nu'erDk|a|5aI, 5pf|wise, sage||S:2er, 2era', 5p, 6 2erD'
+z|ptraha'tE|vi:4ij'tE|7H, 7fzE|to reflect|repulse, repel, parry|T:8m, 8ma, 8mj
+z|iadmIou'tE|vp:5'eDcatE|8, 5'ofzE|to peep in|glance, look in, drop in, call|T:8m, 8ma, 8mj
+z|bpmEzfcj'l|m|G 8la';P 8lj'|Bolshevik||L:8lj', 8lp'c, 8la'n
+z|qsjwj'yfsljk|a|10aI, 10pf|mental||L:11f
+z|qrjI'tfmE|m|G 8I;P 8j|friend, pal|buddy|L:8j, 8fk, 8In
+z|pAuAa'tE|vi:3tj'tE|6H, 6fzE|to feel|sense, become aware|T:6m, 6ma, 6mj
+z|qpctp'roDk|a|8aI, 8pf|repeated|recurring|L:9f
+z|unf'rzjk|a|6aI, 6ff|the dead|the departed, the deceased, the defunct|S:6, 6a, 6f, 7
+z|qfrfop's|m|G 8a;P 8D|carrying over|transfer, division of a word, hyphen|L:8D, 8pc, 8an
+z|pttf'opl|m|G 6la;P 6lj|tinge, nuance|shade, tint, hue, inflection|L:6lj, 6lpc, 6lan
+z|tfrqf'ojf|n|G 8I;P 8I|patience|endurance, forbearance, perseverance|L:8I, 8k, 8In
+?|ofiacj'sjnp|w||independently
+z|lata'tEsI|vi:qplata'tEsI|5HsE, 5fzEsI|to ride|skate|T:5msI, 5masE, 5mjsE
+z|djno|m|G 2'noa;P 2'noD|hymn, anthem||L:2'noD, 2'nopc, 2'noan
+z|qrprD'c|m|G 7a;P 7D|break|break-through, breach, hitch, hold-up|L:7D, 7pc, 7an
+z|yfnqjp'ola|f|G 9j;P 9j|female champion||L:9j, 8pl, 10n
+z|csqD'zla|f|G 7j;P 7j|flash, outbreak|outburst|L:7j, 6fl, 8n
+?|iabp'r|m|G 6a;P 6D|fence||L:6D, 6pc, 6an
+z|umDbou'tEsI|vp:4a'tEsI|7sE, 5gzEsI|to smile||T:7msI, 7masE, 7mjsE
+z|jovf'lxjI|f|G 8j;P 8j|infection|contagion|L:8j, 8k, 9n
+z|sp'bstcfoojl|m|G 12a;P 12j|owner|proprietor|L:12j, 12pc, 12an
+z|qmala't|m|G 7a;P 7D|placard, poster||L:7D, 7pc, 7an
+z|qrpAf'ojf|n|G 8I;P 8I|forgiveness|pardon, absolution|L:8I, 8k, 8In
+z|qfrfsfyf'ojf|n|G 11I;P 11I|crossing|intersection|L:11I, 11k, 11In
+z|usa'eEba|f|G 7D;P 7D|farmstead|country, country estate, farm centre|L:7D, 5fb, 8n
+z|cj'ia|f|G 4D;P 4D|visa||L:4D, 2i, 5n
+z|rairu'zjtE|vp:5za'tE|7u, 8zE|to destroy|ruin|T:8m, 8ma, 8mj

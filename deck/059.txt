@@ -1,0 +1,100 @@
+z|suqfrna'rlft|m|G 12a;P 12D|supermarket||L:12D, 12pc, 12an
+?|scIta'I|f|G 4p'k;P 4D'f|Easter-week||L:4D'f, 4D'w, 4D'n
+z|qplrDca'tE|vi:5'tE|8H, 8fzE|to cover|dot, roof, paint, coat, meet, pay off|T:8m, 8ma, 8mj
+z|cpinfAf'ojf|n|G 10I;P 10I|compensation|reimbursement, indemnification|L:10I, 10k, 10In
+z|qfrfqra'ca|f|G 9D;P 9D|passage|crossing, ford|L:9D, 9, 10n
+z|qprp'l|m|G 6a;P 6j|vice, defect|flaw|L:6j, 6pc, 6an
+z|ejoa'stjI|f|G 8j;P 8j|house, dynasty||L:8j, 8k, 9n
+z|luluru'ia|f|G 8D;P 8D|corn, maize||L:8D, 8, 9n
+z|buna'hla|f|G 7j;P 7j|scrap of paper|bit of paper, note, money|L:7j, 6fl, 8n
+z|utpou'tE|vp:tpou'tE|6, 3'ofzE|to drown||T:6m, 6ma, 6mj
+?|staoj'xa|f|G 7D;P 7D|flock, Page||L:7D, 7, 8n
+z|qusl|m|G 2'sla;P 4a'|starting|setting in motion, firing, launch|L:4a', 4p'c, 4a'n
+z|cfrpoj'la|f|G 8j;P 8j|veronica||L:8j, 8, 9n
+z|bf'zfoDk|a|6aI, 6pf|crazy, rabid|mad, furious|S:6, 6a, 6p, 7
+z|jiI'AoDk|a|6aI, 6pf;C 6ff|refined, elegant|graceful|S:5fo, 6a, 6p, 7
+z|pmjda'rw|m|G 8a;P 8j|oligarch||L:8j, 8pc, 8an
+z|cpmfkbp'm|m|G 9a;N1|volley-ball||U:9a, 9u, 9pn
+z|udpcprj'tE|vp:4a'rjcatE|6H', 8zE|to persuade|talk into, convince|T:8m, 8ma, 8mj
+z|lp'haoDk|a|6aI, 6pf|leather||L:7f
+z|epba'cla|f|G 7j;P 7j|addition|makeweight|L:7j, 6pl, 8n
+z|smu'zaojf|n|G 8I;P 8I|audition|hearing, attending|L:8I, 8k, 8In
+z|va'lfm|m|G 6a;P 6D|torch, jet|tongue|L:6D, 6pc, 6an
+z|qpbp'yoDk|a|7aI, 7pf|side, collateral|accessary, natural|L:8f
+z|cjopdra'e|m|G 9a;N1|grapes, vine||U:9a, 9u, 9pn
+z|zf'stcjf|n|G 7I;P 7I|procession|train|L:7I, 7k, 7In
+?|sumta'o|m|G 7a;P 7D|sultan, plume||L:7D, 7pc, 7an
+z|lmI'stEsI|vi:qplmI'stEsI|3ou'sE, 3ogzEsI|to swear|vow|T:4msI, 3ma'sE, 4mjsE
+z|saha'tE|vi:qpsaej'tE|5H, 5fzE|to plant|seat, offer a seat|T:5m, 5ma, 5mj
+z|qpqfrf'yoDk|a|9aI, 9pf|diametrical|transversal, cross, cross-cut|S:8fo, 9a, 9p, 10
+z|lprn|m|G 2'rna;P 4D'|forage, feed|provender, fodder|L:4D', 4p'c, 4a'n
+z|oarlpna'o|m|G 9a;P 9D|drug addict||L:9D, 9pc, 9an
+z|erpca'|pl|G 4|firewood||L:6, 4, 6n
+z|qpstpI'tE|vp:stpI'tE|5H', 5j'zE|to stand|stand up|T:7m, 7ma, 7mj
+z|Hcfmj'roDk|a|8aI, 8pf|jewellery, fine|minute, intricate|S:7fo, 8a, 8p, 9
+z|sqrI'tatEsI|vp:qrI'tatEsI|5yusE, 5yfzEsI|to hide||T:7msI, 7masE, 7mjsE
+z|qf'rfqjsE|f|G 8j;P 8j|census||L:8j, 8fk, 8In
+z|psnptrf'tE|vp:3a'trjcatE|6H', 4'trjzE|to examine|survey, view, scan, see, inspect|T:8m, 8ma, 8mj
+z|qrpemf'ojf|n|G 9I;P 9I|prolongation|extension|L:9I, 9k, 9In
+z|pqrpcf'rdoutE|vp:6rda'tE|11, 10fzE|to refute|disprove|T:9//11m, 9ma, 9mj
+z|qrpwma'eoDk|a|9aI, 9pf;C 9ff|fresh, cool|chilly|S:8fo, 9a, 9p, 10
+z|oasp's|m|G 6a;P 6D|pump, lampas||L:6D, 6pc, 6an
+z|zplpma'eoDk|a|9aI, 9pf|chocolate||S:8fo, 9a, 9p, 10
+z|qpstfqf'ooDk|a|10aI, 10pf|gradual|progressive|S:9fo, 10a, 10p, 11
+z|qrjdpcprj'tE|vp:6a'rjcatE|8H', 10zE|to sentence|condemn|T:10m, 10ma, 10mj
+z|qpmgt|m|G 5a;P 5D|flight||L:5D, 5pc, 5an
+z|qarpwp'e|m|G 8a;P 8D|steamer|steamboat, steamship|L:8D, 8pc, 8an
+?|strfnj'tfmEop|w||Swiftly
+z|ofdr|m|G 2'dra;P 2'drD|Negro||L:2'drD, 2'drpc, 2'dran
+z|cD'jdrDz|m|G 8a;P 8j|prize, winnings|gain|L:8j, 8fk, 8an
+z|qrjcDla'tE|vi:5'loutE|8H, 8fzE|to get used to||T:8m, 8ma, 8mj
+z|ecj'outEsI|vp:4datEsI|6sE, 5fzEsI|to move|advance|T:6msI, 6masE, 6mjsE
+z|ruyf'k|m|G 3EI';P 3Ej'|brook, stream||L:3Ej', 3Egc, 3EI'n
+z|staru'zla|f|G 8j;P 8j|old lady|old woman, old dame|L:8j, 7fl, 9n
+z|uioaca'tE|vi:4'tE|4H', 4gzE|to recognize||T:7m, 7ma, 7mj
+z|jslpqa'fnpf|n|G 10dp;P 9Df|fossil||L:9Df, 9Dw, 9Dn
+?|uqp'roDk|a|6aI, 6pf|persistent|stubborn, obstinate|S:5fo, 6a, 6p, 7
+z|pbjta'tfmE|m|G 9I;P 9j|inhabitant|resident|L:9j, 9fk, 9In
+?|qrpcpeoj'l|m|G 8la';P 8lj'|guide, conductor|guard, bearer, champion|L:8lj', 8lp'c, 8la'n
+z|iacfAa'ojf|n|G 9I;P 9I|will, testament||L:9I, 9k, 9In
+z|mH'bIAjk|a|6aI, 6ff|loving|affectionate|S:6, 6a, 6f, 7
+z|rp'estcfooDk|a|10aI, 10pf|kindred, related|congener, congeneric, allied, familiar|S:9fo, 10a, 10p, 11
+?|qpbf'eoDk|a|7aI, 7pf|triumphal|triumphant, victorious|S:6fo, 7a, 7p, 8
+z|spqrptjcmI'tEsI|vi|11HsE, 11fzEsI|to resist|oppose|T:11msI, 11masE, 11mjsE
+z|qpnjep'r|m|G 8a;P 8D|tomato||L:8D, 8pc, 8an
+z|dfrb|m|G 4a';P 4D'|arms|coat of arms, armorial bearings|L:4D', 4p'c, 4a'n
+z|lalpcp'|d||how
+z|pbru'zjtEsI|vp:7catEsI|6usE, 7zEsI|to collapse||T:7msI, 7masE, 7mjsE
+z|da'caoE|f|G 6j;P 6j|harbour, haven||L:6j, 6fk, 6In
+z|cD'qjsatE|vp:2qj'sDcatE|5zu, 5zfzE|to extract|copy out, write out, trace out, write|T:7m, 7ma, 7mj
+z|sefrha'tE|vp:efrha'tE|5u', 3'rhjzE|to hold in|keep back, restrain, hold in check|T:7m, 7ma, 7mj
+z|nfnprja'mEoDk|a|11aI, 11pf|memorial||S:9fo, 11a, 11p, 12
+z|oadraej'tE|vp:5hea'tE|5hu', 8zE|to reward|decorate, award, confer a decoration|T:8m, 8ma, 8mj
+z|scI'ila|f|G 6j;P 6j|sheaf, bunch|chord, copula, ligament|L:6j, 5pl, 7n
+z|qfrsj'esljk|a|9aI, 9pf|Persian||L:10f
+z|qmDtE|vi:qpqmD'tE|3cu', 3cgzE|to swim|float|T:3m, 3ma', 3'mj
+?|iaI'cmfooDk|a|9aI, 9pf|declared||S:8, 8a, 8p, 8D
+z|qplaia'tfmEoDk|a|12aI, 12pf|model|demonstrative, demonstration|S:10fo, 12a, 12p, 13
+z|irf'mDk|a|5aI, 5pf|ripe, mature||S:3m, 5a, 5p, 6
+s|ejtI'|n|G 5tj;N1|child, baby|kid|U:5tj, 5tj, 5tfk
+z|trpkop'k|a|5a'I, 7f|threefold|triple|L:5D'f
+z|mjnj't|m|G 6a;P 6D|limit||L:6D, 6pc, 6an
+?|stpqa'|f|G 4D';P 4D'|foot, pile|ream|L:4D', 4, 6n
+z|bu'rDk|a|4aI, 4pf|brown||S:2r, 4a//2ra', 4p, 5
+z|ia'nloutDk|a|8aI, 8pf|reserved|buttoned up, introverted|S:8, 8a, 8p, 9
+z|scfrou'tE|vp:2grtDcatE|7, 5gzE|to roll up|curtail, reduce, cut down, turn|T:7m, 7ma, 7mj
+z|sla'iDcatEsI|vi:3ia'tEsI|8HsE, 8fzEsI|to tell|report oneself|T:8msI, 8masE, 8mjsE
+z|ialp'oopstE|f|G 10j;P 10j|lawfulness|legality|L:10j, 10fk, 10In
+z|qpioa'ojf|n|G 8I;P 8I|comprehension|cognition, knowledge|L:8I, 8k, 8In
+z|raxjp'o|m|G 7a;P 7D|ration|food allowance|L:7D, 7pc, 7an
+z|spcfrza'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to happen||T:8msI, 8masE, 8mjsE
+z|cDsla'iDcatE|vi:2'slaiatE|10H, 10fzE|to state|say, tell, express|T:10m, 10ma, 10mj
+z|ptstuqmf'ojf|n|G 11I;P 11I|retreat|deviation, digression|L:11I, 11k, 11In
+z|bDmp'k|a|3a'I, 5f|former, past|bygone|L:3D'f
+z|ofnf'emfooDk|a|10aI, 10pf|immediate||S:9, 10a, 10p, 11
+z|nassa'h|m|G 7a;P 7j|massage||L:7j, 7fk, 7an
+z|qrpsmu'zjcaojf|n|G 13I;P 13I|listening|audition|L:13I, 13k, 13In
+z|fruoea'|f|G 5D';N1|nonsense, rot|rubbish, trifle, nothing|U:5D', 5f', 5p'k
+z|Flsqpoa't|m|G 9a;P 9D|exhibit||L:9D, 9pc, 9an
+z|tatujrp'cla|f|G 10j;P 10j|tattooing|tattoo|L:10j, 9pl, 11n
+?|iawca'tDcatE|vi:5tj'tE|10H, 10fzE|to capture|seize, to bring along, take along|T:10m, 10ma, 10mj

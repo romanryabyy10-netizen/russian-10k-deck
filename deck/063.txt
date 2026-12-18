@@ -1,0 +1,100 @@
+z|oasyj'tDcatE|vi:5ta'tE|10H, 10fzE|to consist|comprise, include|T:10m, 10ma, 10mj
+z|naoEI'l|m|G 7a;P 7j|maniac||L:7j, 7pc, 7an
+z|ifnmI'l|m|G 5la';P 5lj'|countyman|fellow-townsman, fellow-villager|L:5lj', 5lp'c, 5la'n
+z|pAutj'tE|vp:3Aa'tE|3Au', 6zE|to feel|sense, become aware|T:6m, 6ma, 6mj
+z|jiba'cjtE|vp:4cmI'tE|6mH, 7zE|to save|deliver|T:7m, 7ma, 7mj
+z|impstE|f|G 3'stj;P 3'stj|malice, spite|ill-naturedness, fury, kızgınlık, öfke|L:3'stj, 3'stfk, 3'stIn
+z|raidmIef'tE|vp:6'eDcatE|6hu', 7j'zE|to make out|discern, descry, perceive|T:9m, 9ma, 9mj
+z|carja'xjI|f|G 8j;P 8j|variation||L:8j, 8k, 9n
+z|qrjf'nmfnDk|a|9aI, 9pf|acceptable|suitable, adorable, admissible|S:9, 9a, 9p, 10
+z|ioayp'l|m|G 4la';P 4lj'|mark, badge||L:4lj', 4lp'c, 4la'n
+z|qyfma'|f|G 4D';P 2gmD|bee||L:2gmD, 2gm, 2gman
+z|qpioalp'njtE|vp:ioalp'njtE|9mH, 10zE|to acquaint|introduce|T:10m, 10ma, 10mj
+z|pscpbpej'tfmEoDk|a|14aI, 14pf|liberation|emancipation|S:12fo, 14a, 14p, 15
+z|urphf'ofx|m|G 7xa;P 7xD|native||L:7xD, 7xfc, 7xan
+z|ptprca'tE|vp:2rDca'tE|5u', 5gzE|to tear off|tear away, rip off|T:7m, 6ma', 7mj
+z|ofuea'yojl|m|G 10a;P 10j|unlucky person|a failure|L:10j, 10pc, 10an
+z|hj'tfmEojxa|f|G 10D;P 10D|inhabitant|resident, dweller|L:10D, 10, 11n
+z|iacj'sjnDk|a|8aI, 8pf|dependent||S:8, 8a, 8p, 9
+z|efsf'rt|m|G 7a;P 7D|dessert||L:7D, 7pc, 7an
+z|sqprtsnf'ola|f|G 11j;P 11j|sportswoman||L:11j, 10pl, 12n
+z|efcj'i|m|G 6a;P 6D|motto||L:6D, 6pc, 6an
+?|lpsa'|f|G 3D';P 2'sD|plait, tress|braid, scythe, spit|L:2'sD, 3, 2'san
+z|arltj'yfsljk|a|10aI, 10pf|arctic||L:11f
+!|soI'tpk|a|3ta'I, 3tp'f|taken, filmed|photographed|S:3t, 3ta', 3tp', 3tD'||Zaliznyak: снято́й
+z|epyf'rojk|a|7II, 7ff|daughter, filial||S:6fo, 7I, 7f, 8
+z|qrpbj'tEsI|vp:5ca'tEsI|4EH'sE, 4EgzEsI|to penetrate|pierce, go through, force a way through|T:6msI, 6masE, 6mjsE
+?|qp'smaooDk|a|8aI, 8pf|messenger, envoy||S:7, 7a, 7p, 7D
+z|dp'cpr|m|G 6a;P 6D|sound of talking|sound of voices, pronunciation, accent|L:6D, 6pc, 6an
+z|qrpcjoxja'mEoDk|a|13aI, 13pf|provincial||S:11fo, 13a, 13p, 14
+z|mfep'cDk|a|6aI, 6pf|ice||S:6, 6a, 6p, 7
+z|njou'tla|f|G 7j;P 7j|minute, moment||L:7j, 6pl, 8n
+z|qrfcpswpej'tE|vi:4ipktj'|8hu', 8'ejzE|to excel|surpass, exceed|T:11m, 11ma, 11mj
+z|efvf'lt|m|G 7a;P 7D|defect, blemish||L:7D, 7pc, 7an
+z|yfyf'osljk|a|8aI, 8pf|Chechen||L:9f
+z|qprtuda'mEsljk|a|12aI, 12pf|Portuguese||L:13f
+z|qpnf'stEf|n|G 8I;P 8I|estate|patrimony|L:8I, 7jk, 8In
+z|csfcpinp'hoDk|a|11aI, 11pf|various|all manner of, of every sort and kind|S:10fo, 11a, 11p, 12
+z|bmadptcprj'tfmEopstE|f|G 19j;N1|charity|philanthropy|U:19j, 19j, 20H
+z|eranatu'rd|m|G 10a;P 10j|playwright|dramatist|L:10j, 10pc, 10an
+z|qrD'doutE|vp:5atE|7, 6fzE|to jump||T:7m, 7ma, 7mj
+z|Fotuija'in|m|G 10a;P 10D|enthusiasm||L:10D, 10pc, 10an
+z|njstj'yfsljk|a|10aI, 10pf|mystic||S:10, 10a, 10p, 11
+z|qfrfsfmf'ofx|m|G 8oxa;P 8oxD|migrant|migrator, settler, immigrant|L:8oxD, 8oxfc, 8oxan
+z|uH'toDk|a|5aI, 5pf|comfortable|cosy, comfy, agreeable|S:4fo, 5a, 5p, 6
+z|trpqj'yfsljk|a|10aI, 10pf|tropical||L:11f
+z|qrfeecf'rjf|n|G 10I;P 10I|threshold||L:10I, 10k, 10In
+z|oaxjpoamj'in|m|G 12a;P 12D|nationalism||L:12D, 12pc, 12an
+z|ucfitj'|vp:2pij'tE|4u', 4gzE|to carry off|kidnap, abduct, steal, lift, take away|T:2gi, 4ma', 4mj'
+z|ptlmpoj'tE|vp:6I'tE|6H', 5'ojzE|to deflect|decline, turn down|T:8m, 8ma, 8mj
+?|ofuejcj'tfmEop|w||not surprisingly
+?|qpra'oEzf|w||a bit earlier|as early as possible
+z|ea'copstE|f|G 8j;P 8j|remoteness|antiquity, prescription|L:8j, 8fk, 8In
+z|cmaeD'la|m|G 7j;P 7j|lord, ruler|sovereign|L:7j, 7, 8n
+z|pbj'tfmE|f|G 7j;P 7j|dwelling-place|abode, cloister|L:7j, 7fk, 7In
+z|qpmp'sla|f|G 7j;P 7j|strip, band||L:7j, 6pl, 8n
+z|sxfoarj'st|m|G 10a;P 10D|screenwriter|scenario writer|L:10D, 10pc, 10an
+z|qpeBf'watE|vp:5iha'tE|6eu, 6efzE|to arrive||T:8m, 8ma, 8mj
+z|sf'nEH|d||seven times
+?|qrfea'ojf|n|G 8I;P 8I|legend|tradition|L:8I, 8k, 8In
+z|Af'erDk|a|5aI, 5pf;C 2erf'f|generous|liberal|S:2er, 2era', 5p, 6
+z|ustrp'fooDk|a|9aI, 9pf|arranged||S:8, 9a, 9p, 10
+z|pyj'stla|f|G 7j;P 7j|cleaning|refinement, purification, rectification|L:7j, 6pl, 8n
+z|drjqq|m|G 3'qqa;P 3'qqD|influenza|grippe|L:3'qqD, 3'qqpc, 3'qqan
+z|ha'rfoDk|a|6aI, 6pf|fried, grilled|roast, broiled|L:7f
+z|qpesuej'nDk|m|G 9pdp;P 10f|the accused|defendant, prisoner at the bar|L:10f, 10w, 10n
+z|ia'cjstE|f|G 7j;P 7j|envy||L:7j, 7fk, 7In
+z|ofsu'Ajk|a|6aI, 6ff|load-bearing|structural|S:6, 6a, 6f, 7
+z|oabmHea'tfmEoDk|a|13aI, 13pf|observant|observation, observational|S:11fo, 13a, 13p, 14
+z|qrf'eaoopstE|f|G 11j;P 11j|devotion||L:11j, 11fk, 11In
+z|cDqaea'tE|vi:2'qastE|7H, 7fzE|to occur|fall, take place|T:7m, 7ma, 7mj
+z|ccpi|m|G 3'ia;P 3'iD|import|importation|L:3'iD, 3'ipc, 3'ian
+z|qrfeqpyf'stE|vp:7jta'tE|7tu', 7tgzE|to prefer||T:7gm, 7ma', 7mj'
+z|epzlp'mEoDk|a|9aI, 9pf|pre-school||S:7fo, 9a, 9p, 10
+z|oanf'rfooDk|a|9aI, 9pf|intentional|deliberate, premeditated|S:8, 9a, 9p, 10
+z|trjbuoa'm|m|G 9a;P 9D|tribunal||L:9D, 9pc, 9an
+z|a'rla|f|G 4j;P 4j|arch||L:4j, 3pl, 5n
+z|aotf'ooa|f|G 7D;P 7D|aerial, antenna||L:7D, 7, 8n
+z|lu'zatE|vi:qplu'zatE|5H, 5fzE|to eat|have, take|T:5m, 5ma, 5mj
+z|bulf't|m|G 6a;P 6D|bunch of flowers|posy, bouquet, nosegay|L:6D, 6pc, 6an
+z|j'stDk|a|4aI, 4pf|true||S:jst, 4a, 4p, 5
+z|qaraij't|m|G 8a;P 8D|parasite|sponger, vermin|L:8D, 8pc, 8an
+z|efmEvj'o|m|G 8a;P 8D|dolphin||L:8D, 8pc, 8an
+z|dfopxj'e|m|G 8a;P 8D|genocide||L:8D, 8pc, 8an
+z|na'tuzla|f|G 7j;P 7j|mother||L:7j, 6fl, 8n
+z|jefotjvjla'xjI|f|G 13j;P 13j|identification||L:13j, 13k, 14n
+z|dcpieE|m|G 5I';P 3'iej|nail, tack|peg|L:3'iej, 5f'k, 5I'n
+z|qrjsta'cla|f|G 9j;P 9j|prefix, console||L:9j, 6cpl, 10n
+z|cpirasta'tE|vi:7j'|9H, 9fzE|to grow|increase, augment|T:9m, 9ma, 9mj
+z|trptua'r|m|G 8a;P 8D|pavement|sidewalk|L:8D, 8pc, 8an
+z|lpia'|f|G 3D';P 2'iD|goat, she-goat|nanny-goat|L:2'iD, 3, 2'ian
+z|yfrfqa'wa|f|G 8j;P 8j|tortoise, turtle|tortoise-shell|L:8j, 8, 9n
+z|brpsa'tEsI|vi:3'sjtEsI|6HsE, 6fzEsI|to throw oneself|rush, throw at each other, disdain|T:6msI, 6masE, 6mjsE
+z|smf'epcaojf|n|G 10I;P 10I|movement||L:10I, 10k, 10In
+z|qmf'ooDk|m|G 6pdp;P 7f|prisoner|captive|L:7f, 7w, 7n
+z|cf'lp|n|G 4a;P 4j|eyelid||L:4j, 2l, 4an
+z|ptlma'eDcatE|vi:2mphj'tE|10H, 10fzE|to delay||T:10m, 10ma, 10mj
+z|ioa'yjtEsI|vi|5usE, 6zEsI|to be|be mentioned, appear|T:6msI, 6masE, 6mjsE
+z|lrHyp'l|m|G 4la';P 4lj'|hook, fish-hook||L:4lj', 4lp'c, 4la'n
+z|qpedptpcj'tfmEoDk|a|15aI, 15pf|preparatory||S:13fo, 15a, 15p, 16
+z|splraAa'tEsI|vi:5tj'tEsI|8HsE, 8fzEsI|to decrease|decline, diminish|T:8msI, 8masE, 8mjsE

@@ -1,0 +1,100 @@
+z|qrpvf'sspr|m|G 10a;P 5sspra'|professor||L:5sspra', 5ssprp'c, 5sspra'n
+z|ustaop'cla|f|G 9j;P 9j|putting, placing|arrangement, mounting, installation|L:9j, 8pl, 10n
+z|qrjcpej'tE|vi:4fstj'|5hu', 5'ejzE|to bring|lead, result, reduce, adduce, cite, list|T:8m, 8ma, 8mj
+z|bD'strDk|a|6aI, 6pf;C 2strf'f|fast, quick|rapid, prompt|S:2str, 2stra', 6p, 7
+z|cfeu'Ajk|a|6aI, 6ff|chief, leading|leading plane, leader|L:7f
+?|ecpr|m|G 4a';P 4D'|courtyard, yard|court, homestead, farmstead|L:4D', 4p'c, 4a'n
+z|actp'bus|m|G 8a;P 8D|bus, coach||L:8D, 8pc, 8an
+z|epmd|m|G 2'mda;P 4j'|debt, duty||L:4j', 4p'c, 4a'n
+z|lumEtu'roDk|a|9aI, 9pf|cultural|cultured, cultivated, educated|S:8fo, 9a, 9p, 10
+?|wcatj'tE|vp:4a'tE|3yu', 3'tjzE|to be enough||T:6m, 6ma, 6mj
+?|sta'cjtE|vi:qpsta'cjtE|5mH, 6zE|to put|place, to bet, wager, to set|T:6m, 6ma, 6mj
+z|aodmj'ksljk|a|9aI, 9pf|English, British||L:10f
+z|ep'mI|f|G 4j;P 4j|part, portion|share, quota, fate, lot, lobe|L:4j, 2mf'k, 2mI'n
+z|stara'tEsI|vi:qpstara'tEsI|6HsE, 6fzEsI|to try hard|strive|T:6msI, 6masE, 6mjsE
+z|iacj'sftE|vi|5zu, 6jzE|to depend||T:7m, 7ma, 7mj
+z|oamj'yjf|n|G 7I;P 7I|presence|availability|L:7I, 7k, 7In
+z|nop'hfstcp|n|G 9a;P 9a|tons of||L:9a, 9, 9an
+z|tra'osqprt|m|G 10a;P 10D|transport|transportation, consignment, train|L:10D, 10pc, 10an
+z|qmaof'ta|f|G 7D;P 7D|planet||L:7D, 7, 8n
+?|wcata'tE|vi:4j'tE|6H, 6fzE|to be enough|grab, seize|T:6m, 6ma, 6mj
+z|qpmuya'tEsI|vi:5j'tEsI|7HsE, 7fzEsI|to get|Be obtained|T:7msI, 7masE, 7mjsE
+z|mfha'tE|vi:2yE|3u', 3j'zE|to lay|be situated|T:5m, 5ma, 5mj
+z|oaslp'mElp|d||how much|as far as, so far as, to what degree
+z|alaef'njI|f|G 8j;P 8j|academy||L:8j, 8k, 9n
+z|spdmasj'tEsI|vp:5za'tEsI|5zu'sE, 8zEsI|to agree|to consent, to assent|T:8msI, 8masE, 8mjsE
+z|qrpstra'ostcp|n|G 12a;P 12a|space||L:12a, 12, 12an
+z|bmjha'kzjk|a|8aI, 8ff|nearest, closest|next|L:9f
+z|qpqumI'roDk|a|9aI, 9pf|popular||S:8fo, 9a, 9p, 10
+z|rfsu'rs|m|G 7a;P 7D|resources|resort, resource|L:7D, 7pc, 7an
+?|buna'da|f|G 6j;P 6j|paper, document||L:6j, 6, 7n
+z|pbIia'tfmEop|d||necessarily|without fail
+z|tHrEna'|f|G 5D';P 2'rEnD|prison, jail|gaol|L:2'rEnD, 2'rfn, 2'rEnan
+z|euz|m|G 2'za;P 2'zj|shower, douche||L:2'zj, 2'zfk, 2'zan
+z|ztab|m|G 3'ba;P 4D'|staff|headquarters|L:4D', 4p'c, 4a'n
+z|cp'mps|m|G 6a;P 6D|hair||L:6D, 2mp's, 2mpsa'n
+z|sfstE|vp:saej'tEsI|sI'eu, sI'efzE|to sit down||T:2m, 2'ma, 2'mj
+z|smuhj'tE|vi:qpsmuhj'tE|4u', 3'hjzE|to serve||T:6m, 6ma, 6mj
+z|pbuyf'ojf|n|G 8I;P 8I|teaching|instruction, training, learning|L:8I, 8k, 8In
+z|zaos|m|G 2'osa;P 2'osD|chance||L:2'osD, 2'ospc, 2'osan
+z|aFrpqp'rt|m|G 9a;P 9D|airport||L:9D, 9pc, 9an
+z|oayjoa'tEsI|vi:3a'tEsI|7HsE, 7fzEsI|to begin|start, set in|T:7msI, 7masE, 7mjsE
+z|qpIcmI'tEsI|vi:4j'tEsI|7HsE, 7fzEsI|to appear|to show up, to emerge|T:7msI, 7masE, 7mjsE
+?|cfs|m|G 2'sa;P 3a'|weight|influence, authority|L:3a', 3p'c, 3a'n
+z|sfrja'm|m|G 7a;P 7D|series|TV series, show|L:7D, 7pc, 7an
+z|pk|x||Oh
+z|oastp'mElp|d||so, thus
+z|nuiDla'mEoDk|a|10aI, 10pf|musical||S:8fo, 10a, 10p, 11
+z|jnf'tEsI|vi|4HsE, 4fzEsI|to have|there is, there are|T:4msI, 4masE, 4mjsE
+z|qpora'cjtEsI|vp:ora'cjtEsI|7mHsE, 8zEsI|to enjoy|like|T:8msI, 8masE, 8mjsE
+z|traej'xjI|f|G 8j;P 8j|tradition||L:8j, 8k, 9n
+z|cirp'smDk|a|7aI, 7pf|adult, grown-up|mature|S:6fm, 7a, 7p, 8
+z|qfrfwp'e|m|G 8a;P 8D|passage|transition, change, crossing, march|L:8D, 8pc, 8an
+?|def'-tp|w||somewhere|anywhere
+z|qfrfea'tE|vp:6ca'tE|7n, 7zE|to deliver|pass, hand over|T:7m, 6ma', 7mj
+z|yfmpcf'yfsljk|a|11aI, 11pf|human, humane||L:12f
+z|lasa'tEsI|vi:lpsou'tEsI|5HsE, 5fzEsI|to touch|concern, apply|T:5msI, 5masE, 5mjsE
+z|mfyf'ojf|n|G 7I;P 7I|treatment, cure||L:7I, 7k, 7In
+z|qrpnD'zmfoopstE|f|G 14j;P 14j|industry||L:14j, 14fk, 14In
+?|stjw|m|G 4a';P 4j'|verse, line|verses, poetry, mood|L:4j', 4p'c, 4a'n
+z|qa'mfx|m|G 4Exa;P 4ExD|finger, toe|pin, cam|L:4ExD, 4Exfc, 4Exan
+z|icul|m|G 3'la;P 3'lj|sound||L:3'lj, 3'lpc, 3'lan
+z|cf'rwojk|a|6II, 6ff|upper||S:6I, 6f, 7
+z|ialrD'tDk|a|7aI, 7pf|closed||S:7, 7a, 7p, 8
+z|qfrfsta'tE|vp:7ca'tE|8ou, 8ofzE|to stop|cease|T:8m, 8ma, 8mj
+z|ptf'yfstcfooDk|a|12aI, 12pf|native, home|patriotic|S:11fo, 12a, 12p, 13
+z|cDiDca'tE|vi:2'icatE|7H, 7fzE|to cause|call, challenge, summon, provoke|T:7m, 7ma, 7mj
+z|wpmp'eoDk|a|7aI, 7pf;C 4eof'f|cold, cool||S:2'mpefo, 4eoa', 2'mpeop, 2'mpeoD
+z|qrfss|m|G 3'ssa;P 3'ssD|press||L:3'ssD, 3'sspc, 3'ssan
+z|ojla'l|d||in no way
+z|ofea'cop|d||recently
+z|sqra'zjcatE|vi:3psj'tE|9H, 9fzE|to ask|inquire, demand|T:9m, 9ma, 9mj
+z|dubfroa'tpr|m|G 11a;P 11D|governor||L:11D, 11pc, 11an
+z|aqqara't|m|G 8a;P 8D|machine|machinery, apparatus, bodies, staff|L:8D, 8pc, 8an
+z|dfofra'mEoDk|a|10aI, 10pf|general||L:11f
+z|latfdp'rjI|f|G 9j;P 9j|category, class||L:9j, 9k, 10n
+z|I'sop|d||clearly|evidently, clear
+z|npst|m|G 4a';P 4D'|bridge||L:4D', 4p'c, 4a'n
+z|sflu'oea|f|G 7D;P 7D|second||L:7D, 7, 8n
+z|wran|m|G 3'na;P 3'nD|temple||L:3'nD, 3'npc, 3'nan
+z|nfea'mE|f|G 6j;P 6j|medal||L:6j, 6fk, 6In
+z|cD'rastj|vp:rastj'|7u, 7fzE|to grow|grow up, increase|T:4ps, 4psma, 4psmj
+z|phjea'tE|vi|6H, 6fzE|to expect|anticipate, await|T:6m, 6ma, 6mj
+z|dptp'cjtE|vi:qrjdptp'cjtE|6mH, 7zE|to cook||T:7m, 7ma, 7mj
+z|qplpmf'ojf|n|G 9I;P 9I|generation||L:9I, 9k, 9In
+z|qrjla'i|m|G 7a;P 7D|order, command|department, office|L:7D, 7pc, 7an
+z|sflrfta'rE|m|G 7rI';P 7rj'|secretary||L:7rj', 7rf'k, 7rI'n
+?|qrpcpej'tEsI|vi:4fstj'sE|5hu'sE, 5'ejzEsI|to hold||T:8msI, 8masE, 8mjsE
+z|psp'bfoopstE|f|G 11j;P 11j|feature||L:11j, 11fk, 11In
+z|dp'ola|f|G 5j;P 5j|dashing, rushing|haste, hurry, hurry-scurry, rafting|L:5j, 4pl, 6n
+z|eu'na|f|G 4D;P 4D|thought, ballad|duma, council, representative assembly|L:4D, 2n, 5n
+z|sqastj'|vp:4a'tE|4u', 4gzE|to save|rescue, salvage|T:4, 4ma', 4mj'
+z|amEbp'n|m|G 7a;P 7D|album||L:7D, 7pc, 7an
+z|dprI'yjk|a|6aI, 6ff|hot, heated|hot-tempered, passionate|S:6, 4ya', 4yp', 4yj'
+z|brjta'osljk|a|9aI, 9pf|British||L:10f
+s|cD'bprD|pl|N2;G 6pc|election|elections|L:7, 6pc, 6an
+z|ip'mptp|n|G 6a;N1|gold, or||U:6a, 6u, 7n
+z|dpra'iep|d||much, far|by far
+?|bmpl|m|G 3'la;P 3'lj|bloc, pulley|block, prefabricated building unit|L:3'lj, 3'lpc, 3'lan
+z|qrf'njI|f|G 6j;P 6j|bonus, premium|prize, reward, bounty, award|L:6j, 6k, 7n
+z|pyfrfeop'k|a|7a'I, 9f|next|next in turn, regular, ordinary, usual|S:7D'

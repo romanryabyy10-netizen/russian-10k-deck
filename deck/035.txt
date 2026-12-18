@@ -1,0 +1,100 @@
+z|bfiu'noDk|a|7aI, 7pf|reckless|terrible, dreadful, mad, insane|S:6fo, 7a, 7p, 8
+z|qra'ieopcaojf|n|G 12I;P 12I|celebration||L:12I, 12k, 12In
+?|rassyj'taooDk|a|11aI, 11pf|deliberate|intended, designed, meant|S:10, 10a, 10p, 10D
+z|ejaqaip'o|m|G 9a;P 9D|range, diapason|compass, scope|L:9D, 9pc, 9an
+z|jswp'e|m|G 6a;P 6D|outcome, result|end|L:6D, 6pc, 6an
+z|lmassjvjla'xjI|f|G 13j;P 13j|classification||L:13j, 13k, 14n
+z|crf'eoDk|a|6aI, 6pf|mean, harmful|hurtful, unhealthy|S:5fo, 3eoa', 6p, 7
+?|ralf'toDk|a|7aI, 7pf|rocket||L:8f
+z|np'mpepstE|f|G 9j;N1|youth||U:9j, 9j, 10H
+?|rfdumI'rop|w||regularly
+z|cpheE|m|G 4I';P 4j'|leader, captain|chief|L:4j', 4f'k, 4I'n
+z|sanpubj'kstcp|n|G 12a;P 12a|suicide|self-murder|L:12a, 12, 12an
+z|sjrj'ksljk|a|8aI, 8pf|Syrian||S:8, 8a, 8p, 9
+z|splratj'tE|vp:5Aa'tE|5yu', 8zE|to shorten|curtail, reduce, abbreviate, dismiss|T:8m, 8ma, 8mj
+z|sfrj'koDk|a|7aI, 7pf|serial||S:5fo, 7a, 7p, 8
+z|ptrjxa'tE|vi|7H, 7fzE|to deny|disclaim, refute, repudiate, negate|T:7m, 7ma, 7mj
+z|mfdfoea'roDk|a|10aI, 10pf|legendary||S:9fo, 10a, 10p, 11
+z|strfma'|f|G 5D';P 4'mD|arrow, shaft|boom, jib|L:4'mD, 5, 4'man
+z|nf'mpyE|f|G 6j;P 6j|small fry|change, trifle, small point, details|L:6j, 2mpyf'k, 2mpya'n
+z|ustaoa'cmjcatEsI|vi:5pcj'tEsI|12HsE, 12fzEsI|to be settled|set in|T:12msI, 12masE, 12mjsE
+z|aodmjya'ojo|m|G 11a;P 9f|Englishman|the English, the British|L:9f, 9, 9an
+z|efnpostra'xjI|f|G 12j;P 12j|demonstration|show, display|L:12j, 12k, 13n
+z|ra'sa|f|G 4D;P 4D|race||L:4D, 2s, 5n
+z|oumE|m|G 3I';P 3j'|nought, zero|cipher, o, a nobody, a nonentity|L:3j', 3f'k, 3I'n
+z|hj'cpqjsE|f|G 8j;N1|painting|pictures, paintings|U:8j, 8j, 9H
+z|vj'osljk|a|6aI, 6pf|Finnish||L:7f
+z|rfzj'tEsI|vp:3a'tEsI|3u'sE, 5zEsI|to decide|make a decision, be decided|T:5msI, 5masE, 5mjsE
+z|lu'lma|f|G 5D;P 5D|doll||L:5D, 4pm, 6n
+z|mfitE|vi:qpmf'itE|2'iu, 2'ifzE|to climb|get, thrust oneself, come out, fall out|T:3, 2'ima, 2'imj
+z|scjoEI'|f|G 5j';P 3'oEj|pig, swine|hog, sow, boar|L:3'oEj, 4f'k, 3'oEIn
+?|jicjoj'tf|w||sorry!
+z|bpmda'rsljk|a|9aI, 9pf|Bulgarian||S:9, 9a, 9p, 10
+z|qpica'tE|vp:icatE|3pcu', 3pcgzE|to call|call upon|T:6m, 6ma, 6mj
+z|drahea'ostcp|n|G 11a;P 11a|citizenship||L:11a, 11, 11an
+z|wpmn|m|G 4a';P 4D'|hill, knoll|hillock|L:4D', 4p'c, 4a'n
+z|rp'mjl|m|G 6a;P 6j|roller|insulator, roller skates, Videoclip|L:6j, 6pc, 6an
+z|dca'rejI|f|G 7j;P 7j|Guards||L:7j, 7k, 8n
+z|qatrja'rw|m|G 9a;P 9j|patriarch||L:9j, 9pc, 9an
+z|qrfcD'sjtE|vp:5za'tE|6zu, 8zE|to exceed||T:8m, 8ma, 8mj
+z|cfmpsjqf'e|m|G 10a;P 10D|bicycle, cycle|bike, tricycle|L:10D, 10pc, 10an
+z|opcpdp'eojk|a|9II, 9ff|New Year’s||S:8fo, 9I, 9f, 10
+z|qmjta'|f|G 4D';P 3'tD|plate, slab|flag, flagstone, range, stove, cooker|L:3'tD, 4, 3'tan
+z|psf'oojk|a|6II, 6ff|autumnal||S:6I, 6f, 7
+?|pbraipca'tE|vp:6'cDcatE|5u'H, 5u'fzE|to form|make, make up, generate, organize|T:9m, 9ma, 9mj
+z|raejla'mEoDk|a|10aI, 10pf|radical, drastic||S:8fo, 10a, 10p, 11
+?|qpbf'd|m|G 6a;P 6j|flight, escape|sprout, shoot, sucker, set, graft|L:6j, 6pc, 6an
+z|prbj'ta|f|G 6D;P 6D|orbit|sphere of influence, eye-socket|L:6D, 6, 7n
+z|spbmHef'ojf|n|G 10I;P 10I|observance|maintenance|L:10I, 10k, 10In
+z|pxf'ojcatE|vi:3oj'tE|8H, 8fzE|to fix the price|state the value, value, estimate|T:8m, 8ma, 8mj
+z|sDr|m|G 2'ra;P 3D'|cheese||L:3D', 3p'c, 3a'n
+z|spef'kstcjf|n|G 10I;P 10I|assistance, help|good offices|L:10I, 10k, 10In
+z|qpoI'toDk|a|7aI, 7pf|intelligible|clear|S:6fo, 7a, 7p, 8
+z|rfxf'qt|m|G 7a;P 7D|recipe|prescription, formula|L:7D, 7pc, 7an
+z|ofnop'djk|a|7aI, 7pf|not many, few||L:8f
+?|iabpmf'tE|vp:6ca'tE|7H, 7fzE|to get sick|fall ill, come down with|T:7m, 7ma, 7mj
+z|wjt|m|G 3a';P 3D'|hit||L:3D', 3p'c, 3a'n
+z|aoa'mpd|m|G 7a;P 7j|analogue||L:7j, 7pc, 7an
+?|ofqra'cjmEop|w||wrong|irregularly, incorrectly, erroneously
+z|rasqjsa'ojf|n|G 10I;P 10I|time-table|schedule|L:10I, 10k, 10In
+z|cDj'drDcatE|vi:2'jdratE|9H, 9fzE|to win|gain|T:9m, 9ma, 9mj
+z|slp'rDk|a|5aI, 5pf;C 3rf'f|quick, fast|near, forthcoming|S:3r, 3ra', 5p, 6
+z|nf'bfmE|f|G 6j;N1|furniture||U:6j, 6j, 7H
+z|ulrazf'ojf|n|G 9I;P 9I|adorning|decoration, ornamentation, adornment|L:9I, 9k, 9In
+z|ucD'|x||alas
+z|iayastu'H|d||often|frequently
+z|dpea'nj|d||for years|for years on end
+z|ptrahf'ojf|n|G 9I;P 9I|reflection|reverberation, repulse, parry|L:9I, 9k, 9In
+z|slmpo|m|G 4'oa;P 4'oD|slope, hillside||L:4'oD, 4'opc, 4'oan
+z|qpf'stE|vp:fstE|4n, 4zE|to eat|take some food|T:4m, 4ma, 4mj
+z|pstaoa'cmjcatEsI|vi:5pcj'tEsI|12HsE, 12fzEsI|to stop|come to a stop, stand still, pause|T:12msI, 12masE, 12mjsE
+z|lartp'vfmE|m|G 9I;N1|potatoes|potato plant|U:9I, 9H, 9fn
+z|qf'yfoE|f|G 6j;P 6j|liver||L:6j, 6fk, 6In
+z|opcf'kzjk|a|7aI, 7ff|newest, latest|modern, up-to-date|S:7, 7a, 7f, 8
+z|wpiI'kla|f|G 7j;P 7j|mistress, owner|proprientress, hostess, landlady, wife|L:7j, 5fl, 8n
+?|iamj'c|m|G 6a;P 6D|bay, gulf|cove, creek|L:6D, 6pc, 6an
+z|jiuyj'tE|vp:4a'tE|4u', 3'yjzE|to study|learn, examine|T:6m, 6ma, 6mj
+z|jsqp'rtjtE|vp:qp'rtjtE|6yu, 8zE|to spoil|corrupt, mar ruin|T:8m, 8ma, 8mj
+z|lprf'ksljk|a|8aI, 8pf|Korean||L:9f
+z|bjiofsnf'o|m|G 10a;P 10D|businessman||L:10D, 10pc, 10an
+z|qpeu'zla|f|G 7j;P 7j|pillow, cushion|air-cushion, bolster|L:7j, 6fl, 8n
+z|qfrspoa'mEoDk|a|11aI, 11pf|personal||L:12f
+z|qj'sEnfooDk|a|9aI, 9pf|writing, written||S:8fo, 9a, 9p, 10
+z|cofsf'ojf|n|G 8I;P 8I|bringing in|carrying in, payment, deposit, paying in|L:8I, 8k, 8In
+z|soj'ijtE|vp:3ha'tE|4hu, 6zE|to bring down|lower, reduce, cut, abate, degrade|T:6m, 6ma, 6mj
+z|cnfza'tfmEstcp|n|G 13a;P 13a|interference|intervention, meddling|L:13a, 13, 13an
+z|iera'cstcuktf|x||hello
+z|I'coDk|a|4aI, 4pf|evident, obvious|manifest, patent|S:3fo, 4a, 4p, 5
+z|FmfltrpFof'rdjI|f|G 14j;P 14j|electric power||L:14j, 14k, 15n
+z|sptru'eojyatE|vi|11H, 11fzE|to collaborate|co-operate, contribute|T:11m, 11ma, 11mj
+z|dofc|m|G 3'ca;P 3'cD|anger, ire|wrath|L:3'cD, 3'cpc, 3'can
+z|qrptjcpqpmp'hoDk|a|14aI, 14pf|opposite|contrary, opposed|S:13fo, 14a, 14p, 15
+z|raicp'e|m|G 7a;P 7D|divorce|breeding|L:7D, 7pc, 7an
+z|lpotf'lst|m|G 9a;P 9D|context||L:9D, 9pc, 9an
+?|jnfHAjksI|a|3'HAaIsI, 3'HAffsI|available||L:3'HAjfsI
+z|pbzj'roDk|a|7aI, 7pf|spacious, vast|extensive|S:6fo, 7a, 7p, 8
+z|djta'ra|f|G 6D;P 6D|guitar||L:6D, 6, 7n
+z|rfipmH'xjI|f|G 9j;P 9j|resolution|instructions|L:9j, 9k, 10n
+z|snfrtf'mEoDk|a|10aI, 10pf|mortal, deadly|fatal|S:8fo, 10a, 10p, 11
+z|ru'lpqjsE|f|G 8j;P 8j|manuscript|typescript, copy|L:8j, 8fk, 8In
+z|raimj'yjf|n|G 8I;P 8I|distinction|difference|L:8I, 8k, 8In

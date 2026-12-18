@@ -1,0 +1,100 @@
+z|lra'ha|f|G 5j;P 5j|theft, larceny||L:5j, 3h, 6n
+z|rasscf't|m|G 8a;P 8D|dawn, daybreak||L:8D, 8pc, 8an
+z|drpij'tE|vi:qpdrpij'tE|3hu', 6zE|to threaten||T:6m, 6ma, 6mj
+z|qrjpbrftf'ojf|n|G 12I;P 12I|acquisition|purchase, gain, bargain|L:12I, 12k, 12In
+z|wpr|m|G 2'ra;P 3D'|chorus, choir||L:3D', 3p'c, 3a'n
+?|surp'cDk|a|6aI, 6pf;C 6ff|severe, stern|inclement, rigorous, unbleached, brown|S:6, 6a, 6p, 7
+z|lamfoea'rE|m|G 7rI';P 7rj'|calendar||L:7rj', 7rf'k, 7rI'n
+z|bf'hfofx|m|G 6xa;P 6xD|refugee||L:6xD, 6xfc, 6xan
+z|epbjca'tEsI|vi:4'tEsI|7HsE, 7fzEsI|to achieve||T:7msI, 7masE, 7mjsE
+z|qarma'nfotsljk|a|12aI, 12pf|parliamentary||S:12, 12a, 12p, 13
+z|rIepcp'k|a|5a'I, 7f|ordinary, common|private, man|L:5D'f
+z|njss|f|N3|Miss||N4
+z|ialpopqrpf'lt|m|G 13a;P 13D|bill|law in draft|L:13D, 13pc, 13an
+z|rp'ta|f|G 4D;P 4D|company||L:4D, 2t, 5n
+z|iacfstj'|vp:3pej'tE|4eu, 4egzE|to get|acquire, have|T:3gm, 4ma, 4mj
+z|lrpca'cDk|a|7aI, 7pf|bloody|sanguinary, murderous, blood-stained|S:7, 7a, 7p, 8
+z|qfrfqj'sla|f|G 9j;P 9j|copying, typing|correspondence, letters|L:9j, 8pl, 10n
+z|cD'eaya|f|G 6j;P 6j|delivery|distribution, issue, serving out|L:6j, 6, 7n
+z|raiu'noDk|a|7aI, 7pf|reasonable|judicious, wise, clever|S:6fo, 7a, 7p, 8
+z|qrpjicfstj'|vp:6pej'tE|7eu', 7egzE|to produce|execute, carry out, implement|T:6gm, 7ma', 7mj'
+z|rumE|m|G 3I';P 3j'|rudder, helm|wheel, handlebars|L:3j', 3f'k, 3I'n
+z|ucp'mjtE|vp:3mEoI'tE|5H, 6zE|to fire|terminate, sack|T:6m, 6ma, 6mj
+z|iabp'tjtEsI|vi:qpiabp'tjtEsI|5yusE, 7zEsI|to look after|take care, trouble|T:7msI, 7masE, 7mjsE
+z|efvjxj't|m|G 8a;P 8D|deficit|deficiency, shortage|L:8D, 8pc, 8an
+z|va'ia|f|G 4D;P 4D|phase, stage||L:4D, 2i, 5n
+z|cmphf'ojf|n|G 8I;P 8I|investment|attachment|L:8I, 8k, 8In
+z|prgm|m|G 2ma';P 2mD'|eagle||L:2mD', 2mp'c, 2ma'n
+z|epsta'tEsI|vp:5ca'tEsI|6ousE, 6ofzEsI|to get||T:6msI, 6masE, 6mjsE
+z|strawpca'ojf|n|G 11I;P 11I|insurance||L:11I, 11k, 11In
+z|qrjcD'yoDk|a|8aI, 8pf;C 8ff|habitual, usual|accustomed|S:7fo, 8a, 8p, 9
+z|stpmj'yoDk|a|8aI, 8pf|capital|metropolitan|S:7fo, 8a, 8p, 9
+z|qpmp'hfooDk|a|9aI, 9pf|fixed|prescribed, authorized|S:8, 8a, 8p, 8D
+z|p'yfrl|m|G 6a;P 6j|sketch, essay|feature-story|L:6j, 6pc, 6an
+z|usta'tE|vp:4ca'tE|5ou, 5ofzE|to get tired|be tired|T:5m, 5ma, 5mj
+z|uejcj'tfmEop|d||wonderfully|astonishingly, surprisingly, very
+z|pbAf'stcfoopstE|f|G 14j;P 14j|the people|the community, the public|L:14j, 14fk, 14In
+z|iamp'hojl|m|G 9a;P 9j|hostage||L:9j, 9pc, 9an
+z|cpsqrjojna'tE|vi:7I'tE|11H, 11fzE|to take|perceive, apprehend|T:11m, 11ma, 11mj
+z|mHbpqD'toDk|a|9aI, 9pf|curious|curious person|S:8fo, 9a, 9p, 10
+z|uya'AjksI|a|5aIsI, 5ffsI|student|schoolboy, pupil, schoolgirl|S:5sI, 5asI, 5fsI, 6sI
+z|qrpdu'mla|f|G 8j;P 8j|walk, stroll||L:8j, 7pl, 9n
+?|luea'-tp|w||somewhere|anywhere
+z|sqra'cla|f|G 7j;P 7j|information|reference, certificate|L:7j, 6pl, 8n
+z|sbfha'tE|vp:3da'tE|3du', 4j'zE|to escape|run away|T:6m, 6ma, 6mj
+z|qpcmjI'tE|vp:cmjI'tE|7H, 7fzE|to influence|have an influence, affect|T:7m, 7ma, 7mj
+z|hfoa'tDk|a|6aI, 6pf|married||S:6, 6a, 6p, 7
+z|cf'tla|f|G 5j;P 5j|branch, twig|metro line|L:5j, 4pl, 6n
+?|bfsqma'top|w||free of charge|gratis
+?|sf'lxjI|f|G 6j;P 6j|section||L:6j, 6k, 7n
+z|qmf'nI|n|G 5foj;P 3nfoa'|tribe|generation, breed|L:3nfoa', 3ngo, 3nfoa'n
+z|qpmI'l|m|G 6a;P 6j|Pole||L:6j, 6pc, 6an
+?|qra'cjtE|vi:cD'qracjtE|5mH, 6zE|to govern|rule, drive, steer, correct, set|T:6m, 6ma, 6mj
+z|sp'braooDk|a|8aI, 8pf|precise|accurate, self-disciplined, collected|S:7, 8a, 8p, 9
+z|tIhgmDk|a|5aI, 5pf;C 3fmf'f|heavy, hard|difficult, severe|S:5, 3fma', 3fmp', 3fmD'
+z|strfmp'l|m|G 5la';P 5lj'|rifleman, gunner|shooter|L:5lj', 5lp'c, 5la'n
+z|sojna'tEsI|vi:2I'tEsI|6HsE, 6fzEsI|to act in a film||T:6msI, 6masE, 6mjsE
+z|ifnop'k|a|4a'I, 6f|earthly|terrestrial|L:4D'f
+?|ojefrma'oeD|pl|G Нjefrma'oepc|Netherlands||L:Нjefrma'oeD, Нjefrma'oepc, Нjefrma'oean
+z|snf'mDk|a|5aI, 5pf;C 3mf'f|bold, courageous|daring, audacious|S:3m, 3ma', 5p, 6
+z|npmj'tEsI|vi:qpnpmj'tEsI|3H'sE, 2'mjzEsI|to pray|offer prayers, adore, idolize|T:5msI, 5masE, 5mjsE
+z|opcjyp'l|m|G 5la';P 5lj'|beginner, novice|tyro, new boy, new girl|L:5lj', 5lp'c, 5la'n
+z|qrjcmfyf'ojf|n|G 11I;P 11I|attraction||L:11I, 11k, 11In
+z|bmfstI'Ajk|a|8aI, 8ff|shining, bright|brilliant|S:8, 8a, 8f, 9
+z|qfrsqfltj'coDk|a|12aI, 12pf|perspective|prospective|S:11fo, 12a, 12p, 13
+z|qfeadpdj'yfsljk|a|13aI, 13pf|pedagogic|educational|L:13Df
+z|qfrfofstj'|vp:5psj'tE|7u', 7gzE|to postpone|reschedule|T:5gs, 7ma', 7mj'
+?|rairu'zfooDk|a|10aI, 10pf|ravaged|destroyed|S:9, 9a, 9p, 9D
+z|spwraoI'tEsI|vi:6j'tEsI|8HsE, 8fzEsI|to remain|continue|T:8msI, 8masE, 8mjsE
+z|lcaera'toDk|a|9aI, 9pf|square||L:10f
+?|qrpfltj'rpcaojf|n|G 14I;P 14I|projecting|projection, planning, designing|L:14I, 14k, 14In
+z|epqpmof'ojf|n|G 10I;P 10I|addition|addendum, supplement, object|L:10I, 10k, 10In
+z|tanp'hfooDk|a|9aI, 9pf|custom||L:10f
+z|oaru'zjtE|vp:4za'tE|6u, 7zE|to break|disturb, infringe, transgress, violate|T:7m, 7ma, 7mj
+z|ccpe|m|G 3'ea;P 3'eD|lead-in||L:3'eD, 3'epc, 3'ean
+z|qrpeacf'x|m|G 6xa';P 6xD'|seller, vendor|salesman, shop assistant|L:6xD', 6xp'c, 6xa'n
+?|def'-mjbp|w||somewhere|anywhere
+z|clu'soDk|a|6aI, 6pf;C 3sof'f|tasty, delicious|palatable, savoury|S:5fo, 3soa', 6p, 3soD'
+z|cDraha'tE|vi:2'raijtE|7H, 7fzE|to express|convey, voice, give voice|T:7m, 7ma, 7mj
+z|smu'haAjk|a|7aI, 7ff|employee|office worker, white-collar worker|S:7, 7a, 7f, 8
+z|cstaca'tE|vi:4tE|4H', 4gzE|to get up|rise, be up, stand up, go, fit, arise|T:7m, 7ma, 7mj
+z|qrpIcmf'ojf|n|G 10I;P 10I|manifestation|display, development|L:10I, 10k, 10In
+?|oastuqa'tE|vi:6j'tE|8H, 8fzE|to step on|arrive, come, set in, begin, attack|T:8m, 8ma, 8mj
+z|qfosjpof'r|m|G 10a;P 10D|pensioner|متقاعد|L:10D, 10pc, 10an
+z|tfprftj'yfsljk|a|12aI, 12pf|theoretical||L:13f
+z|iaeaca'tE|vi:4'tE|4H', 4gzE|to set|assign, to ask|T:7m, 7ma, 7mj
+?|qrpstj'tf|w||forgive me|excuse me, sorry
+z|qsjwp'mpd|m|G 9a;P 9j|psychologist||L:9j, 9pc, 9an
+z|icfop'|n|G 4a';P 3'oEI|link, team|group, section, flight|L:3'oEI, 3'oEfc, 3'oEIn
+z|qrfsmf'epcatE|vi|8uH, 8ufzE|to pursue|chase, be after, haunt|T:11m, 11ma, 11mj
+z|qpsma'ojf|n|G 8I;P 8I|message, epistle||L:8I, 8k, 8In
+z|raiefmj'tE|vp:6I'tE|6H', 5'mjzE|to divide||T:8m, 8ma, 8mj
+z|lruzf'ojf|n|G 8I;P 8I|wreck, ruin|downfall|L:8I, 8k, 8In
+z|drIiE|f|G 3'ij;P 3'ij|dirt, filth|corruption, mud|L:3'ij, 3'ifk, 3'iIn
+z|jotfmmfltua'mEoDk|a|15aI, 15pf|intellectual||L:16f
+z|unf'ojf|n|G 6I;P 6I|ability, skill|know-how|L:6I, 6k, 6In
+z|ljt|m|G 3a';P 3D'|whale||L:3D', 3p'c, 3a'n
+z|dpmp'eoDk|a|7aI, 7pf|hungry||S:2'mpefo, 4eoa', 7p, 8
+z|njd|m|G 2'da;P 2'dj|moment, instant||L:2'dj, 2'dpc, 2'dan
+?|ofcfrpI'top|w||it is incredible|it is inconceivable, it is beyond belief
+z|qrfcratj'tE|vp:6Aa'tE|6Au', 9zE|to turn|convert, transmute, reduce|T:9m, 9ma, 9mj

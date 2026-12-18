@@ -1,0 +1,100 @@
+z|uqustj'tE|vp:4la'tE|3Au', 3'stjzE|to miss|overlook|T:7m, 7ma, 7mj
+z|laia'wsljk|a|8aI, 8pf|Kazakh||L:9f
+z|pqracea'ojf|n|G 10I;P 10I|justification|acquittal, discharge, excuse|L:10I, 10k, 10In
+z|sbrp'sjtE|vp:3a'sDcatE|5zu, 7zE|to throw down|drop, throw off, shed|T:7m, 7ma, 7mj
+z|lrf'qlp|d||tightly
+z|pqracea'tE|vp:4'ceDcatE|8H, 8fzE|to justify|warrant, acquit, discharge, excuse|T:8m, 8ma, 8mj
+z|pbAfhj'tjf|n|G 9I;P 9I|dormitory|hostel, society- community|L:9I, 9k, 9In
+z|qrphjca'ojf|n|G 10I;P 10I|living||L:10I, 10k, 10In
+z|stra'ha|f|G 6j;P 6j|guard, watch||L:6j, 4h, 7n
+z|lpra'|f|G 3D';N1|crust, cortex|rind, bark|U:3D', 3f', 3p'k
+z|psuej'tE|vp:3hea'tE|3hu', 3'ejzE|to condemn|blame, censure, convict|T:6m, 6ma, 6mj
+z|dp'dpmE|m|G 6I;P 6j|golden-eye||L:6j, 6fk, 6In
+z|IiDlpcp'k|a|6a'I, 8f|linguistic|language|L:6D'f
+z|qfya'mE|f|G 6j;P 6j|grief, sorrow||L:6j, 6fk, 6In
+z|dfpnf'trjI|f|G 9j;P 9j|geometry||L:9j, 9k, 10n
+z|utpyoj'tE|vp:5I'tE|5H', 7zE|to clarify||T:7m, 7ma, 7mj
+z|barEf'r|m|G 7a;P 7D|barrier, bar|hurdle|L:7D, 7pc, 7an
+z|raiopcj'eopstE|f|G 13j;P 13j|variety||L:13j, 13fk, 13In
+z|lust|m|G 4a';P 4D'|bush, shrub|group|L:4D', 4p'c, 4a'n
+z|slprpstop'k|a|8a'I, 10f|velocity|high-speed, rapid|L:8D'f
+z|iastrfmj'tE|vp|7H', 6'mjzE|to shoot||T:9m, 9ma, 9mj
+z|qrp'cpe|m|G 7a;P 3cpea'|wire, lead|conductor|L:3cpea', 3cpep'c, 3cpea'n
+z|qphfma'ojf|n|G 9I;P 9I|wish, desire||L:9I, 9k, 9In
+z|nfoH'|n|N3|menu|bill of fare|N4
+z|of'tu|pr||there is no|there are no
+?|of'lpdea|w||there is no time|once, in former times, in the old days
+z|of'luea|pr||nowhere
+?|ucf'rfoop|w||confidently|with confidence
+z|ra'epcatE|vi:pbra'epcatE|4uH, 4ufzE|to cause joy|gladden|T:7m, 7ma, 7mj
+z|cpicraAa'tE|vi:6tj'tE|9H, 9fzE|to return|give back, bring back, send back, repay|T:9m, 9ma, 9mj
+z|qrpj'drDcatE|vi:4dra'tE|10H, 10fzE|to lose|be defeated|T:10m, 10ma, 10mj
+z|qrpefnpostrj'rpcatE|vp:efnpostrj'rpcatE|14uH, 14ufzE|to show|display, demonstrate|T:17m, 17ma, 17mj
+z|spqrpcphea'tE|vi:7ej'tE|11H, 11fzE|to accompany|attend, escort, convoy|T:11m, 11ma, 11mj
+z|ptstuqj'tE|vp:6a'tE|6mH', 7zE|to step back|recede, recoil, retreat, fall back|T:8m, 8ma, 8mj
+z|bfsqprI'epl|m|G 9la;P 9lj|disorder|confusion|L:9lj, 9lpc, 9lan
+z|a'tpn|m|G 5a;P 5D|atom||L:5D, 5pc, 5an
+z|uejcmf'ojf|n|G 9I;P 9I|astonishment|surprise, wonder, amazement|L:9I, 9k, 9In
+z|pslprbmf'ojf|n|G 11I;P 11I|insulting|insult, outrage|L:11I, 11k, 11In
+z|ptlrpcf'ooDk|a|10aI, 10pf|candid, frank|outspoken, blunt|S:9fo, 10a, 10p, 11
+z|bpdj'oI|f|G 6j;P 6j|goddess||L:6j, 6E, 7n
+z|hfmf'ip|n|G 6a;N1|iron|ironmongery, hardware|U:6a, 6u, 7n
+z|dpt|m|G 2'ta;P 2'tD|Goth||L:2'tD, 2'tpc, 2'tan
+z|rulpcpeI'Ajk|a|10aI, 10ff|leading||S:10, 10a, 10f, 11
+z|ru'woutE|vp:3zjtEsI|6, 5fzE|to crash down|tumble down, collapse, be destroyed|T:6m, 6ma, 6mj
+z|ea'tyjl|m|G 7a;P 7j|data unit|pick-up|L:7j, 7pc, 7an
+z|qpjslp'cDk|a|8aI, 8pf|searching|reconnaissance|S:8, 8a, 8p, 9
+z|sqa'mEoI|f|G 7j;P 7j|bedroom|bedroom suite|L:7j, 5fo, 8n
+z|cmHbmgooDk|a|8aI, 8pf|in love|enamoured, amorous, tender, lover|S:7, 5foa', 5fop', 5foD'
+z|dp'reDk|a|5aI, 5pf|proud, majestic||S:2re, 2rea', 5p, 6
+z|tpoof'mE|m|G 7I;P 7j|tunnel||L:7j, 7fk, 7In
+z|strf'mla|f|G 7j;P 7j|pointer, hand|arrow, railway points, switch, spit|L:7j, 6pl, 8n
+z|ofqrfrD'coDk|a|10aI, 10pf|continuous|uninterrupted, persistent|S:9fo, 10a, 10p, 11
+z|vasa'e|m|G 6a;P 6D|facade, front||L:6D, 6pc, 6an
+z|nftammurdj'yfsljk|a|15aI, 15pf|metallurgical||S:15, 15a, 15p, 16
+z|bfirabp'tjxa|f|G 11D;N1|unemployment||U:11D, 11f, 11fk
+z|era'tEsI|vi:qpera'tEsI|efru'sE, efrgzEsI|to fight|struggle, tear|T:4msI, 3ma'sE, 4mjsE
+z|latpmj'yfsljk|a|11aI, 11pf|Catholic||S:11, 11a, 11p, 12
+z|pwraoI'tE|vi|7H, 7fzE|to guard|protect, stand guard|T:7m, 7ma, 7mj
+z|usqfca'tE|vi:4'tE|7H, 7fzE|to have time|be in time, be successful, get on well|T:7m, 7ma, 7mj
+z|qrjH't|m|G 6a;P 6D|orphanage|shelter, refuge, asylum|L:6D, 6pc, 6an
+z|smu'zatfmE|m|G 9I;P 9j|hearer, listener|student, audience, auditory|L:9j, 9fk, 9In
+z|njdra'ot|m|G 8a;P 8D|migrant||L:8D, 8pc, 8an
+z|laoejeatu'ra|f|G 11D;P 11D|candidature|candidacy, nomination|L:11D, 11, 12n
+z|rflp'reoDk|a|8aI, 8pf|record|record-breaking|S:7fo, 8a, 8p, 9
+z|npejvjla'xjI|f|G 11j;P 11j|modification||L:11j, 11k, 12n
+z|tpqp'r|m|G 4ra';P 4rD'|axe||L:4rD', 4rp'c, 4ra'n
+z|ra'ejus|m|G 7a;P 7D|radius||L:7D, 7pc, 7an
+z|Il|m|G I'la;P I'lj|yak||L:I'lj, I'lpc, I'lan
+z|taltj'yfsljk|a|10aI, 10pf|tactical||S:10, 10a, 10p, 11
+z|cfodf'rsljk|a|9aI, 9pf|Hungarian||L:10f
+z|raipktj'sE|vp:2swpej'tEsI|5eu'sE, 5egzEsI|to diverge|split up, beak up|T:4zgmsI, 4zma'sE, 4zmj'sE
+z|jotfmmf'lt|m|G 10a;P 10D|intellect||L:10D, 10pc, 10an
+z|qpef'matE|vp:ef'matE|7H, 7fzE|to do about it|help it, do|T:7m, 7ma, 7mj
+z|qfzlp'n|d||on foot, afoot
+z|jioutrj'|d||from within|on the inside
+?|ruea'|f|G 3D';P 2'eD|ore||L:2'eD, 3, 2'ean
+z|mpdj'yfsljk|a|9aI, 9pf|logical||S:9, 9a, 9p, 10
+z|raipyarpca'ojf|n|G 13I;P 13I|frustration||L:13I, 13k, 13In
+?|na'ssD|f|G 2ss|the masses||L:6, 2ss, 5an
+z|cf'yopstE|f|G 8j;P 8j|eternity||L:8j, 8fk, 8In
+z|uqpnIou'tE|vp:4joa'tE|8, 5'ofzE|to mention||T:8m, 8ma, 8mj
+z|ciprca'tE|vp:2rDca'tE|5u', 5gzE|to exasperate|blow up|T:7m, 6ma', 7mj
+z|iabmplj'rpcatE|vp:bmplj'rpcatE|9uH, 9ufzE|to To block||T:12m, 12ma, 12mj
+z|iasou'tE|vp:3D'qatE|6, 4gzE|to fall asleep||T:6m, 6ma, 6mj
+z|qrpeaca'tEsI|vi:5'tEsI|5H'sE, 5gzEsI|to sell oneself||T:8msI, 8masE, 8mjsE
+z|ustraof'ojf|n|G 10I;P 10I|removal|elimination|L:10I, 10k, 10In
+z|amlpdp'mEoDk|a|10aI, 10pf|alcoholic||S:8fo, 10a, 10p, 11
+z|rp'iDsl|m|G 7a;P 7j|search|investigation|L:7j, 7pc, 7an
+z|qpsjef'tE|vp:sjef'tE|4hu', 5j'zE|to sit||T:7m, 7ma, 7mj
+z|oaqra'cjtEsI|vp:5cmI'tEsI|7mHsE, 8zEsI|to be headed||T:8msI, 8masE, 8mjsE
+z|amEtfroatj'ca|f|G 12D;P 12D|alternative||L:12D, 12, 13n
+z|rula'c|m|G 4ca';P 4ca'|sleeve, branch|arm, hose|L:4ca', 4cp'c, 4ca'n
+z|qrprp'l|m|G 7a;P 7j|prophet||L:7j, 7pc, 7an
+z|wrfbf't|m|G 4ta';P 4tD'|spine|spinal column, backbone, ridge|L:4tD', 4tp'c, 4ta'n
+z|rfqftj'xjI|f|G 9j;P 9j|rehearsal||L:9j, 9k, 10n
+z|ptBf'ie|m|G 7a;P 7D|departure||L:7D, 7pc, 7an
+z|qpnfstj'tE|vp:4Aa'tE|4Au', 8zE|to put||T:8m, 8ma, 8mj
+z|cD'doatE|vp:2dpoI'tE|4poH, 4pojzE|to kick out|expel, evict|T:6m, 6ma, 6mj
+z|qpieracmf'ojf|n|G 12I;P 12I|congratulation||L:12I, 12k, 12In
+z|sf'rbsljk|a|7aI, 7pf|Serbian||L:8f

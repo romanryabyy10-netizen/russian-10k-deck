@@ -1,0 +1,100 @@
+z|qpqp'mojtE|vp:4moI'tE|7H, 8zE|to replenish|fill up, supplement, enrich, widen|T:8m, 8ma, 8mj
+z|slu'la|f|G 5j;N1|boredom, tedium||U:5j, 5f, 5pk
+z|racoI'tEsI|vi:sracoI'tEsI|6HsE, 6fzEsI|to compete|match, amount, come practically, emulate|T:6msI, 6masE, 6mjsE
+z|sjstfnatj'yfsljk|a|14aI, 14pf|systematic|methodical|S:14, 14a, 14p, 15
+z|qmay|m|G 3'ya;P 3'yj|weeping, crying||L:3'yj, 3'yfk, 3'yan
+z|ljzf'yojl|m|G 9a;P 9j|bowels|intestine|L:9j, 9pc, 9an
+z|uqptrfbmI'tEsI|vi|10HsE, 10fzEsI|to be used|be in use|T:10msI, 10masE, 10mjsE
+z|mjrj'yfsljk|a|9aI, 9pf|lyric, lyrical||S:9, 9a, 9p, 10
+z|oaquda'tE|vp:quda'tE|7H, 7fzE|to frighten|scare|T:7m, 7ma, 7mj
+z|cpicratj'tEsI|vp:6Aa'tEsI|6Au'sE, 9zEsI|to return||T:9msI, 9masE, 9mjsE
+z|jiBI'tE|vp:2Dna'tE|2Dnu', 2D'nfzE|to withdraw|remove, immobilize, confiscate|T:5m, 5ma, 5mj
+z|amvacj't|m|G 8a;P 8D|alphabet||L:8D, 8pc, 8an
+z|raimjya'tE|vi:6j'tE|8H, 8fzE|to distinguish|discern, make out|T:8m, 8ma, 8mj
+z|qrjlrDca'tE|vi:6'tE|9H, 9fzE|to cover||T:9m, 9ma, 9mj
+z|spdmasp'caooDk|a|12aI, 12pf|co-ordinated|concerted|S:11, 12a, 12p, 13
+z|raimjya'tEsI|vi|8HsE, 8fzEsI|to differ||T:8msI, 8masE, 8mjsE
+z|qpcfmj'tfmE|m|G 10I;P 10j|sovereign||L:10j, 10fk, 10In
+z|uqa'epl|m|G 5la;P 5lj|decline, decay|decadence|L:5lj, 5lpc, 5lan
+z|bfiuqrf'yoDk|a|10aI, 10pf|irreproachable|blameless, unstained, stainless|S:9fo, 10a, 10p, 11
+z|uojhf'ojf|n|G 8I;P 8I|humiliation|abasement, come-down|L:8I, 8k, 8In
+z|zjrpta'|f|G 5D';P 4'tD|width, breadth|latitude|L:4'tD, 4't, 4'tan
+z|pbjta'tE|vi|6H, 6fzE|to dwell|inhabit|T:6m, 6ma, 6mj
+s|eflrf't|m|G 7a;P 7D|decree, edict|maternity leave|L:7D, 7pc, 7an
+z|artj'stla|f|G 8j;P 8j|artiste, actress||L:8j, 7pl, 9n
+?|qarpcp'k|a|5a'I, 7f|fallow||L:5D'f
+z|xjtj'rpcatE|vi:qrpxjtj'rpcatE|6uH, 6ufzE|to quote|cite|T:9m, 9ma, 9mj
+z|nassj'coDk|a|8aI, 8pf|massive||S:7fo, 8a, 8p, 9
+z|jstfyf'ojf|n|G 9I;P 9I|outflow|expiration, expiry|L:9I, 9k, 9In
+z|uIicj'nDk|a|7aI, 7pf|vulnerable||S:7, 7a, 7p, 8
+z|hgstljk|a|5aI, 5pf;C 4yf|hard, tough|rigid, stiff, strict|S:4pl, hfstla', 5p, 6//hfstlj'
+z|xDda'o|m|G 6a;P 6f|Gipsy||L:6f, 6, 6an
+z|sca'mla|f|G 6j;P 6j|dump, scrap-heap|scuffle, scramble|L:6j, 5pl, 7n
+z|soarIhf'ojf|n|G 10I;P 10I|equipment|outfit, tackle|L:10I, 10k, 10In
+z|mHbj'tfmEsljk|a|11aI, 11pf|amateur, choice||L:12f
+z|ptraha'tEsI|vi:4ij'tEsI|7HsE, 7fzEsI|to be reflected|reverberate, affect, have an effect|T:7msI, 7masE, 7mjsE
+z|qjr|m|G 2'ra;P 3D'|feast, banquet||L:3D', 3p'c, 3a'n
+z|bfsqpmf'iop|d||it is useless|it is no good, it is of no use
+z|pbj'mEoDk|a|7aI, 7pf|abundant|plentiful, lavish, rich|S:5fo, 7a, 7p, 8
+z|avda'osljk|a|8aI, 8pf|Afghan||L:9f
+z|rassuhef'ojf|n|G 11I;P 11I|reasoning|discourse, discussion, debate, argument|L:11I, 11k, 11In
+z|imp'boDk|a|6aI, 6pf;C 6ff|spiteful|malicious|S:5fo, 6a, 6p, 7
+z|cjop'cojl|m|G 9a;P 9j|culprit||L:9j, 9pc, 9an
+s|na'tla|f|G 5j;P 5j|uterus, womb|female, dam, queen, tender|L:5j, 4pl, 6n
+?|pqI'tE-talj|w||but again|besides, and what is more, again
+z|cBf'watE|vp:3iha'tE|4eu, 4efzE|to enter|drive, go up, drive up, move|T:6m, 6ma, 6mj
+z|efsa'ot|m|G 7a;P 7D|landing|landing party force, troops landed|L:7D, 7pc, 7an
+z|mp'cljk|a|5aI, 5pf|adroit|dexterous, deft, crafty, cunning|S:4pl, 2cla', 5p, 6 / 2clj'
+z|iabrp'sjtE|vp:4a'sDcatE|6zu, 8zE|to throw|cast, hurl, shower, abandon, neglect|T:8m, 8ma, 8mj
+z|dpej'tEsI|vi:sdpej'tEsI|2hu'sE, 5zEsI|to be fit|serve, do, be of use, fit|T:5msI, 5masE, 5mjsE
+z|ofepcf'rjf|n|G 9I;P 9I|distrust||L:9I, 9k, 9In
+z|camI'tEsI|vi:qpcamI'tEsI|5HsE, 5fzEsI|to lie about|be scattered all over, lie, loll about|T:5msI, 5masE, 5mjsE
+z|ialrfqj'tE|vp:6mI'tE|6mH', 8zE|to consolidate|fasten, secure, anchor, make fast, reeve|T:8m, 8ma, 8mj
+z|naojvf'st|m|G 9a;P 9D|manifesto||L:9D, 9pc, 9an
+z|qrpaoamjij'rpcatE|vp:aoamjij'rpcatE|12uH, 12ufzE|to analyse||T:15m, 15ma, 15mj
+?|bfiu'nop|w||madly, awfully|frightfully
+z|larejoa'm|m|G 9a;P 9D|cardinal||L:9D, 9pc, 9an
+z|cpswpeI'Ajk|a|9aI, 9ff|ascending||S:9, 9a, 9f, 10
+z|ep'opr|m|G 6a;P 6D|donor|blood-donor|L:6D, 6pc, 6an
+z|pwcatj'tE|vp:4'tDcatE|4yu', 4'tjzE|to cover|to include, to embrace, to take in|T:7m, 7ma, 7mj
+z|stfrfptj'q|m|G 10a;P 10D|stereotype||L:10D, 10pc, 10an
+z|rasqrpstraoj'tE|vp:11I'tE|11H', 13zE|to spread|diffuse, disseminate, propagate|T:13m, 13ma, 13mj
+?|jieaca'tE|vi:4'tE|4H', 4gzE|to publish|print, promulgate, issue, utter, produce|T:7m, 7ma, 7mj
+z|efsa'otoDk|a|8aI, 8pf|landing||S:7fo, 8a, 8p, 9
+z|bfs|m|G 2'sa;P 2'sD|demon||L:2'sD, 2'spc, 2'san
+?|iaAjAgooDk|a|8aI, 8pf;C 8ff|protected||S:7, 5foa', 5fop', 5foD'
+z|qracej'cDk|a|8aI, 8pf|truthful|upright, veracious|S:8, 8a, 8p, 9
+z|pepmf'tE|vp:5ca'tE|6H, 6fzE|to overcome|overpower, overwhelm|T:6m, 6ma, 6mj
+z|cstuqj'tfmEoDk|a|12aI, 12pf|entrance|introductory|S:10fo, 12a, 12p, 13
+?|oprcf'djI|f|N1|Norway
+z|qI'tfrp|num||five
+z|qpecf'rhfooDk|a|11aI, 11pf|subject, liable||S:10, 10a, 10p, 10D
+z|bpnbarejrp'cla|f|G 13j;P 13j|bombardment|bombing|L:13j, 12pl, 14n
+?|rcatE|vi:raiprca'tE|2u, 2gzE|to rip|tear, pick, pull out, vomit, throw up|T:3m, 3ma', 3'mj
+?|qrjbfda'tE|vi:5'doutE|8H, 8fzE|to resort|have recourse, fall back, come running|T:8m, 8ma, 8mj
+z|cDquslop'k|a||graduation, prom
+z|drf'yfsljk|m|G 8pdp;N1|greek||U:8pdp, 8pnu, 9n
+z|lpoyj'oa|f|G 7D;P 7D|decease, demise||L:7D, 7, 8n
+z|brp'sljk|a|6aI, 6pf|garish, loud|gaudy|S:5pl, 6a//3sla', 6p, 7
+z|struoa'|f|G 5D';P 4'oD|string||L:4'oD, 5, 4'oan
+z|bpI'rjo|m|G 7a;P 5f|boyar||L:5f, 5, 5an
+z|yu'tljk|a|5aI, 5pf|sensitive, keen|delicate, tactful|S:4pl, 2tla', 5p, 6
+z|oji|m|G 2'ia;P 3D'|bottom||L:3D', 3p'c, 3a'n
+z|pna'r|m|G 5a;P 5D|lobster||L:5D, 5pc, 5an
+z|dfrpj'o|m|G 7a;N1|heroin||U:7a, 7u, 7pn
+z|spwra'oopstE|f|G 11j;P 11j|safety|safe keeping|L:11j, 11fk, 11In
+z|jibjf'ojf|n|G 8I;P 8I|beating|massacre, assault and battery|L:8I, 8k, 8In
+z|qara'eoDk|a|7aI, 7pf|main, front|gala, for show|S:6fo, 7a, 7p, 8
+z|emj'tfmEopstE|f|G 12j;P 12j|duration||L:12j, 12fk, 12In
+z|pbsfrcatp'rjI|f|G 12j;P 12j|observatory||L:12j, 12k, 13n
+z|dpstfcp'k|a|6a'I, 8f|guest||L:6D'f
+z|ofqrjI'top|d||it is unpleasant|unpleasantly
+z|nItf'h|m|G 4ha';P 4hj'|mutiny, revolt||L:4hj', 4hf'k, 4ha'n
+z|trfst|m|G 3'sta;P 3'stD|trust||L:3'stD, 3'stpc, 3'stan
+?|lacamf'r|m|G 8a;P 8D|cavalier|partner, admirer, boy-friend|L:8D, 8pc, 8an
+z|cpepqa'e|m|G 8a;P 8D|waterfall, falls|cataract, cascade|L:8D, 8pc, 8an
+z|sfbfstp'jnpstE|f|G 13j;P 13j|cost, cost price||L:13j, 13fk, 13In
+z|euF'mE|f|G 5j;P 5j|duel||L:5j, 5fk, 5In
+z|qrjsDma'tE|vi:4ma'tE|8H, 8fzE|to send||T:8m, 8ma, 8mj
+z|zran|m|G 3'na;P 3'nD|scar||L:3'nD, 3'npc, 3'nan
+?|qfrfsf'yE|vp:6la'tE|6lu', 6ygzE|to cross|traverse, intersect, cut|T:5gl, 6lma', 6lmj'

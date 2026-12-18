@@ -1,0 +1,100 @@
+z|qpdasj'tE|vp:dasj'tE|4zu', 4'sjzE|to put out|extinguish, suppress, stifle|T:7m, 7ma, 7mj
+z|qrfdra'ea|f|G 8D;P 8D|bar, barrier|obstacle|L:8D, 8, 9n
+z|jef'koDk|a|6aI, 6pf|ideological|committed to philosophical principles|S:4fo, 6a, 6p, 7
+z|qrpstp'roDk|a|9aI, 9pf|spacious, roomy|loose, wide|S:8fo, 9a, 9p, 10
+z|cfmjla'o|m|G 8a;P 8D|giant||L:8D, 8pc, 8an
+z|lpovfefra'xjI|f|G 12j;P 12j|confederation|confederacy|L:12j, 12k, 13n
+z|ecj'datE|vi:4outE|6H, 6fzE|to move|set in motion, set going, advance|T:6m, 6ma, 6mj
+!|raief'camla|f|G 5ca'mlj;P 5ca'mlj|changing room|locker room|L:5ca'mlj, 5ca'mpl, 5ca'mlan||Zaliznyak: раздева́лка
+z|clmHyj'tEsI|vp:5a'tEsI|5u'sE, 7zEsI|to join|take part|T:7msI, 7masE, 7mjsE
+z|prjfotj'r|m|G 9a;P 9D|orientator|reference-point|L:9D, 9pc, 9an
+z|epbrpsp'cfstoDk|a|13aI, 13pf|honest|conscientious|S:12fo, 13a, 13p, 14
+z|zana'o|m|G 6a;P 6D|medicine man|shaman|L:6D, 6pc, 6an
+z|ecaexa'tDk|a|8aI, 8pf|twentieth||L:9f
+z|qrpdopij'rpcatE|vi:sqrpdopij'rpcatE|10uH, 10ufzE|to forecast||T:13m, 13ma, 13mj
+z|efqp'|n||depot, shed|fire station
+s|ra'mmj|n|N3|rally||N4
+z|svprnjrpca'tE|vp:vprnj'rpcatE||to form|mould, raise
+z|oasygt|prep||as regards|concerning, about, of
+z|ia'qrpstp|d||unceremoniously|without ceremony
+z|qpj'stjof|d||indeed, in truth
+s|trjoa'exatE|num||thirteen
+z|sqf'rfej|d||in front
+z|ubp'djk|a|5aI, 5pf|wretched, poor|poverty-stricken, squalid, miserable|S:5, 5a, 5p, 6
+z|pdra'ea|f|G 6D;P 6D|fence||L:6D, 6, 7n
+z|raierahf'ojf|n|G 11I;P 11I|irritation||L:11I, 11k, 11In
+z|tfoojsj'stla|f|G 11j;P 11j|tennis-player||L:11j, 10pl, 12n
+z|bamf'toDk|a|7aI, 7pf|ballet, balletic||S:6fo, 7a, 7p, 8
+?|iaeaca'tEsI|vi:4'tEsI|4H'sE, 4gzEsI|to wonder|give oneself airs, put on airs|T:7msI, 7masE, 7mjsE
+z|lpprejoaxjp'ooDk|a|14aI, 14pf|co-ordinating||S:13fo, 14a, 14p, 15
+?|iaqrp'sD|pl|G 7pc|needs|requirements|L:8, 7pc, 7an
+z|qjaoj'st|m|G 8a;P 8D|pianist||L:8D, 8pc, 8an
+z|oarlptj'yfsljk|a|12aI, 12pf|narcotic, drug||S:12, 12a, 12p, 13
+z|lpnjssarja't|m|G 12a;P 12D|commissariat||L:12D, 12pc, 12an
+z|jipbrfstj'|vp:6ta'tE|6tu', 6tgzE|to invent|devise, contrive|T:5gm, 6ma', 6mj'
+z|unuerj'tEsI|vp:5I'tEsI|5H'sE, 7zEsI|to manage to||T:7msI, 7masE, 7mjsE
+z|qpqra'cjtEsI|vp:5cmI'tEsI|7mHsE, 8zEsI|to get well|get healthy, recover, gain weight|T:8msI, 8masE, 8mjsE
+z|la'rjk|a|4II, 4ff|brown|dark-brown, chestnut, dark-chestnut|S:2rE, 4I, 4f, 5
+z|jovprnj'rpcatE|vi:qrpjovprnj'rpcatE|9uH, 9ufzE|to inform||T:12m, 12ma, 12mj
+z|bpdatD'rE|m|G 6rI';P 6rj'|bogatyr|Hercules, athlete|L:6rj', 6rf'k, 6rI'n
+z|qfrfcp'iyjl|m|G 11a;P 11j|ferryman|boatman|L:11j, 11pc, 11an
+z|oastrp'k|m|G 7I;P 7j|mood, humour||L:7j, 7fc, 7In
+?|epqu'stjn|w||let us assume
+z|brHzop'k|a|5a'I, 7f|abdominal||L:5D'f
+?|scpfcrf'nfoop|w||in time|in proper time, opportunely
+z|qrjcjef'ojf|n|G 10I;P 10I|ghost, spectre|apparition, spook|L:10I, 10k, 10In
+z|qpdruij'tEsI|vp:5ha'tEsI|5hu'sE, 8zEsI|to submerge|dive, sink, settle down, be plunged|T:8msI, 8masE, 8mjsE
+z|oajcD'szjk|a|8aI, 8ff|the highest|the utmost|S:8, 8a, 8f, 9
+z|spioa'tfmEoDk|a|11aI, 11pf|conscious|conscientious, deliberate|S:9fo, 11a, 11p, 12
+z|sjI'tE|vi|4H, 4fzE|to shine|beam|T:4m, 4ma, 4mj
+z|qrpstjtu'xjI|f|G 11j;P 11j|prostitution||L:11j, 11k, 12n
+z|j'sqpcfeE|f|G 8j;P 8j|confession||L:8j, 8fk, 8In
+z|lastrH'mI|f|G 8j;P 8j|pan, stew-pan|saucepan, pot|L:8j, 8E, 9n
+z|tfprf'tjl|m|G 9a;P 9j|theorist||L:9j, 9pc, 9an
+z|ptstaca'ojf|n|G 10I;P 10I|lag||L:10I, 10k, 10In
+z|Flsqa'osjI|f|G 9j;P 9j|expansion||L:9j, 9k, 10n
+z|qutfcpej'tfmE|m|G 12I;P 12j|guide|guide-book, itinerary|L:12j, 12fk, 12In
+z|bfdmf'x|m|G 5xa';P 5xD'|fugitive|runaway, jail-breaker|L:5xD', 5xp'c, 5xa'n
+z|snf'hoDk|a|6aI, 6pf|adjacent|adjoining, contiguous|S:5fo, 6a, 6p, 7
+z|traltp'cla|f|G 9j;P 9j|treatment|interpretation|L:9j, 8pl, 10n
+z|qf'yla|f|G 5j;P 5j|stove, oven|heater, furnace|L:5j, 4fl, 6n
+z|njdraxjp'ooDk|a|11aI, 11pf|migratory||S:10fo, 11a, 11p, 12
+z|raipdoa'tE|vp:3dpoI'tE|3dpoH', 3dp'ojzE|to drive away|disperse, break up, dispel, speed up|T:8m, 7ma', 8mj
+z|p'bnprpl|m|G 8a;P 8j|fainting fit|faint, swoon, syncope|L:8j, 8pc, 8an
+z|spicf'iejf|n|G 9I;P 9I|constellation||L:9I, 9k, 9In
+z|nfstj'|vi|2tu', 2tgzE|to sweep||T:ngm, 2ma', 2mj'
+z|bu'mpyla|f|G 7j;P 7j|roll||L:7j, 6fl, 8n
+z|sfrej'tEsI|vi:rassfrej'tEsI|3hu'sE, 2'rejzEsI|to be angry|be cross|T:6msI, 6masE, 6mjsE
+z|ta'ksljk|a|6aI, 6pf|Thai||L:7f
+z|FcpmHxjp'ooDk|a|11aI, 11pf|evolutional|evolutionary|S:10fo, 11a, 11p, 12
+z|lposfrca'tpr|m|G 12a;P 12D|conservative|Tory|L:12D, 12pc, 12an
+z|lp'imD|pl|G 4fm|coach-box, box|dickey, trestle, saw-horse, saw-buck|L:6, 4fm, 5an
+z|njou'toDk|a|7aI, 7pf|momentary|short-lived, transient, ephemeral|S:6fo, 7a, 7p, 8
+z|qrfeBIcmI'tE|vi:7j'tE|10H, 10fzE|to show|produce|T:10m, 10ma, 10mj
+z|qpip'roDk|a|7aI, 7pf|disgraceful|shameful|S:6fo, 7a, 7p, 8
+z|spsj'sla|f|G 7j;P 7j|sausage|frankfurter|L:7j, 6pl, 8n
+z|qprphea'tE|vi:4ej'tE|8H, 8fzE|to give birth|beget, raise, engender, give rise|T:8m, 8ma, 8mj
+?|npnfota'mEop|w||instantly|in a moment
+z|sta'rfx|m|G 5xa;P 5xD|old man|aged man, elder|L:5xD, 5xfc, 5xan
+z|ma'qla|f|G 5j;P 5j|claw||L:5j, 4pl, 6n
+z|qmf'oun|m|G 7a;P 7D|plenum|plenary session|L:7D, 7pc, 7an
+z|sbjca'tE|vi:3tE|6H, 6fzE|to cause to fall|shake down, put out, knock together|T:6m, 6ma, 6mj
+z|qfrfqjsa'tE|vp:6'sDcatE|6zu', 6'zfzE|to rewrite|to retype, to copy, to make a list|T:9m, 9ma, 9mj
+z|qa'czjk|a|5aI, 5ff|the fallen||S:2cz, 5a, 5f, 6
+z|Fdj'ea|f|G 5D;P 5D|aegis||L:5D, 5, 6n
+z|qpquda'k|m|G 7I;P 7j|parrot||L:7j, 7fc, 7In
+z|yfmpcf'yfl|m|G 8la;P 8lj|little man||L:8lj, 8lpc, 8lan
+z|efzgcDk|a|5aI, 5pf;C 3f'cmf|cheap|inexpensive, low|S:egzfc, 3fca', egzfcp, egzfcD
+s|oau'zojlj|pl|N2;G 8a;P 9|ear-flaps|ear-laps, head-phones, ear-phones|L:9, 8pc, 8an
+z|la'zfmE|m|G 4mI;P 4mj|cough||L:4mj, 4mfk, 4mIn
+?|qmp'top|w||close, tightly
+z|lpmfI'|f|G 4j';P 4j'|rut, track|gauge|L:4j', 4'k, 6n
+z|sbD'tEsI|vp:3ca'tEsI|2u'eusE, 2u'efzEsI|to come true|be realized|T:4msI, 3ma'sE, 4mjsE//3mj'sE
+z|oamj'yoDk|a|7aI, 7pf|cash, available|on hand|L:8f
+z|jiD'slaooDk|a|9aI, 9pf|refined|recherche|S:8, 8a, 8p, 8D
+z|bpmda'rjo|m|G 9a;P 7D|Bulgarian||L:7D, 7, 7an
+z|qarp'n|m|G 6a;P 6D|ferry||L:6D, 6pc, 6an
+z|lpttf'eh|m|G 8a;P 8j|cottage||L:8j, 8fk, 8an
+z|qfrfca'm|m|G 8a;P 8D|crossing|passing, pass|L:8D, 8pc, 8an
+z|lassf'ta|f|G 7D;P 7D|cassette|plate-holder, film-holder, reel|L:7D, 7, 8n
+z|ofdpeI'k|m|G 7I;P 7j|scoundrel|villain|L:7j, 7fc, 7In

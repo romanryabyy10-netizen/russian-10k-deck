@@ -1,0 +1,100 @@
+z|rairf'i|m|G 7a;P 7j|cut, section||L:7j, 7pc, 7an
+z|hjcptopcp'estcp|n|G 14a;N1|stock-raising|livestock farming, cattle-breeding|U:14a, 14u, 15n
+z|qpdazf'ojf|n|G 9I;P 9I|paying off|clearing off, cancellation|L:9I, 9k, 9In
+z|iaef'rhjcatEsI|vi:4rha'tEsI|10HsE, 10fzEsI|to stay too long|linger|T:10msI, 10masE, 10mjsE
+z|attralxjp'o|m|G 11a;P 11D|attraction|side-show|L:11D, 11pc, 11an
+z|smj'cpyoDk|a|8aI, 8pf|cream, creamy||S:7fo, 8a, 8p, 9
+z|qfrfnf'ooDk|a|9aI, 9pf|variable||S:8fo, 9a, 9p, 10
+z|iaeu'natE|vp:6DcatE|7H, 7fzE|to plan|conceive, intend, have the intention|T:7m, 7ma, 7mj
+z|yfsop'l|m|G 5la';N1|garlic||U:5la', 5lu', 5lp'n
+z|qrfmf'stoDk|a|9aI, 9pf|charming|delightful, lovely|S:8fo, 9a, 9p, 10
+z|qpesta'cjtE|vp:6cmI'tE|8mH, 9zE|to put|place, move up, put near, substitute|T:9m, 9ma, 9mj
+z|qrpqadaoej'stsljk|a|15aI, 15pf|propagandistic|propaganda|S:15, 15a, 15p, 16
+z|bazla'|f|G 4j';P 4j'|noggin, head||L:4j', 3p'l, 6n
+z|qarp'ejI|f|G 7j;P 7j|parody||L:7j, 7k, 8n
+z|tcfrej'tE|vi:iatcfrej'tE|4hu', 7zE|to reiterate||T:7m, 7ma, 7mj
+z|lp'scfooDk|a|8aI, 8pf|indirect||L:9f
+z|cDecjhf'ojf|n|G 10I;P 10I|advancement|promotion|L:10I, 10k, 10In
+z|qp'eeaooaI|f|G 8pk;P 8Df|subject||L:8Df, 8Dw, 8Dn
+z|zjtE|vi:szjtE|zEH, zEgzE|to sew|embroider|T:2m, 2'ma, 2'mj
+z|npya'|f|G 3j';N1|urine, water||U:3j', 3f', 3p'k
+z|qptp'nstcp|n|G 9a;P 9a|posterity|descendants|L:9a, 9, 9an
+z|qrjf'ihjk|a|7aI, 7ff|newly arrived|newcomer, visitor|S:7, 7a, 7f, 8
+z|cirDcya'tla|f|G 10j;N1|explosive||U:10j, 10f, 10pk
+z|psma'bjtE|vp:4bmI'tE|6mH, 7zE|to weaken|loosen, relax|T:7m, 7ma, 7mj
+z|tgtI|f|G 3j;P 3j|aunt, aunty|woman, lady|L:3j, 3E, 4n
+z|qatpmp'djI|f|G 9j;P 9j|pathology||L:9j, 9k, 10n
+z|dra'nptopstE|f|G 11j;P 11j|literacy|grammatical correctness, competence|L:11j, 11fk, 11In
+?|mj'ra|f|G 4D;P 4D|the Lyra, lyre|lira|L:4D, 2r, 5n
+z|pslprbj'tE|vp:6mI'tE|6mH', 8zE|to insult|offend, outrage|T:8m, 8ma, 8mj
+s|nfrsfef's|m||Mercedes, Benz
+?|qrpjswpeI'Aff|n||what is going on|happening
+z|ceamj'|d||in the distance|at a distance, far off
+z|qp'qrpstu|d||simply|without ceremony
+z|ojyu'tE|d||not a bit
+z|wprpzf'oElp|d||thoroughly|properly, well and truly
+z|ofcDopsj'nDk|a|10aI, 10pf|intolerable|unbearable, unsufferable|S:10, 10a, 10p, 11
+z|qrfezf'stcpcatE|vi|10uH, 10ufzE|to precede|forego, forerun|T:13m, 13ma, 13mj
+z|jostrunfota'mEoDk|a|15aI, 15pf|instrumental|tool-making, used for making tools|S:13fo, 15a, 15p, 16
+z|yucstcj'tfmEopstE|f|G 16j;P 16j|apprehensibility|perceptibility, sensitiveness|L:16j, 16fk, 16In
+z|anbj'xjI|f|G 7j;P 7j|ambition||L:7j, 7k, 8n
+z|ptiDca'tEsI|vi:2pica'tEsI|7HsE, 7fzEsI|to answer|echo, speak, tell, taste like, taste|T:7msI, 7masE, 7mjsE
+z|ifoj'toDk|a|7aI, 7pf|anti-aircraft||L:8f
+z|qrptjcprfyj'cDk|a|13aI, 13pf|contradictory|discrepant, conflicting|L:14f
+z|aopna'mjI|f|G 8j;P 8j|anomaly||L:8j, 8k, 9n
+z|bptaoj'yfsljk|a|11aI, 11pf|botanical||S:11, 11a, 11p, 12
+z|atrjbu't|m|G 8a;P 8D|attribute||L:8D, 8pc, 8an
+z|cj'mla|f|G 5j;P 5j|fork, bracket||L:5j, 4pl, 6n
+z|qfrfwcatj'tE|vp:7'tDcatE|7yu', 7'tjzE|to intercept||T:10m, 10ma, 10mj
+z|cwpeI'AaI|f|G 7fk;P 7jf|incoming paper||L:7jf, 7jw, 7jn
+z|ptcmfla'tE|vi:5'yE|8H, 8fzE|to divert|distract, draw away, abstract, segregate|T:8m, 8ma, 8mj
+z|sptcprj'tE|vp:tcprj'tE|6H', 8zE|to create|do, make, knead|T:8m, 8ma, 8mj
+z|ptcp'e|m|G 6a;P 6D|rejection|objection, challenge, allotment|L:6D, 6pc, 6an
+z|mfdjp'o|m|G 7a;P 7D|legion||L:7D, 7pc, 7an
+z|jipbraij'tE|vp:6ha'tE|6hu', 9zE|to depict|picture, portray, represent, paint|T:9m, 9ma, 9mj
+z|ueamI'tE|vi:4j'tE|6H, 6fzE|to make leave|send away, remove, ablate, dismiss|T:6m, 6ma, 6mj
+z|hfmfiopeprp'hojl|m|G 16a;P 16j|railwayman|railroadman, railroader|L:16j, 16pc, 16an
+z|lptjrp'cla|f|G 9j;P 9j|quotation||L:9j, 8pl, 10n
+z|qpcI'ila|f|G 7j;P 7j|bandage, fillet|band|L:7j, 6pl, 8n
+z|cma'stoDk|a|7aI, 7pf|imperious|commanding, authoritative, masterful|S:6fo, 7a, 7p, 8
+z|hfnyu'hjoa|f|G 9D;P 9D|pearl||L:9D, 9, 10n
+z|dp'opyoDk|a|7aI, 7pf|racing||S:6fo, 7a, 7p, 8
+z|ptyjsmf'ojf|n|G 10I;P 10I|deduction|assignment, dismissal, sending down|L:10I, 10k, 10In
+z|opspcp'k|a|5a'I, 7f|nasal, bow|fore, forward|L:5D'f
+z|bada'hojl|m|G 9a;P 9j|luggage rack|boot, trunk|L:9j, 9pc, 9an
+z|scp'ela|f|G 6j;P 6j|summary, report|revise|L:6j, 5pl, 7n
+z|zptma'oesljk|a|10aI, 10pf|Scottish||S:10, 10a, 10p, 11
+z|cDbra'sDcatE|vi:2'brpsjtE|10H, 10fzE|to throw away||T:10m, 10ma, 10mj
+z|ofsmp'hoDk|a|8aI, 8pf|simple|not complicated|S:7fo, 5hoa', 8p, 9//5hoD'
+z|qa'stpr|m|G 7a;P 7D|minister, pastor||L:7D, 7pc, 7an
+?|scj'ta|f|G 5D;P 5D|suite, retinue||L:5D, 3t, 6n
+z|jra'lsljk|a|7aI, 7pf|Iraqi||L:8f
+z|traos|m|G 3'osa;P 3'osD|trance||L:3'osD, 3'ospc, 3'osan
+z|lmjo|m|G 3'oa;P 3'oEI|wedge, field|gore, gusset, quoin|L:3'oEI, 3'oEfc, 3'oEIn
+z|sjrf'oa|f|G 6D;P 6D|siren||L:6D, 6, 7n
+z|p'bprptfoE|m|G 7oI;P 7oj|werewolf||L:7oj, 7ofk, 7oIn
+?|luqH'ra|f|G 6D;P 6D|cut, note|bond|L:6D, 6, 7n
+z|lpca'roDk|a|7aI, 7pf|insidious|perfidious, crafty|S:6fo, 7a, 7p, 8
+z|spba'yla|f|G 7j;P 7j|little dog|doggie, lap-dog, trigger|L:7j, 6fl, 8n
+z|qrfejsmp'cjf|n|G 11I;P 11I|preface|foreword|L:11I, 11k, 11In
+z|pbp'yjoa|f|G 7D;P 7D|side of the road|roadside, curb|L:7D, 7, 8n
+z|jopqmaoftI'ojo|m|G 14a;P 12f|alien|a being from another planet|L:12f, 12, 12an
+z|cD'rabptatE|vp:2raba'tDcatE|9H, 9fzE|to work out|formulate, elaborate, develop|T:9m, 9ma, 9mj
+z|lunj'r|m|G 6a;P 6D|idol||L:6D, 6pc, 6an
+z|sp'ooDk|a|5aI, 5pf|sleepy, drowsy|slumberous, sleeping, soporific|S:4fo, 5a, 5p, 6
+z|amlpdp'mjl|m|G 10a;P 10j|dipsomaniac|alcoholic, drunkard|L:10j, 10pc, 10an
+z|uspcfrzf'ostcpcaojf|n|G 18I;P 18I|improvement|perfection|L:18I, 18k, 18In
+z|qrprca'tEsI|vp:4Dca'tEsI|5u'sE, 5gzEsI|to burst open|break, tear, burst, penetrate|T:7msI, 6ma'sE, 7mjsE//6mj'sE
+z|lra'spyoDk|a|8aI, 8pf|colourful|coloured|S:7fo, 8a, 8p, 9
+z|I'lprE|m|G 5I;P IlprI'|anchor, armature|rotor|L:IlprI', Ilprf'k, IlprI'n
+z|I'ica|f|G 4D;P 4D|ulcer, sore|evil, pest, viper|L:4D, Iic, 5n
+z|qpesla'iDcatE|vi:6ia'tE|11H, 11fzE|to prompt||T:11m, 11ma, 11mj
+z|scftmp'|d||it is light|brightly
+z|mfeoj'l|m|G 5la';P 5lj'|ice-house|ice-box, glacier|L:5lj', 5lp'c, 5la'n
+z|pbpdaAf'ojf|n|G 10I;P 10I|enrichment|concentration|L:10I, 10k, 10In
+z|wcamj'tE|vi:qpwcamj'tE|4H', 3'mjzE|to compliment|praise|T:6m, 6ma, 6mj
+z|I'rus|m|G 5a;P 5D|tier, circle|stage, layer|L:5D, 5pc, 5an
+z|shjda'tE|vi:2fyE|6H, 6fzE|to burn|cremate|T:6m, 6ma, 6mj
+z|jsqracj'tfmEoDk|a|13aI, 13pf|correctional|corrective|S:11fo, 13a, 13p, 14
+z|ra'spcDk|a|6aI, 6pf|racial||L:7f
+z|pqusla'tE|vi:4tj'tE|7H, 7fzE|to lower|sink, pull down, omit, turn down|T:7m, 7ma, 7mj

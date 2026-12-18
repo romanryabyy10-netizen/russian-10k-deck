@@ -1,0 +1,100 @@
+z|zfmEv|m|G 2'mEva;P 2'mEvD|shelf||L:2'mEvD, 2'mEvpc, 2'mEvan
+z|qrjcf'rhfofx|m|G 10xa;P 10xD|adherent|follower|L:10xD, 10xfc, 10xan
+z|ofdatj'c|m|G 8a;P 8D|negative||L:8D, 8pc, 8an
+z|larusf'mE|f|G 8j;P 8j|roundabout|merry-go-round, whirligig|L:8j, 8fk, 8In
+z|qrpnD'zmfoojl|m|G 13a;P 13j|manufacturer|industrialist|L:13j, 13pc, 13an
+z|lpcyf'd|m|G 7a;P 7j|ark, shrine||L:7j, 7pc, 7an
+z|cepw|m|G 3'wa;P 3'wj|inhalation|breath|L:3'wj, 3'wpc, 3'wan
+z|qplp'kojl|m|G 9a;P 9j|the deceased||L:9j, 9pc, 9an
+z|Fotuija'st|m|G 10a;P 10D|enthusiast||L:10D, 10pc, 10an
+z|bamma'ea|f|G 7D;P 7D|ballad, ballade||L:7D, 7, 8n
+z|bpnbj'tE|vi:raibpnbj'tE|4mH', 6zE|to bomb|blitz|T:6m, 6ma, 6mj
+z|ofwprpzp'|d||it is bad|it is wrong, badly
+z|stuqa'tE|vi:4j'tE|6H, 6fzE|to step||T:6m, 6ma, 6mj
+z|qrpwpeop'k|a|7a'I, 9f|Through|pass-through|L:7D'f
+?|qp'zmp|w||vulgarly
+z|pbrabp'tatE|vp:5a'tDcatE|9H, 9fzE|to work|treat, process, machine, cultivate|T:9m, 9ma, 9mj
+z|dma'ejtE|vi:qpdma'ejtE|4hu, 6zE|to iron|press, stroke, to pet|T:6m, 6ma, 6mj
+z|ctp'rdoutEsI|vp:3rda'tEsI|8sE, 7fzEsI|to invade|encroach break, intrude, intrude meddle|T:6sI, 6masE, 6mjsE
+?|ru'bla|f|G 5j;P 5j|felling, hewing|chopping, mincing, deckhouse, deck-cabin|L:5j, 4pl, 6n
+z|raipyarpca'tE|vp:8'cDcatE|7u'H, 7u'fzE|to disappoint||T:11m, 11ma, 11mj
+z|Flsqmuataxjp'ooDk|a|15aI, 15pf|operation|operational|S:14fo, 15a, 15p, 16
+z|qrpf'lxjI|f|G 8j;P 8j|projection||L:8j, 8k, 9n
+z|scf'rdoutE|vp:3rda'tE|8, 7fzE|to throw down|overthrow|T:6//8m, 6ma, 6mj
+z|cpssta'tE|vp:6ca'tE|7ou, 7ofzE|to rise|oppose strongly, rise in rebellion|T:7m, 7ma, 7mj
+z|qEfefsta'm|m|G 10a;P 10D|pedestal||L:10D, 10pc, 10an
+z|qpmop'|pr||fully, brim-full|full to the brim
+z|lrasj'tfmE|m|G 9I;P 9j|dye||L:9j, 9fk, 9In
+z|psna'trjcatE|vi:3ptrf'tE|10H, 10fzE|to examine|survey, view, scan, see, inspect|T:10m, 10ma, 10mj
+z|uojta'roDk|a|8aI, 8pf|unitary||S:7fo, 8a, 8p, 9
+z|qawa'tE|vi:csqawa'tE|2zu', 2'zfzE|to plough|till, slave away|T:5m, 5ma, 5mj
+z|epbrpcp'mEyfsljk|a|14aI, 14pf|voluntary|volunteer|S:14, 14a, 14p, 15
+z|qpcp'ila|f|G 7j;P 7j|vehicle|carriage|L:7j, 6pl, 8n
+z|mpza'ela|f|G 7j;P 7j|gee-gee|hobby-gorse, rocking-horse|L:7j, 6pl, 8n
+z|sraij'tEsI|vp:3ha'tEsI|3hu'sE, 6zEsI|to fight|join battle, play, have a game|T:6msI, 6masE, 6mjsE
+z|qrplmI'tjf|n||damnation|imprecation, malediction, curse
+z|qp'oj|m|N3|pony||N4
+z|qarj'|n|N3|bet||N4
+z|qmatp'|n|N3|plateau|tableland|N4
+z|jicof'|d||from without
+?|Aas|w||right now
+?|srDca'tE|vi:sprca'tE|6H, 6fzE|to tear away|tear down, tear off, pick, pluck, vent|T:6m, 6ma, 6mj
+z|Flcjcamf'ot|m|G 11a;P 11D|equivalent||L:11D, 11pc, 11an
+z|ra'ksljk|a|6aI, 6pf|paradisiacal|heavenly|L:7f
+z|pqflu'o|m|G 5oa';P 5oD'|guardian, tutor|trustee|L:5oD', 5op'c, 5oa'n
+z|oastpI'tfmEoDk|a|12aI, 12pf|insistent|persistent|S:10fo, 12a, 12p, 13
+z|qrp'naw|m|G 7a;P 7j|miss, slip|blunder|L:7j, 7pc, 7an
+z|laroaca'm|m|G 9a;P 9D|carnival||L:9D, 9pc, 9an
+z|acjaop'sfx|m|G 8xa;P 8xD|aircraft carrier||L:8xD, 8xfc, 8xan
+z|qpsmu'zoDk|a|8aI, 8pf|obedient|dutiful|S:7fo, 8a, 8p, 9
+z|trps|m|G 3'sa;P 3'sD|rope, line||L:3'sD, 3'spc, 3'san
+z|lp'stpyla|f|G 8j;P 8j|stone, bone|bead of an abacus|L:8j, 7fl, 9n
+z|bpnh|m|G 4a';P 4j'|homeless person|tramp|L:4j', 4f'k, 4a'n
+z|qfrfyjsmf'ojf|n|G 12I;P 12I|enumeration|transfer, transferring|L:12I, 12k, 12In
+z|cD'outE|vp:2ojna'tE|5, 4fzE|to take out|pull out, extract, draw|T:5m, 5ma, 5mj
+z|cqfyatmI'tE|vi|9H, 9fzE|to impress||T:9m, 9ma, 9mj
+z|pbAfoaxjpoa'mEoDk|a|15aI, 15pf|national||S:p`bAfoaxjpoa'mfo, p`bAfoaxjpoa'mEoa, p`bAfoaxjpoa'mEop, p`bAfoaxjpoa'mEoD
+z|brfcop'|n|G 5a';P 2gcoa|log, beam|dullard, numskull, balance beam|L:2gcoa, 2gcfo, 2gcoan
+z|hratE|vi:qphra'tE|2u, 2gzE|to gorge|guzzle, gobble|T:3m, 3ma', 3'mj
+z|qrpdmptj'tE|vp:dmpta'tE|6yu', 6'tjzE|to swallow|gulp down, choke down|T:9m, 9ma, 9mj
+z|laraca'o|m|G 8a;P 8D|caravan, convoy|string|L:8D, 8pc, 8an
+z|usDopcmf'ojf|n|G 11I;P 11I|adoption||L:11I, 11k, 11In
+?|lpf-ytp'|w||something|a little
+z|cnfstj'npstE|f|G 11j;P 11j|capacity|tonnage|L:11j, 11fk, 11In
+z|bmadpsmpcj'tE|vp:9mI'tE|9mH', 11zE|to bless||T:11m, 11ma, 11mj
+z|sudu'bp|d||especially|particularly
+z|eadfsta'osljk|a|11aI, 11pf|Dagestan||S:11, 11a, 11p, 12
+z|psa'ela|f|G 6j;P 6j|settling|subsidence, draught|L:6j, 5pl, 7n
+z|npia'jla|f|G 7j;P 7j|mosaic, inlay||L:7j, 7, 8n
+z|bfssqp'roDk|a|9aI, 9pf|indisputable|unquestionable, undeniable, self-evident|S:8fo, 9a, 9p, 10
+z|efqprta'xjI|f|G 10j;P 10j|deportation||L:10j, 10k, 11n
+z|sa'da|f|G 4j;P 4j|saga||L:4j, 2d, 5n
+z|spstpI'tfmEoDk|a|12aI, 12pf|solvent|well-to-do, well-off, well-grounded|S:10fo, 12a, 12p, 13
+z|pbAfqrj'oItDk|a|11aI, 11pf|conventional||S:11, 11a, 11p, 12
+z|bpta'ojl|m|G 8a;P 8j|botanist, nerd||L:8j, 8pc, 8an
+z|taoxp'cAjxa|f|G 10D;P 10D|dancer||L:10D, 10, 11n
+z|subtj'tr|m|G 8a;P 8D|subtitle||L:8D, 8pc, 8an
+z|bf'zfostcp|n|G 9a;P 9a|hydrophobia|rabies, fury, rage|L:9a, 9, 9an
+z|smjtE|vp:3ca'tE|spmEH', spmEgzE|to pour out|pour off, pour together, fuse, slur|T:3m, 3ma', 3'mj
+z|cDouhea'tE|vi:2'ouejtE|8H, 8fzE|to force|compel, oblige, make|T:8m, 8ma, 8mj
+z|lakv|m|G 2'kva;N1|drugs||U:2'kva, 2'kvu, 2'kvpn
+z|qfrfop'soDk|a|9aI, 9pf|portable|figurative, metaphorical|S:8fo, 9a, 9p, 10
+z|ztrjw|m|G 5a';P 5j'|stroke, hachures|trait, feature|L:5j', 5p'c, 5a'n
+z|ejsmpla'xjI|f|G 10j;P 10j|stationing|distribution, displacement, dislocation|L:10j, 10k, 11n
+z|oaef'matE|vp|7H, 7fzE|to give|cause|T:7m, 7ma, 7mj
+?|lp'f-la'l|w||muddle, sloppy|haphazardly, pell-mell, with difficulty
+z|ioalp'njtE|vi:qpioalp'njtE|7mH, 8zE|to acquaint|introduce|T:8m, 8ma, 8mj
+z|qItjmf'tla|f|G 9j;P 9j|five-year plan||L:9j, 8pl, 10n
+z|cfrvE|f|G 2'rvj;P 2'rvj|shipyard, yard|dockyard|L:2'rvj, 2'rvfk, 2'rvIn
+?|bfiusqf'zop|w||to no effect|without success, unsuccessfully
+z|efbj'm|m|G 6a;P 6D|moron||L:6D, 6pc, 6an
+z|vH'rfr|m|G 6a;P 6D|Fuhrer||L:6D, 6pc, 6an
+z|ofcjop'coDk|a|9aI, 9pf|innocent|not guilty|S:8fo, 9a, 9p, 10
+z|mjstca'|f|G 5D';N1|leaves, foliage|leafage|U:5D', 5f', 5p'k
+z|iamjca'tE|vi:4'tE|7H, 7fzE|to flood|inundate, saturate, pour, spill, put out|T:7m, 7ma, 7mj
+z|cD'bfhatE|vp:2bfda'tE|5du, 6jzE|to run out||T:7m, 7ma, 7mj
+z|dprf'ojf|n|G 7I;P 7I|burning|combustion, enthusiasm|L:7I, 7k, 7In
+?|epdpoI'tE|vi:3oa'tE|7H, 7fzE|to catch up|overtake, come up, run down, overhaul|T:7m, 7ma, 7mj
+z|sfrfbrj'stDk|a|10aI, 10pf|silvery, silver||S:10, 10a, 10p, 11
+z|qfosjpof'rla|f|G 11j;P 11j|pensioner||L:11j, 10pl, 12n
+z|cDsp'toDk|a|7aI, 7pf|high-altitude|tall, high-rise|S:6fo, 7a, 7p, 8

@@ -1,0 +1,100 @@
+z|lrutj'tEsI|vi:qplrutj'tEsI|3yu'sE, 3'tjzEsI|to turn|spin, gyrate, whirl, be in a whirl|T:6msI, 6masE, 6mjsE
+?|cjxf-lprp'mE|m|G 9mI';P 9mj'|viceroy||L:9mj', 9mf'k, 9mI'n
+z|iaqp'nojtEsI|vp:4njoa'tEsI|7HsE, 8zEsI|to be remembered||T:8msI, 8masE, 8mjsE
+z|lp'otur|m|G 7a;P 7D|contour, outline|circuit|L:7D, 7pc, 7an
+z|laqjtamj'in|m|G 11a;P 11D|capitalism||L:11D, 11pc, 11an
+z|stfoe|m|G 3'oea;P 3'oeD|stand|test bench|L:3'oeD, 3'oepc, 3'oean
+z|zu'noDk|a|5aI, 5pf|noisy, loud||S:4fo, 2noa', 5p, 6
+z|amHnj'ojk|m|G 8I;N1|aluminium|aluminum|U:8I, 8H, 8fn
+z|sjdoamjia'xjI|f|G 12j;P 12j|signalling||L:12j, 12k, 13n
+z|qpdumI'tE|vp:dumI'tE|7H, 7fzE|to walk||T:7m, 7ma, 7mj
+z|epcf'rjtE|vp:4rI'tE|6H, 7zE|to entrust|commit, trust, confide, give credence|T:7m, 7ma, 7mj
+z|qfrfsfmf'ojf|n|G 11I;P 11I|migration|emigration, transmigration, immigration|L:11I, 11k, 11In
+z|ofpbDlopcf'ooDk|a|13aI, 13pf|unusual|uncommon, extraordinary|S:12fo, 13a, 13p, 13
+z|usqpla'jcatE|vi:5p'jtE|10H, 10fzE|to calm|quiet, soothe, assuage, appease|T:10m, 10ma, 10mj
+z|qperI'eyjl|m|G 10a;P 10j|contractor||L:10j, 10pc, 10an
+z|hjmf'x|m|G 3Exa';P 3ExD'|tenant, lodger||L:3ExD', 3Exp'c, 3Exa'n
+z|mf'icjf|n|G 6I;P 6I|blade||L:6I, 6k, 6In
+?|epofstj'|vp:3psj'tE|5u', 5gzE|to carry|bring, be able to carry as far as|T:3gs, 5ma', 5mj'
+z|mu'ha|f|G 4j;P 4j|puddle, pool||L:4j, 2h, 5n
+z|qptfrI'tEsI|vp:tfrI'tEsI|7HsE, 7fzEsI|to get lost||T:7msI, 7masE, 7mjsE
+z|alustj'yfsljk|a|11aI, 11pf|acoustic||L:12f
+?|qfrfcpij'tE|vi:5fitj'|6hu', 6'ijzE|to transport|convey, remove, put|T:9m, 9ma, 9mj
+z|qrpsnptrf'tE|vp:5a'trjcatE|8H', 6'trjzE|to overlook|miss|T:10m, 10ma, 10mj
+z|pvjxja'ot|m|G 9a;P 9D|waiter||L:9D, 9pc, 9an
+?|smpd|m|G 3'da;P 3'dj|syllable, style||L:3'dj, 4p'c, 4a'n
+z|loIdj'oI|f|G 7j;P 7j|princess||L:7j, 7E, 8n
+z|lprf'fx|m|G 5kxa;P 5kxD|Korean||L:5kxD, 5kxfc, 5kxan
+z|qpdpej'tE|vp:dpej'tE|4hu', 7zE|to wait a second|hold on, hold it, wait a little|T:7m, 7ma, 7mj
+z|jova'rlt|m|G 8a;P 8D|infarction||L:8D, 8pc, 8an
+z|tprya'tE|vi|4u', 4j'zE|to jut out|protrude, stick up, be seen|T:6m, 6ma, 6mj
+z|pqfrfej'tE|vp:5ha'tE|5hu', 8zE|to pass ahead|outstrip, take the lead, leave behind|T:8m, 8ma, 8mj
+z|sqjrtop'k|a|6a'I, 8f|alcoholic|alcoholic drinks, spirits|L:6D'f
+?|cpml-nazj'oa|m|G 11D;P 11D|willow||L:11D, 11, 12n
+z|qfzfwp'eoDk|a|9aI, 9pf|pedestrian||S:8fo, 9a, 9p, 10
+z|ymf'ostcp|n|G 8a;P 8a|membership||L:8a, 3ostc, 8an
+z|da'mstul|m|G 8a;P 8j|tie, necktie|cravat|L:8j, 8pc, 8an
+z|cpimphj'tE|vp:4ada'tE|6u', 5'hjzE|to lay|place, entrust|T:8m, 8ma, 8mj
+z|cD'yjsmjtE|vp:2yjsmI'tE|7H, 8zE|to calculate|compute|T:8m, 8ma, 8mj
+z|oaruzj'tfmE|m|G 10I;P 10j|transgressor|one who commits a breach of the peace|L:10j, 10fk, 10In
+z|spfejogooDk|a|9aI, 9pf|united, joint||S:8, 6foa', 6fop', 6foD'
+z|tpmlpca'ojf|n|G 10I;P 10I|interpretation|interpreting, construction, commentary|L:10I, 10k, 10In
+z|loI'hfstcp|n|G 9a;P 9a|principality|princedom|L:9a, 9, 9an
+z|rfipoa'os|m|G 9a;P 9D|resonance, echo|response|L:9D, 9pc, 9an
+z|oacpej'tE|vi:3fstj'|4hu', 7zE|to direct|bring, aim, cover, coat|T:7m, 7ma, 7mj
+z|jidoa'ojf|n|G 8I;P 8I|banishment|expulsion, proscription, expatriation|L:8I, 8k, 8In
+z|turbj'oa|f|G 7D;P 7D|turbine||L:7D, 7, 8n
+?|qpwpej'tE|vi|4hu', 4'ejzE|to resemble|be similar to, be like|T:7m, 7ma, 7mj
+z|sqra'cpyoDk|a|9aI, 9pf|inquiry||S:8fo, 9a, 9p, 10
+z|qpytj'tE|vp:ytjtE|4u', 6zE|to honour|to honor|T:6m, 6ma, 6mj
+z|qpsma'oojl|m|G 10a;P 10j|envoy, minister||L:10j, 10pc, 10an
+z|oatlou'tEsI|vp:3Dla'tEsI|7sE, 5gzEsI|to run|stumble, come|T:7msI, 7masE, 7mjsE
+z|prdaojip'cDcatE|vi:8ca'tE|13H, 13fzE|to organize||T:13m, 13ma, 13mj
+z|epsu'd|m|G 6a;P 6j|leisure|leisure-time, spare time|L:6j, 6pc, 6an
+z|snfoj'tEsI|vp:4I'tEsI|4H'sE, 3'ojzEsI|to take turns|change, give place|T:6msI, 6masE, 6mjsE
+z|sqfxjamjia'xjI|f|G 13j;P 13j|specialization||L:13j, 13k, 14n
+z|piabp'yfooDk|a|10aI, 10pf;C 10ff|preoccupied|anxious, worried|S:9, 9a, 9p, 9D
+z|lpsp'k|a|3a'I, 5f|slanting, skew|oblique, squint, squinting, squint-eyed|S:3, 3a', 2'sp, 2'sD//3D'
+z|qrfestacj'tfmEoDk|a|15aI, 15pf|representative|imposing, dignified, impressive|S:13fo, 15a, 15p, 16
+z|qrjnf'roDk|a|8aI, 8pf|approximate||L:9f
+z|stpmlopcf'ojf|n||collision, clash
+z|cruyou'H|d||by hand
+?|qpmu'yzf|w||a little better|rather better
+z|dfpnftrj'yfsljk|a|13aI, 13pf|geometric||S:13, 13a, 13p, 14
+z|qarammf'mE|f|G 9j;P 9j|parallel||L:9j, 9fk, 9In
+z|epltrj'oa|f|G 8D;P 8D|doctrine|teaching, tenet|L:8D, 8, 9n
+?|epcpej'tE|vi:3fstj'|4hu', 4'ejzE|to lead there|lead, accompany, reduce, drive|T:7m, 7ma, 7mj
+z|qrptIou'tE|vp:5'djcatE|8, 5'ofzE|to hand|to hold out, stretch out, to reach|T:8m, 8ma, 8mj
+z|qmfnI'oojxa|f|G 10D;P 10D|niece||L:10D, 10, 11n
+z|slala'tE|vi:qrpslala'tE|3yu', 3'yfzE|to skip|jump, caper, hop, lope, gallop|T:6m, 6ma, 6mj
+z|cslrD'tjf|n|G 8I;P 8I|opening|unsealing, revelation, disclosure|L:8I, 8k, 8In
+z|rfdumj'rpcatE|vi:ptrfdumj'rpcatE|8uH, 8ufzE|to regulate|adjust|T:11m, 11ma, 11mj
+z|qpqra'cjtE|vp:5cmI'tE|7mH, 8zE|to repair|mend, correct, readjust, better, restore|T:8m, 8ma, 8mj
+z|la'rmjl|m|G 7a;P 7j|dwarf, pygmy||L:7j, 7pc, 7an
+z|cD'bDtE|vp:2bDca'tE|4ueu, 4uefzE|to leave|quit|T:5m, 5ma, 5mj
+z|qrfeslaia'ojf|n|G 12I;P 12I|prophecy|prediction, prognostication, forecast|L:12I, 12k, 12In
+z|ptbjra'tE|vi:2pbra'tE|7H, 7fzE|to take away|choose, select, pick out|T:7m, 7ma, 7mj
+z|bpdpsmuhf'ojf|n|G 12I;P 12I|divine service|public worship|L:12I, 12k, 12In
+z|snfAf'ojf|n|G 8I;P 8I|displacement|removal, parallax, dismissal|L:8I, 8k, 8In
+z|cf'epnDk|a|6aI, 6pf|driven|supporting aircraft, second, wingman|S:6, 6a, 6p, 7
+z|qpmjtfwoj'yfsljk|a|14aI, 14pf|polytechnic||S:14, 14a, 14p, 15
+z|qf'sfola|f|G 7j;P 7j|song, ditty||L:7j, 6pl, 8n
+z|qrptfstpca'tE|vi:iaqrptfstpca'tE|7u'H, 7u'fzE|to protest|object, remonstrate, make a protest|T:11m, 11ma, 11mj
+z|sta'rpsta|m|G 8D;P 8D|head, senior||L:8D, 8, 9n
+z|raiD'sljcatE|vi:4sla'tE|10H, 10fzE|to look|search, find|T:10m, 10ma, 10mj
+z|cslrDtE|vp:5ca'tE|4p'H, 4p'fzE|to open|unseal, reveal, bring to light, disclose|T:5m, 5'ma, 5'mj
+z|bfsj'tE|vi:cibfsj'tE|2zu', 2'sjzE|to enrage|to infuriate, to madden, to drive wild|T:5m, 5ma, 5mj
+z|np'mpt|m|G 6a;P 6D|hammer||L:6D, 6pc, 6an
+z|rubj'tE|vi|3mH', 2'bjzE|to fell|hew, hack, chop, mince, cut, sabre|T:5m, 5ma, 5mj
+z|ctprpstfqf'ooDk|a|13aI, 13pf|secondary, minor|accessory|S:12fo, 13a, 13p, 14
+?|nI'dlp|w||softly, mildly|gently
+z|Fmfltrpnadoj'toDk|a|15aI, 15pf|electromagnetic||S:3`ltrpnadoj'tfo, 3`ltrpnadoj'toa, 3`ltrpnadoj'top, 3`ltrpnadoj'toD
+z|cmfitE|vp:4a'tE|3'iu, 3'ifzE|to get in|climb in, get, climb, go in, fit|T:4, 3'ima, 3'imj
+z|lam|m|G 2'ma;P 2'mD|faeces|excrement|L:2'mD, 2'mpc, 2'man
+z|iaqma'latE|vp:qma'latE|6yu, 6yfzE|to begin to cry||T:8m, 8ma, 8mj
+z|jsqDta'tfmEoDk|a|12aI, 12pf|test, trial||S:10fo, 12a, 12p, 13
+z|qfrfqu'tatE|vp:8DcatE|9H, 9fzE|to confuse||T:9m, 9ma, 9mj
+z|crahea'|f|G 5D';N1|enmity|hostility, animosity|U:5D', 5f', 5p'k
+z|cp'mhsljk|a|7aI, 7pf|Volga|of the Volga|S:2mhsl, 7a, 7p, 8
+z|mj'efrstcp|n|G 9a;P 9a|leadership|the lead|L:9a, 9, 9an
+z|pbjha'tE|vi:3'eftE|6H, 6fzE|to offend|harm, treat badly|T:6m, 6ma, 6mj

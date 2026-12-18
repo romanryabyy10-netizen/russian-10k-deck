@@ -1,0 +1,100 @@
+z|sp'us|m|G 5a;P 5D|sauce, gravy|dressing|L:5D, 5pc, 5an
+z|pejop'yla|m|G 8j;P 8j|lone person|solitary cell, one-man cell, single-oar|L:8j, 7fl, 9n
+z|wp'mpeop|d||it is cold|coldly
+z|qao|m|G 2'oa;P 2'oD|Pan|Polish landowner, sir|L:2'oD, 2'opc, 2'oan
+z|pdp'|x||wow
+z|cpsqrjI'tjf|n|G 10I;P 10I|perception||L:10I, 10k, 10In
+z|cjotp'cla|f|G 8j;P 8j|rifle||L:8j, 7pl, 9n
+z|ru'sDk|a|4aI, 4pf|light brown||S:2s, 4a, 4p, 5
+z|xjrl|m|G 2'rla;P 2'rlj|circus||L:2'rlj, 2'rlpc, 2'rlan
+z|rastj'tfmEoDk|a|11aI, 11pf|vegetable||S:9fo, 11a, 11p, 12
+z|cpipbopcj'tE|vp:8mI'tE|8mH', 10zE|to renew|resume, recommence, revive|T:10m, 10ma, 10mj
+z|qgs|m|G qsa;P qsD|dog||L:qsD, qspc, qsan
+z|qp'car|m|G 6a;P 2cara'|cook, chef||L:2cara', 2carp'c, 2cara'n
+z|eacj'tE|vi|3mH', 2'cjzE|to press|lie heavy, crush, squeeze|T:5m, 5ma, 5mj
+z|oprcf'hsljk|a|9aI, 9pf|Norwegian||L:10f
+z|qma'nI|n|G 5foj;P 3nfoa'|flame, flare|blaze|L:3nfoa', 3ngo, 3nfoa'n
+z|p'bmjl|m|G 6a;P 6j|look, aspect|appearance, cast of mind, temper|L:6j, 6pc, 6an
+z|pbpioayf'ojf|n|G 11I;P 11I|designation|sign, symbol|L:11I, 11k, 11In
+z|qD'tla|f|G 5j;P 5j|torture, torment|anguish|L:5j, 4pl, 6n
+z|bDt|m|G 2'ta;N1|life||U:2'ta, 2'tu, 2'tpn
+z|tf'oojs|m|G 7a;N1|tennis||U:7a, 7u, 7pn
+?|bpmff-nfoff|w||more or less
+z|actp'|n|N3|motor car||N4
+z|hHrj'|n|N3|judges|adjudicators|N4
+z|cqfrge|d||forward, ahead|in the future, henceforward, henceforth
+z|smf'epcatfmEop|w||consequently|therefore, hence
+z|ia'opcp|d||over again|from the start
+?|vprna'mEop|w||nominally|formally
+z|drj'coa|f|G 6D;P 6D|grivna|ten-copeck coin|L:6D, 5fo, 7n
+z|qa'ojla|f|G 6j;N1|panic, scare||U:6j, 6f, 6pk
+z|njtrpqpmj't|m|G 11a;P 11D|metropolitan||L:11D, 11pc, 11an
+z|rf'ltpr|m|G 7a;P 7D|rector|head of university, vice-chancellor|L:7D, 7pc, 7an
+z|nmaef'ofx|m|G 7xa;P 7xD|baby, infant||L:7xD, 7xfc, 7xan
+z|djqp'tfia|f|G 8D;P 8D|hypothesis||L:8D, 8, 9n
+z|qutfzf'stcpcatE|vi|10uH, 10ufzE|to travel|go on travels, voyage|T:13m, 13ma, 13mj
+z|rpn|m|G 2'na;P 2'nD|rum||L:2'nD, 2'npc, 2'nan
+z|alaefnj'yfsljk|a|7yfslaI, 7yfslpf|academic||L:7yfsljf
+?|ptlrD'tp|w||open, opened|openly, plainly
+z|stpI'ola|f|G 7j;P 7j|stand, stop|mooring, parking, moorage, station, post|L:7j, 6pl, 8n
+z|psa'|f|G 2D';P p'sD|wasp||L:p'sD, 2, p'san
+z|bpss|m|G 2'ssa;P 2'ssD|boss, master||L:2'ssD, 2'sspc, 2'ssan
+?|sbp'rla|f|G 6j;P 6j|assembling|assemblage|L:6j, 5pl, 7n
+z|qrj'stuq|m|G 8a;P 8D|assault, storm|rush, fit, attack, bout, touch|L:8D, 8pc, 8an
+z|smpo|m|G 4a';P 4D'|elephant, bishop||L:4D', 4p'c, 4a'n
+?|ma'cla|f|G 5j;P 5j|bench, shop|store, Long seat without a back|L:5j, 4pl, 6n
+z|yfnpea'o|m|G 8a;P 8D|suitcase, trunk||L:8D, 8pc, 8an
+z|qatrjp't|m|G 8a;P 8D|patriot|enthusiast, supporter|L:8D, 8pc, 8an
+z|lruhp'l|m|G 4la';P 4lj'|circle|study group, hobby group|L:4lj', 4lp'c, 4la'n
+z|zmI'qa|f|G 5D;P 5D|hat, bonnet|cowboy kind of hat|L:5D, 3q, 6n
+z|cj'la|f|G 4j;P 4j|vetch||L:4j, 2l, 5n
+z|spcrfnf'oojl|m|G 12a;P 12j|contemporary||L:12j, 12pc, 12an
+z|tf'wojl|m|G 7a;P 7j|technician|technically qualified person|L:7j, 7pc, 7an
+z|bmj'ipstE|f|G 8j;N1|nearness|closeness, proximity, propinquity|U:8j, 8j, 9H
+z|qprabp'tatE|vp:rabp'tatE|9H, 9fzE|to work|do some work|T:9m, 9ma, 9mj
+z|smD'zop|d||one can hear|they say, it is said, it is rumoured
+?|qplrp'c|m|G 7a;P 7D|cover|hearse-cloth, pall, cloak, shroud|L:7D, 7pc, 7an
+z|yf'zsljk|a|6aI, 6pf|Czech||L:7f
+z|cpmof'ojf|n|G 8I;P 8I|agitation|emotion, nervousness, alarm, choppiness|L:8I, 8k, 8In
+z|pboaruhf'ojf|n|G 11I;P 11I|disclosure|revealing, discovery, detection|L:11I, 11k, 11In
+z|suqru'd|m|G 7a;P 7j|husband, spouse|married couple|L:7j, 7pc, 7an
+z|sama't|m|G 6a;P 6D|salad, lettuce||L:6D, 6pc, 6an
+z|lurda'o|m|G 7a;P 7D|barrow|burial mound, tumulus|L:7D, 7pc, 7an
+z|strp'dp|d||strictly|severely
+z|qrjoxjqja'mEoDk|a|13aI, 13pf|of principle|based on principle, guided by principle|S:11fo, 13a, 13p, 14
+z|qfrfwp'eoDk|a|9aI, 9pf|transitional|transition, transitive|L:10f
+z|ndopcf'ojf|n|G 9I;P 9I|instant, moment||L:9I, 9k, 9In
+z|za'qla|f|G 5j;P 5j|cap|banner headline|L:5j, 4pl, 6n
+z|dfofra'tpr|m|G 10a;P 10D|generator||L:10D, 10pc, 10an
+z|lpqf'kla|f|G 7j;P 7j|copeck, penny||L:7j, 5fl, 8n
+z|ucpmEof'ojf|n|G 10I;P 10I|release|discharge, dismissal|L:10I, 10k, 10In
+z|ustuqa'tE|vi:5j'tE|7H, 7fzE|to let have|cede, yield, give in, give way, concede|T:7m, 7ma, 7mj
+z|ruhEg|n|G 4I';P 2'hEI|gun, hand-gun|rifle|L:2'hEI, 2'hfk, 2'hEIn
+z|takn|m|G 2'kna;P 2'knD|time, half||L:2'knD, 2'knpc, 2'knan
+z|qpeefrha'ojf|n|G 11I;P 11I|maintenance||L:11I, 11k, 11In
+?|tjra'h|m|G 4ha';P 4hj'|drawing|circulation, edition|L:4hj', 4hf'k, 4ha'n
+z|rfyop'k|a|4a'I, 6f|river, fluvial|riverine|L:4D'f
+z|qpeqjsa'ojf|n|G 10I;P 10I|signing||L:10I, 10k, 10In
+z|dmuwp'k|a|4a'I, 6f;C 3zf|deaf, muffled|flat, toneless, dull, indistinct|S:4, 4a', 3'wp, 3'wj
+z|qfkia'h|m|G 7a;P 7j|view, scenery|landscape|L:7j, 7fk, 7an
+z|qpsu'ea|f|G 6D;N1|tableware|the dishes, crockery, vessel, crock|U:6D, 6f, 6pk
+z|dfoja'mEoDk|a|9aI, 9pf|of genius, great|brilliant|S:7fo, 9a, 9p, 10
+z|ofca'hoDk|a|7aI, 7pf|unimportant|poor, indifferent, not much of a|S:6fo, 4hoa', 7p, 8
+z|cof'zopstE|f|G 9j;P 9j|appearance|exterior|L:9j, 9fk, 9In
+z|qrue|m|G 4a';P 4D'|pond||L:4D', 4p'c, 4a'n
+z|qrpnfhu'tpyoDk|a|12aI, 12pf|intermediate|intervening, interim, interstitial|S:11fo, 12a, 12p, 13
+z|nopdpmf'tojk|a|10II, 10ff|of many years|of several years, standing, perennial|S:9fo, 10I, 10f, 11
+z|slrD'tEsI|vp:4ca'tEsI|3p'HsE, 3p'fzEsI|to hide|disappear|T:5msI, 5masE, 5mjsE
+z|drfl|m|G 3'la;P 3'lj|Greek||L:3'lj, 3'lpc, 3'lan
+z|ptqfya'tpl|m|G 8la;P 8lj|imprint, impress|fingerprint|L:8lj, 8lpc, 8lan
+z|ialu'qla|f|G 7j;P 7j|purchase||L:7j, 6pl, 8n
+?|qastE|vp:2'eatE|2eu', 2egzE|to fall|drop|T:2m, 2'ma, 2'mj
+z|mfyf'boDk|a|7aI, 7pf|medical|medicinal|S:6fo, 7a, 7p, 8
+z|bra'tsljk|a|7aI, 7pf|brotherly|fraternal|L:8f
+z|fqj'slpq|m|G 8a;P 8D|bishop||L:8D, 8pc, 8an
+z|jdrpcp'k|a||playing
+z|cianf'o|d||instead of|in return for, in exchange for
+z|ptnf'tla|f|G 7j;P 7j|note, mark|grades|L:7j, 6pl, 8n
+z|tpmAjoa'|f|G 6D';P 5'oD|thickness|stoutness, corpulence|L:5'oD, 5'o, 5'oan
+z|qrpf'watE|vp:4iha'tE|5eu, 5efzE|to pass|ride, pass by, drive by, ride by, do|T:7m, 7ma, 7mj
+z|pbrI'e|m|G 6a;P 6D|rite, ceremony||L:6D, 6pc, 6an

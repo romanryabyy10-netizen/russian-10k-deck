@@ -1,0 +1,100 @@
+z|sjI'ojf|n|G 6I;P 6I|radiance|aureole, aureola|L:6I, 6k, 6In
+?|tprhf'stcfoop|w||solemnly
+z|bf'ieoa|f|G 6D;P 6D|abyss, chasm|a huge number, a heap|L:6D, 2ieo, 7n
+z|ejrfltj'ca|f|G 9D;P 9D|instructions|directives, directions, instruction|L:9D, 9, 10n
+z|cf'twjk|a|5aI, 5pf|decrepit|ramshackle, tumbledown, dilapidated|S:2tw, 2twa', 5p, 6
+z|craAa'tEsI|vi|6HsE, 6fzEsI|to revolve|rotate, turn|T:6msI, 6masE, 6mjsE
+z|ejlta'tpr|m|G 9a;P 9D|dictator||L:9D, 9pc, 9an
+z|rfijef'ot|m|G 9a;P 9D|resident|foreign resident, fixed-post spy|L:9D, 9pc, 9an
+z|lubj'osljk|a|8aI, 8pf|Cuban||L:9f
+z|xarf'cjy|m|G 8a;P 8j|tsarevitch|czarevitch|L:8j, 8fk, 8an
+z|lp'noatoDk|a|8aI, 8pf|indoor||L:9f
+z|bfslpof'yopstE|f|G 13j;P 13j|endlessness|infinity, eternity|L:13j, 13fk, 13In
+z|qpwcamj'tE|vp:wcamj'tE|6H', 5'mjzE|to compliment|praise|T:8m, 8ma, 8mj
+z|ofra'cfostcp|n|G 11a;P 11a|inequality||L:11a, 11, 11an
+z|suhef'ojf|n|G 8I;P 8I|judgment|opinion|L:8I, 8k, 8In
+z|tprnphf'ojf|n|G 10I;P 10I|braking||L:10I, 10k, 10In
+z|eHkn|m|G 2'kna;P 2'knD|inch||L:2'knD, 2'knpc, 2'knan
+z|qrpqp'rxjI|f|G 9j;P 9j|proportion|ratio|L:9j, 9k, 10n
+z|cqrfeE|d||henceforth|henceforward, in future, for the future
+z|qma'ina|f|G 6D;P 6D|plasm||L:6D, 3in, 7n
+z|laia'rna|f|G 7D;P 7D|barracks, barn||L:7D, 7, 8n
+z|rairuzj'tfmEoDk|a|13aI, 13pf|destructive||S:11fo, 13a, 13p, 14
+z|samvf'tla|f|G 8j;P 8j|napkin|serviette|L:8j, 7pl, 9n
+z|iabp'tmjcDk|a|9aI, 9pf|careful|thoughtful, considerate, solicitous|S:9, 9a, 9p, 10
+z|qpmlpcp'efx|m|G 9xa;P 9xD|commander|military leader|L:9xD, 9xfc, 9xan
+z|Fw|x||eh, oh
+z|ulusj'tE|vp:lusa'tE|3zu', 3'sjzE|to bite|sting|T:6m, 6ma, 6mj
+z|iatlou'tEsI|vp:3Dla'tEsI|7sE, 5gzEsI|to To shut up||T:7msI, 7masE, 7mjsE
+z|naep'ooa|f|G 7D;P 7D|madonna||L:7D, 7, 8n
+z|qjsa'tfmEojxa|f|G 12D;P 12D|writer|authoress|L:12D, 12, 13n
+z|qjrs|m|G 2'rsa;P 2'rsD|pier||L:2'rsD, 2'rspc, 2'rsan
+z|mpsE|m|G 2'sI;P 2'sj|elk||L:2'sj, 3f'k, 3I'n
+z|iatra'djcatE|vi:4p'outE|10H, 10fzE|to affect||T:10m, 10ma, 10mj
+z|u'yastE|f|G 6j;P 6j|lot, fate||L:6j, 6fk, 6In
+z|bfssnf'rtjf|n|G 10I;P 10I|immortality||L:10I, 10k, 10In
+z|uoD'mDk|a|5aI, 5pf|sad, cheerless|doleful, dismal, despondent, crestfallen|S:5, 5a, 5p, 6
+z|iatrp'outE|vp:4a'djcatE|8, 7fzE|to affect|to touch|T:8m, 8ma, 8mj
+z|dmaca'rE|m|G 5rI';P 5rj'|leader|ringleader|L:5rj', 5rf'k, 5rI'n
+z|raea'r|m|G 6a;P 6D|radar||L:6D, 6pc, 6an
+z|rassf'IooDk|a|9aI, 9pf|absent-minded|scatterbrained, distracted, unorganized|S:8, 8a, 8p, 8D
+z|la'mExjk|m|G 7I;P 7j|calcium||L:7j, 7fc, 7In
+z|cDecjda'tEsI|vi:2'ecjoutEsI|8HsE, 8fzEsI|to move|slide in and out, move in and out, rise|T:8msI, 8masE, 8mjsE
+z|ianprp'ijtE|vp:5a'hjcatE|7hu, 9zE|to freeze|anaesthetize|T:9m, 9ma, 9mj
+z|actpnazj'oa|f|G 10D;P 10D|lorry, truck||L:10D, 10, 11n
+z|sfyf'ojf|n|G 7I;P 7I|section||L:7I, 7k, 7In
+z|spyjoI'tE|vi:5j'tE|7H, 7fzE|to write|compose, invent, make up, tell stories|T:7m, 7ma, 7mj
+z|ptpbrahf'ojf|n|G 11I;P 11I|reflection|representation|L:11I, 11k, 11In
+z|qpehf'yE|vp:4jda'tE|3phdu', 3phhgzE|to set fire|set on fire, burn slightly|T:4gd, 3phdma', 3phdmj'
+z|scfrwBfstf'stcfooDk|a|17aI, 17pf|supernatural|preternatural|S:16, 17a, 17p, 18
+z|I'rlpstE|f|G 7j;P 7j|brightness|brilliance, vividness|L:7j, 7fk, 7In
+z|nD'mp|n|G 4a;P 4a|soap, foam|lather|L:4a, 2m, 4an
+z|cpsspfejof'ojf|n|G 13I;P 13I|reunion|reunification|L:13I, 13k, 13In
+z|cpej'tEsI|vi|2hu'sE, 2'ejzEsI|to associate|be found, live|T:5msI, 5masE, 5mjsE
+z|dpopra'r|m|G 8a;P 8D|fee, honorarium||L:8D, 8pc, 8an
+z|raibjca'tE|vi:5'tE|8H, 8fzE|to break|crash, smash, divide, lay out, pitch|T:8m, 8ma, 8mj
+z|ofpbIia'tfmEoDk|a|13aI, 13pf|not obligatory|optional, facultative, unobliging|S:11fo, 13a, 13p, 14
+z|djtarj'st|m|G 9a;P 9D|guitarist||L:9D, 9pc, 9an
+z|hfyE|vi:qphf'yE|hdu, hhgzE|to burn|consume, sting, yakmak, kavurmak|T:hgd, hdma, hdmj
+z|sjop'ojn|m|G 8a;P 8D|synonym||L:8D, 8pc, 8an
+z|mjstp'l|m|G 4la';P 4lj'|form, leaflet||L:4lj', 4lp'c, 4la'n
+z|tralta't|m|G 8a;P 8D|treatise, treaty||L:8D, 8pc, 8an
+z|dj'mEejI|f|G 7j;P 7j|guild||L:7j, 7k, 8n
+z|iadmI'eDcatE|vi:5ou'tE|10H, 10fzE|to peep in|glance, look in, drop in, call|T:10m, 10ma, 10mj
+z|qpdubj'tE|vp:dubj'tE|5mH', 4'bjzE|to ruin|be the undoing, destroy, spoil|T:7m, 7ma, 7mj
+z|cqastE|vp:3ea'tE|3eu', 3egzE|to fall|flow, lapse, sink, sink in, verge on|T:3m, 3'ma, 3'mj
+z|qrpcpha'tE|vi:5ej'tE|8H, 8fzE|to escort|to accompany, see off, say goodbye|T:8m, 8ma, 8mj
+z|tcprf'x|m|G 4xa';P 4xD'|creator, maker|author|L:4xD', 4xp'c, 4xa'n
+z|cepwopcj'tE|vp:7mI'tE|7mH', 9zE|to inspire||T:9m, 9ma, 9mj
+z|cD'qjsla|f|G 7j;P 7j|excerpt|extraction, copying, statement|L:7j, 6pl, 8n
+z|rjtp'rjla|f|G 8j;P 8j|rhetoric||L:8j, 8, 9n
+z|ptcf'rdoutE|vp:4rda'tE|9, 8fzE|to reject|turn down, repudiate, vote down|T:7//9m, 7ma, 7mj
+z|qrfezf'stcuHAjk|a|13aI, 13ff|previous, former||L:14f
+z|spktj'sE|vp:swpej'tEsI|3eu'sE, 3egzEsI|to meet|gather, come together, become friends|T:2zgmsI, 2zma'sE, 2zmj'sE
+z|cD'bproDk|a|7aI, 7pf|elective|electoral, voting, delegate|S:6fo, 7a, 7p, 8
+z|iasD'qatE|vp:9|6mH, 6mfzE|to fill up|cover, engulf, overwhelm|T:7m, 7ma, 7mj
+z|bfsxf'ooDk|a|8aI, 8pf|priceless|invaluable, beloved, valueless|S:7fo, 8a, 8p, 9
+z|efla'o|m|G 6a;P 6D|dean||L:6D, 6pc, 6an
+z|qmpeptcp'roDk|a|11aI, 11pf|fruitful||S:10fo, 11a, 11p, 12
+z|qphj'tE|vp:hjtE|4cu', 4cgzE|to live|stay, have seen life|T:5m, 4ma', 5mj
+z|avj'za|f|G 5j;P 5j|bill, placard|poster|L:5j, 5, 6n
+z|qrp'qastE|f|G 8j;P 8j|precipice, abyss|chasm, lots, tons|L:8j, 8fk, 8In
+z|ofhfma'tfmEoDk|a|12aI, 12pf|undesirable|objectionable|S:10fo, 12a, 12p, 13
+z|qjra'tsljk|a|8aI, 8pf|piratic||S:8, 8a, 8p, 9
+z|eDwa'tfmEoDk|a|10aI, 10pf|respiratory||S:8fo, 10a, 10p, 11
+z|ulu's|m|G 5a;P 5D|bite, sting||L:5D, 5pc, 5an
+z|taba'yoDk|a|7aI, 7pf|tobacco||S:6fo, 7a, 7p, 8
+z|pyjAf'ojf|n|G 8I;P 8I|cleanup|refinement|L:8I, 8k, 8In
+z|qrjcI'iaoopstE|f|G 13j;P 13j|attachment|affection|L:13j, 13fk, 13In
+z|epdpcp'roDk|a|9aI, 9pf|contractual|agreed, treaty, of pact, stipulated|S:8fo, 9a, 9p, 10
+z|cpswjAf'ojf|n|G 10I;P 10I|admiration|delight, rapture|L:10I, 10k, 10In
+z|umu'yzjtEsI|vp:3yza'tEsI|6usE, 7zEsI|to improve||T:7msI, 7masE, 7mjsE
+z|qrfsmf'epcaojf|n||pursuit, chase|persecution, victimization
+z|turof'|n|N3|tour||N4
+z|fhfdp'eoDk|a||yearly, annual
+z|bfrfdpcp'k|a||waterside, coast|coastal, riverside, lakeside
+z|ia'oacfs|m|G 8a;P 8D|curtain|drop-curtain|L:8D, 8pc, 8an
+z|vf'ojls|m|G 7a;P 7D|Phoenix||L:7D, 7pc, 7an
+z|umj'la|f|G 5j;P 5j|evidence||L:5j, 5, 6n
+z|mD'hojl|m|G 7a;P 7j|skier||L:7j, 7pc, 7an
+z|pbsmu'hjcaHAjk|a|12aI, 12ff|service||S:12, 12a, 12f, 13

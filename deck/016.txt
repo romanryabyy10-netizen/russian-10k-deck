@@ -1,0 +1,100 @@
+z|lu'woI|f|G 5j;P 5j|kitchen|cook-house, galley, cooking, cuisine|L:5j, 4poE, 6n
+z|u'noDk|a|4aI, 4pf;C unof'f|smart|intelligent, clever, sensible|S:ungo, unoa', unop', unoD'
+z|bpf'x|m|G 2kxa';P 2kxD'|fighting-man|fighter, man, private, butcher|L:2kxD', 2kxp'c, 2kxa'n
+z|I'efroDk|a|6aI, 6pf|nuclear||L:7f
+z|lpota'lt|m|G 8a;P 8D|contact||L:8D, 8pc, 8an
+z|spbra'tEsI|vp:3jra'tEsI|3fru'sE, 3frgzEsI|to gather|assemble, be going to, intend to|T:6msI, 5ma'sE, 6mjsE
+z|oabmHea'tE|vi:qpoabmHea'tE|8H, 8fzE|to observe|take care, look, watch, supervise|T:8m, 8ma, 8mj
+z|sca'eEba|f|G 7D;P 7D|wedding||L:7D, 5fb, 8n
+z|yjta'tfmE|m|G 8I;P 8j|reader||L:8j, 8fk, 8In
+z|nI'sp|n|G 4a;P 4a|flesh, meat||L:4a, 2s, 4an
+z|pqrfefmf'ojf|n|G 11I;P 11I|definition|determination, decision, attribute|L:11I, 11k, 11In
+z|usj'mjf|n|G 6I;P 6I|effort||L:6I, 6k, 6In
+z|qrpqustj'tE|vp:6la'tE|5Au', 5'stjzE|to skip||T:9m, 9ma, 9mj
+z|qutfzf'stcjf|n|G 11I;P 11I|journey, voyage|trip, travels|L:11I, 11k, 11In
+z|rasqrpstraof'ojf|n|G 15I;P 15I|spreading|diffusion, dissemination|L:15I, 15k, 15In
+z|pbra'top|d||back, backwards|conversely, inversely
+z|ucfmj'yjtE|vp:8catE|7u, 8zE|to increase|enlarge, extend, augment, magnify, zoom|T:8m, 8ma, 8mj
+z|qma'latE|vi:iaqma'latE|4yu, 4yfzE|to weep|cry, mourn|T:6m, 6ma, 6mj
+z|qrjI'toDk|a|7aI, 7pf;C 7ff|nice, pleasant|pleasing, agreeable, welcome|S:6fo, 7a, 7p, 8
+?|sflrf't|m|G 7a;P 7D|secret|listening post, secretion|L:7D, 7pc, 7an
+z|cpsstaopcmf'ojf|n|G 14I;P 14I|restoration|renewal, reinstatement, reduction|L:14I, 14k, 14In
+z|cjoa'|f|G 3D';P 2'oD|fault, guilt||L:2'oD, 3, 2'oan
+z|p'teDw|m|G 6a;P 6j|rest, relaxation||L:6j, 6pc, 6an
+z|qp'mEsljk|a|7aI, 7pf|Polish||L:8f
+z|qracpcp'k|a|6a'I, 8f|legal||L:6D'f
+z|qpmpsa'|f|G 5D';P 2'mpsD|stripe, strip|band, flat bar, wale, weal, region, zone|L:2'mpsD, 4's, 7n
+z|ptf'mE|m|G 5I;P 5j|hotel||L:5j, 5fk, 5In
+z|scItp'k|a|4a'I, 6f|holy, Saint|sacred, saint|S:4, 4a', 3'tp, 3'tD
+z|qpicpoj'tE|vp:icpoj'tE|6H', 8zE|to ring|clang, call|T:8m, 8ma, 8mj
+z|pbnf'o|m|G 6a;P 6D|exchange|interchange, barter|L:6D, 6pc, 6an
+z|na'smp|n|G 5a;P 2sma'|butter, oil|oil painting|L:2sma', 4fm, 2sma'n
+z|qarma'nfot|m|G 10a;P 10D|parliament||L:10D, 10pc, 10an
+z|jnu'Afstcp|n|G 9a;P 9a|property|belongings, stock, stores, equipment|L:9a, 9, 9an
+z|qmpAa'ela|f|G 8j;P 8j|ground, landing|platform, the end of the corridor|L:8j, 7pl, 9n
+z|qpsmf'estcjf|n|G 11I;P 11I|consequence|sequel, after-effects|L:11I, 11k, 11In
+z|cf'roDk|a|5aI, 5pf|true, right|faithful, loyal, reliable, sure, certain|S:4fo, 2roa', 5p, 6
+z|strpj'tfmEoDk|a|11aI, 11pf|building|construction|L:12f
+z|p'vjs|m|G 5a;P 5D|office||L:5D, 5pc, 5an
+z|ialpopea'tfmEstcp|n|G 16a;P 16a|legislation||L:16a, 16, 16an
+z|snf'oa|f|G 5D;P 5D|shift, session|shift at work, changing, change|L:5D, 3o, 6n
+?|qprt|m|G 2'rta;P 2'rtD|port, harbour||L:2'rtD, 4p'c, 4a'n
+z|tpca'rjA|m|G 8a;P 8j|comrade, friend|companion, colleague, Comrade, assistant|L:8j, 8fk, 8an
+z|brjda'ea|f|G 7D;P 7D|brigade, team|subdivision, crew|L:7D, 7, 8n
+z|clmHya'tE|vi:5j'tE|7H, 7fzE|to include|inscribe, insert, embrace, engage|T:7m, 7ma, 7mj
+z|qpmphj'tE|vp:lmastE|5u', 4'hjzE|to lay|put, place|T:7m, 7ma, 7mj
+?|psop'caooDk|a|9aI, 9pf|established|based on|S:8, 8a, 8p, 8D
+z|prdaoj'in|m|G 9a;P 9D|organism||L:9D, 9pc, 9an
+z|sp'mofyoDk|a|8aI, 8pf|sun, solar|sunny|S:7fo, 8a, 8p, 9
+z|yu'ep|n|G 4a;P 2efsa'|miracle, wonder|marvel|L:2efsa', 2ef's, 2efsa'n
+z|qrjeu'natE|vp:7DcatE|8H, 8fzE|to think|devise, invent|T:8m, 8ma, 8mj
+z|smuw|m|G 3'wa;P 3'wj|rumour, hearsay|hearing, sense of hearing|L:3'wj, 3'wpc, 3'wan
+?|tur|m|G 2'ra;P 2'rD|turn, round|gabion, aurochs, Caucasian goat|L:2'rD, 2'rpc, 2'ran
+z|stpmE|d||so
+z|ptsH'ea|d||from here, hence
+z|qp'ieop|d||it is late, late
+z|ao|c||on the contrary
+z|pbmaea'tE|vi|7H, 7fzE|to possess|have, be possessed, own, hold|T:7m, 7ma, 7mj
+z|oaqaef'ojf|n|G 9I;P 9I|attack, assault|aggression, forwards, the forward line|L:9I, 9k, 9In
+?|bfmpru'ssjI|f|G Бfmpru'ssjj;N1|Belarus|Byelorussia|U:Бfmpru'ssjj, Бfmpru'ssjj, Бfmpru'ssjfk
+z|iabpmfca'ojf|n|G 11I;P 11I|disease, illness|falling ill, contracting a disease|L:11I, 11k, 11In
+z|opyop'k|a|4a'I, 6f|night, nightly||L:4D'f
+z|cD'qpmojtE|vp:2qpmoI'tE|7H, 8zE|to implement|fulfil, carry out, execute, accomplish|T:8m, 8ma, 8mj
+?|taol|m|G 2'ola;P 2'olj|tank, container||L:2'olj, 2'olpc, 2'olan
+z|lanqa'ojI|f|G 8j;P 8j|campaign, drive|cruise|L:8j, 8k, 9n
+z|sf'rDk|a|4aI, 4pf|grey, dull|dim|S:2r, 2ra', 4p, 5
+z|pscpbphef'ojf|n|G 12I;P 12I|liberation|emancipation, release, discharge|L:12I, 12k, 12In
+z|oabmHef'ojf|n|G 10I;P 10I|observation|superintendence, supervision, control|L:10I, 10k, 10In
+z|ta'ofx|m|G 4xa;P 4xD|dance||L:4xD, 4xfc, 4xan
+z|yjop'cojl|m|G 9a;P 9j|official|functionary, bureaucrat|L:9j, 9pc, 9an
+z|bpfcj'l|m|G 5la';P 5lj'|hit|action movie|L:5lj', 5lp'c, 5la'n
+z|pbf'e|m|G 5a;P 5D|lunch, dinner|lunch-time|L:5D, 5pc, 5an
+z|pmjnqja'ea|f|G 9D;P 9D|Olympiad|the Olympic Games, competition, contest|L:9D, 9, 10n
+z|cwpe|m|G 3'ea;P 3'eD|entrance, entry||L:3'eD, 3'epc, 3'ean
+z|cqfyatmf'ojf|n|G 11I;P 11I|impression|influence, effect|L:11I, 11k, 11In
+z|qaef'ojf|n|G 7I;P 7I|fall, collapse|drop, sinking, downfall, degradation|L:7I, 7k, 7In
+z|clus|m|G 3'sa;P 3'sD|taste, manner|style|L:3'sD, 3'spc, 3'san
+z|qrp'sEba|f|G 7D;P 7D|request|application, petition, favor|L:7D, 3sEb, 8n
+z|smuya'kop|d||by chance|by accident, accidentally, by any chance
+z|pAuAf'ojf|n|G 8I;P 8I|feeling|sensation|L:8I, 8k, 8In
+z|rfstpra'o|m|G 9a;P 9D|restaurant||L:9D, 9pc, 9an
+z|mp'zaeE|f|G 6j;P 6j|horse||L:6j, 2zaef'k, 2zaeI'n
+z|lraspta'|f|G 6D';P 5'tD|beauty||L:5'tD, 5't, 5'tan
+z|nfoI'tEsI|vi:qpnfoI'tEsI|5HsE, 5fzEsI|to change|exchange|T:5msI, 5masE, 5mjsE
+z|sp'bstcfoopstE|f|G 13j;P 13j|property|ownership|L:13j, 13fk, 13In
+z|lrutp'k|a|4a'I, 6f;C 3'yf|steep, sudden|abrupt, stern, boiling hot, tough|S:4, 4a', 3'tp, 3'tD
+z|oaqpnjoa'tE|vi:4'nojtE|9H, 9fzE|to remind|resemble|T:9m, 9ma, 9mj
+z|eplma'e|m|G 7a;P 7D|lecture, report|conference paper|L:7D, 7pc, 7an
+z|impk|a|2a'I, 3'f;C 2f'f|wicked|malicious, vicious, evil, angry|S:ipm, 2a, 3, 2D
+z|pbfsqf'yjtE|vp:9catE|8u, 9zE|to provide|furnish|T:9m, 9ma, 9mj
+!|ulaiDca'tE|vi:4a'tE|3'iDcaH, 3'iDcafzE|to tell||T:3'iDcam, 3'iDcama, 3'iDcamj||Zaliznyak: ука́зывать
+z|ijna'|f|G 3D';P 2'nD|winter||L:2'nD, 3, 2'nan
+z|cqrp'yfn|c||however
+z|u'wp|n|G 3a;P 2zj|ear||L:2zj, uzf'k, uza'n
+z|fejoj'xa|f|G 7D;P 7D|unit, one|unity, individual|L:7D, 7, 8n
+z|qracpsma'coDk|a|11aI, 11pf|orthodox|orthodox believer|S:10fo, 11a, 11p, 12
+z|lrD'za|f|G 5j;P 5j|roof, house-top||L:5j, 3z, 6n
+?|iala'i|m|G 6a;P 6D|order|prohibition, interdict|L:6D, 6pc, 6an
+z|lrD'nsljk|a|7aI, 7pf|Crimean||L:8f
+z|bj'tca|f|G 5D;P 5D|battle||L:5D, 2tc, 6n
+z|vmad|m|G 3'da;P 3'dj|flag, ensign||L:3'dj, 3'dpc, 3'dan
